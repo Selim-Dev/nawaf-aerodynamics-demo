@@ -6,7 +6,6 @@ import { useL, useT } from '../i18n/useT'
 import { useStore } from '../store'
 import { Icon } from './icons'
 import { normalise } from './partOrder'
-import { ClientBadge } from './Toolbar'
 import { useUi } from './uiStore'
 
 /** Exterior: every part grouped by category. Systems: system picker, legend and its components. */
@@ -31,9 +30,6 @@ export function Sidebar({ data, onPick }: { data: AircraftData; onPick: () => vo
       </div>
       <div className="side-scroll">
         {level === 'exterior' ? <PartsList data={data} onPick={onPick} /> : <SystemsList data={data} onPick={onPick} />}
-        <div className="side-foot mobile-only">
-          <ClientBadge />
-        </div>
       </div>
     </nav>
   )

@@ -5,6 +5,9 @@ import { drawnPartIds, type AircraftData } from '../data/aircraft'
 import { useStore } from '../store'
 import { anchorFor, sceneRegistry } from './registry'
 
+/** Closest two dots may sit on screen, centre to centre (px): a dot and its halo, with a hair of air. */
+const MIN_GAP = 26
+
 /** DOM dot elements by part id, registered by ui/HotspotLayer. */
 export const hotspotElements = new Map<string, HTMLElement>()
 
@@ -53,10 +56,19 @@ export function HotspotProjector({ data }: { data: AircraftData }) {
     return r
   }, [])
 
+  // Screen-space decluttering, as on a map: a dot that would sit on one placed before it fades out
+  // until the view opens up (zooming in brings it back). The selected part goes first, then the
+  // dots in front of the aircraft, then the rest, each in part order (the main parts lead).
+  const placed = useMemo(() => [] as { el: HTMLElement; x: number; y: number; rank: number }[], [])
+
   useFrame(() => {
     if (!show) return
     const checkOcclusion = level === 'exterior' && ++frame.current % 10 === 0
+    const selected = useStore.getState().selected
+    placed.length = 0
+    let order = 0
     for (const [id, el] of hotspotElements) {
+      order++
       const at = anchorFor(id, level === 'systems')
       if (!at) continue
       tmp.copy(at).project(camera)
@@ -73,6 +85,19 @@ export function HotspotProjector({ data }: { data: AircraftData }) {
         raycaster.far = Math.max(0, dist - 0.35)
         el.dataset.hidden = String(raycaster.intersectObjects(sceneRegistry.skinMeshes, false).length > 0)
       } else if (level !== 'exterior') el.dataset.hidden = 'false'
+      placed.push({ el, x, y, rank: (id === selected ? 0 : el.dataset.hidden === 'true' ? 2 : 1) * 1e4 + order })
+    }
+    placed.sort((a, b) => a.rank - b.rank)
+    const gap2 = MIN_GAP * MIN_GAP
+    for (let i = 0; i < placed.length; i++) {
+      const p = placed[i]
+      let crowded = false
+      for (let j = 0; j < i && !crowded; j++) {
+        const q = placed[j]
+        crowded = q.el.dataset.crowded !== 'true' && (q.x - p.x) ** 2 + (q.y - p.y) ** 2 < gap2
+      }
+      const flag = String(crowded)
+      if (p.el.dataset.crowded !== flag) p.el.dataset.crowded = flag
     }
   })
   return null

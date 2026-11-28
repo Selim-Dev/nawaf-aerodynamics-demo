@@ -1,0 +1,296 @@
+{
+  "fallback": "fuselage",
+  "entries": [
+    {
+      "partId": "main-rotor",
+      "meshes": [
+        "main-rotor-blade1-blade",
+        "main-rotor-blade1-blade2",
+        "main-rotor-blade1-blade3",
+        "main-rotor-blade1-blade4",
+        "main-rotor-blade1-blade-base",
+        "main-rotor-blade2-blade",
+        "main-rotor-blade2-blade2",
+        "main-rotor-blade2-blade3",
+        "main-rotor-blade2-blade4",
+        "main-rotor-blade2-blade-base",
+        "main-rotor-blade3-blade",
+        "main-rotor-blade3-blade2",
+        "main-rotor-blade3-blade3",
+        "main-rotor-blade3-blade4",
+        "main-rotor-blade3-blade-base",
+        "main-rotor-blade4-blade",
+        "main-rotor-blade4-blade2",
+        "main-rotor-blade4-blade3",
+        "main-rotor-blade4-blade4",
+        "main-rotor-blade4-blade-base",
+        "main-rotor-blade5-blade",
+        "main-rotor-blade5-blade2",
+        "main-rotor-blade5-blade3",
+        "main-rotor-blade5-blade4",
+        "main-rotor-blade5-blade-base",
+        "main-rotor-starflex",
+        "main-rotor-cap",
+        "main-rotor-leftlower-flexlink",
+        "main-rotor-leftupper-flexlink",
+        "main-rotor-rightlower-flexlink",
+        "main-rotor-rightupper-flexlink"
+      ],
+      "anchor": [4.18, 4.02, 0.32]
+    },
+    {
+      "partId": "swashplate",
+      "meshes": [
+        "main-rotor-lower-swashplate",
+        "main-rotor-static-lowlink",
+        "main-rotor-static-uplink",
+        "main-rotor-leftroll-swashrod",
+        "main-rotor-pitch-swashrod",
+        "main-rotor-rightroll-swashrod",
+        "main-rotor-blade1-blade-rod",
+        "main-rotor-blade2-blade-rod",
+        "main-rotor-blade3-blade-rod",
+        "main-rotor-blade4-blade-rod",
+        "main-rotor-blade5-blade-rod"
+      ],
+      "anchor": [4.3, 3.39, 0.29]
+    },
+    {
+      "partId": "tail-rotor",
+      "meshes": [
+        "tail-rotor-axetail",
+        "tail-rotor-blade1-blade",
+        "tail-rotor-blade2-blade",
+        "tail-rotor-blade3-blade",
+        "tail-rotor-blade4-blade"
+      ],
+      "anchor": [13.0, 3.99, -0.62]
+    },
+    {
+      "partId": "nose",
+      "meshes": [
+        "shortnose"
+      ],
+      "anchor": [0.3, 1.4, 0.5]
+    },
+    {
+      "partId": "cockpit",
+      "meshes": [
+        "frontglass",
+        "lhwiper"
+      ],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [1.65, 2.0, 0],
+          "size": [1.82, 1.5, 2.6],
+          "meshes": [
+            "fusebody"
+          ]
+        }
+      ],
+      "anchor": [1.55, 2.05, 0.75]
+    },
+    {
+      "partId": "crew-doors",
+      "meshes": [
+        "front-doorL",
+        "front-doorR",
+        "frontdoor-glass_L",
+        "frontdoor-glass_R",
+        "frnt-sideglass_L",
+        "frnt-sideglass_R",
+        "fdoorhL",
+        "fdoorhR"
+      ],
+      "anchor": [2.1, 1.5, 1.16]
+    },
+    {
+      "partId": "cabin-doors",
+      "meshes": [
+        "side-doorL",
+        "side-doorR",
+        "backdoorhandle_L",
+        "backdoorhandle_R"
+      ],
+      "anchor": [4.25, 1.25, 1.16]
+    },
+    {
+      "partId": "emergency-exits",
+      "meshes": [
+        "sideglassL",
+        "sideglassR",
+        "glassedge1",
+        "sideglass_L",
+        "sideglass_R",
+        "glassedge2L",
+        "glassedge2R",
+        "glassedge3L",
+        "glassedge3R"
+      ],
+      "anchor": [3.85, 1.9, 1.17]
+    },
+    {
+      "partId": "gearbox-fairing",
+      "meshes": [
+        "EngineBayInterior"
+      ],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [4.0, 3.16, 0],
+          "size": [2.9, 1.12, 2.4],
+          "meshes": [
+            "fusebody"
+          ]
+        }
+      ],
+      "anchor": [3.6, 2.97, 0.72]
+    },
+    {
+      "partId": "engine-1",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [6.625, 3.15, 0.6],
+          "size": [2.35, 1.14, 1.2],
+          "meshes": [
+            "fusebody",
+            "airintake",
+            "exhaust",
+            "upperduct"
+          ]
+        }
+      ],
+      "anchor": [6.55, 3.0, 0.88]
+    },
+    {
+      "partId": "engine-2",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [6.625, 3.15, -0.6],
+          "size": [2.35, 1.14, 1.2],
+          "meshes": [
+            "fusebody",
+            "airintake",
+            "exhaust",
+            "upperduct"
+          ]
+        }
+      ],
+      "anchor": [6.55, 3.0, -0.86]
+    },
+    {
+      "partId": "sponsons",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [5.75, 0.975, 1.35],
+          "size": [1.7, 0.45, 0.7],
+          "mirror": true,
+          "meshes": [
+            "fusebody"
+          ]
+        }
+      ],
+      "anchor": [5.6, 1.05, 1.62]
+    },
+    {
+      "partId": "main-gear",
+      "meshes": [
+        "wheelL",
+        "wheelR",
+        "lowerstrutl",
+        "lowerstrutr",
+        "upperstrutl",
+        "upperstrutr"
+      ],
+      "anchor": [5.53, 0.3, 1.64]
+    },
+    {
+      "partId": "nose-gear",
+      "meshes": [
+        "wheelFR",
+        "frntgear-upcyl",
+        "frntgear-lowercyl",
+        "upperstrutf",
+        "lowerstrutf"
+      ],
+      "anchor": [1.46, 0.3, 0.3]
+    },
+    {
+      "partId": "vertical-stabilizer",
+      "meshes": [
+        "tailrotor-fairing"
+      ],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [11.91, 3.55, 0],
+          "size": [3.6, 2.0, 1.2],
+          "rotation": [0, 0, -13.7],
+          "meshes": [
+            "tail-fin"
+          ]
+        }
+      ],
+      "anchor": [12.2, 3.4, 0.22]
+    },
+    {
+      "partId": "horizontal-stabilizer",
+      "meshes": [
+        "stabilizer"
+      ],
+      "anchor": [11.8, 2.3, 1.4]
+    },
+    {
+      "partId": "tail-boom",
+      "meshes": [
+        "tail-fin",
+        "antennaVOR"
+      ],
+      "anchor": [9.6, 2.45, 0.42]
+    },
+    {
+      "partId": "exterior-lights",
+      "meshes": [
+        "Lights",
+        "LightsGlass"
+      ],
+      "anchor": [4.93, 0.91, 1.3]
+    },
+    {
+      "partId": "baggage-doors",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [7.1, 1.55, 0.8],
+          "size": [0.5, 0.45, 0.4],
+          "mirror": true,
+          "meshes": [
+            "fusebody"
+          ]
+        }
+      ],
+      "anchor": [7.1, 1.55, 0.9]
+    },
+    {
+      "partId": "fuselage",
+      "meshes": [
+        "fusebody",
+        "antenna",
+        "inspection-glass",
+        "fin1",
+        "fin2"
+      ],
+      "anchor": [6.9, 1.8, 0.86]
+    },
+    {
+      "partId": "air-data-probes",
+      "meshes": [
+        "air-data-probes"
+      ]
+    }
+  ]
+}

@@ -84,6 +84,29 @@ export function createGhostMaterial() {
  */
 export const unpaintedMaterial = new THREE.MeshStandardMaterial({ name: 'unpainted', color: '#e4e7ec', roughness: 0.55, metalness: 0.1, side: THREE.DoubleSide })
 
+const TEXTURE_SLOTS = ['map', 'normalMap', 'roughnessMap', 'metalnessMap', 'emissiveMap', 'aoMap'] as const
+/**
+ * Anisotropic filtering for a model's textures (the glTF loader leaves it at 1): liveries,
+ * panel lines and markings stay sharp on surfaces seen at a glancing angle, such as a
+ * fuselage side running away from the camera. Runs once per texture.
+ */
+export function sharpenTextures(root: THREE.Object3D, anisotropy: number) {
+  root.traverse((o) => {
+    const mesh = o as THREE.Mesh
+    if (!mesh.isMesh) return
+    for (const m of Array.isArray(mesh.material) ? mesh.material : [mesh.material]) {
+      const rec = m as unknown as Record<string, THREE.Texture | null | undefined>
+      for (const slot of TEXTURE_SLOTS) {
+        const t = rec[slot]
+        if (t && t.anisotropy < anisotropy) {
+          t.anisotropy = anisotropy
+          t.needsUpdate = true
+        }
+      }
+    }
+  })
+}
+
 /** True for the material three.js's glTF loader gives a mesh that has none. */
 export function isLoaderDefault(m: THREE.Material) {
   const s = m as THREE.MeshStandardMaterial
@@ -95,9 +118,10 @@ const debugCache = new Map<string, THREE.Material>()
 export function debugMaterial(partId: string) {
   let m = debugCache.get(partId)
   if (!m) {
-    let h = 0
-    for (const ch of partId) h = (h * 31 + ch.charCodeAt(0)) >>> 0
-    const color = new THREE.Color().setHSL((h % 360) / 360, 0.65, 0.55)
+    // Golden-angle hues in order of first use, alternating light and dark, so that parts listed
+    // next to each other (flaps and spoilers, the two engines) never come out the same colour.
+    const i = debugCache.size
+    const color = new THREE.Color().setHSL(((i * 137.508) % 360) / 360, i % 3 === 2 ? 0.45 : 0.72, i % 2 ? 0.42 : 0.6)
     debugCache.set(partId, (m = new THREE.MeshLambertMaterial({ color })))
   }
   return m

@@ -1,0 +1,5641 @@
+{
+  "systems": [
+    {
+      "id": "airframe",
+      "name": {
+        "en": "Airframe",
+        "ar": "هيكل الطائرة"
+      },
+      "color": "#5b7fa6"
+    },
+    {
+      "id": "empennage",
+      "name": {
+        "en": "Tail (empennage)",
+        "ar": "مجموعة الذيل"
+      },
+      "color": "#3d5a80"
+    },
+    {
+      "id": "powerplant",
+      "name": {
+        "en": "Power plant",
+        "ar": "المحركات ومصادر الطاقة"
+      },
+      "color": "#d1495b"
+    },
+    {
+      "id": "landing-gear",
+      "name": {
+        "en": "Landing gear",
+        "ar": "عجلات الهبوط"
+      },
+      "color": "#2a9d8f"
+    },
+    {
+      "id": "doors",
+      "name": {
+        "en": "Doors and exits",
+        "ar": "الأبواب والمخارج"
+      },
+      "color": "#e9a23b"
+    },
+    {
+      "id": "cabin",
+      "name": {
+        "en": "Cabin and compartments",
+        "ar": "المقصورة والحجرات الداخلية"
+      },
+      "color": "#6d8dfa",
+      "circuits": [
+        {
+          "id": "cockpit",
+          "name": {
+            "en": "Flight deck",
+            "ar": "قمرة القيادة"
+          },
+          "color": "#22d3ee"
+        },
+        {
+          "id": "cabin",
+          "name": {
+            "en": "Passenger cabin and crew rests",
+            "ar": "مقصورة الركاب واستراحات الطاقم"
+          },
+          "color": "#818cf8"
+        },
+        {
+          "id": "cargo",
+          "name": {
+            "en": "Cargo holds",
+            "ar": "عنابر الشحن"
+          },
+          "color": "#f59e0b"
+        },
+        {
+          "id": "bays",
+          "name": {
+            "en": "Equipment bays and tanks",
+            "ar": "حجرات المعدات والخزانات"
+          },
+          "color": "#34d399"
+        },
+        {
+          "id": "structure",
+          "name": {
+            "en": "Structure",
+            "ar": "الهيكل الإنشائي"
+          },
+          "color": "#94a3b8"
+        }
+      ],
+      "components": [
+        {
+          "partId": "int-pressure-bulkheads",
+          "circuit": "structure",
+          "shape": "cylinder",
+          "position": [
+            1.08,
+            5.32,
+            0
+          ],
+          "size": [
+            1.9,
+            0.05,
+            1.9
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "partId": "int-pressure-bulkheads",
+          "circuit": "structure",
+          "shape": "cylinder",
+          "position": [
+            62,
+            6.35,
+            0
+          ],
+          "size": [
+            4.55,
+            0.05,
+            4.55
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "partId": "int-cabin-floor",
+          "circuit": "structure",
+          "shape": "box",
+          "style": "volume",
+          "position": [
+            6.3,
+            5.27,
+            0
+          ],
+          "size": [
+            3.4,
+            0.06,
+            4.5
+          ]
+        },
+        {
+          "partId": "int-cabin-floor",
+          "circuit": "structure",
+          "shape": "box",
+          "style": "volume",
+          "position": [
+            32.25,
+            5.27,
+            0
+          ],
+          "size": [
+            48.5,
+            0.06,
+            5.9
+          ]
+        },
+        {
+          "partId": "int-cabin-floor",
+          "circuit": "structure",
+          "shape": "box",
+          "style": "volume",
+          "position": [
+            58.95,
+            5.27,
+            0
+          ],
+          "size": [
+            4.9,
+            0.06,
+            4.4
+          ]
+        },
+        {
+          "partId": "int-wing-center-box",
+          "circuit": "structure",
+          "shape": "box",
+          "style": "volume",
+          "position": [
+            32.1,
+            4.125,
+            0
+          ],
+          "size": [
+            7,
+            1.65,
+            5.8
+          ]
+        },
+        {
+          "partId": "int-flight-deck-panels",
+          "circuit": "cockpit",
+          "shape": "box",
+          "position": [
+            1.78,
+            5.95,
+            0
+          ],
+          "size": [
+            0.25,
+            0.5,
+            1.8
+          ]
+        },
+        {
+          "partId": "int-flight-deck-panels",
+          "circuit": "cockpit",
+          "shape": "box",
+          "position": [
+            2.3,
+            5.55,
+            0
+          ],
+          "size": [
+            0.8,
+            0.4,
+            0.42
+          ]
+        },
+        {
+          "partId": "int-flight-deck-panels",
+          "circuit": "cockpit",
+          "shape": "box",
+          "position": [
+            2.45,
+            7.05,
+            0
+          ],
+          "size": [
+            0.9,
+            0.08,
+            0.8
+          ],
+          "rotation": [
+            0,
+            0,
+            -12
+          ]
+        },
+        {
+          "partId": "int-cockpit-seats",
+          "circuit": "cockpit",
+          "shape": "box",
+          "position": [
+            2.6,
+            5.65,
+            0.53
+          ],
+          "size": [
+            0.55,
+            0.9,
+            0.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-crew-oxygen",
+          "circuit": "cockpit",
+          "shape": "cylinder",
+          "position": [
+            7.4,
+            3.75,
+            0.85
+          ],
+          "size": [
+            0.24,
+            0.9,
+            0.24
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "partId": "int-seats-first",
+          "circuit": "cabin",
+          "shape": "seats",
+          "position": [
+            8.4,
+            5.3,
+            0
+          ],
+          "rows": 3,
+          "pitch": 2.21,
+          "blocks": [
+            1,
+            2,
+            1
+          ],
+          "seatWidth": 0.85,
+          "aisle": 0.75
+        },
+        {
+          "partId": "int-seats-business",
+          "circuit": "cabin",
+          "shape": "seats",
+          "position": [
+            14.1,
+            5.3,
+            0
+          ],
+          "rows": 2,
+          "pitch": 1.27,
+          "blocks": [
+            2,
+            3,
+            2
+          ],
+          "seatWidth": 0.67,
+          "aisle": 0.55
+        },
+        {
+          "partId": "int-seats-business",
+          "circuit": "cabin",
+          "shape": "seats",
+          "position": [
+            18.9,
+            5.3,
+            0
+          ],
+          "rows": 4,
+          "pitch": 1.27,
+          "blocks": [
+            2,
+            3,
+            2
+          ],
+          "seatWidth": 0.67,
+          "aisle": 0.55
+        },
+        {
+          "partId": "int-seats-economy",
+          "circuit": "cabin",
+          "shape": "seats",
+          "position": [
+            23.75,
+            5.3,
+            0
+          ],
+          "rows": 10,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "seatWidth": 0.495,
+          "aisle": 0.43,
+          "pitch": 0.813
+        },
+        {
+          "partId": "int-seats-economy",
+          "circuit": "cabin",
+          "shape": "seats",
+          "position": [
+            34,
+            5.3,
+            0
+          ],
+          "rows": 13,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "seatWidth": 0.495,
+          "aisle": 0.43,
+          "pitch": 0.813
+        },
+        {
+          "partId": "int-seats-economy",
+          "circuit": "cabin",
+          "shape": "seats",
+          "position": [
+            48.15,
+            5.3,
+            0
+          ],
+          "rows": 7,
+          "blocks": [
+            3,
+            4,
+            3
+          ],
+          "seatWidth": 0.495,
+          "aisle": 0.43,
+          "pitch": 0.813
+        },
+        {
+          "partId": "int-seats-economy",
+          "circuit": "cabin",
+          "shape": "seats",
+          "position": [
+            53.84,
+            5.3,
+            0
+          ],
+          "rows": 2,
+          "blocks": [
+            2,
+            4,
+            2
+          ],
+          "seatWidth": 0.495,
+          "aisle": 0.5,
+          "pitch": 0.813
+        },
+        {
+          "partId": "int-overhead-bins",
+          "circuit": "cabin",
+          "shape": "box",
+          "position": [
+            32,
+            7.55,
+            2.1
+          ],
+          "size": [
+            47,
+            0.45,
+            0.55
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-overhead-bins",
+          "circuit": "cabin",
+          "shape": "box",
+          "position": [
+            32,
+            7.95,
+            0
+          ],
+          "size": [
+            46,
+            0.4,
+            1.5
+          ]
+        },
+        {
+          "partId": "int-galleys",
+          "circuit": "cabin",
+          "shape": "box",
+          "position": [
+            5.1,
+            6.25,
+            0
+          ],
+          "size": [
+            0.8,
+            1.9,
+            3
+          ]
+        },
+        {
+          "partId": "int-galleys",
+          "circuit": "cabin",
+          "shape": "box",
+          "position": [
+            16.3,
+            6.25,
+            0
+          ],
+          "size": [
+            0.8,
+            1.9,
+            2
+          ]
+        },
+        {
+          "partId": "int-galleys",
+          "circuit": "cabin",
+          "shape": "box",
+          "position": [
+            45.3,
+            6.25,
+            0
+          ],
+          "size": [
+            0.9,
+            1.9,
+            2
+          ]
+        },
+        {
+          "partId": "int-galleys",
+          "circuit": "cabin",
+          "shape": "box",
+          "position": [
+            60.75,
+            6.25,
+            0
+          ],
+          "size": [
+            0.9,
+            1.9,
+            4
+          ]
+        },
+        {
+          "partId": "int-lavatories",
+          "circuit": "cabin",
+          "shape": "box",
+          "position": [
+            7.7,
+            6.25,
+            1.7
+          ],
+          "size": [
+            0.6,
+            1.9,
+            0.9
+          ]
+        },
+        {
+          "partId": "int-lavatories",
+          "circuit": "cabin",
+          "shape": "box",
+          "position": [
+            18.25,
+            6.25,
+            2.1
+          ],
+          "size": [
+            0.9,
+            1.9,
+            0.9
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-lavatories",
+          "circuit": "cabin",
+          "shape": "box",
+          "position": [
+            31.95,
+            6.25,
+            2.1
+          ],
+          "size": [
+            0.6,
+            1.9,
+            0.9
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-lavatories",
+          "circuit": "cabin",
+          "shape": "box",
+          "position": [
+            47.4,
+            6.25,
+            2.1
+          ],
+          "size": [
+            0.9,
+            1.9,
+            0.9
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-lavatories",
+          "circuit": "cabin",
+          "shape": "box",
+          "position": [
+            58.4,
+            6.25,
+            1.95
+          ],
+          "size": [
+            0.9,
+            1.9,
+            0.9
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-crew-rest-flight",
+          "circuit": "cabin",
+          "shape": "box",
+          "style": "volume",
+          "position": [
+            9,
+            8.35,
+            0
+          ],
+          "size": [
+            3.2,
+            0.6,
+            2.2
+          ]
+        },
+        {
+          "partId": "int-crew-rest-cabin",
+          "circuit": "cabin",
+          "shape": "box",
+          "style": "volume",
+          "position": [
+            52.5,
+            8.35,
+            0
+          ],
+          "size": [
+            6,
+            0.6,
+            2.2
+          ]
+        },
+        {
+          "partId": "int-fwd-cargo",
+          "circuit": "cargo",
+          "shape": "box",
+          "style": "volume",
+          "position": [
+            18.445,
+            4.075,
+            0
+          ],
+          "size": [
+            20.29,
+            1.75,
+            3.2
+          ]
+        },
+        {
+          "partId": "int-aft-cargo",
+          "circuit": "cargo",
+          "shape": "box",
+          "style": "volume",
+          "position": [
+            47.675,
+            4.075,
+            0
+          ],
+          "size": [
+            16.15,
+            1.75,
+            3.2
+          ]
+        },
+        {
+          "partId": "int-bulk-cargo",
+          "circuit": "cargo",
+          "shape": "box",
+          "style": "volume",
+          "position": [
+            57.985,
+            4.425,
+            0
+          ],
+          "size": [
+            4.47,
+            1.15,
+            2.2
+          ]
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            9.18,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            10.82,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            12.46,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            14.1,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            15.74,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            17.38,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            19.02,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            20.66,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            22.3,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            23.94,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            25.58,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            27.22,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            40.53,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            42.13,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            43.73,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            45.33,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            46.93,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            48.53,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            50.13,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            51.73,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            53.33,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-uld",
+          "circuit": "cargo",
+          "shape": "box",
+          "position": [
+            54.93,
+            4,
+            0.79
+          ],
+          "size": [
+            1.53,
+            1.6,
+            1.5
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "int-fec",
+          "circuit": "bays",
+          "shape": "box",
+          "style": "volume",
+          "position": [
+            1.825,
+            4.85,
+            0
+          ],
+          "size": [
+            1.05,
+            0.5,
+            1
+          ]
+        },
+        {
+          "partId": "int-nlg-bay",
+          "circuit": "bays",
+          "shape": "box",
+          "style": "volume",
+          "position": [
+            4.75,
+            4.235,
+            0
+          ],
+          "size": [
+            2.9,
+            1.23,
+            1.3
+          ]
+        },
+        {
+          "partId": "elec-mec",
+          "circuit": "bays",
+          "shape": "box",
+          "style": "volume",
+          "position": [
+            7.275,
+            4.15,
+            0
+          ],
+          "size": [
+            1.95,
+            1.7,
+            2.4
+          ]
+        },
+        {
+          "partId": "int-mlg-bays",
+          "circuit": "bays",
+          "shape": "box",
+          "style": "volume",
+          "position": [
+            37.6,
+            3.9,
+            0
+          ],
+          "size": [
+            4,
+            2.1,
+            5.2
+          ]
+        },
+        {
+          "partId": "int-water-tanks",
+          "circuit": "bays",
+          "shape": "cylinder",
+          "position": [
+            61,
+            4.75,
+            -0.75
+          ],
+          "size": [
+            0.6,
+            1.1,
+            0.6
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "partId": "int-waste-tanks",
+          "circuit": "bays",
+          "shape": "cylinder",
+          "position": [
+            61,
+            4.75,
+            0.75
+          ],
+          "size": [
+            0.6,
+            1.1,
+            0.6
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "partId": "apu",
+          "circuit": "bays",
+          "shape": "cylinder",
+          "position": [
+            70.3,
+            6.9,
+            0
+          ],
+          "size": [
+            0.9,
+            1.6,
+            0.9
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        }
+      ],
+      "routes": []
+    },
+    {
+      "id": "hydraulic",
+      "name": {
+        "en": "Hydraulic",
+        "ar": "النظام الهيدروليكي"
+      },
+      "color": "#14a39a",
+      "circuits": [
+        {
+          "id": "left",
+          "name": {
+            "en": "Left system",
+            "ar": "النظام الأيسر"
+          },
+          "color": "#3b82f6"
+        },
+        {
+          "id": "centre",
+          "name": {
+            "en": "Centre system",
+            "ar": "النظام المركزي"
+          },
+          "color": "#f59e0b"
+        },
+        {
+          "id": "right",
+          "name": {
+            "en": "Right system",
+            "ar": "النظام الأيمن"
+          },
+          "color": "#ec4899"
+        }
+      ],
+      "components": [
+        {
+          "partId": "hyd-left-edp",
+          "circuit": "left",
+          "shape": "cylinder",
+          "position": [
+            28.6,
+            1.75,
+            10.22
+          ],
+          "size": [
+            0.3,
+            0.5,
+            0.3
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "partId": "hyd-right-edp",
+          "circuit": "right",
+          "shape": "cylinder",
+          "position": [
+            28.6,
+            1.75,
+            -10.22
+          ],
+          "size": [
+            0.3,
+            0.5,
+            0.3
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "partId": "hyd-left-reservoir",
+          "circuit": "left",
+          "shape": "capsule",
+          "position": [
+            33.2,
+            4.3,
+            9.51
+          ],
+          "size": [
+            0.34,
+            0.8,
+            0.34
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "partId": "hyd-right-reservoir",
+          "circuit": "right",
+          "shape": "capsule",
+          "position": [
+            33.2,
+            4.3,
+            -9.51
+          ],
+          "size": [
+            0.34,
+            0.8,
+            0.34
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "partId": "hyd-demand-acmps",
+          "circuit": "left",
+          "shape": "cylinder",
+          "position": [
+            34.4,
+            4.25,
+            9.51
+          ],
+          "size": [
+            0.26,
+            0.42,
+            0.26
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "partId": "hyd-demand-acmps",
+          "circuit": "right",
+          "shape": "cylinder",
+          "position": [
+            34.4,
+            4.25,
+            -9.51
+          ],
+          "size": [
+            0.26,
+            0.42,
+            0.26
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "partId": "hyd-centre-reservoir",
+          "circuit": "centre",
+          "shape": "capsule",
+          "position": [
+            37.6,
+            4.1,
+            -1.4
+          ],
+          "size": [
+            0.4,
+            0.95,
+            0.4
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "partId": "hyd-centre-acmps",
+          "circuit": "centre",
+          "shape": "cylinder",
+          "position": [
+            38.9,
+            3.35,
+            0.75
+          ],
+          "size": [
+            0.28,
+            0.45,
+            0.28
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "hyd-adps",
+          "circuit": "centre",
+          "shape": "cylinder",
+          "position": [
+            34.6,
+            3,
+            1.9
+          ],
+          "size": [
+            0.32,
+            0.55,
+            0.32
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "hyd-rat",
+          "circuit": "centre",
+          "shape": "ellipsoid",
+          "position": [
+            40.6,
+            3.05,
+            -2.3
+          ],
+          "size": [
+            1,
+            0.45,
+            0.45
+          ]
+        },
+        {
+          "partId": "hyd-accumulator",
+          "shape": "ellipsoid",
+          "position": [
+            37.4,
+            4.1,
+            1.9
+          ],
+          "size": [
+            0.36,
+            0.36,
+            0.36
+          ]
+        },
+        {
+          "partId": "hyd-heat-exchangers",
+          "circuit": "left",
+          "shape": "box",
+          "position": [
+            36,
+            5.42,
+            11.6
+          ],
+          "size": [
+            0.45,
+            0.22,
+            0.3
+          ]
+        },
+        {
+          "partId": "hyd-heat-exchangers",
+          "circuit": "right",
+          "shape": "box",
+          "position": [
+            36,
+            5.42,
+            -11.6
+          ],
+          "size": [
+            0.45,
+            0.22,
+            0.3
+          ]
+        },
+        {
+          "partId": "hyd-heat-exchangers",
+          "circuit": "centre",
+          "shape": "box",
+          "position": [
+            36.7,
+            5.42,
+            -11.6
+          ],
+          "size": [
+            0.45,
+            0.22,
+            0.3
+          ]
+        },
+        {
+          "partId": "hyd-gear-actuators",
+          "shape": "cylinder",
+          "position": [
+            36.4,
+            3.9,
+            4.6
+          ],
+          "size": [
+            0.16,
+            1.4,
+            0.16
+          ],
+          "rotation": [
+            90,
+            0,
+            0
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "hyd-stab-trim",
+          "shape": "cylinder",
+          "position": [
+            64.8,
+            6.2,
+            0
+          ],
+          "size": [
+            0.22,
+            1.3,
+            0.22
+          ]
+        },
+        {
+          "partId": "hyd-pcus",
+          "shape": "box",
+          "position": [
+            66.9,
+            9.6,
+            0
+          ],
+          "size": [
+            0.3,
+            1.2,
+            0.18
+          ],
+          "rotation": [
+            0,
+            0,
+            -30
+          ]
+        },
+        {
+          "partId": "hyd-pcus",
+          "shape": "box",
+          "position": [
+            69.6,
+            7.2,
+            2.6
+          ],
+          "size": [
+            0.25,
+            0.14,
+            0.9
+          ],
+          "rotation": [
+            0,
+            27,
+            0
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "hyd-pcus",
+          "shape": "box",
+          "position": [
+            44.9,
+            7,
+            25.5
+          ],
+          "size": [
+            0.25,
+            0.12,
+            0.6
+          ],
+          "rotation": [
+            0,
+            25,
+            0
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "hyd-pcus",
+          "shape": "box",
+          "position": [
+            39.35,
+            5.28,
+            10
+          ],
+          "size": [
+            0.25,
+            0.14,
+            0.5
+          ],
+          "mirror": true
+        }
+      ],
+      "routes": [
+        {
+          "id": "left-suction",
+          "partId": "hyd-left-lines",
+          "circuit": "left",
+          "from": "hyd-left-reservoir",
+          "to": "hyd-left-edp",
+          "via": [
+            [
+              31.6,
+              3.95,
+              9.51
+            ],
+            [
+              30.1,
+              2.7,
+              9.89
+            ]
+          ],
+          "radius": 0.045,
+          "flow": 1
+        },
+        {
+          "id": "left-pressure",
+          "partId": "hyd-left-lines",
+          "circuit": "left",
+          "from": "hyd-left-edp",
+          "to": [
+            38.6,
+            4.9,
+            1.7
+          ],
+          "via": [
+            [
+              29.6,
+              2.6,
+              10.14
+            ],
+            [
+              31.8,
+              4.2,
+              9.64
+            ],
+            [
+              34.4,
+              4.85,
+              9.51
+            ],
+            [
+              36.4,
+              5.05,
+              8.4
+            ],
+            [
+              37,
+              4.75,
+              4.2
+            ],
+            [
+              37.6,
+              4.85,
+              2.1
+            ]
+          ],
+          "radius": 0.045,
+          "flow": 1
+        },
+        {
+          "id": "left-demand",
+          "partId": "hyd-left-lines",
+          "circuit": "left",
+          "from": [
+            34.4,
+            4.25,
+            9.51
+          ],
+          "to": [
+            34.4,
+            4.85,
+            9.51
+          ],
+          "via": [],
+          "radius": 0.03,
+          "flow": 1
+        },
+        {
+          "id": "left-aft",
+          "partId": "hyd-left-lines",
+          "circuit": "left",
+          "from": [
+            38.6,
+            4.9,
+            1.7
+          ],
+          "to": [
+            66.3,
+            8.6,
+            0.12
+          ],
+          "via": [
+            [
+              46,
+              5.05,
+              1.7
+            ],
+            [
+              58,
+              5.2,
+              1.6
+            ],
+            [
+              62.6,
+              5.9,
+              0.95
+            ],
+            [
+              65,
+              7,
+              0.45
+            ]
+          ],
+          "radius": 0.04,
+          "flow": 1
+        },
+        {
+          "id": "left-cooling",
+          "partId": "hyd-left-lines",
+          "circuit": "left",
+          "from": [
+            36.4,
+            5.05,
+            8.4
+          ],
+          "to": [
+            36,
+            5.42,
+            11.6
+          ],
+          "via": [
+            [
+              36.2,
+              5.3,
+              10.2
+            ]
+          ],
+          "radius": 0.03,
+          "flow": 1
+        },
+        {
+          "id": "right-suction",
+          "partId": "hyd-right-lines",
+          "circuit": "right",
+          "from": "hyd-right-reservoir",
+          "to": "hyd-right-edp",
+          "via": [
+            [
+              31.6,
+              3.95,
+              -9.51
+            ],
+            [
+              30.1,
+              2.7,
+              -9.89
+            ]
+          ],
+          "radius": 0.045,
+          "flow": 1
+        },
+        {
+          "id": "right-pressure",
+          "partId": "hyd-right-lines",
+          "circuit": "right",
+          "from": "hyd-right-edp",
+          "to": [
+            38.6,
+            4.9,
+            -1.7
+          ],
+          "via": [
+            [
+              29.6,
+              2.6,
+              -10.14
+            ],
+            [
+              31.8,
+              4.2,
+              -9.64
+            ],
+            [
+              34.4,
+              4.85,
+              -9.51
+            ],
+            [
+              36.4,
+              5.05,
+              -8.4
+            ],
+            [
+              37,
+              4.75,
+              -4.2
+            ],
+            [
+              37.6,
+              4.85,
+              -2.1
+            ]
+          ],
+          "radius": 0.045,
+          "flow": 1
+        },
+        {
+          "id": "right-demand",
+          "partId": "hyd-right-lines",
+          "circuit": "right",
+          "from": [
+            34.4,
+            4.25,
+            -9.51
+          ],
+          "to": [
+            34.4,
+            4.85,
+            -9.51
+          ],
+          "via": [],
+          "radius": 0.03,
+          "flow": 1
+        },
+        {
+          "id": "right-aft",
+          "partId": "hyd-right-lines",
+          "circuit": "right",
+          "from": [
+            38.6,
+            4.9,
+            -1.7
+          ],
+          "to": [
+            66.3,
+            8.6,
+            -0.12
+          ],
+          "via": [
+            [
+              46,
+              5.05,
+              -1.7
+            ],
+            [
+              58,
+              5.2,
+              -1.6
+            ],
+            [
+              62.6,
+              5.9,
+              -0.95
+            ],
+            [
+              65,
+              7,
+              -0.45
+            ]
+          ],
+          "radius": 0.04,
+          "flow": 1
+        },
+        {
+          "id": "right-cooling",
+          "partId": "hyd-right-lines",
+          "circuit": "right",
+          "from": [
+            36.4,
+            5.05,
+            -8.4
+          ],
+          "to": [
+            36,
+            5.42,
+            -11.6
+          ],
+          "via": [
+            [
+              36.2,
+              5.3,
+              -10.2
+            ]
+          ],
+          "radius": 0.03,
+          "flow": 1
+        },
+        {
+          "id": "centre-supply",
+          "partId": "hyd-centre-lines",
+          "circuit": "centre",
+          "from": "hyd-centre-reservoir",
+          "to": [
+            38.9,
+            3.6,
+            0
+          ],
+          "via": [
+            [
+              38.2,
+              3.7,
+              -1
+            ]
+          ],
+          "radius": 0.045,
+          "flow": 1
+        },
+        {
+          "id": "centre-acmps",
+          "partId": "hyd-centre-lines",
+          "circuit": "centre",
+          "from": [
+            38.9,
+            3.6,
+            0
+          ],
+          "to": "hyd-centre-acmps",
+          "via": [
+            [
+              38.9,
+              3.45,
+              0.4
+            ]
+          ],
+          "radius": 0.035,
+          "flow": 1,
+          "mirror": true
+        },
+        {
+          "id": "centre-adps",
+          "partId": "hyd-centre-lines",
+          "circuit": "centre",
+          "from": "hyd-adps",
+          "to": [
+            38.9,
+            3.6,
+            0
+          ],
+          "via": [
+            [
+              35.6,
+              3.1,
+              1.6
+            ],
+            [
+              37.6,
+              3.4,
+              0.6
+            ]
+          ],
+          "radius": 0.035,
+          "flow": 1,
+          "mirror": true
+        },
+        {
+          "id": "centre-rat",
+          "partId": "hyd-centre-lines",
+          "circuit": "centre",
+          "from": "hyd-rat",
+          "to": [
+            38.9,
+            3.6,
+            0
+          ],
+          "via": [
+            [
+              40.1,
+              3.2,
+              -1.8
+            ],
+            [
+              39.6,
+              3.45,
+              -0.6
+            ]
+          ],
+          "radius": 0.04,
+          "flow": 1
+        },
+        {
+          "id": "centre-aft",
+          "partId": "hyd-centre-lines",
+          "circuit": "centre",
+          "from": [
+            38.9,
+            3.6,
+            0
+          ],
+          "to": "hyd-stab-trim",
+          "via": [
+            [
+              40.2,
+              4.9,
+              0
+            ],
+            [
+              58,
+              5.05,
+              0
+            ],
+            [
+              62.6,
+              5.75,
+              0
+            ],
+            [
+              64.2,
+              5.95,
+              0
+            ]
+          ],
+          "radius": 0.045,
+          "flow": 1
+        },
+        {
+          "id": "centre-tail",
+          "partId": "hyd-centre-lines",
+          "circuit": "centre",
+          "from": [
+            64.2,
+            5.95,
+            0
+          ],
+          "to": [
+            66.3,
+            8.6,
+            0
+          ],
+          "via": [
+            [
+              65.6,
+              7.3,
+              0
+            ]
+          ],
+          "radius": 0.04,
+          "flow": 1
+        },
+        {
+          "id": "centre-gear",
+          "partId": "hyd-centre-lines",
+          "circuit": "centre",
+          "from": [
+            38.9,
+            3.6,
+            0
+          ],
+          "to": [
+            36.4,
+            3.9,
+            3.9
+          ],
+          "via": [
+            [
+              37.4,
+              3.75,
+              1.2
+            ]
+          ],
+          "radius": 0.035,
+          "flow": 1,
+          "mirror": true
+        },
+        {
+          "id": "centre-flaps",
+          "partId": "hyd-centre-lines",
+          "circuit": "centre",
+          "from": [
+            38.9,
+            3.6,
+            0
+          ],
+          "to": [
+            36.2,
+            4.75,
+            0
+          ],
+          "via": [
+            [
+              37.8,
+              4.4,
+              0
+            ]
+          ],
+          "radius": 0.035,
+          "flow": 1
+        },
+        {
+          "id": "centre-cooling",
+          "partId": "hyd-centre-lines",
+          "circuit": "centre",
+          "from": [
+            37,
+            4.75,
+            -4.2
+          ],
+          "to": [
+            36.7,
+            5.42,
+            -11.6
+          ],
+          "via": [
+            [
+              36.8,
+              5.2,
+              -8.6
+            ]
+          ],
+          "radius": 0.03,
+          "flow": 1
+        }
+      ]
+    },
+    {
+      "id": "fuel",
+      "name": {
+        "en": "Fuel",
+        "ar": "نظام الوقود"
+      },
+      "color": "#ef7d22",
+      "circuits": [
+        {
+          "id": "tanks",
+          "name": {
+            "en": "Tanks",
+            "ar": "الخزانات"
+          },
+          "color": "#f4a259"
+        },
+        {
+          "id": "feed",
+          "name": {
+            "en": "Engine and APU feed",
+            "ar": "تغذية المحركات ووحدة APU"
+          },
+          "color": "#e4572e"
+        },
+        {
+          "id": "transfer",
+          "name": {
+            "en": "Refuel, vent and scavenge",
+            "ar": "التزوّد والتهوية والسحب"
+          },
+          "color": "#ffd166"
+        }
+      ],
+      "components": [
+        {
+          "partId": "fuel-centre-tank",
+          "circuit": "tanks",
+          "shape": "box",
+          "style": "volume",
+          "position": [
+            32.1,
+            4.125,
+            0
+          ],
+          "size": [
+            6.6,
+            1.55,
+            5.5
+          ]
+        },
+        {
+          "partId": "fuel-centre-tank",
+          "circuit": "tanks",
+          "shape": "panel",
+          "surface": "wing",
+          "span": [
+            0,
+            0.284
+          ],
+          "chord": [
+            0.15,
+            0.64
+          ],
+          "thickness": 0.78,
+          "mirror": true
+        },
+        {
+          "partId": "fuel-main-tanks",
+          "circuit": "tanks",
+          "shape": "panel",
+          "surface": "wing",
+          "span": [
+            0.296,
+            0.953
+          ],
+          "chord": [
+            0.15,
+            0.64
+          ],
+          "thickness": 0.78,
+          "mirror": true
+        },
+        {
+          "partId": "fuel-surge-tanks",
+          "circuit": "tanks",
+          "shape": "panel",
+          "surface": "wing",
+          "span": [
+            0.962,
+            0.995
+          ],
+          "chord": [
+            0.16,
+            0.6
+          ],
+          "thickness": 0.7,
+          "mirror": true
+        },
+        {
+          "partId": "fuel-boost-pumps",
+          "circuit": "feed",
+          "shape": "cylinder",
+          "position": [
+            34,
+            5.48,
+            11.8
+          ],
+          "size": [
+            0.24,
+            0.42,
+            0.24
+          ],
+          "rotation": [
+            90,
+            0,
+            0
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "fuel-boost-pumps",
+          "circuit": "feed",
+          "shape": "cylinder",
+          "position": [
+            37.2,
+            5.47,
+            11.8
+          ],
+          "size": [
+            0.24,
+            0.42,
+            0.24
+          ],
+          "rotation": [
+            90,
+            0,
+            0
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "fuel-oj-pumps",
+          "circuit": "feed",
+          "shape": "cylinder",
+          "position": [
+            34.6,
+            3.75,
+            1.2
+          ],
+          "size": [
+            0.26,
+            0.45,
+            0.26
+          ],
+          "rotation": [
+            90,
+            0,
+            0
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "fuel-crossfeed-valves",
+          "circuit": "feed",
+          "shape": "ellipsoid",
+          "position": [
+            29.5,
+            4.65,
+            0.5
+          ],
+          "size": [
+            0.3,
+            0.3,
+            0.3
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "fuel-spar-valves",
+          "circuit": "feed",
+          "shape": "ellipsoid",
+          "position": [
+            32.6,
+            5.22,
+            9.51
+          ],
+          "size": [
+            0.26,
+            0.26,
+            0.26
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "fuel-apu-dc-pump",
+          "circuit": "feed",
+          "shape": "cylinder",
+          "position": [
+            36.5,
+            5.52,
+            12.4
+          ],
+          "size": [
+            0.2,
+            0.32,
+            0.2
+          ],
+          "rotation": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "partId": "fuel-refuel-receptacles",
+          "circuit": "transfer",
+          "shape": "box",
+          "position": [
+            33.5,
+            5.2,
+            11.9
+          ],
+          "size": [
+            0.28,
+            0.12,
+            0.28
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "fuel-refuel-receptacles",
+          "circuit": "transfer",
+          "shape": "box",
+          "position": [
+            33.8,
+            5.34,
+            12.5
+          ],
+          "size": [
+            0.28,
+            0.12,
+            0.28
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "fuel-refuel-panel",
+          "circuit": "transfer",
+          "shape": "box",
+          "position": [
+            35.2,
+            5.19,
+            12.5
+          ],
+          "size": [
+            0.5,
+            0.12,
+            0.4
+          ]
+        },
+        {
+          "partId": "fuel-vent-scoops",
+          "circuit": "transfer",
+          "shape": "box",
+          "position": [
+            43.3,
+            6.8,
+            24.4
+          ],
+          "size": [
+            0.4,
+            0.1,
+            0.3
+          ],
+          "mirror": true
+        }
+      ],
+      "routes": [
+        {
+          "id": "engine-feed",
+          "partId": "fuel-engine-feed",
+          "circuit": "feed",
+          "from": [
+            34,
+            5.48,
+            11.8
+          ],
+          "to": [
+            29.4,
+            3.25,
+            9.67
+          ],
+          "via": [
+            [
+              33,
+              5.3,
+              10.4
+            ],
+            [
+              32.6,
+              5.22,
+              9.51
+            ],
+            [
+              31.2,
+              4.6,
+              9.51
+            ],
+            [
+              30.2,
+              3.9,
+              9.59
+            ]
+          ],
+          "radius": 0.055,
+          "flow": 1,
+          "mirror": true
+        },
+        {
+          "id": "manifold",
+          "partId": "fuel-crossfeed-valves",
+          "circuit": "feed",
+          "from": [
+            32.8,
+            5.25,
+            9
+          ],
+          "to": [
+            32.8,
+            5.25,
+            -9
+          ],
+          "via": [
+            [
+              31,
+              4.8,
+              4.7
+            ],
+            [
+              29.5,
+              4.65,
+              2.2
+            ],
+            [
+              29.5,
+              4.65,
+              -2.2
+            ],
+            [
+              31,
+              4.8,
+              -4.7
+            ]
+          ],
+          "radius": 0.05
+        },
+        {
+          "id": "oj-feed",
+          "partId": "fuel-oj-pumps",
+          "circuit": "feed",
+          "from": [
+            34.6,
+            3.75,
+            1.2
+          ],
+          "to": [
+            29.5,
+            4.65,
+            1.4
+          ],
+          "via": [
+            [
+              33,
+              4.1,
+              1.3
+            ]
+          ],
+          "radius": 0.04,
+          "flow": 1,
+          "mirror": true
+        },
+        {
+          "id": "apu-feed",
+          "partId": "fuel-apu-feed",
+          "circuit": "feed",
+          "from": [
+            29.5,
+            4.65,
+            2.2
+          ],
+          "to": [
+            69.6,
+            6.85,
+            0
+          ],
+          "via": [
+            [
+              31,
+              5,
+              2.5
+            ],
+            [
+              40,
+              5.05,
+              2.35
+            ],
+            [
+              56,
+              5.15,
+              2
+            ],
+            [
+              61.6,
+              5.75,
+              1.2
+            ],
+            [
+              65.5,
+              6.4,
+              0.6
+            ],
+            [
+              68.4,
+              6.75,
+              0.15
+            ]
+          ],
+          "radius": 0.035,
+          "flow": 1
+        },
+        {
+          "id": "refuel",
+          "partId": "fuel-refuel-receptacles",
+          "circuit": "transfer",
+          "from": [
+            33.8,
+            5.3,
+            12.2
+          ],
+          "to": [
+            31,
+            4.8,
+            4.7
+          ],
+          "via": [
+            [
+              33.4,
+              5.4,
+              11.4
+            ],
+            [
+              32.4,
+              5.15,
+              8
+            ]
+          ],
+          "radius": 0.05,
+          "flow": 1,
+          "mirror": true
+        },
+        {
+          "id": "vent",
+          "partId": "fuel-surge-tanks",
+          "circuit": "transfer",
+          "from": [
+            44.9,
+            7.45,
+            29.4
+          ],
+          "to": [
+            43.3,
+            6.88,
+            24.4
+          ],
+          "via": [
+            [
+              44.2,
+              7.25,
+              26.8
+            ]
+          ],
+          "radius": 0.035,
+          "mirror": true
+        }
+      ]
+    },
+    {
+      "id": "electrical",
+      "name": {
+        "en": "Electrical",
+        "ar": "النظام الكهربائي"
+      },
+      "color": "#e3a008",
+      "circuits": [
+        {
+          "id": "ac",
+          "name": {
+            "en": "AC power (115 V, 400 Hz)",
+            "ar": "تيار متردد (115 فولت، 400 هرتز)"
+          },
+          "color": "#f59e0b"
+        },
+        {
+          "id": "dc",
+          "name": {
+            "en": "DC and standby power (28 V)",
+            "ar": "التيار المستمر والطاقة الاحتياطية (28 فولت)"
+          },
+          "color": "#a855f7"
+        },
+        {
+          "id": "fcdc",
+          "name": {
+            "en": "Flight-control power",
+            "ar": "طاقة أنظمة التحكم بالطيران"
+          },
+          "color": "#22d3ee"
+        }
+      ],
+      "components": [
+        {
+          "partId": "elec-idg-1",
+          "circuit": "ac",
+          "shape": "cylinder",
+          "position": [
+            29.4,
+            1.75,
+            9.12
+          ],
+          "size": [
+            0.36,
+            0.5,
+            0.36
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "partId": "elec-idg-2",
+          "circuit": "ac",
+          "shape": "cylinder",
+          "position": [
+            29.4,
+            1.75,
+            -9.12
+          ],
+          "size": [
+            0.36,
+            0.5,
+            0.36
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "partId": "elec-backup-generators",
+          "circuit": "fcdc",
+          "shape": "cylinder",
+          "position": [
+            30.1,
+            2,
+            10.12
+          ],
+          "size": [
+            0.28,
+            0.4,
+            0.28
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "elec-apu-generator",
+          "circuit": "ac",
+          "shape": "cylinder",
+          "position": [
+            69.15,
+            6.9,
+            0
+          ],
+          "size": [
+            0.42,
+            0.45,
+            0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "partId": "elec-ext-power",
+          "circuit": "ac",
+          "shape": "box",
+          "position": [
+            7,
+            3.12,
+            -1.1
+          ],
+          "size": [
+            0.32,
+            0.12,
+            0.4
+          ]
+        },
+        {
+          "partId": "elec-mec",
+          "shape": "box",
+          "style": "volume",
+          "position": [
+            7.275,
+            4.15,
+            0
+          ],
+          "size": [
+            1.95,
+            1.7,
+            2.4
+          ]
+        },
+        {
+          "partId": "elec-elms",
+          "circuit": "ac",
+          "shape": "box",
+          "position": [
+            6.75,
+            4.45,
+            0.6
+          ],
+          "size": [
+            0.5,
+            0.7,
+            0.4
+          ]
+        },
+        {
+          "partId": "elec-trus",
+          "circuit": "dc",
+          "shape": "box",
+          "position": [
+            7.45,
+            4.6,
+            -0.55
+          ],
+          "size": [
+            0.34,
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "partId": "elec-trus",
+          "circuit": "dc",
+          "shape": "box",
+          "position": [
+            7.85,
+            4.6,
+            -0.55
+          ],
+          "size": [
+            0.34,
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "partId": "elec-trus",
+          "circuit": "dc",
+          "shape": "box",
+          "position": [
+            7.45,
+            4.6,
+            0
+          ],
+          "size": [
+            0.34,
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "partId": "elec-trus",
+          "circuit": "dc",
+          "shape": "box",
+          "position": [
+            7.85,
+            4.6,
+            0
+          ],
+          "size": [
+            0.34,
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "partId": "elec-main-battery",
+          "circuit": "dc",
+          "shape": "box",
+          "position": [
+            6.9,
+            3.6,
+            -0.6
+          ],
+          "size": [
+            0.45,
+            0.3,
+            0.32
+          ]
+        },
+        {
+          "partId": "elec-standby-inverter",
+          "circuit": "dc",
+          "shape": "box",
+          "position": [
+            7.75,
+            3.65,
+            0.35
+          ],
+          "size": [
+            0.3,
+            0.2,
+            0.25
+          ]
+        },
+        {
+          "partId": "elec-vscf-converter",
+          "circuit": "fcdc",
+          "shape": "box",
+          "position": [
+            7,
+            4.55,
+            -0.15
+          ],
+          "size": [
+            0.4,
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "partId": "elec-psas",
+          "circuit": "fcdc",
+          "shape": "box",
+          "position": [
+            9.6,
+            4.2,
+            -1.95
+          ],
+          "size": [
+            0.3,
+            0.28,
+            0.24
+          ]
+        },
+        {
+          "partId": "elec-psas",
+          "circuit": "fcdc",
+          "shape": "box",
+          "position": [
+            10,
+            4.2,
+            -1.95
+          ],
+          "size": [
+            0.3,
+            0.28,
+            0.24
+          ]
+        },
+        {
+          "partId": "elec-psas",
+          "circuit": "fcdc",
+          "shape": "box",
+          "position": [
+            9.6,
+            4.6,
+            -1.9
+          ],
+          "size": [
+            0.3,
+            0.28,
+            0.24
+          ]
+        },
+        {
+          "partId": "elec-apu-battery",
+          "circuit": "dc",
+          "shape": "box",
+          "position": [
+            52.6,
+            4.6,
+            -1.95
+          ],
+          "size": [
+            0.42,
+            0.3,
+            0.3
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "id": "idg-feeders",
+          "partId": "elec-ac-feeders",
+          "circuit": "ac",
+          "from": "elec-idg-1",
+          "to": [
+            7.9,
+            4.7,
+            0.95
+          ],
+          "via": [
+            [
+              30,
+              2.7,
+              9.29
+            ],
+            [
+              31.8,
+              4.3,
+              9.39
+            ],
+            [
+              33.8,
+              4.95,
+              9.09
+            ],
+            [
+              34.2,
+              4.95,
+              6.5
+            ],
+            [
+              33.6,
+              4.75,
+              3.6
+            ],
+            [
+              28,
+              5,
+              2.3
+            ],
+            [
+              9,
+              5,
+              2.2
+            ],
+            [
+              8.4,
+              4.8,
+              1.4
+            ]
+          ],
+          "radius": 0.04,
+          "flow": 1,
+          "mirror": true
+        },
+        {
+          "id": "apu-feeder",
+          "partId": "elec-ac-feeders",
+          "circuit": "ac",
+          "from": "elec-apu-generator",
+          "to": [
+            8,
+            4.85,
+            -0.4
+          ],
+          "via": [
+            [
+              68,
+              6.7,
+              -0.2
+            ],
+            [
+              65.2,
+              6.3,
+              -0.6
+            ],
+            [
+              61.6,
+              5.65,
+              -1.3
+            ],
+            [
+              56,
+              5.1,
+              -2.1
+            ],
+            [
+              30,
+              5.05,
+              -2.45
+            ],
+            [
+              9.2,
+              5,
+              -2.3
+            ]
+          ],
+          "radius": 0.04,
+          "flow": 1
+        },
+        {
+          "id": "ext-feeder",
+          "partId": "elec-ac-feeders",
+          "circuit": "ac",
+          "from": "elec-ext-power",
+          "to": [
+            6.75,
+            4.1,
+            0.4
+          ],
+          "via": [
+            [
+              7,
+              3.45,
+              -0.9
+            ],
+            [
+              6.75,
+              3.9,
+              -0.2
+            ]
+          ],
+          "radius": 0.04,
+          "flow": 1
+        },
+        {
+          "id": "battery-cables",
+          "partId": "elec-dc-cables",
+          "circuit": "dc",
+          "from": "elec-main-battery",
+          "to": [
+            7.45,
+            4.45,
+            -0.2
+          ],
+          "via": [
+            [
+              7.1,
+              3.95,
+              -0.45
+            ]
+          ],
+          "radius": 0.03,
+          "flow": 1
+        },
+        {
+          "id": "apu-battery-cables",
+          "partId": "elec-dc-cables",
+          "circuit": "dc",
+          "from": "elec-apu-battery",
+          "to": [
+            69.15,
+            6.9,
+            0
+          ],
+          "via": [
+            [
+              54,
+              5.1,
+              -1.9
+            ],
+            [
+              61.6,
+              5.7,
+              -1.15
+            ],
+            [
+              65.2,
+              6.35,
+              -0.5
+            ],
+            [
+              68,
+              6.75,
+              -0.15
+            ]
+          ],
+          "radius": 0.03,
+          "flow": 1
+        },
+        {
+          "id": "pmg-feed-1",
+          "partId": "elec-fc-cables",
+          "circuit": "fcdc",
+          "from": "elec-backup-generators",
+          "to": [
+            9.8,
+            4.4,
+            -1.6
+          ],
+          "via": [
+            [
+              30.6,
+              2.8,
+              9.69
+            ],
+            [
+              32,
+              4.4,
+              9.64
+            ],
+            [
+              34,
+              4.92,
+              9.29
+            ],
+            [
+              34.4,
+              4.9,
+              6.2
+            ],
+            [
+              33.8,
+              4.7,
+              3.3
+            ],
+            [
+              27,
+              4.98,
+              2.2
+            ],
+            [
+              12,
+              4.98,
+              2
+            ],
+            [
+              10.6,
+              4.95,
+              -0.8
+            ]
+          ],
+          "radius": 0.03,
+          "flow": 1
+        },
+        {
+          "id": "pmg-feed-2",
+          "partId": "elec-fc-cables",
+          "circuit": "fcdc",
+          "from": [
+            30.1,
+            2,
+            -10.12
+          ],
+          "to": [
+            9.8,
+            4.4,
+            -1.7
+          ],
+          "via": [
+            [
+              30.6,
+              2.8,
+              -9.69
+            ],
+            [
+              32,
+              4.4,
+              -9.64
+            ],
+            [
+              34,
+              4.92,
+              -9.29
+            ],
+            [
+              34.4,
+              4.9,
+              -6.2
+            ],
+            [
+              33.8,
+              4.7,
+              -3.3
+            ],
+            [
+              27,
+              4.98,
+              -2.25
+            ],
+            [
+              12,
+              4.98,
+              -2.2
+            ]
+          ],
+          "radius": 0.03,
+          "flow": 1
+        }
+      ]
+    },
+    {
+      "id": "air",
+      "name": {
+        "en": "Air conditioning and pneumatics",
+        "ar": "التكييف والهواء المضغوط"
+      },
+      "color": "#0ea5e9",
+      "circuits": [
+        {
+          "id": "bleed",
+          "name": {
+            "en": "Hot bleed air",
+            "ar": "الهواء الساخن المسحوب"
+          },
+          "color": "#ef4444"
+        },
+        {
+          "id": "conditioned",
+          "name": {
+            "en": "Conditioned air",
+            "ar": "الهواء المكيّف"
+          },
+          "color": "#38bdf8"
+        },
+        {
+          "id": "pressure",
+          "name": {
+            "en": "Pressurisation",
+            "ar": "ضغط المقصورة"
+          },
+          "color": "#c084fc"
+        }
+      ],
+      "components": [
+        {
+          "partId": "air-bleed-valves",
+          "circuit": "bleed",
+          "shape": "ellipsoid",
+          "position": [
+            30.6,
+            3.55,
+            9.32
+          ],
+          "size": [
+            0.3,
+            0.3,
+            0.3
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "air-precoolers",
+          "circuit": "bleed",
+          "shape": "box",
+          "position": [
+            32.3,
+            4.45,
+            9.51
+          ],
+          "size": [
+            0.6,
+            0.35,
+            0.36
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "air-apu-bleed",
+          "circuit": "bleed",
+          "shape": "ellipsoid",
+          "position": [
+            68.8,
+            7.25,
+            0
+          ],
+          "size": [
+            0.3,
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "partId": "air-packs",
+          "circuit": "conditioned",
+          "shape": "box",
+          "position": [
+            28,
+            3.05,
+            2
+          ],
+          "size": [
+            2,
+            0.5,
+            1
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "air-ground-conditioned",
+          "circuit": "conditioned",
+          "shape": "box",
+          "position": [
+            29.6,
+            2.66,
+            0.9
+          ],
+          "size": [
+            0.36,
+            0.12,
+            0.36
+          ]
+        },
+        {
+          "partId": "air-ground-conditioned",
+          "circuit": "conditioned",
+          "shape": "box",
+          "position": [
+            29.6,
+            2.66,
+            -1.1
+          ],
+          "size": [
+            0.36,
+            0.12,
+            0.36
+          ]
+        },
+        {
+          "partId": "air-ground-pneumatic",
+          "circuit": "bleed",
+          "shape": "box",
+          "position": [
+            29.6,
+            2.66,
+            1.5
+          ],
+          "size": [
+            0.2,
+            0.1,
+            0.2
+          ]
+        },
+        {
+          "partId": "air-ground-pneumatic",
+          "circuit": "bleed",
+          "shape": "box",
+          "position": [
+            29.6,
+            2.67,
+            1.8
+          ],
+          "size": [
+            0.2,
+            0.1,
+            0.2
+          ]
+        },
+        {
+          "partId": "air-ground-pneumatic",
+          "circuit": "bleed",
+          "shape": "box",
+          "position": [
+            29.6,
+            2.69,
+            2.1
+          ],
+          "size": [
+            0.2,
+            0.1,
+            0.2
+          ]
+        },
+        {
+          "partId": "air-outflow-valves",
+          "circuit": "pressure",
+          "shape": "box",
+          "position": [
+            9.2,
+            3.25,
+            -1.3
+          ],
+          "size": [
+            0.4,
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "partId": "air-outflow-valves",
+          "circuit": "pressure",
+          "shape": "box",
+          "position": [
+            57.6,
+            3.6,
+            -1
+          ],
+          "size": [
+            0.4,
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "partId": "air-pressure-controllers",
+          "circuit": "pressure",
+          "shape": "box",
+          "position": [
+            7.3,
+            4.6,
+            0.95
+          ],
+          "size": [
+            0.3,
+            0.26,
+            0.24
+          ]
+        },
+        {
+          "partId": "air-pressure-controllers",
+          "circuit": "pressure",
+          "shape": "box",
+          "position": [
+            7.75,
+            4.6,
+            0.95
+          ],
+          "size": [
+            0.3,
+            0.26,
+            0.24
+          ]
+        },
+        {
+          "partId": "air-engine-anti-ice",
+          "circuit": "bleed",
+          "shape": "ellipsoid",
+          "position": [
+            25.75,
+            5,
+            9.67
+          ],
+          "size": [
+            0.3,
+            0.22,
+            0.6
+          ],
+          "mirror": true
+        }
+      ],
+      "routes": [
+        {
+          "id": "bleed",
+          "partId": "air-bleed-ducts",
+          "circuit": "bleed",
+          "from": "air-bleed-valves",
+          "to": [
+            29.2,
+            4.1,
+            2
+          ],
+          "via": [
+            [
+              31.3,
+              4.4,
+              9.51
+            ],
+            [
+              32.3,
+              4.45,
+              9.51
+            ],
+            [
+              33.4,
+              4.95,
+              9.19
+            ],
+            [
+              31.4,
+              4.85,
+              6
+            ],
+            [
+              30,
+              4.5,
+              3.9
+            ],
+            [
+              29.2,
+              4.3,
+              2.6
+            ]
+          ],
+          "radius": 0.09,
+          "flow": 1,
+          "mirror": true
+        },
+        {
+          "id": "isolation",
+          "partId": "air-bleed-ducts",
+          "circuit": "bleed",
+          "from": [
+            29.2,
+            4.1,
+            2
+          ],
+          "to": [
+            29.2,
+            4.1,
+            -2
+          ],
+          "via": [],
+          "radius": 0.08
+        },
+        {
+          "id": "bleed-to-packs",
+          "partId": "air-bleed-ducts",
+          "circuit": "bleed",
+          "from": [
+            29.2,
+            4.1,
+            2
+          ],
+          "to": "air-packs",
+          "via": [
+            [
+              28.6,
+              3.6,
+              2.1
+            ]
+          ],
+          "radius": 0.08,
+          "flow": 1,
+          "mirror": true
+        },
+        {
+          "id": "apu-bleed",
+          "partId": "air-apu-bleed",
+          "circuit": "bleed",
+          "from": "air-apu-bleed",
+          "to": [
+            29.2,
+            4.2,
+            -2
+          ],
+          "via": [
+            [
+              66,
+              6.8,
+              -0.35
+            ],
+            [
+              62.4,
+              6,
+              -1
+            ],
+            [
+              57.5,
+              5.15,
+              -1.7
+            ],
+            [
+              41,
+              5,
+              -2.4
+            ],
+            [
+              30.5,
+              4.5,
+              -2.45
+            ]
+          ],
+          "radius": 0.075,
+          "flow": 1
+        },
+        {
+          "id": "ground-air-start",
+          "partId": "air-ground-pneumatic",
+          "circuit": "bleed",
+          "from": [
+            29.6,
+            2.75,
+            1.8
+          ],
+          "to": [
+            29.2,
+            4.1,
+            2
+          ],
+          "via": [
+            [
+              29.4,
+              3.3,
+              1.9
+            ]
+          ],
+          "radius": 0.06,
+          "flow": 1
+        },
+        {
+          "id": "ground-conditioned",
+          "partId": "air-ground-conditioned",
+          "circuit": "conditioned",
+          "from": [
+            29.6,
+            2.75,
+            0.9
+          ],
+          "to": [
+            27.4,
+            4.7,
+            0
+          ],
+          "via": [
+            [
+              28.8,
+              3.2,
+              0.6
+            ],
+            [
+              27.8,
+              4.2,
+              0.2
+            ]
+          ],
+          "radius": 0.08,
+          "flow": 1
+        },
+        {
+          "id": "pack-riser",
+          "partId": "air-distribution",
+          "circuit": "conditioned",
+          "from": "air-packs",
+          "to": [
+            27.4,
+            7.9,
+            1.6
+          ],
+          "via": [
+            [
+              27.1,
+              3.4,
+              2.3
+            ],
+            [
+              27.2,
+              5,
+              2.75
+            ],
+            [
+              27.3,
+              7,
+              2.4
+            ]
+          ],
+          "radius": 0.1,
+          "flow": 1,
+          "mirror": true
+        },
+        {
+          "id": "overhead-fwd",
+          "partId": "air-distribution",
+          "circuit": "conditioned",
+          "from": [
+            27.4,
+            7.9,
+            1.6
+          ],
+          "to": [
+            6,
+            7.75,
+            1.2
+          ],
+          "via": [
+            [
+              9,
+              7.95,
+              1.6
+            ]
+          ],
+          "radius": 0.08,
+          "flow": 1,
+          "mirror": true
+        },
+        {
+          "id": "overhead-aft",
+          "partId": "air-distribution",
+          "circuit": "conditioned",
+          "from": [
+            27.4,
+            7.9,
+            1.6
+          ],
+          "to": [
+            58.5,
+            7.8,
+            1.4
+          ],
+          "via": [
+            [
+              55,
+              7.95,
+              1.6
+            ]
+          ],
+          "radius": 0.08,
+          "flow": 1,
+          "mirror": true
+        },
+        {
+          "id": "flight-deck-supply",
+          "partId": "air-distribution",
+          "circuit": "conditioned",
+          "from": [
+            27.4,
+            4.7,
+            0
+          ],
+          "to": [
+            2.6,
+            6.6,
+            0
+          ],
+          "via": [
+            [
+              10,
+              5,
+              1
+            ],
+            [
+              5,
+              5.05,
+              0.5
+            ],
+            [
+              3.4,
+              5.6,
+              0
+            ]
+          ],
+          "radius": 0.06,
+          "flow": 1
+        },
+        {
+          "id": "wing-anti-ice",
+          "partId": "air-wing-anti-ice",
+          "circuit": "bleed",
+          "from": [
+            33.4,
+            4.95,
+            9.19
+          ],
+          "to": [
+            42.5,
+            7,
+            25
+          ],
+          "via": [
+            [
+              33,
+              5.3,
+              11
+            ],
+            [
+              36.4,
+              6,
+              16
+            ],
+            [
+              39,
+              6.5,
+              20
+            ]
+          ],
+          "radius": 0.06,
+          "flow": 1,
+          "mirror": true
+        }
+      ]
+    },
+    {
+      "id": "flight-controls",
+      "name": {
+        "en": "Flight controls",
+        "ar": "أسطح التحكم في الطيران"
+      },
+      "color": "#7b61ff",
+      "circuits": [
+        {
+          "id": "surfaces",
+          "name": {
+            "en": "Control surfaces",
+            "ar": "أسطح التحكم"
+          },
+          "color": "#ec4899"
+        },
+        {
+          "id": "fbw",
+          "name": {
+            "en": "Computers and electrical signals",
+            "ar": "الحواسيب والإشارات الكهربائية"
+          },
+          "color": "#8b5cf6"
+        },
+        {
+          "id": "mechanical",
+          "name": {
+            "en": "Drives and mechanical backup",
+            "ar": "النقل الميكانيكي والاحتياطي"
+          },
+          "color": "#cbd5e1"
+        }
+      ],
+      "components": [
+        {
+          "partId": "slats",
+          "circuit": "surfaces",
+          "shape": "panel",
+          "surface": "wing",
+          "span": [
+            0.025,
+            0.192
+          ],
+          "chord": [
+            0,
+            0.077
+          ],
+          "thickness": 1.12,
+          "mirror": true
+        },
+        {
+          "partId": "slats",
+          "circuit": "surfaces",
+          "shape": "panel",
+          "surface": "wing",
+          "span": [
+            0.265,
+            0.391
+          ],
+          "chord": [
+            0,
+            0.09
+          ],
+          "thickness": 1.12,
+          "mirror": true
+        },
+        {
+          "partId": "slats",
+          "circuit": "surfaces",
+          "shape": "panel",
+          "surface": "wing",
+          "span": [
+            0.395,
+            0.517
+          ],
+          "chord": [
+            0,
+            0.104
+          ],
+          "thickness": 1.12,
+          "mirror": true
+        },
+        {
+          "partId": "slats",
+          "circuit": "surfaces",
+          "shape": "panel",
+          "surface": "wing",
+          "span": [
+            0.521,
+            0.637
+          ],
+          "chord": [
+            0,
+            0.124
+          ],
+          "thickness": 1.12,
+          "mirror": true
+        },
+        {
+          "partId": "slats",
+          "circuit": "surfaces",
+          "shape": "panel",
+          "surface": "wing",
+          "span": [
+            0.641,
+            0.761
+          ],
+          "chord": [
+            0,
+            0.15
+          ],
+          "thickness": 1.12,
+          "mirror": true
+        },
+        {
+          "partId": "slats",
+          "circuit": "surfaces",
+          "shape": "panel",
+          "surface": "wing",
+          "span": [
+            0.765,
+            0.995
+          ],
+          "chord": [
+            0,
+            0.225
+          ],
+          "thickness": 1.12,
+          "mirror": true
+        },
+        {
+          "partId": "fc-krueger",
+          "circuit": "surfaces",
+          "shape": "panel",
+          "surface": "wing",
+          "span": [
+            0.197,
+            0.224
+          ],
+          "chord": [
+            0,
+            0.07
+          ],
+          "thickness": 1.15,
+          "mirror": true
+        },
+        {
+          "partId": "flaps",
+          "circuit": "surfaces",
+          "shape": "box",
+          "position": [
+            39.68,
+            4.68,
+            6.17
+          ],
+          "size": [
+            1.05,
+            0.55,
+            5.5
+          ],
+          "rotation": [
+            -9,
+            0,
+            0
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "flaps",
+          "circuit": "surfaces",
+          "shape": "panel",
+          "surface": "wing",
+          "span": [
+            0.297,
+            0.738
+          ],
+          "chord": [
+            0.82,
+            1
+          ],
+          "thickness": 1.15,
+          "mirror": true
+        },
+        {
+          "partId": "flaperons",
+          "circuit": "surfaces",
+          "shape": "panel",
+          "surface": "wing",
+          "span": [
+            0.211,
+            0.291
+          ],
+          "chord": [
+            0.84,
+            1
+          ],
+          "thickness": 1.2,
+          "mirror": true
+        },
+        {
+          "partId": "ailerons",
+          "circuit": "surfaces",
+          "shape": "panel",
+          "surface": "wing",
+          "span": [
+            0.766,
+            0.99
+          ],
+          "chord": [
+            0.8,
+            1
+          ],
+          "thickness": 1.2,
+          "mirror": true
+        },
+        {
+          "partId": "fc-spoilers",
+          "circuit": "surfaces",
+          "shape": "box",
+          "position": [
+            38.55,
+            5.29,
+            6.92
+          ],
+          "size": [
+            1.16,
+            0.14,
+            3.95
+          ],
+          "rotation": [
+            -8.5,
+            0,
+            0
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "fc-spoilers",
+          "circuit": "surfaces",
+          "shape": "panel",
+          "surface": "wing",
+          "span": [
+            0.333,
+            0.396
+          ],
+          "chord": [
+            0.7,
+            0.81
+          ],
+          "thickness": 1.15,
+          "mirror": true
+        },
+        {
+          "partId": "fc-spoilers",
+          "circuit": "surfaces",
+          "shape": "panel",
+          "surface": "wing",
+          "span": [
+            0.4,
+            0.464
+          ],
+          "chord": [
+            0.7,
+            0.81
+          ],
+          "thickness": 1.15,
+          "mirror": true
+        },
+        {
+          "partId": "fc-spoilers",
+          "circuit": "surfaces",
+          "shape": "panel",
+          "surface": "wing",
+          "span": [
+            0.468,
+            0.532
+          ],
+          "chord": [
+            0.7,
+            0.81
+          ],
+          "thickness": 1.15,
+          "mirror": true
+        },
+        {
+          "partId": "fc-spoilers",
+          "circuit": "surfaces",
+          "shape": "panel",
+          "surface": "wing",
+          "span": [
+            0.536,
+            0.6
+          ],
+          "chord": [
+            0.7,
+            0.81
+          ],
+          "thickness": 1.15,
+          "mirror": true
+        },
+        {
+          "partId": "fc-spoilers",
+          "circuit": "surfaces",
+          "shape": "panel",
+          "surface": "wing",
+          "span": [
+            0.604,
+            0.667
+          ],
+          "chord": [
+            0.7,
+            0.81
+          ],
+          "thickness": 1.15,
+          "mirror": true
+        },
+        {
+          "partId": "horizontal-stabilizer",
+          "circuit": "surfaces",
+          "shape": "panel",
+          "surface": "hstab",
+          "span": [
+            0,
+            1
+          ],
+          "chord": [
+            0,
+            0.7
+          ],
+          "thickness": 1.1,
+          "mirror": true
+        },
+        {
+          "partId": "elevators",
+          "circuit": "surfaces",
+          "shape": "panel",
+          "surface": "hstab",
+          "span": [
+            0,
+            0.985
+          ],
+          "chord": [
+            0.72,
+            1
+          ],
+          "thickness": 1.2,
+          "mirror": true
+        },
+        {
+          "partId": "rudder",
+          "circuit": "surfaces",
+          "shape": "panel",
+          "surface": "fin",
+          "span": [
+            0,
+            0.985
+          ],
+          "chord": [
+            0.69,
+            1
+          ],
+          "thickness": 1.2
+        },
+        {
+          "partId": "fc-control-columns",
+          "circuit": "fbw",
+          "shape": "box",
+          "position": [
+            2.08,
+            5.6,
+            0.53
+          ],
+          "size": [
+            0.12,
+            0.7,
+            0.34
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "fc-rudder-pedals",
+          "circuit": "mechanical",
+          "shape": "box",
+          "position": [
+            1.8,
+            5.32,
+            0.53
+          ],
+          "size": [
+            0.22,
+            0.14,
+            0.34
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "fc-pfcs",
+          "circuit": "fbw",
+          "shape": "box",
+          "position": [
+            9.05,
+            4.25,
+            -2
+          ],
+          "size": [
+            0.36,
+            0.3,
+            0.26
+          ]
+        },
+        {
+          "partId": "fc-pfcs",
+          "circuit": "fbw",
+          "shape": "box",
+          "position": [
+            9.05,
+            4.62,
+            -1.95
+          ],
+          "size": [
+            0.36,
+            0.3,
+            0.26
+          ]
+        },
+        {
+          "partId": "fc-pfcs",
+          "circuit": "fbw",
+          "shape": "box",
+          "position": [
+            9.05,
+            3.88,
+            -1.85
+          ],
+          "size": [
+            0.36,
+            0.3,
+            0.26
+          ]
+        },
+        {
+          "partId": "fc-aces",
+          "circuit": "fbw",
+          "shape": "box",
+          "position": [
+            9.5,
+            4.62,
+            -1.95
+          ],
+          "size": [
+            0.3,
+            0.3,
+            0.24
+          ]
+        },
+        {
+          "partId": "fc-aces",
+          "circuit": "fbw",
+          "shape": "box",
+          "position": [
+            9.5,
+            4.25,
+            -2
+          ],
+          "size": [
+            0.3,
+            0.3,
+            0.24
+          ]
+        },
+        {
+          "partId": "fc-aces",
+          "circuit": "fbw",
+          "shape": "box",
+          "position": [
+            9.5,
+            3.88,
+            -1.85
+          ],
+          "size": [
+            0.3,
+            0.3,
+            0.24
+          ]
+        },
+        {
+          "partId": "fc-aces",
+          "circuit": "fbw",
+          "shape": "box",
+          "position": [
+            9.95,
+            4.62,
+            -1.95
+          ],
+          "size": [
+            0.3,
+            0.3,
+            0.24
+          ]
+        },
+        {
+          "partId": "fc-fseus",
+          "circuit": "fbw",
+          "shape": "box",
+          "position": [
+            7.1,
+            4,
+            0.75
+          ],
+          "size": [
+            0.3,
+            0.26,
+            0.24
+          ]
+        },
+        {
+          "partId": "fc-fseus",
+          "circuit": "fbw",
+          "shape": "box",
+          "position": [
+            7.55,
+            4,
+            0.75
+          ],
+          "size": [
+            0.3,
+            0.26,
+            0.24
+          ]
+        },
+        {
+          "partId": "fc-flap-drive",
+          "circuit": "mechanical",
+          "shape": "box",
+          "position": [
+            36.2,
+            4.75,
+            0
+          ],
+          "size": [
+            0.6,
+            0.35,
+            0.6
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "id": "column-signals",
+          "partId": "fc-signal-wiring",
+          "circuit": "fbw",
+          "from": [
+            2.08,
+            5.3,
+            0.53
+          ],
+          "to": [
+            9.05,
+            4.95,
+            -1.8
+          ],
+          "via": [
+            [
+              2.6,
+              5.05,
+              0.5
+            ],
+            [
+              5,
+              5.08,
+              0.2
+            ],
+            [
+              8,
+              5,
+              -0.9
+            ]
+          ],
+          "radius": 0.025,
+          "flow": 1
+        },
+        {
+          "id": "signals-tail",
+          "partId": "fc-signal-wiring",
+          "circuit": "fbw",
+          "from": [
+            9.5,
+            4.95,
+            -1.8
+          ],
+          "to": [
+            66.6,
+            9,
+            0
+          ],
+          "via": [
+            [
+              12,
+              5.08,
+              -2.1
+            ],
+            [
+              58,
+              5.15,
+              -1.8
+            ],
+            [
+              62.6,
+              5.85,
+              -1.05
+            ],
+            [
+              65.3,
+              7.2,
+              0
+            ]
+          ],
+          "radius": 0.025,
+          "flow": 1
+        },
+        {
+          "id": "signals-elevators",
+          "partId": "fc-signal-wiring",
+          "circuit": "fbw",
+          "from": [
+            65.3,
+            7.2,
+            0
+          ],
+          "to": [
+            69.4,
+            7.05,
+            4
+          ],
+          "via": [
+            [
+              66.5,
+              7.05,
+              1
+            ]
+          ],
+          "radius": 0.02,
+          "flow": 1,
+          "mirror": true
+        },
+        {
+          "id": "signals-wing",
+          "partId": "fc-signal-wiring",
+          "circuit": "fbw",
+          "from": [
+            9.95,
+            4.95,
+            -1.8
+          ],
+          "to": [
+            44.9,
+            7.05,
+            25
+          ],
+          "via": [
+            [
+              12,
+              5.1,
+              -2.05
+            ],
+            [
+              30,
+              5.1,
+              -2.1
+            ],
+            [
+              36.4,
+              4.95,
+              1.5
+            ],
+            [
+              37.6,
+              5,
+              6
+            ],
+            [
+              39.2,
+              5.5,
+              11.5
+            ],
+            [
+              42,
+              6.35,
+              19
+            ]
+          ],
+          "radius": 0.022,
+          "flow": 1,
+          "mirror": true
+        },
+        {
+          "id": "flap-shafts",
+          "partId": "fc-torque-shafts",
+          "circuit": "mechanical",
+          "from": "fc-flap-drive",
+          "to": [
+            43.6,
+            6.7,
+            22.5
+          ],
+          "via": [
+            [
+              37.2,
+              4.85,
+              3.6
+            ],
+            [
+              38.3,
+              5,
+              8
+            ],
+            [
+              39.4,
+              5.55,
+              12
+            ],
+            [
+              41.2,
+              6.15,
+              17
+            ]
+          ],
+          "radius": 0.035,
+          "mirror": true
+        },
+        {
+          "id": "slat-shafts",
+          "partId": "fc-torque-shafts",
+          "circuit": "mechanical",
+          "from": "fc-flap-drive",
+          "to": [
+            45.4,
+            7.45,
+            29.8
+          ],
+          "via": [
+            [
+              35,
+              4.6,
+              2.6
+            ],
+            [
+              29.2,
+              4.55,
+              4
+            ],
+            [
+              31.4,
+              5.05,
+              9
+            ],
+            [
+              36.6,
+              6.1,
+              17
+            ],
+            [
+              41.2,
+              6.85,
+              23.5
+            ]
+          ],
+          "radius": 0.035,
+          "mirror": true
+        },
+        {
+          "id": "mech-stab",
+          "partId": "fc-mech-backup",
+          "circuit": "mechanical",
+          "from": [
+            2.4,
+            5.35,
+            0.1
+          ],
+          "to": [
+            64.8,
+            6.6,
+            0
+          ],
+          "via": [
+            [
+              3.6,
+              5.05,
+              0.3
+            ],
+            [
+              10,
+              5.1,
+              0.45
+            ],
+            [
+              58,
+              5.2,
+              0.5
+            ],
+            [
+              62.6,
+              5.85,
+              0.4
+            ]
+          ],
+          "radius": 0.02
+        },
+        {
+          "id": "mech-spoilers",
+          "partId": "fc-mech-backup",
+          "circuit": "mechanical",
+          "from": [
+            30,
+            5.12,
+            0.6
+          ],
+          "to": [
+            40.8,
+            6.25,
+            16
+          ],
+          "via": [
+            [
+              34.8,
+              5,
+              1.4
+            ],
+            [
+              36,
+              5,
+              5
+            ],
+            [
+              38.6,
+              5.6,
+              11.6
+            ]
+          ],
+          "radius": 0.02,
+          "mirror": true
+        }
+      ]
+    },
+    {
+      "id": "fire",
+      "name": {
+        "en": "Fire protection",
+        "ar": "الحماية من الحريق"
+      },
+      "color": "#dc2626",
+      "circuits": [
+        {
+          "id": "detection",
+          "name": {
+            "en": "Fire, smoke and overheat detection",
+            "ar": "كشف الحريق والدخان وارتفاع الحرارة"
+          },
+          "color": "#f97316"
+        },
+        {
+          "id": "extinguishing",
+          "name": {
+            "en": "Extinguishing",
+            "ar": "الإطفاء"
+          },
+          "color": "#ef4444"
+        }
+      ],
+      "components": [
+        {
+          "partId": "fire-engine-detectors",
+          "circuit": "detection",
+          "shape": "cylinder",
+          "position": [
+            29.0,
+            4.05,
+            9.66
+          ],
+          "size": [
+            0.04,
+            4.2,
+            0.04
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "fire-engine-detectors",
+          "circuit": "detection",
+          "shape": "cylinder",
+          "position": [
+            29.0,
+            1.9,
+            9.66
+          ],
+          "size": [
+            0.04,
+            4.2,
+            0.04
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "fire-engine-detectors",
+          "circuit": "detection",
+          "shape": "cylinder",
+          "position": [
+            30.6,
+            4.75,
+            9.66
+          ],
+          "size": [
+            0.04,
+            2.2,
+            0.04
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "fire-apu-detector",
+          "circuit": "detection",
+          "shape": "cylinder",
+          "position": [
+            70.3,
+            7.6,
+            0
+          ],
+          "size": [
+            0.04,
+            1.8,
+            0.04
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "partId": "fire-wheel-well-detector",
+          "circuit": "detection",
+          "shape": "cylinder",
+          "position": [
+            36.9,
+            4.75,
+            0
+          ],
+          "size": [
+            0.04,
+            4.4,
+            0.04
+          ],
+          "rotation": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "partId": "fire-wheel-well-detector",
+          "circuit": "detection",
+          "shape": "cylinder",
+          "position": [
+            38.3,
+            4.75,
+            0
+          ],
+          "size": [
+            0.04,
+            4.4,
+            0.04
+          ],
+          "rotation": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "partId": "fire-engine-bottles",
+          "circuit": "extinguishing",
+          "shape": "cylinder",
+          "position": [
+            17.4,
+            4.35,
+            -2.05
+          ],
+          "size": [
+            0.3,
+            0.62,
+            0.3
+          ]
+        },
+        {
+          "partId": "fire-engine-bottles",
+          "circuit": "extinguishing",
+          "shape": "cylinder",
+          "position": [
+            17.9,
+            4.35,
+            -2.05
+          ],
+          "size": [
+            0.3,
+            0.62,
+            0.3
+          ]
+        },
+        {
+          "partId": "fire-apu-bottle",
+          "circuit": "extinguishing",
+          "shape": "ellipsoid",
+          "position": [
+            68.8,
+            6.7,
+            0.45
+          ],
+          "size": [
+            0.3,
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "partId": "fire-cargo-detectors",
+          "circuit": "detection",
+          "shape": "box",
+          "position": [
+            11.0,
+            4.9,
+            0
+          ],
+          "size": [
+            0.16,
+            0.06,
+            0.16
+          ]
+        },
+        {
+          "partId": "fire-cargo-detectors",
+          "circuit": "detection",
+          "shape": "box",
+          "position": [
+            15.0,
+            4.9,
+            0
+          ],
+          "size": [
+            0.16,
+            0.06,
+            0.16
+          ]
+        },
+        {
+          "partId": "fire-cargo-detectors",
+          "circuit": "detection",
+          "shape": "box",
+          "position": [
+            22.0,
+            4.9,
+            0
+          ],
+          "size": [
+            0.16,
+            0.06,
+            0.16
+          ]
+        },
+        {
+          "partId": "fire-cargo-detectors",
+          "circuit": "detection",
+          "shape": "box",
+          "position": [
+            26.0,
+            4.9,
+            0
+          ],
+          "size": [
+            0.16,
+            0.06,
+            0.16
+          ]
+        },
+        {
+          "partId": "fire-cargo-detectors",
+          "circuit": "detection",
+          "shape": "box",
+          "position": [
+            42.0,
+            4.9,
+            0
+          ],
+          "size": [
+            0.16,
+            0.06,
+            0.16
+          ]
+        },
+        {
+          "partId": "fire-cargo-detectors",
+          "circuit": "detection",
+          "shape": "box",
+          "position": [
+            45.5,
+            4.9,
+            0
+          ],
+          "size": [
+            0.16,
+            0.06,
+            0.16
+          ]
+        },
+        {
+          "partId": "fire-cargo-detectors",
+          "circuit": "detection",
+          "shape": "box",
+          "position": [
+            50.0,
+            4.9,
+            0
+          ],
+          "size": [
+            0.16,
+            0.06,
+            0.16
+          ]
+        },
+        {
+          "partId": "fire-cargo-detectors",
+          "circuit": "detection",
+          "shape": "box",
+          "position": [
+            53.5,
+            4.9,
+            0
+          ],
+          "size": [
+            0.16,
+            0.06,
+            0.16
+          ]
+        },
+        {
+          "partId": "fire-cargo-detectors",
+          "circuit": "detection",
+          "shape": "box",
+          "position": [
+            58.0,
+            4.9,
+            0
+          ],
+          "size": [
+            0.16,
+            0.06,
+            0.16
+          ]
+        },
+        {
+          "partId": "fire-cargo-bottles",
+          "circuit": "extinguishing",
+          "shape": "cylinder",
+          "position": [
+            24.2,
+            4.25,
+            -2.1
+          ],
+          "size": [
+            0.28,
+            0.6,
+            0.28
+          ]
+        },
+        {
+          "partId": "fire-cargo-bottles",
+          "circuit": "extinguishing",
+          "shape": "cylinder",
+          "position": [
+            24.7,
+            4.25,
+            -2.1
+          ],
+          "size": [
+            0.28,
+            0.6,
+            0.28
+          ]
+        },
+        {
+          "partId": "fire-cargo-bottles",
+          "circuit": "extinguishing",
+          "shape": "cylinder",
+          "position": [
+            25.2,
+            4.25,
+            -2.1
+          ],
+          "size": [
+            0.28,
+            0.6,
+            0.28
+          ]
+        },
+        {
+          "partId": "fire-cargo-bottles",
+          "circuit": "extinguishing",
+          "shape": "cylinder",
+          "position": [
+            25.7,
+            4.25,
+            -2.1
+          ],
+          "size": [
+            0.28,
+            0.6,
+            0.28
+          ]
+        },
+        {
+          "partId": "fire-cargo-bottles",
+          "circuit": "extinguishing",
+          "shape": "cylinder",
+          "position": [
+            26.2,
+            4.25,
+            -2.1
+          ],
+          "size": [
+            0.28,
+            0.6,
+            0.28
+          ]
+        },
+        {
+          "partId": "fire-smoke-detectors",
+          "circuit": "detection",
+          "shape": "box",
+          "position": [
+            7.7,
+            7.15,
+            1.7
+          ],
+          "size": [
+            0.14,
+            0.05,
+            0.14
+          ]
+        },
+        {
+          "partId": "fire-smoke-detectors",
+          "circuit": "detection",
+          "shape": "box",
+          "position": [
+            18.25,
+            7.15,
+            2.1
+          ],
+          "size": [
+            0.14,
+            0.05,
+            0.14
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "fire-smoke-detectors",
+          "circuit": "detection",
+          "shape": "box",
+          "position": [
+            31.95,
+            7.15,
+            2.1
+          ],
+          "size": [
+            0.14,
+            0.05,
+            0.14
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "fire-smoke-detectors",
+          "circuit": "detection",
+          "shape": "box",
+          "position": [
+            47.4,
+            7.15,
+            2.1
+          ],
+          "size": [
+            0.14,
+            0.05,
+            0.14
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "fire-smoke-detectors",
+          "circuit": "detection",
+          "shape": "box",
+          "position": [
+            58.4,
+            7.15,
+            1.95
+          ],
+          "size": [
+            0.14,
+            0.05,
+            0.14
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "fire-smoke-detectors",
+          "circuit": "detection",
+          "shape": "box",
+          "position": [
+            9.0,
+            8.62,
+            0
+          ],
+          "size": [
+            0.14,
+            0.05,
+            0.14
+          ]
+        },
+        {
+          "partId": "fire-smoke-detectors",
+          "circuit": "detection",
+          "shape": "box",
+          "position": [
+            52.5,
+            8.62,
+            0
+          ],
+          "size": [
+            0.14,
+            0.05,
+            0.14
+          ]
+        },
+        {
+          "partId": "fire-smoke-detectors",
+          "circuit": "detection",
+          "shape": "box",
+          "position": [
+            7.6,
+            4.95,
+            0.7
+          ],
+          "size": [
+            0.15,
+            0.06,
+            0.15
+          ]
+        },
+        {
+          "partId": "fire-portable-extinguishers",
+          "circuit": "extinguishing",
+          "shape": "cylinder",
+          "position": [
+            2.6,
+            5.55,
+            -0.8
+          ],
+          "size": [
+            0.14,
+            0.45,
+            0.14
+          ]
+        },
+        {
+          "partId": "fire-portable-extinguishers",
+          "circuit": "extinguishing",
+          "shape": "cylinder",
+          "position": [
+            6.3,
+            5.55,
+            -2.4
+          ],
+          "size": [
+            0.14,
+            0.45,
+            0.14
+          ]
+        },
+        {
+          "partId": "fire-portable-extinguishers",
+          "circuit": "extinguishing",
+          "shape": "cylinder",
+          "position": [
+            17.3,
+            5.55,
+            2.5
+          ],
+          "size": [
+            0.14,
+            0.45,
+            0.14
+          ]
+        },
+        {
+          "partId": "fire-portable-extinguishers",
+          "circuit": "extinguishing",
+          "shape": "cylinder",
+          "position": [
+            31.0,
+            5.55,
+            -2.5
+          ],
+          "size": [
+            0.14,
+            0.45,
+            0.14
+          ]
+        },
+        {
+          "partId": "fire-portable-extinguishers",
+          "circuit": "extinguishing",
+          "shape": "cylinder",
+          "position": [
+            46.4,
+            5.55,
+            2.5
+          ],
+          "size": [
+            0.14,
+            0.45,
+            0.14
+          ]
+        },
+        {
+          "partId": "fire-portable-extinguishers",
+          "circuit": "extinguishing",
+          "shape": "cylinder",
+          "position": [
+            59.6,
+            5.55,
+            -2.3
+          ],
+          "size": [
+            0.14,
+            0.45,
+            0.14
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "id": "fire-eng-left",
+          "partId": "fire-discharge-lines",
+          "circuit": "extinguishing",
+          "from": [
+            17.9,
+            4.68,
+            -2.05
+          ],
+          "to": [
+            30.6,
+            4.6,
+            9.66
+          ],
+          "via": [
+            [
+              18.6,
+              4.85,
+              -1.4
+            ],
+            [
+              20.0,
+              4.85,
+              0.9
+            ],
+            [
+              27.0,
+              4.6,
+              2.6
+            ],
+            [
+              29.5,
+              4.7,
+              5.5
+            ]
+          ],
+          "radius": 0.03,
+          "flow": 1
+        },
+        {
+          "id": "fire-eng-right",
+          "partId": "fire-discharge-lines",
+          "circuit": "extinguishing",
+          "from": [
+            17.4,
+            4.68,
+            -2.05
+          ],
+          "to": [
+            30.6,
+            4.6,
+            -9.66
+          ],
+          "via": [
+            [
+              19.0,
+              4.75,
+              -2.1
+            ],
+            [
+              27.0,
+              4.6,
+              -2.6
+            ],
+            [
+              29.5,
+              4.7,
+              -5.5
+            ]
+          ],
+          "radius": 0.03,
+          "flow": 1
+        },
+        {
+          "id": "fire-apu",
+          "partId": "fire-discharge-lines",
+          "circuit": "extinguishing",
+          "from": [
+            68.8,
+            6.85,
+            0.45
+          ],
+          "to": [
+            69.9,
+            6.95,
+            0.2
+          ],
+          "via": [
+            [
+              69.4,
+              6.98,
+              0.45
+            ]
+          ],
+          "radius": 0.025,
+          "flow": 1
+        },
+        {
+          "id": "fire-cargo-fwd",
+          "partId": "fire-discharge-lines",
+          "circuit": "extinguishing",
+          "from": [
+            25.2,
+            4.58,
+            -2.1
+          ],
+          "to": [
+            15.0,
+            4.92,
+            0
+          ],
+          "via": [
+            [
+              24.5,
+              4.92,
+              -1.6
+            ],
+            [
+              17.0,
+              4.92,
+              -0.6
+            ]
+          ],
+          "radius": 0.025,
+          "flow": 1
+        },
+        {
+          "id": "fire-cargo-aft",
+          "partId": "fire-discharge-lines",
+          "circuit": "extinguishing",
+          "from": [
+            25.2,
+            4.58,
+            -2.1
+          ],
+          "to": [
+            47.7,
+            4.92,
+            0
+          ],
+          "via": [
+            [
+              26.0,
+              4.95,
+              -2.0
+            ],
+            [
+              28.6,
+              5.1,
+              -1.9
+            ],
+            [
+              35.6,
+              5.1,
+              -1.9
+            ],
+            [
+              40.0,
+              4.92,
+              -0.6
+            ]
+          ],
+          "radius": 0.025,
+          "flow": 1
+        },
+        {
+          "id": "fire-cargo-bulk",
+          "partId": "fire-discharge-lines",
+          "circuit": "extinguishing",
+          "from": [
+            47.7,
+            4.92,
+            0
+          ],
+          "to": [
+            58.0,
+            4.95,
+            0
+          ],
+          "via": [
+            [
+              52.0,
+              4.95,
+              0.1
+            ]
+          ],
+          "radius": 0.025,
+          "flow": 1
+        }
+      ]
+    },
+    {
+      "id": "ground",
+      "name": {
+        "en": "Ground servicing points",
+        "ar": "نقاط الخدمة الأرضية"
+      },
+      "color": "#fb7185",
+      "markers": true,
+      "circuits": [
+        {
+          "id": "power",
+          "name": {
+            "en": "Electrical and air",
+            "ar": "الكهرباء والهواء"
+          },
+          "color": "#fbbf24"
+        },
+        {
+          "id": "fluids",
+          "name": {
+            "en": "Fuel",
+            "ar": "الوقود"
+          },
+          "color": "#fb7185"
+        },
+        {
+          "id": "cabin",
+          "name": {
+            "en": "Water and waste",
+            "ar": "الماء والصرف"
+          },
+          "color": "#38bdf8"
+        }
+      ],
+      "components": [
+        {
+          "partId": "elec-ext-power",
+          "circuit": "power",
+          "shape": "box",
+          "position": [
+            7,
+            3.07,
+            -1.1
+          ],
+          "size": [
+            0.4,
+            0.16,
+            0.45
+          ]
+        },
+        {
+          "partId": "air-ground-conditioned",
+          "circuit": "power",
+          "shape": "box",
+          "position": [
+            29.6,
+            2.6,
+            0.9
+          ],
+          "size": [
+            0.4,
+            0.14,
+            0.4
+          ]
+        },
+        {
+          "partId": "air-ground-conditioned",
+          "circuit": "power",
+          "shape": "box",
+          "position": [
+            29.6,
+            2.6,
+            -1.1
+          ],
+          "size": [
+            0.4,
+            0.14,
+            0.4
+          ]
+        },
+        {
+          "partId": "air-ground-pneumatic",
+          "circuit": "power",
+          "shape": "box",
+          "position": [
+            29.6,
+            2.61,
+            1.5
+          ],
+          "size": [
+            0.24,
+            0.12,
+            0.24
+          ]
+        },
+        {
+          "partId": "air-ground-pneumatic",
+          "circuit": "power",
+          "shape": "box",
+          "position": [
+            29.6,
+            2.62,
+            1.8
+          ],
+          "size": [
+            0.24,
+            0.12,
+            0.24
+          ]
+        },
+        {
+          "partId": "air-ground-pneumatic",
+          "circuit": "power",
+          "shape": "box",
+          "position": [
+            29.6,
+            2.64,
+            2.1
+          ],
+          "size": [
+            0.24,
+            0.12,
+            0.24
+          ]
+        },
+        {
+          "partId": "fuel-refuel-receptacles",
+          "circuit": "fluids",
+          "shape": "box",
+          "position": [
+            33.5,
+            5.19,
+            11.9
+          ],
+          "size": [
+            0.32,
+            0.14,
+            0.32
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "fuel-refuel-receptacles",
+          "circuit": "fluids",
+          "shape": "box",
+          "position": [
+            33.8,
+            5.33,
+            12.5
+          ],
+          "size": [
+            0.32,
+            0.14,
+            0.32
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "fuel-refuel-panel",
+          "circuit": "fluids",
+          "shape": "box",
+          "position": [
+            35.2,
+            5.18,
+            12.5
+          ],
+          "size": [
+            0.5,
+            0.14,
+            0.4
+          ]
+        },
+        {
+          "partId": "fuel-vent-scoops",
+          "circuit": "fluids",
+          "shape": "box",
+          "position": [
+            43.3,
+            6.79,
+            24.4
+          ],
+          "size": [
+            0.36,
+            0.12,
+            0.3
+          ],
+          "mirror": true
+        },
+        {
+          "partId": "gs-potable-water",
+          "circuit": "cabin",
+          "shape": "box",
+          "position": [
+            55.2,
+            2.96,
+            -0.9
+          ],
+          "size": [
+            0.4,
+            0.14,
+            0.4
+          ]
+        },
+        {
+          "partId": "gs-potable-water",
+          "circuit": "cabin",
+          "shape": "box",
+          "position": [
+            8.8,
+            3.02,
+            1.2
+          ],
+          "size": [
+            0.36,
+            0.14,
+            0.36
+          ]
+        },
+        {
+          "partId": "gs-lavatory-service",
+          "circuit": "cabin",
+          "shape": "box",
+          "position": [
+            55.2,
+            2.84,
+            0.3
+          ],
+          "size": [
+            0.4,
+            0.14,
+            0.4
+          ]
+        }
+      ],
+      "routes": []
+    }
+  ]
+}

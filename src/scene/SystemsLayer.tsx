@@ -35,26 +35,53 @@ function componentMaterial(color: string, volume = false) {
 export function componentCenter(data: AircraftData, c: Component): THREE.Vector3 {
   if (c.shape === 'panel' && c.surface && c.span && c.chord) {
     const s = data.aircraft.surfaces[c.surface]
-    return surfacePoint(s, (c.span[0] + c.span[1]) / 2, (c.chord[0] + c.chord[1]) / 2, 0)
+    if (s) return surfacePoint(s, (c.span[0] + c.span[1]) / 2, (c.chord[0] + c.chord[1]) / 2, 0)
   }
   const p = new THREE.Vector3(...(c.position ?? [0, 0, 0]))
-  if (c.shape === 'seats') p.add(new THREE.Vector3((((c.rows ?? 1) - 1) * (c.pitch ?? 0.75)) / 2, 1.0, 0.95))
+  if (c.shape === 'seats') {
+    // The dot sits over the middle of the port-most block.
+    const zs = seatColumns(c)
+    const port = zs.slice(0, (c.blocks ?? [c.abreast?.[0] ?? 3])[0])
+    p.add(new THREE.Vector3((((c.rows ?? 1) - 1) * (c.pitch ?? 0.75)) / 2, 1.0, port.reduce((a, b) => a + b, 0) / port.length))
+  }
   return p
 }
 
-/** Rows of seats either side of one aisle, as one merged mesh. Origin: first row, on the floor, centreline. */
-function seatRows(rows: number, pitch: number, abreast: [number, number]) {
-  const seatW = 0.46
-  const aisle = 0.25
-  const geos: THREE.BufferGeometry[] = []
+/**
+ * Lateral positions of the seats in a row, port to starboard. With `blocks`,
+ * blocks of seats separated by aisles, centred on the centreline; otherwise
+ * the original layout: `abreast` seats either side of one 0.5 m aisle.
+ */
+function seatColumns(c: Component): number[] {
+  const seatW = c.seatWidth ?? 0.46
+  if (!c.blocks) {
+    const abreast = c.abreast ?? [3, 3]
+    const half = (c.aisle ?? 0.5) / 2
+    const zs: number[] = []
+    for (let k = abreast[0] - 1; k >= 0; k--) zs.push(half + seatW / 2 + k * seatW)
+    for (let k = 0; k < abreast[1]; k++) zs.push(-(half + seatW / 2 + k * seatW))
+    return zs
+  }
+  const aisle = c.aisle ?? 0.5
+  const total = c.blocks.reduce((a, b) => a + b, 0) * seatW + (c.blocks.length - 1) * aisle
   const zs: number[] = []
-  for (let k = 0; k < abreast[0]; k++) zs.push(aisle + seatW / 2 + k * seatW)
-  for (let k = 0; k < abreast[1]; k++) zs.push(-(aisle + seatW / 2 + k * seatW))
+  let z = total / 2
+  c.blocks.forEach((n, bi) => {
+    for (let k = 0; k < n; k++) zs.push(z - seatW / 2 - k * seatW)
+    z -= n * seatW + (bi < c.blocks!.length - 1 ? aisle : 0)
+  })
+  return zs
+}
+
+/** Rows of seats across the cabin, as one merged mesh. Origin: first row, on the floor, centreline. */
+function seatRows(rows: number, pitch: number, zs: number[], seatW: number) {
+  const geos: THREE.BufferGeometry[] = []
+  const w = seatW * 0.92
   for (let i = 0; i < rows; i++)
     for (const z of zs) {
-      const cushion = new THREE.BoxGeometry(0.44, 0.12, 0.42)
+      const cushion = new THREE.BoxGeometry(0.44, 0.12, w)
       cushion.translate(i * pitch, 0.44, z)
-      const back = new THREE.BoxGeometry(0.09, 0.66, 0.42)
+      const back = new THREE.BoxGeometry(0.09, 0.66, w)
       back.rotateZ(-0.15)
       back.translate(i * pitch + 0.24, 0.8, z)
       geos.push(cushion, back)
@@ -65,14 +92,18 @@ function seatRows(rows: number, pitch: number, abreast: [number, number]) {
 function componentGeometry(data: AircraftData, c: Component): THREE.BufferGeometry {
   const [sx, sy, sz] = c.size ?? [0.3, 0.3, 0.3]
   switch (c.shape) {
-    case 'panel':
-      return liftingPanel(data.aircraft.surfaces[c.surface!], c.span!, c.chord!, {
+    case 'panel': {
+      const surface = data.aircraft.surfaces[c.surface!]
+      // A panel on a surface this aircraft does not have (the validator reports it) draws nothing.
+      if (!surface) return new THREE.BufferGeometry()
+      return liftingPanel(surface, c.span!, c.chord!, {
         shrink: c.thickness ?? 0.72,
         chordSteps: 8,
         spanSteps: 4,
       })
+    }
     case 'seats':
-      return seatRows(c.rows!, c.pitch!, c.abreast ?? [3, 3])
+      return seatRows(c.rows!, c.pitch!, seatColumns(c), c.seatWidth ?? 0.46)
     case 'box':
       return new THREE.BoxGeometry(sx, sy, sz)
     case 'cylinder':

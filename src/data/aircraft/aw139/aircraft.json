@@ -1,0 +1,983 @@
+{
+  "id": "aw139",
+  "category": "helicopter",
+  "order": 6,
+  "name": {
+    "en": "Leonardo AW139",
+    "ar": "ليوناردو AW139"
+  },
+  "manufacturer": {
+    "en": "Leonardo Helicopters",
+    "ar": "ليوناردو للمروحيات"
+  },
+  "designation": "AW139",
+  "tagline": {
+    "en": "Intermediate twin-engine, multi-role helicopter",
+    "ar": "مروحية متعددة المهام من الفئة المتوسطة بمحركين"
+  },
+  "dimensions": {
+    "length": 16.66,
+    "span": 13.8,
+    "height": 4.98
+  },
+  "preview": "aircraft/aw139/preview.glb",
+  "highlights": [
+    {
+      "label": {
+        "en": "Length (rotors turning)",
+        "ar": "الطول (والدوّارات تدور)"
+      },
+      "value": {
+        "en": "16.66 m",
+        "ar": "16.66 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Rotor diameter",
+        "ar": "قطر الدوّار"
+      },
+      "value": {
+        "en": "13.80 m",
+        "ar": "13.80 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Height",
+        "ar": "الارتفاع"
+      },
+      "value": {
+        "en": "4.98 m",
+        "ar": "4.98 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Passengers",
+        "ar": "الركاب"
+      },
+      "value": {
+        "en": "15",
+        "ar": "15"
+      }
+    },
+    {
+      "label": {
+        "en": "Max take-off",
+        "ar": "أقصى وزن للإقلاع"
+      },
+      "value": {
+        "en": "6,400 kg",
+        "ar": "6,400 كغ"
+      }
+    },
+    {
+      "label": {
+        "en": "Max cruise speed",
+        "ar": "أقصى سرعة تطواف"
+      },
+      "value": {
+        "en": "165 kt",
+        "ar": "165 عقدة"
+      }
+    }
+  ],
+  "model": "aircraft/aw139/model.glb",
+  "frame": {
+    "scale": 1,
+    "rotation": [0, 0, 0],
+    "offset": [4.18, 2.11, 0]
+  },
+  "camera": {
+    "position": [-8.41, 7.44, 20.4],
+    "target": [8, 1.59, 0],
+    "fov": 38
+  },
+  "surfaces": {},
+  "fuselage": {
+    "yc": 1.66,
+    "r": 1.04,
+    "ky": 0.85,
+    "from": 2.6,
+    "to": 5.3,
+    "floor": 0.98,
+    "beams": [2.6, 5.3],
+    "squareness": 3.5
+  },
+  "cutaway": {
+    "top": 2.3
+  },
+  "animations": [
+    {
+      "type": "spin",
+      "partId": "main-rotor",
+      "pivot": [4.18, 3.81, 0],
+      "axis": [0, 1, 0],
+      "rpm": 42,
+      "match": "^main-rotor-(blade[1-5]-blade(?!-rod)|starflex|cap|[a-z]+-flexlink)"
+    },
+    {
+      "type": "spin",
+      "partId": "tail-rotor",
+      "pivot": [13.001, 3.987, -0.417],
+      "axis": [0, 0.2419, -0.9703],
+      "rpm": 160,
+      "match": "^tail-rotor"
+    },
+    {
+      "type": "spin",
+      "partId": "swashplate",
+      "pivot": [4.18, 3.81, 0],
+      "axis": [0, 1, 0],
+      "rpm": 42,
+      "match": "^main-rotor-blade[1-5]-blade-rod$"
+    }
+  ],
+  "credits": [
+    {
+      "title": "AgustaWestland AW139 for FlightGear",
+      "author": "Heiko Schulz and FlightGear contributors (maintained by Paolo Amoroso)",
+      "license": "GPL-2.0",
+      "url": "https://github.com/PaoloAmoroso/aw139"
+    }
+  ],
+  "disclaimer": {
+    "en": "Training illustration. The exterior is a third-party 3D model (see credits) of an early short-nose AW139 and is only approximately to scale. Figures come from Leonardo, EASA, the FAA, official accident-investigation reports and equipment suppliers; a few equipment counts come from Leonardo's standard-configuration list as reproduced in a third-party data sheet. Internal layouts, component positions and system routing are simplified and indicative, and are not for maintenance or operational use.",
+    "ar": "رسم توضيحي لأغراض التدريب. الشكل الخارجي نموذج ثلاثي الأبعاد من طرف ثالث (انظر المصادر) لإحدى مروحيات AW139 الأولى ذات المقدمة القصيرة، وأبعاده تقريبية. الأرقام مأخوذة من ليوناردو وEASA وإدارة الطيران الفيدرالية الأمريكية وتقارير رسمية للتحقيق في الحوادث ومورّدي المعدات، وبعض أعداد المعدات مأخوذة من قائمة التهيئة القياسية لليوناردو كما أوردتها صحيفة بيانات من طرف ثالث. أما التخطيط الداخلي ومواقع المكونات ومسارات الأنظمة فمبسطة وإرشادية، ولا تُستخدم لأعمال الصيانة أو التشغيل."
+  },
+  "specs": [
+    {
+      "title": {
+        "en": "Dimensions",
+        "ar": "الأبعاد"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Overall length (rotors turning)",
+            "ar": "الطول الكلي (والدوّارات تدور)"
+          },
+          "value": {
+            "en": "16.66 m",
+            "ar": "16.66 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Overall height (rotors turning)",
+            "ar": "الارتفاع الكلي (والدوّارات تدور)"
+          },
+          "value": {
+            "en": "4.98 m",
+            "ar": "4.98 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Fuselage length",
+            "ar": "طول جسم المروحية"
+          },
+          "value": {
+            "en": "13.53 m (long nose 13.73 m)",
+            "ar": "13.53 م (13.73 م بالمقدمة الطويلة)"
+          }
+        },
+        {
+          "label": {
+            "en": "Fuselage width",
+            "ar": "عرض جسم المروحية"
+          },
+          "value": {
+            "en": "2.26 m",
+            "ar": "2.26 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Main rotor diameter",
+            "ar": "قطر الدوّار الرئيسي"
+          },
+          "value": {
+            "en": "13.80 m, 5 blades",
+            "ar": "13.80 م، 5 شفرات"
+          }
+        },
+        {
+          "label": {
+            "en": "Tail rotor diameter",
+            "ar": "قطر الدوّار الذيلي"
+          },
+          "value": {
+            "en": "2.70 m, 4 blades",
+            "ar": "2.70 م، 4 شفرات"
+          }
+        },
+        {
+          "label": {
+            "en": "Wheelbase",
+            "ar": "قاعدة العجلات"
+          },
+          "value": {
+            "en": "4.34 m",
+            "ar": "4.34 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Main gear track",
+            "ar": "المسافة بين العجلات الرئيسية"
+          },
+          "value": {
+            "en": "3.04 m",
+            "ar": "3.04 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Main rotor tip clearance",
+            "ar": "ارتفاع طرف الدوّار الرئيسي عن الأرض"
+          },
+          "value": {
+            "en": "3.01 m",
+            "ar": "3.01 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Tail rotor tip clearance",
+            "ar": "ارتفاع طرف الدوّار الذيلي عن الأرض"
+          },
+          "value": {
+            "en": "2.34 m",
+            "ar": "2.34 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Fuselage height",
+            "ar": "ارتفاع جسم المروحية"
+          },
+          "value": {
+            "en": "3.72 m",
+            "ar": "3.72 م"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Cabin and baggage",
+        "ar": "المقصورة والأمتعة"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Cabin length × width × height",
+            "ar": "طول المقصورة × عرضها × ارتفاعها"
+          },
+          "value": {
+            "en": "2.70 × 2.10 × 1.42 m",
+            "ar": "2.70 × 2.10 × 1.42 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Cabin volume",
+            "ar": "حجم المقصورة"
+          },
+          "value": {
+            "en": "8 m³",
+            "ar": "8 م³"
+          }
+        },
+        {
+          "label": {
+            "en": "Crew",
+            "ar": "الطاقم"
+          },
+          "value": {
+            "en": "1 or 2 pilots",
+            "ar": "طيار أو طياران"
+          }
+        },
+        {
+          "label": {
+            "en": "Passengers",
+            "ar": "الركاب"
+          },
+          "value": {
+            "en": "up to 15 (12 offshore)",
+            "ar": "حتى 15 (12 في العمليات البحرية)"
+          }
+        },
+        {
+          "label": {
+            "en": "Stretchers",
+            "ar": "النقالات"
+          },
+          "value": {
+            "en": "up to 4",
+            "ar": "حتى 4"
+          }
+        },
+        {
+          "label": {
+            "en": "Sliding door opening (width x height)",
+            "ar": "فتحة الباب المنزلق (العرض × الارتفاع)"
+          },
+          "value": {
+            "en": "1.60 × 1.35 m",
+            "ar": "1.60 × 1.35 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Baggage compartment",
+            "ar": "حجرة الأمتعة"
+          },
+          "value": {
+            "en": "3.4 m³, 200 kg (300 kg with net)",
+            "ar": "3.4 م³، 200 كغ (300 كغ مع الشبكة)"
+          }
+        },
+        {
+          "label": {
+            "en": "Emergency exits",
+            "ar": "مخارج الطوارئ"
+          },
+          "value": {
+            "en": "6 push-out cabin windows (4 with bubble windows) + 2 cockpit door windows",
+            "ar": "6 نوافذ دفع في المقصورة (4 مع النوافذ البارزة) + نافذتا بابي القمرة"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Weights and fuel",
+        "ar": "الأوزان والوقود"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Max take-off weight",
+            "ar": "أقصى وزن للإقلاع"
+          },
+          "value": {
+            "en": "6,400 kg",
+            "ar": "6,400 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Increased gross weight (kits)",
+            "ar": "الوزن الإجمالي المرفوع (بمجموعات تعديل)"
+          },
+          "value": {
+            "en": "6,800 or 7,000 kg",
+            "ar": "6,800 أو 7,000 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max ramp weight",
+            "ar": "أقصى وزن للتشغيل الأرضي (Ramp)"
+          },
+          "value": {
+            "en": "6,450 kg",
+            "ar": "6,450 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max landing weight",
+            "ar": "أقصى وزن للهبوط"
+          },
+          "value": {
+            "en": "6,400 kg",
+            "ar": "6,400 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Fuel capacity",
+            "ar": "سعة الوقود"
+          },
+          "value": {
+            "en": "1,588 L (20 L unusable)",
+            "ar": "1,588 لتراً (20 لتراً غير قابلة للاستخدام)"
+          }
+        },
+        {
+          "label": {
+            "en": "With auxiliary tank",
+            "ar": "مع الخزان الإضافي"
+          },
+          "value": {
+            "en": "2,088 L",
+            "ar": "2,088 لتراً"
+          }
+        },
+        {
+          "label": {
+            "en": "Usable fuel (basic / with auxiliary tank)",
+            "ar": "الوقود القابل للاستخدام (الأساسي / مع الخزان الإضافي)"
+          },
+          "value": {
+            "en": "1,568 L / 2,068 L",
+            "ar": "1,568 / 2,068 لتراً"
+          }
+        },
+        {
+          "label": {
+            "en": "Max weight with external load",
+            "ar": "أقصى وزن مع حمولة خارجية"
+          },
+          "value": {
+            "en": "6,800 kg",
+            "ar": "6,800 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Cargo hook / rescue hoist (options)",
+            "ar": "خطاف الحمولة / رافعة الإنقاذ (اختياريان)"
+          },
+          "value": {
+            "en": "2,200 kg / 272 kg",
+            "ar": "2,200 كغ / 272 كغ"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Performance and power",
+        "ar": "الأداء والقدرة"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Max cruise speed (5,000 ft)",
+            "ar": "أقصى سرعة تطواف (5,000 قدم)"
+          },
+          "value": {
+            "en": "165 kt (306 km/h)",
+            "ar": "165 عقدة (306 كم/س)"
+          }
+        },
+        {
+          "label": {
+            "en": "Never-exceed speed (VNE)",
+            "ar": "السرعة القصوى المسموح بها (VNE)"
+          },
+          "value": {
+            "en": "167 kt IAS",
+            "ar": "167 عقدة (سرعة مبيّنة)"
+          }
+        },
+        {
+          "label": {
+            "en": "Max range (auxiliary tank, no reserve)",
+            "ar": "أقصى مدى (مع الخزان الإضافي، دون احتياطي)"
+          },
+          "value": {
+            "en": "1,187 km (641 nm)",
+            "ar": "1,187 كم (641 ميلاً بحرياً)"
+          }
+        },
+        {
+          "label": {
+            "en": "Max endurance (auxiliary tank, no reserve)",
+            "ar": "أقصى مدة طيران (مع الخزان الإضافي، دون احتياطي)"
+          },
+          "value": {
+            "en": "5 h 38 min",
+            "ar": "5 ساعات و38 دقيقة"
+          }
+        },
+        {
+          "label": {
+            "en": "Hover ceiling OGE / IGE (ISA, MGW, take-off power)",
+            "ar": "سقف التحويم خارج/داخل تأثير الأرض (ISA، بأقصى وزن إجمالي، قدرة الإقلاع)"
+          },
+          "value": {
+            "en": "2,476 m / 4,672 m",
+            "ar": "2,476 م / 4,672 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Max operating altitude",
+            "ar": "أقصى ارتفاع تشغيلي"
+          },
+          "value": {
+            "en": "20,000 ft (6,096 m)",
+            "ar": "20,000 قدم (6,096 م)"
+          }
+        },
+        {
+          "label": {
+            "en": "Engines",
+            "ar": "المحركات"
+          },
+          "value": {
+            "en": "2 x P&WC PT6C-67C (or PT6C-67C1)",
+            "ar": "2 × P&WC PT6C-67C (أو PT6C-67C1)"
+          }
+        },
+        {
+          "label": {
+            "en": "Engine rating, take-off / OEI 2½ min",
+            "ar": "قدرة المحرك للإقلاع / عند تعطل محرك (دقيقتان ونصف)"
+          },
+          "value": {
+            "en": "861 kW (PT6C-67C1: 920 kW) / 1,217 kW",
+            "ar": "861 (PT6C-67C1: 920) / 1,217 كيلوواط"
+          }
+        },
+        {
+          "label": {
+            "en": "Main gearbox, take-off (two engines)",
+            "ar": "قدرة علبة التروس الرئيسية للإقلاع (بمحركين)"
+          },
+          "value": {
+            "en": "2 × 820 kW",
+            "ar": "2 × 820 كيلوواط"
+          }
+        },
+        {
+          "label": {
+            "en": "Never-exceed speed, OEI or power off",
+            "ar": "السرعة القصوى المسموح بها عند تعطل محرك أو انقطاع القدرة"
+          },
+          "value": {
+            "en": "147 kt IAS",
+            "ar": "147 عقدة (سرعة مبيّنة)"
+          }
+        },
+        {
+          "label": {
+            "en": "Max rate of climb (ISA, sea level, MGW)",
+            "ar": "أقصى معدل للصعود (ISA، مستوى سطح البحر، الوزن الأقصى)"
+          },
+          "value": {
+            "en": "10.9 m/s (2,140 ft/min)",
+            "ar": "10.9 م/ث (2,140 قدماً/دقيقة)"
+          }
+        },
+        {
+          "label": {
+            "en": "Service ceiling, one engine inoperative",
+            "ar": "سقف الخدمة عند تعطل محرك"
+          },
+          "value": {
+            "en": "3,536 m (11,600 ft)",
+            "ar": "3,536 م (11,600 قدم)"
+          }
+        },
+        {
+          "label": {
+            "en": "Main rotor speed (NR), power on / power off",
+            "ar": "سرعة الدوّار الرئيسي، بالقدرة / دون قدرة"
+          },
+          "value": {
+            "en": "98–101% (up to 103% for Cat A, hoist, hook) / 95–110%",
+            "ar": "98–101% (حتى 103% للفئة A والرافعة والخطاف) / 95–110%"
+          }
+        },
+        {
+          "label": {
+            "en": "Engine max continuous / OEI continuous",
+            "ar": "القدرة القصوى المستمرة للمحرك / المستمرة عند تعطل محرك"
+          },
+          "value": {
+            "en": "815 kW / 1,064 kW",
+            "ar": "815 / 1,064 كيلوواط"
+          }
+        },
+        {
+          "label": {
+            "en": "Main gearbox, OEI 2½ min / OEI continuous",
+            "ar": "علبة التروس الرئيسية عند تعطل محرك: دقيقتان ونصف / مستمرة"
+          },
+          "value": {
+            "en": "1,193 kW / 1,044 kW",
+            "ar": "1,193 / 1,044 كيلوواط"
+          }
+        },
+        {
+          "label": {
+            "en": "Temperature envelope at sea level",
+            "ar": "نطاق درجات الحرارة عند مستوى سطح البحر"
+          },
+          "value": {
+            "en": "−40 °C to +50 °C",
+            "ar": "من −40 إلى +50 درجة مئوية"
+          }
+        },
+        {
+          "label": {
+            "en": "Slope landing",
+            "ar": "الهبوط على أرض منحدرة"
+          },
+          "value": {
+            "en": "up to 10° in all directions",
+            "ar": "حتى 10° في جميع الاتجاهات"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Systems",
+        "ar": "الأنظمة"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Electrical",
+            "ar": "النظام الكهربائي"
+          },
+          "value": {
+            "en": "28 V DC; 2 × 300 A starter-generators; 44 Ah Ni-Cd main battery",
+            "ar": "28 فولت تيار مستمر؛ مولدان بادئان 2 × 300 أمبير؛ بطارية رئيسية 44 أمبير ساعة من النيكل والكادميوم"
+          }
+        },
+        {
+          "label": {
+            "en": "Hydraulic",
+            "ar": "النظام الهيدروليكي"
+          },
+          "value": {
+            "en": "2 independent systems, MIL-PRF-83282; 3 gearbox-driven pumps + 1 electric",
+            "ar": "نظامان مستقلان بسائل MIL-PRF-83282؛ 3 مضخات تديرها علبة التروس + مضخة كهربائية"
+          }
+        },
+        {
+          "label": {
+            "en": "Transmission",
+            "ar": "ناقل الحركة"
+          },
+          "value": {
+            "en": "Run-dry capability over 60 min",
+            "ar": "قدرة تشغيل دون زيت لأكثر من 60 دقيقة"
+          }
+        },
+        {
+          "label": {
+            "en": "Avionics",
+            "ar": "إلكترونيات الطيران"
+          },
+          "value": {
+            "en": "Honeywell Primus Epic, 4 displays (5th optional), 4-axis dual digital autopilot",
+            "ar": "Honeywell Primus Epic، 4 شاشات (الخامسة اختيارية)، طيار آلي رقمي مزدوج رباعي المحاور"
+          }
+        },
+        {
+          "label": {
+            "en": "Ice protection",
+            "ar": "الحماية من الجليد"
+          },
+          "value": {
+            "en": "FIPS (known icing) or LIPS (limited icing) kits",
+            "ar": "مجموعة FIPS (جليد معروف) أو LIPS (جليد محدود)"
+          }
+        },
+        {
+          "label": {
+            "en": "Fuels",
+            "ar": "أنواع الوقود"
+          },
+          "value": {
+            "en": "Jet A-1, Jet A, JP-5, JP-8, JP-8+100, TS-1, RT",
+            "ar": "Jet A-1, Jet A, JP-5, JP-8, JP-8+100, TS-1, RT"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Leonardo Helicopters, AW139 product page",
+      "url": "https://helicopters.leonardo.com/products/aw139",
+      "note": {
+        "en": "Weights, overall dimensions, cruise speed, hover ceilings, range and endurance, passenger capacity, ice protection options.",
+        "ar": "الأوزان والأبعاد الكلية وسرعة التطواف وسقفا التحويم والمدى ومدة الطيران وسعة الركاب وخيارات الحماية من الجليد."
+      }
+    },
+    {
+      "title": "Leonardo, AW139 Energy Services brochure (AW139Energy-Mk-0225, 2025)",
+      "url": "https://helicopters.leonardo.com/documents/16114711/32177167/Brochure%20AW139%20Energy.pdf",
+      "note": {
+        "en": "Cabin and baggage volumes, 12-seat offshore layout, push-out windows, flotation and life rafts, auxiliary tanks, 60-minute dry-run gearbox, avionics.",
+        "ar": "حجما المقصورة والأمتعة وتخطيط المقاعد الاثني عشر للعمليات البحرية ونوافذ الطوارئ وأنظمة الطفو وأطواف النجاة والخزانات الإضافية وعلبة التروس العاملة 60 دقيقة دون زيت وإلكترونيات الطيران."
+      }
+    },
+    {
+      "title": "Leonardo, AW139 Emergency Medical Services brochure",
+      "url": "https://helicopters.leonardo.com/documents/16114711/32177167/AW139_LDO_brochure-new.pdf",
+      "note": {
+        "en": "Cabin dimensions, sliding door width, stretcher layouts, main and tail rotor tip clearances.",
+        "ar": "أبعاد المقصورة وعرض الباب المنزلق وتخطيطات النقالات وارتفاع طرفي الدوّارين عن الأرض."
+      }
+    },
+    {
+      "title": "AgustaWestland, AW139 Search and Rescue brochure (CI_1400285)",
+      "url": "https://www.leonardodrs.com/wp-content/uploads/2023/08/aw139_search_and_rescue-brochure.pdf",
+      "note": {
+        "en": "Cabin dimensions and volume, VNE, maximum ramp weight, stretchers, Category A capability, crashworthy design.",
+        "ar": "أبعاد المقصورة وحجمها والسرعة القصوى المسموح بها وأقصى وزن للتشغيل الأرضي والنقالات وقدرات الفئة A والتصميم المقاوم للاصطدام."
+      }
+    },
+    {
+      "title": "Leonardo press release, AW139 main gearbox 60+ minute run-dry capability (3 March 2015)",
+      "url": "https://www.leonardo.com/en/press-release-detail/-/detail/aw1233-aw139-mgb-60min",
+      "note": {
+        "en": "Loss-of-oil test of 63 minutes against the 30-minute requirement.",
+        "ar": "اختبار تشغيل علبة التروس 63 دقيقة بعد فقدان الزيت مقابل اشتراط 30 دقيقة."
+      }
+    },
+    {
+      "title": "EASA Type-Certificate Data Sheet EASA.R.006, AB139/AW139, Issue 27 (24 June 2026)",
+      "url": "https://www.easa.europa.eu/en/downloads/7949/en",
+      "note": {
+        "en": "Rotor and fuselage dimensions, engines, transmission and rotor speed limits, Vne, masses, fuel, fluids, crew, seating, emergency exits, baggage loads, tyres, ice protection kits.",
+        "ar": "أبعاد الدوّارين وجسم المروحية والمحركات وحدود ناقل الحركة وسرعة الدوّار والسرعة القصوى والأوزان والوقود والسوائل والطاقم والمقاعد ومخارج الطوارئ وأحمال الأمتعة والإطارات ومجموعات الحماية من الجليد."
+      }
+    },
+    {
+      "title": "EASA Type-Certificate Data Sheet IM.E.022, Pratt & Whitney Canada PT6C-67 series, Issue 06 (9 April 2021)",
+      "url": "https://www.easa.europa.eu/en/downloads/7759/en",
+      "note": {
+        "en": "PT6C-67C architecture, size, dry weight, power ratings, rotational speeds, engine control and bleed limit.",
+        "ar": "تصميم المحرك PT6C-67C وأبعاده ووزنه الجاف وقدراته وسرعات دورانه ونظام التحكم فيه وحد الهواء المسحوب."
+      }
+    },
+    {
+      "title": "FAA, Master Minimum Equipment List AB139/AW139, Revision 5 (draft)",
+      "url": "https://www.faa.gov/sites/faa.gov/files/MMEL_AB-139_Rev_5_Draft.pdf",
+      "note": {
+        "en": "Installed quantities and dispatch conditions: fuel pumps and valves, batteries and generators, buses, heating, ventilation and air conditioning, autopilot and trim actuators, rotor and parking brakes, landing gear.",
+        "ar": "الكميات المركّبة وشروط التشغيل: مضخات الوقود وصماماته والبطاريات والمولدات والنواقل والتدفئة والتهوية والتكييف والطيار الآلي ومشغّلات الموازنة ومكبحا الدوّار والوقوف وعجلات الهبوط."
+      }
+    },
+    {
+      "title": "FAA AD 2016-26-01 (from EASA AD 2011-0207), AW139 hydraulic power control modules and shut-off valves",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2016-12-27/pdf/2016-30285.pdf",
+      "note": {
+        "en": "Power control modules, flight-control, tail and emergency landing-gear shut-off valves, hydraulic cautions.",
+        "ar": "وحدات التحكم في القدرة الهيدروليكية وصمامات إغلاق أدوات التحكم وخط الذيل والإنزال الطارئ للعجلات والتنبيهات الهيدروليكية."
+      }
+    },
+    {
+      "title": "FAA AD 2009-15-14, AB139/AW139 engine fire extinguisher bottles",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2009-08-05/pdf/E9-18430.pdf",
+      "note": {
+        "en": "Two extinguisher bottles, each able to discharge into either engine.",
+        "ar": "أسطوانتا إطفاء يمكن تفريغ كل منهما في أيٍّ من المحركين."
+      }
+    },
+    {
+      "title": "FAA AD 2013-15-01, AB139/AW139 full ice protection system",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2013-10-01/pdf/2013-23578.pdf",
+      "note": {
+        "en": "Auto-transformer rectifier unit in the aft avionics bay and the interim deactivation of the system.",
+        "ar": "وحدة المحوّل الذاتي والمقوّم في حجرة إلكترونيات الطيران الخلفية والإيقاف المؤقت للنظام."
+      }
+    },
+    {
+      "title": "EASA AD 2017-0011, AW139 tail rotor drive shaft No. 1",
+      "url": "https://ad.easa.europa.eu/blob/EASA_AD_2017_0011.pdf/AD_2017-0011_1",
+      "note": {
+        "en": "Routing of the first tail-rotor drive shaft past the rear exhaust module and tunnel.",
+        "ar": "مسار العمود الأول لإدارة الدوّار الذيلي بجوار وحدة العادم الخلفية والنفق."
+      }
+    },
+    {
+      "title": "EASA AD 2016-0255R1, AW139 main gearbox input modules",
+      "url": "https://ad.easa.europa.eu/blob/EASA_AD_2016_0255_R1.pdf/AD_2016-0255R1_1",
+      "note": {
+        "en": "Main gearbox input modules and their duplex ball bearings.",
+        "ar": "وحدات الإدخال في علبة التروس الرئيسية ومحاملها الكروية المزدوجة."
+      }
+    },
+    {
+      "title": "UK AAIB Bulletin 10/2010, AW139 G-CHCV",
+      "url": "https://assets.publishing.service.gov.uk/media/542302d040f0b61346000c3f/AgustaWestland_AW139__G-CHCV_10-10.pdf",
+      "note": {
+        "en": "Honeywell Primus Epic architecture, modular avionics units and their location on short- and long-nose aircraft.",
+        "ar": "بنية نظام Honeywell Primus Epic ووحدتا إلكترونيات الطيران المعياريتان وموقعهما في المروحيات ذات المقدمة القصيرة والطويلة."
+      }
+    },
+    {
+      "title": "UK AAIB Bulletin, Leonardo AW139 G-CIMU (2026)",
+      "url": "https://assets.publishing.service.gov.uk/media/6a05b413ee62840dba48a283/Leonardo_AW139_G-CIMU_06-26.pdf",
+      "note": {
+        "en": "Main rotor direction of rotation, tail-rotor actuator and pitch-change mechanism, HUMS.",
+        "ar": "اتجاه دوران الدوّار الرئيسي ومشغّل الدوّار الذيلي وآلية تغيير الخطوة ونظام HUMS."
+      }
+    },
+    {
+      "title": "UAE GCAA Final Report AIFN/0004/2017, AW139 A6-AWN",
+      "url": "https://www.gcaa.gov.ae/en/departments/airaccidentinvestigation/Lists/Incidents%20Investigation%20Reports/Attachments/106/2017-2017%20-%20Final%20Report,%20AIFN-0004-2017,%20A6-AWN%20Accident.pdf",
+      "note": {
+        "en": "Main gearbox indications and oil cooling, flotation system, life rafts, evacuation windows, cabin seating, landing-gear stowage.",
+        "ar": "مؤشرات علبة التروس الرئيسية وتبريد زيتها ونظام الطفو وأطواف النجاة ونوافذ الإخلاء ومقاعد المقصورة وموضع طي العجلات."
+      }
+    },
+    {
+      "title": "NTSB report CEN13FA025, AW139",
+      "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/85405/pdf",
+      "note": {
+        "en": "Main rotor head construction, rotor frequency at 100 % NR, swashplate, hydraulic systems, gearbox mounting and chip detectors.",
+        "ar": "تركيب رأس الدوّار الرئيسي وتردد الدوّار عند 100% والصفيحة المتأرجحة والأنظمة الهيدروليكية وتثبيت علبة التروس وكواشف الرقائق."
+      }
+    },
+    {
+      "title": "NTSB report CEN22LA430, AW139",
+      "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/105994/pdf",
+      "note": {
+        "en": "Collective control linkage, generator rating, cockpit overhead distribution and engine control levers.",
+        "ar": "وصلات التحكم الجماعي وقدرة المولدات والتوزيع الكهربائي في سقف القمرة وأذرع التحكم في المحركين."
+      }
+    },
+    {
+      "title": "Hong Kong CAD Final Report, AW139 B-MHJ (2014)",
+      "url": "https://www.cad.gov.hk/reports/B-MHJ%20Accident%20Final%20Report_2%20June%202014_Consolidated.pdf",
+      "note": {
+        "en": "Tail rotor construction and direction of rotation, intermediate gearbox, drive shaft No. 3, tail control rods.",
+        "ar": "تركيب الدوّار الذيلي واتجاه دورانه وعلبة التروس الوسيطة والعمود رقم 3 وقضبان تحكم الذيل."
+      }
+    },
+    {
+      "title": "JTSB Aircraft Accident Investigation Report AA2024-1, AW139 JA139F",
+      "url": "https://jtsb.mlit.go.jp/eng-air_report/JA139F.pdf",
+      "note": {
+        "en": "Three-view dimensions (wheelbase, track), tail rotor tilt, fin and stabiliser camber, blade erosion shields.",
+        "ar": "أبعاد المساقط الثلاثة (قاعدة العجلات والمسافة بين العجلات) وميل الدوّار الذيلي وتحدّب الزعنفة والمثبت ودروع أطراف الشفرات."
+      }
+    },
+    {
+      "title": "Honeywell, Primus Epic Phase 8 for the AW139 (brochure N61-2388-000-000)",
+      "url": "https://aerospace.honeywell.com/content/dam/aerobt/en/documents/landing-pages/brochures/N61-2388-000-000_Primus-Epic-Phase-8-Brochure.pdf",
+      "note": {
+        "en": "Phase 8 synthetic vision, RNP 0.3 capability, autopilot search patterns.",
+        "ar": "الرؤية الاصطناعية في Phase 8 وقدرة RNP 0.3 وأنماط البحث بالطيار الآلي."
+      }
+    },
+    {
+      "title": "AgustaWestland, AW139 Full Ice Protection System certification (press release, February 2010, via HeliHub)",
+      "url": "https://www.helihub.com/?p=14888",
+      "note": {
+        "en": "Components and automatic activation of the full ice protection system.",
+        "ar": "مكونات نظام الحماية الكاملة من الجليد وتشغيله التلقائي."
+      }
+    },
+    {
+      "title": "Liebherr-Aerospace, AW139 heating and ventilation and landing gear systems",
+      "url": "https://www.liebherr.com/en-int/aerospace-and-transportation-systems/markets/helicopters/case-studies/aw139-7174908",
+      "note": {
+        "en": "Supplier of the heating and ventilation system.",
+        "ar": "مورّد نظام التدفئة والتهوية."
+      }
+    },
+    {
+      "title": "Donaldson, Inlet Barrier Filter for the Leonardo AW139 (F112246)",
+      "url": "https://www.donaldson.com/content/dam/donaldson/aerospace-defense/literature/north-america/rotorcraft/f112246/Leonardo-AW139-Overview.pdf",
+      "note": {
+        "en": "Inlet barrier filters on the engine doors with a bypass.",
+        "ar": "المرشحات الحاجزة على أبواب المحركين مع الممر الجانبي."
+      }
+    },
+    {
+      "title": "Concorde Battery, AW139 battery STC (press release via HeliHub)",
+      "url": "https://www.helihub.com/?p=52840",
+      "note": {
+        "en": "Original 44 Ah nickel-cadmium main battery.",
+        "ar": "البطارية الرئيسية الأصلية من النيكل والكادميوم بسعة 44 أمبير ساعة."
+      }
+    },
+    {
+      "title": "Travira Air, AW139 data sheet (2026), Leonardo standard configuration list",
+      "url": "https://helitrader.com/wp-content/uploads/2025/12/AW139-Data-Sheet-Travira-Air.pdf",
+      "note": {
+        "en": "Secondary source, used only where the text names Leonardo's standard specification: rotor and actuator counts, pumps, fuel cells, freewheel units, cowlings, mooring and sight gauges.",
+        "ar": "مصدر ثانوي، استُخدم فقط حيث يشير النص إلى المواصفات القياسية لليوناردو: أعداد مكونات الدوّارين والمشغّلات والمضخات وخزانات الوقود ووحدات الدوران الحر والأغطية ونقاط الربط وزجاجات البيان."
+      }
+    },
+    {
+      "title": "NTSB, Airworthiness Group Chairman's Factual Report ERA19FA210, AW139 N32CC (2 June 2020)",
+      "url": "https://data.ntsb.gov/Docket/Document/docBLOB?ID=10061035&FileExtension=pdf&FileName=Airworthiness+Group+Chairman's+Factual+Report+(ERA19FA210)+FINAL-Rel.pdf",
+      "note": {
+        "en": "Primus Epic AFCS architecture: two sets of pitch, roll and yaw linear actuators in series with the controls, and pitch, roll, yaw and collective trim actuators.",
+        "ar": "بنية نظام AFCS في Primus Epic: مجموعتان من المشغّلات الخطية للميل الطولي والميلان والانعراج مركّبتان على التوالي مع أدوات التحكم، ومشغّلات موازنة للميل الطولي والميلان والانعراج والخطوة الجماعية."
+      }
+    },
+    {
+      "title": "NTSB ERA19FA210, Airworthiness Group Chairman's Factual Report, AW139 N32CC",
+      "url": "https://data.ntsb.gov/Docket/Document/docBLOB?ID=10061035&FileExtension=pdf&FileName=Airworthiness+Group+Chairman's+Factual+Report+(ERA19FA210)+FINAL-Rel.pdf",
+      "note": {
+        "en": "Engine No. 1 (left) and No. 2 (right) positions, aft-fuselage fuel tanks and valves, MAU cabinets, hydraulic pump and power control module locations, flight-control and autopilot actuator locations.",
+        "ar": "موضعا المحرك رقم 1 (الأيسر) ورقم 2 (الأيمن)، وخزانات الوقود وصماماته في الجزء الخلفي، وخزانتا MAU، ومواقع المضخات الهيدروليكية ووحدات التحكم في القدرة، ومواقع مشغّلات أدوات التحكم والطيار الآلي."
+      }
+    },
+    {
+      "title": "Leonardo Helicopters, 1st SAR Workshop: AW139 SAR overview and updates (presentation)",
+      "url": "https://www.slideshare.net/slideshow/1st-leonardo-helicopters-sar-workshop-aw139-sar-overview-and-updates/251804812",
+      "note": {
+        "en": "Sliding door dimensions, low cabin floor, baggage access, hoist, camera and searchlight options, auxiliary tank that takes no cabin space.",
+        "ar": "أبعاد الباب المنزلق وانخفاض أرضية المقصورة والوصول إلى حجرة الأمتعة وخيارات الرافعة والكاميرا والكشاف والخزان الإضافي الذي لا يشغل حيزاً من المقصورة."
+      }
+    },
+    {
+      "title": "Finmeccanica/AgustaWestland, AW139M brochure",
+      "url": "https://www.slideshare.net/slideshow/aw139m/23193203",
+      "note": {
+        "en": "Rescue hoist (272 kg) and cargo hook (2,200 kg) capacities, self-sealing crashworthy fuel tanks.",
+        "ar": "قدرتا رافعة الإنقاذ (272 كغ) وخطاف الحمولة (2,200 كغ) وخزانات الوقود ذاتية الإغلاق المقاومة للاصطدام."
+      }
+    },
+    {
+      "title": "AgustaWestland, AW139 Increased Gross Weight 7.0 t data sheet",
+      "url": "https://www.leonardodrs.com/media/3849/body_aw139_7ton_2_data_sheet.pdf",
+      "note": {
+        "en": "Temperature envelope, slope landing limit, ditching sea state, payload-radius with the 7,000 kg kit.",
+        "ar": "نطاق درجات الحرارة وحد الهبوط على أرض منحدرة وحالة البحر المعتمدة للهبوط على الماء ومدى الحمولة مع مجموعة 7,000 كغ."
+      }
+    },
+    {
+      "title": "EASA AD 2014-0172, AW139 Full Icing Protection System",
+      "url": "https://ad.easa.europa.eu/blob/easa_ad_2014_0172.pdf/AD_2014-0172_1",
+      "note": {
+        "en": "Main-rotor cables, tail-rotor slip ring and distributor, ATRUs and AC generator control unit.",
+        "ar": "كابلات الدوّار الرئيسي وحلقة الانزلاق والموزّع في الدوّار الذيلي ووحدات ATRU ووحدة التحكم في مولد التيار المتردد."
+      }
+    },
+    {
+      "title": "JTSB Aircraft Accident Investigation Report AA2018-3, AW139 JA968A",
+      "url": "https://jtsb.mlit.go.jp/eng-air_report/JA968A.pdf",
+      "note": {
+        "en": "Landing-gear warning at about 150 ft radio altitude, LOW HT AWG inhibit, gear-up landing during a hoist rescue.",
+        "ar": "تحذير عجلات الهبوط عند ارتفاع راديوي يقارب 150 قدماً ومفتاح كتم التحذير LOW HT AWG والهبوط دون إنزال العجلات أثناء إنقاذ بالرافعة."
+      }
+    },
+    {
+      "title": "EASA, AB/AW139 Joint Operational Evaluation Board final report, Rev. 4 (15 October 2012)",
+      "url": "https://www.easa.europa.eu/sites/default/files/dfu/AB%20139%20JOEB%20FINAL%20REPORT%20Rev%204-%2015_10_2012%20AWTAx.pdf",
+      "note": {
+        "en": "Systems description: fuel cells, gauging probes and refuelling, hydraulic circuits, electrical generation, trim actuators, rotor brake, engine installation.",
+        "ar": "وصف الأنظمة: خلايا الوقود ومجسات القياس والتزود بالوقود والدوائر الهيدروليكية وتوليد الكهرباء ومشغّلات الموازنة ومكبح الدوار وتركيب المحركين."
+      }
+    },
+    {
+      "title": "Nav-Aids, ADA139-612 pitot test adapter kit for the AB139/AW139 (0856WD probes)",
+      "url": "https://pilotjohn.com/new/nav-aids-ltd/ada139-612",
+      "note": {
+        "en": "Two pitot probes (0856WD) on the nose of the AB139/AW139.",
+        "ar": "أنبوبا بيتو (0856WD) على مقدمة AB139/AW139."
+      }
+    }
+  ]
+}

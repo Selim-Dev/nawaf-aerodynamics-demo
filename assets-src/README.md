@@ -1,25 +1,23 @@
 # Source models (not shipped)
 
-Original downloads go here. This folder is git-ignored except for this note.
+Original downloads and generated sources live here, one folder per aircraft. This folder is git-ignored except for this note, and `.vercelignore` keeps it out of deployments.
 
-Candidate free A320 models on Sketchfab. All are CC BY, which allows commercial use with visible credit. Downloading needs a free Sketchfab account; choose the **glTF / GLB** format.
+```
+npm run fetch-models     # downloads the third-party sources listed in scripts/model-sources.json
+npm run build-models     # makes public/aircraft/<id>/model.glb and preview.glb from them
+```
 
-| Priority | Model | Size | Link |
-|---|---|---|---|
-| 1 | "a320 200 with cockpit (plain)" by TonyWony | 51k faces, ~4 MB, no airline livery | https://sketchfab.com/3d-models/09d408791ef444158166d017a46f1aa1 |
-| 2 | "Airbus A320" by Andre11230 | 127k faces, ~4 MB | https://sketchfab.com/3d-models/790a19f65d5646539ed975c96fedb313 |
-| 3 | "Airbus A320-200" by fDlruosne | 738k faces, ~24 MB, 60 materials | https://sketchfab.com/3d-models/02470bf974e645f78f5d9385a333e9e0 |
+| Folder | What is in it | Made by |
+|---|---|---|
+| `airbus-a320-200/` | "Airbus A320-200" by fDlruosne (Sketchfab, CC BY 4.0), the downloaded archive unpacked | downloaded by hand (not in the manifest); the shipped model is already in `public/` |
+| `b737/`, `b787/`, `b777/`, `a330/` | `source.glb` and the author's `license.txt` (CC BY 4.0) | `npm run fetch-models` |
+| `aw139/` | FlightGear AC3D files, textures, `LICENSE` (GPL v2), and the converted `source.glb` | `npm run fetch-models`, then `npm run convert-model -- aw139` |
+| `g650/`, `g500/` | `source.glb` generated in code | `npm run build-gulfstream` |
+| `docs/<id>/` | Manufacturer documents used for the content (airport planning manuals, spec sheets) | downloaded by hand |
 
-The third model probably has the best part separation, but it needs simplifying (`--ratio 0.2`).
+Rules for any new model:
 
-Avoid models with airline liveries, and any model marked CC BY-NC (non-commercial).
-
-Check each model's licence on its page before use: authors can change it.
-
-## In use
-
-The third model, "Airbus A320-200" by fDlruosne, is the one in the app.
-
-- Source: `airbus-a320-200/` (the downloaded archive, unpacked).
-- Shipped file: `public/aircraft/a320/model.glb`, made with `npm run optimize-model -- assets-src/airbus-a320-200/a320-source.glb public/aircraft/a320/model.glb --ratio 0.3` (738k triangles down to 228k, 20 MB down to 1.5 MB).
-- Objects with no material in the source file are given a plain light-grey paint at load time (`unpaintedMaterial` in `src/scene/materials.ts`).
+- Use only models whose licence allows commercial use: CC BY (credit the author in `aircraft.json` → `credits`), CC0, or GPL (ship a `LICENSE.txt` next to the model, as for the AW139). Avoid CC BY-NC.
+- Check the licence on the author's page before use: authors can change it.
+- Avoid airline liveries and logos; a plain white or neutral model suits a training fleet.
+- Pin every download to a commit or version and record its sha256 in `scripts/model-sources.json`.

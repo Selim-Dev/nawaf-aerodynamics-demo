@@ -24,6 +24,26 @@ export const sceneRegistry = {
   version: 0,
 }
 
+/** Forgets everything about the previous aircraft (called when another aircraft is opened). */
+export function resetRegistry() {
+  sceneRegistry.skin.clear()
+  sceneRegistry.bounds.clear()
+  sceneRegistry.anchors.clear()
+  sceneRegistry.sysBounds.clear()
+  sceneRegistry.sysAnchors.clear()
+  sceneRegistry.skinMeshes = []
+}
+
+/** Overall box of the exterior (skin) parts, or an empty box before the model is in. */
+export function skinBox() {
+  const box = new THREE.Box3()
+  for (const id of sceneRegistry.skin.keys()) {
+    const b = sceneRegistry.bounds.get(id)
+    if (b) box.union(b)
+  }
+  return box
+}
+
 export function boundsFor(partId: string, systemsView: boolean) {
   return (systemsView && sceneRegistry.sysBounds.get(partId)) || sceneRegistry.bounds.get(partId)
 }

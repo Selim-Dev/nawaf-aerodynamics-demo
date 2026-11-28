@@ -1,6 +1,9 @@
 import { create } from 'zustand'
 import type { Lang } from './i18n/strings'
 import type { Mapping } from './data/schema'
+import { fleet } from './data/aircraft'
+import { initialRoute } from './router'
+import { resetRegistry } from './scene/registry'
 
 export type Level = 'exterior' | 'systems'
 export type Cutaway = 'none' | 'top' | 'side'
@@ -23,6 +26,8 @@ interface State {
   /** Faint frames and stringers in the Systems view. */
   showStructure: boolean
   flow: boolean
+  /** Helicopter rotors turning (aircraft with spin animations only). */
+  rotors: boolean
   debugColors: boolean
   /** Paint each object of the source model its own colour (?debug=meshes), to work out the mapping. */
   debugMeshes: boolean
@@ -34,6 +39,12 @@ interface State {
   /** Bumped whenever the scene registry (meshes, bounds, anchors) changes. */
   sceneVersion: number
 
+  /**
+   * Shows another aircraft: resets everything that belongs to the previous one
+   * (view, selection, camera focus, scene registry). Options from the URL
+   * (?level, ?system) apply to the first aircraft opened only.
+   */
+  openAircraft: (id: string) => void
   setLang: (lang: Lang) => void
   setLevel: (level: Level) => void
   setActiveSystem: (id: string | null) => void
@@ -43,6 +54,7 @@ interface State {
   toggleHotspots: () => void
   toggleStructure: () => void
   toggleFlow: () => void
+  toggleRotors: () => void
   resetView: () => void
   setMappingOverride: (m: Mapping | null) => void
   setAuthorMode: (m: State['authorMode']) => void
@@ -65,17 +77,21 @@ function initialLang(): Lang {
 
 const isTouch = window.matchMedia?.('(hover: none)').matches ?? false
 
+// URL view options belong to an aircraft opened straight from a link.
+const linkedAircraft = initialRoute.name === 'aircraft'
+
 export const useStore = create<State>((set, get) => ({
-  aircraftId: params.get('aircraft') ?? 'a320',
+  aircraftId: initialRoute.name === 'aircraft' ? initialRoute.id : (fleet[0]?.id ?? 'a320'),
   lang: initialLang(),
-  level: params.get('level') === 'systems' ? 'systems' : 'exterior',
-  activeSystem: params.get('system'),
+  level: linkedAircraft && params.get('level') === 'systems' ? 'systems' : 'exterior',
+  activeSystem: linkedAircraft ? params.get('system') : null,
   hovered: null,
   selected: null,
   cutaway: 'none',
   showHotspots: isTouch,
   showStructure: true,
   flow: true,
+  rotors: false,
   debugColors: params.get('debug') === 'parts',
   debugMeshes: params.get('debug') === 'meshes',
   focus: { partId: null, nonce: 0 },
@@ -83,6 +99,21 @@ export const useStore = create<State>((set, get) => ({
   authorMode: import.meta.env.DEV && params.has('author') ? 'inspect' : 'off',
   sceneVersion: 0,
 
+  openAircraft: (aircraftId) => {
+    resetRegistry()
+    set((s) => ({
+      aircraftId,
+      level: 'exterior',
+      activeSystem: null,
+      hovered: null,
+      selected: null,
+      cutaway: 'none',
+      rotors: false,
+      focus: { partId: null, nonce: s.focus.nonce },
+      mappingOverride: null,
+      sceneVersion: 0,
+    }))
+  },
   setLang: (lang) => {
     try {
       window.localStorage.setItem('aircraft-explorer.lang', lang)
@@ -108,6 +139,7 @@ export const useStore = create<State>((set, get) => ({
   toggleHotspots: () => set((s) => ({ showHotspots: !s.showHotspots })),
   toggleStructure: () => set((s) => ({ showStructure: !s.showStructure })),
   toggleFlow: () => set((s) => ({ flow: !s.flow })),
+  toggleRotors: () => set((s) => ({ rotors: !s.rotors })),
   resetView: () => set((s) => ({ focus: { partId: null, nonce: s.focus.nonce + 1 } })),
   setMappingOverride: (mappingOverride) => set({ mappingOverride }),
   setAuthorMode: (authorMode) => set({ authorMode }),
@@ -115,3 +147,6 @@ export const useStore = create<State>((set, get) => ({
 }))
 
 export const deviceIsTouch = isTouch
+
+// Dev-only handle for the screenshot tool's eval steps.
+if (import.meta.env.DEV) Object.assign(window, { __store: useStore })

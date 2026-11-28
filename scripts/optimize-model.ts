@@ -1,48 +1,460 @@
 /**
- * Shrinks a downloaded model for the web WITHOUT merging or renaming meshes,
- * because mapping.json refers to mesh names.
+ * Shrinks a source model for the web WITHOUT renaming meshes (mapping.json
+ * refers to node names), and optionally writes a light preview for the landing page.
  *
- *   npm run optimize-model -- assets-src/source.glb public/aircraft/a320/model.glb [--ratio 0.5]
+ *   npm run optimize-model -- <in.glb|gltf> <out.glb> [options]
  *
- * Steps: dedupe, prune, weld, optional simplify, WebP textures at most 2048 px,
- * meshopt compression (decoder ships with the app; no CDN needed).
+ * Options
+ *   --exclude <regex>      drop nodes whose own or ancestor name matches (stray blueprints, studio backdrops)
+ *   --join                 flatten and merge meshes by material (for name-less SketchUp-style
+ *                          sources with thousands of nodes; the mapping then uses volumes only)
+ *   --ratio <0..1>         simplify every mesh to this share of its vertices
+ *   --max-mesh-tris <n>    simplify any single mesh above n triangles down to about n (dense wheels, fans)
+ *   --error <e>            simplification error limit, fraction of mesh radius (default 0.001)
+ *   --reweld [deg]         for flat-shaded "triangle soup" sources: weld by position only, simplify,
+ *                          then rebuild smooth normals that stay sharp above the crease angle
+ *                          (default 35°). Untextured meshes only (their UVs are dropped).
+ *   --double-sided [re]    render matching materials (all if no regex) from both sides,
+ *                          for sources with flipped faces
+ *   --texture-size <px>    largest texture edge (default 2048); textures are re-encoded as WebP
+ *   --frame <aircraft.json>  the aircraft frame, for the boxes of --glass (metres, nose at the origin)
+ *   --glass <node@material@x0,x1,y0,y1,z0,z1>
+ *                          triangles of nodes matching the first regex (the node or an ancestor; empty =
+ *                          any) and materials matching the second, whose centres fall in the box, get a
+ *                          tinted glass material (a new primitive in the same mesh, names unchanged).
+ *                          For sources whose windshield shares a paint with other parts. Repeatable.
+ *   --paint <material-regex>=glass
+ *                          turn whole materials into the same tinted glass (cabin window strips). Repeatable.
+ *   --paint <material-regex>=#rrggbb
+ *                          repaint whole materials in a flat colour (stray livery colours in a source). Repeatable.
+ *   --move <node-regex>@dx,dy,dz
+ *                          move the matching node (and everything under it) by metres in the aircraft
+ *                          frame (needs --frame): for sources whose parts are not aligned with each
+ *                          other, such as a wing modelled off the fuselage's centreline. Repeatable.
+ *   --add <details.glb>    merge meshes built in aircraft-frame metres (scripts/build-details.ts) under a
+ *                          node that undoes the frame (needs --frame); a re-run replaces them
+ *   --gloss <material-regex>
+ *                          give matt paints a polished finish: roughness 0.36 and a clear coat (the
+ *                          studio's reflections then run along the fuselage as on a real airliner).
+ *   --preview <out.glb>    also write a light copy for the landing page
+ *   --preview-tris <n>     triangle budget of the preview (default 40000)
+ *   --preview-error <f>    starting surface error of the preview, share of the model's diagonal
+ *                          (default 0.0012); it grows until the budget is met
+ *   --preview-texture-size <px>  largest preview texture edge (default 1024)
+ *   --preview-only         write the preview, not the full model (for refreshing previews)
+ *
+ * Output: dedup, prune, weld, simplify, WebP textures, meshopt + quantisation.
+ * The meshopt decoder ships with the app, so nothing loads from a CDN.
  */
 import { execFileSync } from 'node:child_process'
-import { mkdtempSync, rmSync } from 'node:fs'
+import { mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
-import { join } from 'node:path'
+import { join as joinPath } from 'node:path'
+import type { Document, Material, Node, Primitive } from '@gltf-transform/core'
+import { EXTTextureWebP, KHRMaterialsClearcoat } from '@gltf-transform/extensions'
+import { cloneDocument, dedup, dequantize, flatten, join, mergeDocuments, meshopt, prune, simplifyPrimitive, unpartition, weld } from '@gltf-transform/functions'
+import { MeshoptEncoder, MeshoptSimplifier } from 'meshoptimizer'
+import * as THREE from 'three'
+import { mergeVertices, toCreasedNormals } from 'three/examples/jsm/utils/BufferGeometryUtils.js'
+import { frameMatrix, getIO, meshBox, readDoc, worldMatrix } from './lib/gltf.ts'
 
-const [input, output] = process.argv.slice(2)
-const ratioArg = process.argv.indexOf('--ratio')
-const ratio = ratioArg > 0 ? process.argv[ratioArg + 1] : undefined
-if (!input || !output) {
-  console.error('usage: npm run optimize-model -- <in.glb> <out.glb> [--ratio 0.5]')
+const argv = process.argv.slice(2)
+const [input, output] = argv
+const opt = (name: string) => {
+  const i = argv.indexOf(name)
+  return i >= 0 ? argv[i + 1] : undefined
+}
+const has = (name: string) => argv.includes(name)
+if (!input || !output || input.startsWith('--')) {
+  console.error('usage: npm run optimize-model -- <in.glb> <out.glb> [--exclude re] [--join] [--ratio r] [--max-mesh-tris n] [--double-sided [re]] [--preview out.glb]')
   process.exit(1)
 }
 
-const tmp = mkdtempSync(join(tmpdir(), 'gltf-'))
-const step = (n: number) => join(tmp, `step${n}.glb`)
-const run = (...args: string[]) => {
-  console.log('> gltf-transform', args.join(' '))
-  execFileSync('npx', ['--yes', '@gltf-transform/cli@4.5.1', ...args], { stdio: 'inherit', shell: true })
+const io = await getIO()
+const doc = await readDoc(input)
+const root = doc.getRoot()
+const triCount = (p: Primitive) => (p.getIndices()?.getCount() ?? p.getAttribute('POSITION')?.getCount() ?? 0) / 3
+const totalTris = (d: Document) => d.getRoot().listMeshes().reduce((s, m) => s + m.listPrimitives().reduce((t, p) => t + triCount(p), 0), 0)
+const report = (label: string, d: Document) =>
+  console.log(`${label.padEnd(10)} ${Math.round(totalTris(d)).toLocaleString().padStart(10)} tris  ${d.getRoot().listNodes().filter((n) => n.getMesh()).length} mesh nodes  ${d.getRoot().listMaterials().length} materials`)
+
+report('source', doc)
+// Sources may arrive Draco-compressed; the app only ships the meshopt decoder, so never write Draco back out.
+for (const ext of root.listExtensionsUsed()) if (ext.extensionName === 'KHR_draco_mesh_compression') ext.dispose()
+// An already-optimised file has quantised positions: back to floats before welding and simplifying.
+await doc.transform(dequantize())
+
+// 1. Drop unwanted nodes (and their children).
+const exclude = opt('--exclude')
+if (exclude) {
+  const re = new RegExp(exclude, 'i')
+  const matches = (n: Node) => {
+    for (let p: Node | null = n; p; p = p.getParentNode()) if (re.test(p.getName())) return true
+    return false
+  }
+  const doomed = root.listNodes().filter(matches)
+  for (const n of doomed) n.dispose()
+  await doc.transform(prune())
+  console.log(`excluded   ${doomed.length} nodes matching /${exclude}/`)
 }
 
-try {
-  let cur = input
-  let n = 0
-  const next = (...args: string[]) => {
-    const out = step(++n)
-    run(args[0], cur, out, ...args.slice(1))
-    cur = out
+// 1a. Re-align parts of the source that are out of place (in aircraft-frame metres).
+{
+  const moves = argv.flatMap((a, i) => (a === '--move' && argv[i + 1] ? [argv[i + 1]] : []))
+  if (moves.length) {
+    const framePath = opt('--frame')
+    if (!framePath) throw new Error('--move needs --frame <aircraft.json>')
+    const frameInverse = frameMatrix(JSON.parse(readFileSync(framePath, 'utf8')).frame).invert()
+    for (const spec of moves) {
+      const [re, delta] = spec.split('@')
+      const rx = new RegExp(re)
+      const d = new THREE.Vector3(...(delta.split(',').map(Number) as [number, number, number]))
+      // A displacement, not a point: only the frame's rotation and (uniform) scale apply.
+      const rotation = new THREE.Quaternion()
+      const scale = new THREE.Vector3()
+      frameInverse.decompose(new THREE.Vector3(), rotation, scale)
+      const inModel = d.clone().applyQuaternion(rotation).multiplyScalar(scale.x)
+      let moved = 0
+      for (const node of root.listNodes()) {
+        if (!rx.test(node.getName())) continue
+        const parent = node.getParentNode()
+        const parentWorld = parent ? worldMatrix(parent) : new THREE.Matrix4()
+        const local = inModel.clone().applyMatrix3(new THREE.Matrix3().setFromMatrix4(parentWorld.clone().invert()))
+        const t = node.getTranslation()
+        node.setTranslation([t[0] + local.x, t[1] + local.y, t[2] + local.z])
+        moved++
+      }
+      console.log(`moved      ${moved} node(s) matching /${re}/ by ${d.toArray().join(', ')} m`)
+    }
   }
-  next('dedup')
-  next('prune')
-  next('weld')
-  if (ratio) next('simplify', '--ratio', ratio, '--error', '0.001')
-  next('resize', '--width', '2048', '--height', '2048')
-  next('webp')
-  run('meshopt', cur, output)
-  run('inspect', output)
-} finally {
-  rmSync(tmp, { recursive: true, force: true })
 }
+
+// 1b. Lines and points (SketchUp edge lines, for example) are not drawn by the explorer: drop them.
+{
+  let dropped = 0
+  for (const mesh of root.listMeshes())
+    for (const prim of mesh.listPrimitives())
+      if (prim.getMode() !== 4) {
+        prim.dispose()
+        dropped++
+      }
+  if (dropped) {
+    await doc.transform(prune())
+    console.log(`dropped    ${dropped} line/point primitives`)
+  }
+}
+
+// 2. Merge by material when the source has thousands of name-less nodes.
+if (has('--join')) await doc.transform(flatten(), join({ keepNamed: false }))
+
+await doc.transform(dedup(), prune(), weld())
+
+// 2b. Re-weld flat-shaded sources by position only, so the simplifier can collapse their edges.
+const reweld = has('--reweld')
+const creaseArg = opt('--reweld')
+const crease = (creaseArg && !creaseArg.startsWith('--') ? Number(creaseArg) : 35) * (Math.PI / 180)
+const textured = (p: Primitive) => {
+  const m = p.getMaterial()
+  return !!m && !!(m.getBaseColorTexture() || m.getNormalTexture() || m.getMetallicRoughnessTexture() || m.getEmissiveTexture() || m.getOcclusionTexture())
+}
+function toThree(prim: Primitive) {
+  const g = new THREE.BufferGeometry()
+  g.setAttribute('position', new THREE.BufferAttribute(Float32Array.from(prim.getAttribute('POSITION')!.getArray()!), 3))
+  const idx = prim.getIndices()?.getArray()
+  if (idx) g.setIndex(new THREE.BufferAttribute(Uint32Array.from(idx), 1))
+  return g
+}
+function fromThree(d: Document, prim: Primitive, g: THREE.BufferGeometry) {
+  const buffer = d.getRoot().listBuffers()[0]
+  for (const sem of prim.listSemantics()) prim.setAttribute(sem, null)
+  for (const [sem, name] of [['POSITION', 'position'], ['NORMAL', 'normal']] as const) {
+    const a = g.getAttribute(name)
+    if (a) prim.setAttribute(sem, d.createAccessor().setType('VEC3').setArray(Float32Array.from(a.array as Float32Array)).setBuffer(buffer))
+  }
+  const index = g.getIndex()!
+  const count = g.getAttribute('position').count
+  const arr = count > 65535 ? Uint32Array.from(index.array) : Uint16Array.from(index.array)
+  prim.setIndices(d.createAccessor().setType('SCALAR').setArray(arr).setBuffer(buffer))
+}
+if (reweld) {
+  let n = 0
+  for (const mesh of root.listMeshes())
+    for (const prim of mesh.listPrimitives()) {
+      if (prim.getMode() !== 4 || textured(prim)) continue
+      const g = mergeVertices(toThree(prim), 1e-4)
+      fromThree(doc, prim, g)
+      prim.setExtras({ ...prim.getExtras(), reweld: true })
+      n++
+    }
+  await doc.transform(prune())
+  console.log(`rewelded   ${n} primitives by position`)
+}
+/** Smooth normals that stay sharp across edges steeper than the crease angle, for re-welded primitives. */
+function creaseNormals(d: Document) {
+  for (const mesh of d.getRoot().listMeshes())
+    for (const prim of mesh.listPrimitives()) {
+      if (!(prim.getExtras() as { reweld?: boolean }).reweld) continue
+      const g = mergeVertices(toCreasedNormals(toThree(prim), crease), 1e-4)
+      fromThree(d, prim, g)
+    }
+}
+
+// 3. Simplify: an overall ratio and/or a cap per mesh.
+const ratio = opt('--ratio') ? Number(opt('--ratio')) : 1
+const cap = opt('--max-mesh-tris') ? Number(opt('--max-mesh-tris')) : Infinity
+const error = Number(opt('--error') ?? 0.001)
+function simplifyAll(d: Document, r: number, c: number, e: number) {
+  for (const mesh of d.getRoot().listMeshes())
+    for (const prim of mesh.listPrimitives()) {
+      if (prim.getMode() !== 4 || !prim.getIndices()) continue
+      const tris = triCount(prim)
+      const target = Math.min(r, c / tris)
+      if (target < 0.98 && tris > 64) simplifyPrimitive(prim, { simplifier: MeshoptSimplifier, ratio: target, error: e })
+    }
+}
+simplifyAll(doc, ratio, cap, error)
+await doc.transform(prune())
+
+// 3b. Tinted glass: whole materials (--paint) and windshield regions cut out of shared paints (--glass).
+const all = (name: string) => argv.flatMap((a, i) => (a === name && argv[i + 1] ? [argv[i + 1]] : []))
+{
+  const paints = all('--paint')
+  const glasses = all('--glass')
+  let glass: Material | null = null
+  // Dark, slightly blue, mirror-like: windows read as glass catching the studio, not as grey plastic.
+  const glassMaterial = () =>
+    (glass ??= doc.createMaterial('tinted-glass').setBaseColorFactor([0.03, 0.04, 0.055, 1]).setMetallicFactor(0.9).setRoughnessFactor(0.07))
+  for (const spec of paints) {
+    const [re, to] = spec.split('=')
+    const rx = new RegExp(re)
+    if (to?.startsWith('#')) {
+      const c = new THREE.Color(to)
+      for (const m of root.listMaterials())
+        if (rx.test(m.getName())) {
+          m.setBaseColorFactor([c.r, c.g, c.b, 1]).setBaseColorTexture(null)
+          console.log(`paint      ${m.getName()} → ${to}`)
+        }
+      continue
+    }
+    for (const m of root.listMaterials())
+      if (rx.test(m.getName())) {
+        m.setBaseColorFactor([0.03, 0.04, 0.055, 1]).setMetallicFactor(0.9).setRoughnessFactor(0.07).setAlphaMode('OPAQUE').setBaseColorTexture(null)
+        console.log(`paint      ${m.getName()} → tinted glass`)
+      }
+  }
+  const gloss = all('--gloss')
+  if (gloss.length) {
+    const cc = doc.createExtension(KHRMaterialsClearcoat)
+    for (const spec of gloss) {
+      const rx = new RegExp(spec)
+      for (const m of root.listMaterials())
+        if (rx.test(m.getName())) {
+          m.setRoughnessFactor(Math.min(m.getRoughnessFactor(), 0.36)).setMetallicFactor(Math.min(m.getMetallicFactor(), 0.05))
+          m.setExtension('KHR_materials_clearcoat', cc.createClearcoat().setClearcoatFactor(0.6).setClearcoatRoughnessFactor(0.12))
+          console.log(`gloss      ${m.getName()}`)
+        }
+    }
+  }
+  if (glasses.length) {
+    const framePath = opt('--frame')
+    if (!framePath) throw new Error('--glass needs --frame <aircraft.json>')
+    const frame = frameMatrix(JSON.parse(readFileSync(framePath, 'utf8')).frame)
+    for (const spec of glasses) {
+      const [nodeRe, matRe, box] = spec.split('@')
+      const [x0, x1, y0, y1, z0, z1] = box.split(',').map(Number)
+      const nrx = nodeRe ? new RegExp(nodeRe) : null
+      const mrx = matRe ? new RegExp(matRe) : null
+      let moved = 0
+      for (const node of root.listNodes()) {
+        const mesh = node.getMesh()
+        if (!mesh) continue
+        if (nrx) {
+          let hit = false
+          for (let n: Node | null = node; n && !hit; n = n.getParentNode()) hit = nrx.test(n.getName())
+          if (!hit) continue
+        }
+        const m = worldMatrix(node).premultiply(frame)
+        for (const prim of [...mesh.listPrimitives()]) {
+          if (prim.getMode() !== 4 || !prim.getIndices() || (mrx && !mrx.test(prim.getMaterial()?.getName() ?? ''))) continue
+          const pos = prim.getAttribute('POSITION')!
+          const idx = prim.getIndices()!.getArray()!
+          const inside: number[] = []
+          const outside: number[] = []
+          const a = new THREE.Vector3()
+          const el: number[] = []
+          for (let i = 0; i < idx.length; i += 3) {
+            a.set(0, 0, 0)
+            for (let k = 0; k < 3; k++) a.add(new THREE.Vector3().fromArray(pos.getElement(idx[i + k], el)))
+            a.multiplyScalar(1 / 3).applyMatrix4(m)
+            const inBox = a.x >= x0 && a.x <= x1 && a.y >= y0 && a.y <= y1 && a.z >= z0 && a.z <= z1
+            ;(inBox ? inside : outside).push(idx[i], idx[i + 1], idx[i + 2])
+          }
+          if (!inside.length) continue
+          const buffer = root.listBuffers()[0]
+          const make = (list: number[]) => doc.createAccessor().setType('SCALAR').setArray(pos.getCount() > 65535 ? Uint32Array.from(list) : Uint16Array.from(list)).setBuffer(buffer)
+          const g = doc.createPrimitive().setIndices(make(inside)).setMaterial(glassMaterial()).setExtras({ ...prim.getExtras() })
+          for (const sem of prim.listSemantics()) g.setAttribute(sem, prim.getAttribute(sem))
+          mesh.addPrimitive(g)
+          if (outside.length) prim.setIndices(make(outside))
+          else prim.dispose()
+          moved += inside.length / 3
+        }
+      }
+      console.log(`glass      ${moved} triangles in ${spec}`)
+    }
+  }
+}
+
+// 3c. Details built in code (scripts/build-details.ts): a file in aircraft-frame metres, merged under one
+// node that undoes the frame, so the app's frame puts them back exactly where they were built. A re-run
+// replaces the details merged before (the A320 is rebuilt from its own shipped model).
+{
+  const addPath = opt('--add')
+  if (addPath) {
+    const framePath = opt('--frame')
+    if (!framePath) throw new Error('--add needs --frame <aircraft.json>')
+    const GROUP = 'walkaround-details'
+    const drop = (n: Node) => {
+      for (const c of n.listChildren()) drop(c)
+      n.dispose()
+    }
+    for (const n of root.listNodes()) if (n.getName() === GROUP && !n.isDisposed()) drop(n)
+    await doc.transform(prune())
+    const extra = await readDoc(addPath)
+    const map = mergeDocuments(doc, extra)
+    const scene = root.getDefaultScene() ?? root.listScenes()[0]
+    const holder = doc.createNode(GROUP).setMatrix(frameMatrix(JSON.parse(readFileSync(framePath, 'utf8')).frame).invert().toArray() as Parameters<Node['setMatrix']>[0])
+    for (const s of extra.getRoot().listScenes()) {
+      const merged = map.get(s) as typeof scene
+      for (const child of merged.listChildren()) {
+        merged.removeChild(child)
+        holder.addChild(child)
+      }
+      merged.dispose()
+    }
+    scene.addChild(holder)
+    await doc.transform(unpartition(), prune())
+    console.log(`added      ${holder.listChildren().length} detail meshes from ${addPath}`)
+  }
+}
+
+// 4. Materials that need both faces (sources with flipped normals).
+if (has('--double-sided')) {
+  const v = opt('--double-sided')
+  const re = v && !v.startsWith('--') ? new RegExp(v, 'i') : null
+  for (const m of root.listMaterials()) if (!re || re.test(m.getName())) m.setDoubleSided(true)
+}
+
+// 5. Textures: resize and re-encode as WebP with the cwebp CLI (no native image module needed).
+const maxTex = Number(opt('--texture-size') ?? 2048)
+const textures = root.listTextures()
+if (textures.length) {
+  const tmp = mkdtempSync(joinPath(tmpdir(), 'tex-'))
+  try {
+    for (const [i, tex] of textures.entries()) {
+      const img = tex.getImage()
+      if (!img || tex.getMimeType() === 'image/webp') continue
+      const size = tex.getSize() ?? [0, 0]
+      const src = joinPath(tmp, `t${i}.${tex.getMimeType() === 'image/jpeg' ? 'jpg' : 'png'}`)
+      const out = joinPath(tmp, `t${i}.webp`)
+      writeFileSync(src, img)
+      const scale = Math.min(1, maxTex / Math.max(size[0], size[1], 1))
+      const resize = scale < 1 ? ['-resize', String(Math.round(size[0] * scale)), String(Math.round(size[1] * scale))] : []
+      execFileSync('cwebp', ['-quiet', '-q', '86', '-alpha_q', '90', '-m', '6', ...resize, src, '-o', out])
+      tex.setImage(new Uint8Array(readFileSync(out))).setMimeType('image/webp').setURI(`t${i}.webp`)
+    }
+    doc.createExtension(EXTTextureWebP).setRequired(true)
+  } finally {
+    rmSync(tmp, { recursive: true, force: true })
+  }
+}
+
+// 6. Optional light preview for the landing page: an error-driven LOD of the cleaned model.
+// Every primitive is simplified until its surface would move by more than `tol`, an absolute
+// distance (a share of the whole model's size), so thin fins, gear and small parts keep their
+// shape while the big, dense skins lose the most triangles. `tol` grows until the budget is met.
+const previewOut = opt('--preview')
+if (previewOut) {
+  const budget = Number(opt('--preview-tris') ?? 40000)
+  const modelSize = new THREE.Box3()
+  for (const node of root.listNodes()) if (node.getMesh()) modelSize.union(meshBox(node))
+  const diag = modelSize.getSize(new THREE.Vector3()).length()
+  let share = Number(opt('--preview-error') ?? 0.0012)
+  let preview = cloneDocument(doc)
+  // Walk-around details (lights, probes, dischargers) are too small to see on the fleet page.
+  const dropDetails = (d: Document) => {
+    const drop = (n: Node) => {
+      for (const c of n.listChildren()) drop(c)
+      n.dispose()
+    }
+    for (const n of d.getRoot().listNodes()) if (n.getName() === 'walkaround-details' && !n.isDisposed()) drop(n)
+  }
+  for (let pass = 0; pass < 10; pass++) {
+    preview = cloneDocument(doc)
+    dropDetails(preview)
+    await preview.transform(prune())
+    const done = new Set<Primitive>()
+    for (const node of preview.getRoot().listNodes()) {
+      const mesh = node.getMesh()
+      if (!mesh) continue
+      const e = new THREE.Vector3()
+      const scale = new THREE.Vector3()
+      worldMatrix(node).decompose(e, new THREE.Quaternion(), scale)
+      const s = Math.max(Math.abs(scale.x), Math.abs(scale.y), Math.abs(scale.z))
+      for (const prim of mesh.listPrimitives()) {
+        if (done.has(prim) || prim.getMode() !== 4 || !prim.getIndices() || triCount(prim) < 48) continue
+        done.add(prim)
+        const pos = prim.getAttribute('POSITION')!
+        const lo = pos.getMin([]), hi = pos.getMax([])
+        // meshoptimizer measures error against the primitive's largest local extent.
+        const extent = Math.max(hi[0] - lo[0], hi[1] - lo[1], hi[2] - lo[2]) * s
+        if (!(extent > 0)) continue
+        const rel = Math.min(0.3, (share * diag) / extent)
+        simplifyPrimitive(prim, { simplifier: MeshoptSimplifier, ratio: 0, error: rel })
+        // Parts smaller than the tolerance can collapse to nothing: they would not show anyway.
+        if (!prim.getIndices() || prim.getIndices()!.getCount() < 3) prim.dispose()
+      }
+    }
+    for (const mesh of preview.getRoot().listMeshes()) if (!mesh.listPrimitives().length) mesh.dispose()
+    const tris = totalTris(preview)
+    if (tris <= budget * 1.04 || pass === 9) {
+      console.log(`preview    error ${(share * diag).toFixed(3)} model units (${(share * 100).toFixed(2)}% of the diagonal)`)
+      break
+    }
+    share *= Math.min(1.6, Math.max(1.12, Math.sqrt(tris / budget)))
+  }
+  if (reweld) creaseNormals(preview)
+  // A preview is seen small: textures at 1024 px at most.
+  const maxPreviewTex = Number(opt('--preview-texture-size') ?? 1024)
+  const ptex = preview.getRoot().listTextures()
+  if (ptex.length) {
+    const tmp = mkdtempSync(joinPath(tmpdir(), 'ptex-'))
+    try {
+      for (const [i, tex] of ptex.entries()) {
+        const img = tex.getImage()
+        const size = tex.getSize() ?? [0, 0]
+        const scale = maxPreviewTex / Math.max(size[0], size[1], 1)
+        if (!img || scale >= 1) continue
+        const src = joinPath(tmp, `p${i}.webp`)
+        const out = joinPath(tmp, `p${i}-s.webp`)
+        writeFileSync(src, img)
+        execFileSync('cwebp', ['-quiet', '-q', '82', '-alpha_q', '88', '-m', '6', '-resize', String(Math.round(size[0] * scale)), String(Math.round(size[1] * scale)), src, '-o', out])
+        tex.setImage(new Uint8Array(readFileSync(out))).setMimeType('image/webp')
+      }
+    } finally {
+      rmSync(tmp, { recursive: true, force: true })
+    }
+  }
+  await preview.transform(prune(), meshopt({ encoder: MeshoptEncoder, level: 'medium' }))
+  await io.write(previewOut, preview)
+  report('preview', preview)
+  console.log(`  → ${previewOut}  ${(statSync(previewOut).size / 1e6).toFixed(2)} MB`)
+}
+
+if (has('--preview-only')) process.exit(0)
+
+if (reweld) creaseNormals(doc)
+await doc.transform(prune(), meshopt({ encoder: MeshoptEncoder, level: 'medium' }))
+await io.write(output, doc)
+report('output', doc)
+console.log(`  → ${output}  ${(statSync(output).size / 1e6).toFixed(2)} MB`)

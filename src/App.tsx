@@ -1,8 +1,7 @@
-import { lazy, Suspense, useEffect, useState, type CSSProperties } from 'react'
-import { initSoundscape, useSound } from './audio/sound'
-import { getAircraft, internalSystems } from './data/aircraft'
+import { lazy, Suspense, use, useEffect, useState, type CSSProperties } from 'react'
+import { useSound } from './audio/sound'
+import { internalSystems, loadAircraftData } from './data/aircraft'
 import { useT } from './i18n/useT'
-import { presentation } from './presentation'
 import { useStore } from './store'
 import { Viewer } from './scene/Viewer'
 import { SystemTools, toggleFullscreen, Toolbar, ViewDock } from './ui/Toolbar'
@@ -10,7 +9,6 @@ import { Sidebar } from './ui/Sidebar'
 import { Panel } from './ui/Panel'
 import { Tooltip } from './ui/Tooltip'
 import { HotspotLayer } from './ui/HotspotLayer'
-import { Intro } from './ui/Intro'
 import { Nameplate } from './ui/Nameplate'
 import { ControlsHint, EmbedGate, LoadingOverlay, PanelHandles, StageNotes } from './ui/Overlays'
 import { stepPart } from './ui/partOrder'
@@ -18,8 +16,14 @@ import { useUi } from './ui/uiStore'
 
 const AuthoringPanel = import.meta.env.DEV ? lazy(() => import('./authoring/AuthoringPanel')) : null
 
-export default function App() {
-  const aircraftId = useStore((s) => s.aircraftId)
+/**
+ * One aircraft's explorer: toolbar, parts list, 3D view and details panel.
+ * Mounted per aircraft (Root keys it by id); its data arrives as a separate
+ * chunk, so this component suspends until it is in. The title card is drawn
+ * by Root, above it, so it can show while the data is still loading.
+ */
+export default function App({ id }: { id: string }) {
+  const data = use(loadAircraftData(id))
   const lang = useStore((s) => s.lang)
   const level = useStore((s) => s.level)
   const activeSystem = useStore((s) => s.activeSystem)
@@ -29,13 +33,10 @@ export default function App() {
   const backdrop = useUi((s) => s.backdrop)
   const sideOpen = useUi((s) => s.sideOpen)
   const panelOpen = useUi((s) => s.panelOpen)
-  const data = getAircraft(aircraftId)
   const t = useT()
   const [drawer, setDrawer] = useState(false)
 
   useEffect(() => {
-    document.documentElement.lang = lang
-    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr'
     document.title = `${data.aircraft.name[lang]} · ${t('appTitle')}`
   }, [lang, data, t])
 
@@ -43,8 +44,6 @@ export default function App() {
   useEffect(() => {
     if (level === 'systems' && !activeSystem) setActiveSystem(internalSystems(data)[0]?.id ?? null)
   }, [level, activeSystem, data, setActiveSystem])
-
-  useEffect(() => initSoundscape(), [])
 
   // Keyboard: Esc closes, arrows step through the parts, R resets the view, H dots, M sound, F full screen.
   useEffect(() => {
@@ -75,8 +74,7 @@ export default function App() {
   const authoring = authorMode !== 'off'
   const system = level === 'systems' ? data.systemsById.get(activeSystem ?? '') : undefined
   return (
-    <>
-    {/* While the opening screen is up, nothing behind it can be clicked or reached with Tab. */}
+    // While the title card is up, nothing behind it can be clicked or reached with Tab.
     <div
       className="app"
       inert={intro}
@@ -98,8 +96,8 @@ export default function App() {
         <HotspotLayer data={data} />
         <Nameplate data={data} />
         {/* The authoring panel sits in the top corner, so its tools move down to the dock. */}
-        {!authoring && <SystemTools />}
-        <ViewDock withSystemTools={authoring} />
+        {!authoring && <SystemTools data={data} />}
+        <ViewDock data={data} withSystemTools={authoring} />
         <ControlsHint />
         <StageNotes data={data} />
         <PanelHandles />
@@ -114,7 +112,5 @@ export default function App() {
       <Panel data={data} />
       <Tooltip data={data} />
     </div>
-    {presentation.showIntro && <Intro data={data} />}
-    </>
   )
 }

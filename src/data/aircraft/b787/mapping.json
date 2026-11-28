@@ -1,0 +1,562 @@
+{
+  "fallback": "fuselage",
+  "entries": [
+    {
+      "partId": "radome",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            0.45,
+            4.3,
+            0
+          ],
+          "size": [
+            2.0,
+            4.0,
+            4.0
+          ],
+          "meshes": [
+            "1Hull_77"
+          ]
+        }
+      ],
+      "anchor": [
+        0.55,
+        4.45,
+        0.82
+      ]
+    },
+    {
+      "partId": "cockpit",
+      "meshes": [
+        "1CockpitWindowFrame_68"
+      ],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            2.9,
+            7.25,
+            0
+          ],
+          "size": [
+            2.9,
+            4.0,
+            6.4
+          ],
+          "meshes": [
+            "1Hull_77",
+            "1Window_89",
+            "1Escape&?Hatch_69"
+          ]
+        }
+      ],
+      "anchor": [
+        2.9,
+        6.1,
+        1.75
+      ]
+    },
+    {
+      "partId": "cabin-windows",
+      "meshes": [
+        "1Window_89"
+      ],
+      "anchor": [
+        26,
+        6,
+        3.1
+      ]
+    },
+    {
+      "partId": "apu",
+      "meshes": [
+        "1?HatchBackLeft_64",
+        "1?HatchBackRight_65"
+      ],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            54.1,
+            5.6,
+            0
+          ],
+          "size": [
+            4.2,
+            3.6,
+            3.2
+          ],
+          "meshes": [
+            "1Hull_77"
+          ]
+        }
+      ],
+      "anchor": [
+        54.6,
+        5.85,
+        0.72
+      ]
+    },
+    {
+      "partId": "air-data-probes",
+      "meshes": [
+        "1PitotTube_85",
+        "1PitotTube.001_86",
+        "1AOASensor_66"
+      ],
+      "anchor": [
+        3.95,
+        4.05,
+        2.3
+      ]
+    },
+    {
+      "partId": "antennas",
+      "meshes": [
+        "1ATC/TCAS_45",
+        "1ATC/TCAS.001_170",
+        "1ADF_46",
+        "1SATCOM_47",
+        "Cube.020_4",
+        "Cube.021_5",
+        "Cube.022_6",
+        "Cube.023_7",
+        "Cube.024_8",
+        "Cube.025_9",
+        "Cube.026_10",
+        "Cube.027_11"
+      ],
+      "anchor": [
+        25.6,
+        8.45,
+        0.3
+      ]
+    },
+    {
+      "partId": "exterior-lights",
+      "meshes": [
+        "Object_47",
+        "Object_48",
+        "1AntiCollisionBeaconBottom_48",
+        "1AntiCollisionBeaconBottom.001_51",
+        "1NavLightRear_50",
+        "1TaxiLight_87",
+        "1LandingLight.002_78"
+      ],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            28.2,
+            5.9,
+            0
+          ],
+          "size": [
+            18,
+            5,
+            58
+          ],
+          "meshes": [
+            "Object_135",
+            "Object_136"
+          ]
+        }
+      ],
+      "anchor": [
+        12.15,
+        8.5,
+        0.2
+      ]
+    },
+    {
+      "partId": "wing-body-fairing",
+      "meshes": [
+        "1Wingbox_90",
+        "Cube.028_12",
+        "1?_63"
+      ],
+      "anchor": [
+        24,
+        3,
+        3.15
+      ]
+    },
+    {
+      "partId": "fuselage",
+      "meshes": [
+        "1Hull_77"
+      ],
+      "anchor": [
+        24.0,
+        7.2,
+        2.35
+      ]
+    },
+    {
+      "partId": "passenger-doors",
+      "meshes": [
+        "1PassengerDoor_84"
+      ],
+      "anchor": [
+        15.5,
+        5.85,
+        3.05
+      ]
+    },
+    {
+      "partId": "cargo-doors",
+      "meshes": [
+        "1CargoDoor_67"
+      ],
+      "anchor": [
+        11.16,
+        3.75,
+        -3.0
+      ]
+    },
+    {
+      "partId": "engine-1",
+      "meshes": [
+        "EngineTurboFan_101"
+      ],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            24.0,
+            2.85,
+            10.0
+          ],
+          "size": [
+            13.0,
+            5.0,
+            5.5
+          ],
+          "meshes": [
+            "EngineOutsideL_100",
+            "EngineInsideL_99",
+            "EngineCoreL_98",
+            "1Pylon_39"
+          ]
+        }
+      ],
+      "anchor": [
+        20.0,
+        4.78,
+        10.0
+      ]
+    },
+    {
+      "partId": "engine-2",
+      "meshes": [
+        "EngineTurboFan.001_102"
+      ],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            24.0,
+            2.85,
+            -10.0
+          ],
+          "size": [
+            13.0,
+            5.0,
+            5.5
+          ],
+          "meshes": [
+            "EngineOutsideL_100",
+            "EngineInsideL_99",
+            "EngineCoreL_98",
+            "1Pylon_39"
+          ]
+        }
+      ],
+      "anchor": [
+        20.0,
+        4.78,
+        -10.0
+      ]
+    },
+    {
+      "partId": "wingtips",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            38.5,
+            8.0,
+            29.2
+          ],
+          "size": [
+            7.0,
+            2.6,
+            3.2
+          ],
+          "mirror": true,
+          "meshes": [
+            "1MainWing_79"
+          ]
+        }
+      ],
+      "anchor": [
+        38.6,
+        8.4,
+        29.3
+      ]
+    },
+    {
+      "partId": "slats",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            30.0,
+            6.0,
+            19.0
+          ],
+          "size": [
+            16.0,
+            6.0,
+            17.2
+          ],
+          "mirror": true,
+          "meshes": [
+            "Object_134"
+          ]
+        }
+      ],
+      "anchor": [
+        29.85,
+        6.35,
+        18.5
+      ]
+    },
+    {
+      "partId": "flaps",
+      "meshes": [
+        "1MainWing.006_153",
+        "1MainWing.007_154",
+        "1MainWing.008_155",
+        "1FlapRailInner_40",
+        "1FlapRailInner.001_165",
+        "1FlapRailMiddle_41",
+        "1FlapRailMiddle.001_168",
+        "1FlapRailOuter_42",
+        "1FlapRailOuter.001_169"
+      ],
+      "anchor": [
+        33.6,
+        6.2,
+        17.5
+      ]
+    },
+    {
+      "partId": "flaperons",
+      "meshes": [
+        "1MainWing.004_157",
+        "1Rail(1)_43",
+        "1Rail(1).001_166",
+        "1Rail(2)_44",
+        "1Rail(2).001_167"
+      ],
+      "anchor": [
+        31.2,
+        5.35,
+        11.5
+      ]
+    },
+    {
+      "partId": "ailerons",
+      "meshes": [
+        "1MainWing.009_156"
+      ],
+      "anchor": [
+        36.3,
+        7.35,
+        23.5
+      ]
+    },
+    {
+      "partId": "fc-spoilers",
+      "meshes": [
+        "1MainWing.010_158",
+        "1MainWing.011_159",
+        "1MainWing.012_160",
+        "1MainWing.013_161",
+        "1MainWing.014_162",
+        "1MainWing.015_163",
+        "1MainWing.016_164"
+      ],
+      "anchor": [
+        31.0,
+        5.85,
+        13.6
+      ]
+    },
+    {
+      "partId": "wings",
+      "meshes": [
+        "1MainWing_79",
+        "1MainWing.005_152"
+      ],
+      "anchor": [
+        27.6,
+        5.85,
+        13.0
+      ]
+    },
+    {
+      "partId": "elevators",
+      "meshes": [
+        "1HorizontalStabilizer.001_151"
+      ],
+      "anchor": [
+        53.6,
+        6.45,
+        5.0
+      ]
+    },
+    {
+      "partId": "horizontal-stabilizer",
+      "meshes": [
+        "1HorizontalStabilizer_76"
+      ],
+      "anchor": [
+        51.4,
+        6.4,
+        5.0
+      ]
+    },
+    {
+      "partId": "rudder",
+      "meshes": [
+        "1VerticalStabilizer.001_150"
+      ],
+      "anchor": [
+        52.6,
+        11.5,
+        0.25
+      ]
+    },
+    {
+      "partId": "vertical-stabilizer",
+      "meshes": [
+        "1VerticalStabilizer_88"
+      ],
+      "anchor": [
+        50.0,
+        12.0,
+        0.3
+      ]
+    },
+    {
+      "partId": "nose-gear",
+      "meshes": [
+        "1FrontWheel_52",
+        "1FrontLandingGear_57",
+        "1FrontLandingGear#1_59",
+        "1FrontLandingGear#2_60",
+        "1FrontLandingGear#3_61",
+        "1FrontLandingGear#4_58",
+        "1FrontLandingGear#5_62",
+        "1FrontLandingGear.001_124",
+        "1FrontLandingGear.002_125",
+        "1FrontLandingGear.003_126",
+        "1FrontLandingGear.004_127",
+        "1FrontLandingGear.005_128",
+        "1FrontLandingGear.006_129",
+        "1FrontLandingGear.007_130",
+        "1FrontLandingGear.008_131",
+        "1FrontLandingGearDoor_74",
+        "1FrontLandingGearDoor.001_75",
+        "1FrontGearHinge_70",
+        "1FrontGearHinge.001_71",
+        "1FrontGearHinge.002_72",
+        "1FrontGearHinge.003_73",
+        "Cube_92",
+        "Cube.001_93",
+        "Cube.006_94",
+        "Cylinder_95",
+        "Cylinder.001_96",
+        "1P40Service&APUShutdownModule_83"
+      ],
+      "anchor": [
+        5.45,
+        1.3,
+        0.8
+      ]
+    },
+    {
+      "partId": "main-gear",
+      "meshes": [
+        "1RearLandingGearFI_56",
+        "1RearLandingGearFO_53",
+        "1RearLandingGearRI_55",
+        "1RearLandingGearRO_54",
+        "1Wingbox.001_118",
+        "1Wingbox.002_119",
+        "1MainWing.001_80",
+        "1MainWing.002_81",
+        "1MainWing.003_82",
+        "1FrontLandingGear.009_132",
+        "1FrontLandingGear.010_133",
+        "Circle_146",
+        "Circle.001_148",
+        "Cylinder.002_97",
+        "Cylinder.003_103",
+        "Cylinder.004_106",
+        "Cylinder.005_107",
+        "Cylinder.006_108",
+        "Cylinder.007_104",
+        "Cylinder.008_109",
+        "Cylinder.009_110",
+        "Cylinder.010_117",
+        "Cylinder.011_120",
+        "Cylinder.012_138",
+        "Cylinder.013_139",
+        "Cylinder.014_142",
+        "Cylinder.015_143",
+        "Cylinder.016_144",
+        "Cylinder.017_145",
+        "Cylinder.018_147",
+        "Cylinder.019_149",
+        "Cube.002_111",
+        "Cube.003_112",
+        "Cube.004_113",
+        "Cube.005_114",
+        "Cube.007_115",
+        "Cube.008_116",
+        "Cube.009_121",
+        "Cube.010_134",
+        "Cube.011_122",
+        "Cube.012_123",
+        "Cube.013_135",
+        "Cube.014_136",
+        "Cube.015_140",
+        "Cube.016_137",
+        "Cube.017_141",
+        "Cube.018_190",
+        "Cube.019_191"
+      ],
+      "anchor": [
+        28.4,
+        2.2,
+        5.3
+      ]
+    },
+    {
+      "partId": "static-dischargers",
+      "meshes": [
+        "static-dischargers"
+      ],
+      "anchor": [
+        39.75,
+        8.52,
+        30.21
+      ]
+    }
+  ]
+}

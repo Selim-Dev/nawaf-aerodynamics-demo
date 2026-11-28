@@ -1,14 +1,14 @@
-import { useEffect, useLayoutEffect, useMemo } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef } from 'react'
 import * as THREE from 'three'
-import { useGLTF } from '@react-three/drei'
-import type { ThreeEvent } from '@react-three/fiber'
+import { useModel } from './gltf'
+import { useFrame, useThree, type ThreeEvent } from '@react-three/fiber'
 import { acceleratedRaycast, MeshBVH } from 'three-mesh-bvh'
 import type { AircraftData } from '../data/aircraft'
 import { useStore } from '../store'
 import { buildPlaceholder } from './PlaceholderAircraft'
 import { classifyParts, frameMatrix } from './classifyParts'
-import { CUT_PLANES } from './cutaway'
-import { createGhostMaterial, debugMaterial, isLoaderDefault, lookFor, unpaintedMaterial } from './materials'
+import { CUT_PLANES, SIDE_INTERSECT } from './cutaway'
+import { createGhostMaterial, debugMaterial, isLoaderDefault, lookFor, sharpenTextures, unpaintedMaterial } from './materials'
 import { sceneRegistry } from './registry'
 
 const noRaycast = () => {}
@@ -24,8 +24,10 @@ function PlaceholderSource({ data }: { data: AircraftData }) {
 
 function GlbSource({ data }: { data: AircraftData }) {
   // useDraco = false, useMeshopt = true: the meshopt decoder is bundled, so nothing loads from a CDN.
-  const gltf = useGLTF(import.meta.env.BASE_URL + data.aircraft.model, false, true)
+  const gltf = useModel(import.meta.env.BASE_URL + data.aircraft.model)
+  const maxAnisotropy = useThree((s) => s.gl.capabilities.getMaxAnisotropy())
   const root = useMemo(() => {
+    sharpenTextures(gltf.scene, Math.min(8, maxAnisotropy))
     const g = new THREE.Group()
     g.matrixAutoUpdate = false
     g.matrix.copy(frameMatrix(data.aircraft.frame))
@@ -36,11 +38,57 @@ function GlbSource({ data }: { data: AircraftData }) {
     })
     g.add(model)
     return g
-  }, [gltf, data])
+  }, [gltf, data, maxAnisotropy])
   return <Classified root={root} data={data} />
 }
 
 const ghost = createGhostMaterial()
+
+/**
+ * Rotors: the meshes of each spinning part turn about their axis while the
+ * Rotors toggle is on, spooling up and down over a couple of seconds. Only the
+ * meshes' matrices change, so picking (BVH raycasts use matrixWorld) still works.
+ */
+function useSpin(parts: ReturnType<typeof classifyParts>, data: AircraftData) {
+  const spins = data.aircraft.animations
+  const on = useStore((s) => s.rotors)
+  const state = useRef({ speed: 0, angles: new Map<string, number>() })
+  const rot = useMemo(() => ({ m: new THREE.Matrix4(), t: new THREE.Matrix4(), axis: new THREE.Vector3(), pivot: new THREE.Vector3() }), [])
+  // Only the pieces that turn: `match` (on source node names) leaves out fixed parts such as a swashplate's lower ring.
+  const turning = useMemo(
+    () =>
+      (spins ?? []).map((spin) => {
+        const re = spin.match ? new RegExp(spin.match) : null
+        return (parts.get(spin.partId)?.meshes ?? []).filter((m) => !re || re.test(String(m.userData.sourceName ?? '')))
+      }),
+    [parts, spins],
+  )
+  useLayoutEffect(() => {
+    for (const meshes of turning) for (const m of meshes) m.userData.baseMatrix = m.matrix.clone()
+  }, [turning])
+  useFrame((_, dt) => {
+    if (!spins?.length) return
+    const st = state.current
+    const before = st.speed
+    st.speed += ((on ? 1 : 0) - st.speed) * Math.min(1, dt * 0.9)
+    if (st.speed < 0.002 && before < 0.002) return
+    spins.forEach((spin, i) => {
+      const angle = (st.angles.get(spin.partId) ?? 0) + dt * st.speed * (spin.rpm / 60) * Math.PI * 2
+      st.angles.set(spin.partId, angle)
+      rot.pivot.set(...spin.pivot)
+      rot.axis.set(...spin.axis).normalize()
+      rot.m.makeTranslation(rot.pivot.x, rot.pivot.y, rot.pivot.z)
+      rot.m.multiply(rot.t.makeRotationAxis(rot.axis, angle))
+      rot.m.multiply(rot.t.makeTranslation(-rot.pivot.x, -rot.pivot.y, -rot.pivot.z))
+      for (const mesh of turning[i] ?? []) {
+        const base = mesh.userData.baseMatrix as THREE.Matrix4 | undefined
+        if (!base) continue
+        mesh.matrix.multiplyMatrices(rot.m, base)
+        mesh.matrixWorldNeedsUpdate = true
+      }
+    })
+  })
+}
 
 function Classified({ root, data }: { root: THREE.Object3D; data: AircraftData }) {
   const mappingOverride = useStore((s) => s.mappingOverride)
@@ -88,10 +136,13 @@ function Classified({ root, data }: { root: THREE.Object3D; data: AircraftData }
     for (const part of parts.values()) for (const m of part.meshes) m.geometry.boundsTree = undefined
   }, [parts])
 
+  useSpin(parts, data)
+
   // Materials and pickability follow the UI state.
   const xray = level === 'systems'
   useEffect(() => {
     ghost.clippingPlanes = xray ? CUT_PLANES[cutaway] : []
+    ghost.clipIntersection = cutaway === 'side' && SIDE_INTERSECT
     ghost.needsUpdate = true
     for (const [id, part] of parts)
       for (const m of part.meshes) {

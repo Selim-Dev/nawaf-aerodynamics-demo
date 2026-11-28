@@ -1,0 +1,2986 @@
+{
+  "parts": [
+    {
+      "id": "radome",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Radome",
+        "ar": "القبة الأنفية (Radome)"
+      },
+      "short": {
+        "en": "The composite nose cone that covers the weather radar antenna.",
+        "ar": "مخروط المقدمة المصنوع من مادة مركّبة، ويغطي هوائي رادار الطقس."
+      },
+      "details": {
+        "en": [
+          "The radome is made of a composite material that radar energy passes through, so the weather radar antenna behind it can scan ahead for storms, turbulence and heavy rain.",
+          "It also anchors the airframe's measuring system: for weight and balance, Gulfstream measures every fuselage station from a datum 2.54 m (100 in) ahead of the radome (EASA type certificate data sheet). Because the radome meets the airflow first, it is inspected for bird strikes, hail, erosion and lightning marks, and paint repairs must not spoil its transparency to radar."
+        ],
+        "ar": [
+          "تُصنع القبة الأنفية من مادة مركّبة تنفذ منها موجات الرادار، فيتمكن هوائي رادار الطقس خلفها من مسح الأجواء أمام الطائرة بحثاً عن العواصف والاضطرابات والأمطار الغزيرة.",
+          "ومنها أيضاً يُحدَّد مرجع القياس لهيكل الطائرة كله، إذ تقيس غلف ستريم مواقع محطات جسم الطائرة لأغراض الوزن والاتزان من نقطة مرجعية (Datum) تقع على بُعد 2.54 متر (100 بوصة) أمام القبة الأنفية (وثيقة بيانات شهادة الطراز من EASA). ولأنها أول ما يواجه تيار الهواء، تُفحص بحثاً عن آثار اصطدام الطيور والبَرَد والتآكل والصواعق، ويجب ألا تُفسد إصلاحات الطلاء نفاذيتها لموجات الرادار."
+        ]
+      },
+      "location": {
+        "en": "Front tip of the fuselage",
+        "ar": "الطرف الأمامي لجسم الطائرة"
+      }
+    },
+    {
+      "id": "cockpit",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Flight deck (Symmetry Flight Deck)",
+        "ar": "قمرة القيادة (Symmetry Flight Deck)"
+      },
+      "short": {
+        "en": "Gulfstream's Symmetry Flight Deck, where two pilots fly the aircraft with active sidesticks and touch screens.",
+        "ar": "قمرة القيادة Symmetry من غلف ستريم، يقود منها طياران الطائرة بعصي تحكم جانبية نشطة وشاشات لمس."
+      },
+      "details": {
+        "en": [
+          "The G500 introduced Gulfstream's Symmetry Flight Deck. Gulfstream calls two of its features industry firsts: active control sidesticks in place of control wheels, and ten touch-screen displays that replace most of the knobs and switches of older cockpits. The avionics are based on Honeywell's Primus Epic, with synthetic vision on the primary flight displays and an enhanced flight vision system on the head-up display.",
+          "The minimum crew is two pilots, and the pilot type rating, GVII, is shared with the G600. The windshield has no wipers: a water-repellent (hydrophobic) coating keeps it clear in rain, and none of the cockpit windows opens (EASA). The aircraft is approved for steep approaches, flight in icing conditions and operations on wet and contaminated runways."
+        ],
+        "ar": [
+          "قدّمت G500 قمرة القيادة Symmetry من غلف ستريم، وتصف الشركة اثنتين من ميزاتها بأنهما الأوليان في هذه الصناعة: عصا التحكم الجانبية النشطة (Active Control Sidestick) بدلاً من مقود التحكم، وعشر شاشات تعمل باللمس تحل محل معظم المقابض والمفاتيح في قمرات القيادة الأقدم. وتعتمد إلكترونيات الطيران على نظام Primus Epic من هانيويل، مع رؤية اصطناعية على شاشات الطيران الرئيسية ونظام رؤية محسّنة على شاشة العرض الأمامية.",
+          "الحد الأدنى للطاقم طياران، وتأهيل الطراز (Type Rating) للطيارين، وهو GVII، مشترك مع G600. ولا يوجد في الزجاج الأمامي ماسحات، بل طلاء طارد للماء (Hydrophobic) يبقيه صافياً تحت المطر، ولا تُفتح أي من نوافذ القمرة (EASA). والطائرة معتمدة للاقتراب الحاد والطيران في ظروف التجمد والتشغيل على المدارج المبللة والملوثة."
+        ]
+      },
+      "location": {
+        "en": "Upper nose, behind the radome",
+        "ar": "الجزء العلوي من المقدمة خلف القبة الأنفية"
+      }
+    },
+    {
+      "id": "fuselage",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Fuselage",
+        "ar": "جسم الطائرة (Fuselage)"
+      },
+      "short": {
+        "en": "The pressurised body that carries the crew, up to 19 passengers and their baggage.",
+        "ar": "الجسم المضغوط الذي يحمل الطاقم وما يصل إلى 19 راكباً وأمتعتهم."
+      },
+      "details": {
+        "en": [
+          "The fuselage is 2.57 m wide in its constant section (EASA). Inside, the finished cabin is 1.88 m high and 2.31 m wide, with 12.65 m of cabin length and 14.50 m of interior length including the baggage compartment. Fourteen Panoramic Oval Windows, seven on each side, are Gulfstream's signature.",
+          "The cabin is held at a cabin altitude of only 3,255 ft (992 m) while flying at 41,000 ft, and the aircraft is certified to 51,000 ft. Because a decompression at such heights leaves little time, the certification added special conditions: limits on how fast the cabin altitude may climb after a failure, and a rule that above 41,000 ft one pilot always wears an oxygen mask (EASA)."
+        ],
+        "ar": [
+          "يبلغ عرض جسم الطائرة 2.57 متر في مقطعه الثابت (EASA)، ويبلغ ارتفاع المقصورة المجهزة من الداخل 1.88 متر وعرضها 2.31 متر وطولها 12.65 متر، ويبلغ الطول الداخلي الكلي مع حجرة الأمتعة 14.50 متر. والنوافذ البيضاوية البانورامية الأربع عشرة، سبع على كل جانب، هي العلامة المميزة لغلف ستريم.",
+          "يُحافَظ على ارتفاع ضغط المقصورة (Cabin Altitude) عند 3,255 قدماً فقط (992 متراً) أثناء الطيران على ارتفاع 41,000 قدم، والطائرة معتمدة حتى 51,000 قدم. ولأن فقدان الضغط على هذه الارتفاعات لا يترك وقتاً طويلاً، أضافت جهات الاعتماد شروطاً خاصة تحدد أقصى سرعة مسموح بها لانخفاض ضغط المقصورة بعد أي عطل، وتشترط أن يرتدي أحد الطيارين قناع الأكسجين دائماً فوق 41,000 قدم (EASA)."
+        ]
+      }
+    },
+    {
+      "id": "wings",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Wings",
+        "ar": "الأجنحة (Wings)"
+      },
+      "short": {
+        "en": "Swept wings that produce the lift and hold the fuel; unlike an airliner's, they have no leading-edge slats.",
+        "ar": "أجنحة مائلة للخلف تولّد قوة الرفع وتحمل الوقود، وليس لها شرائح أمامية خلافاً لطائرات الركاب."
+      },
+      "details": {
+        "en": [
+          "The wing spans 26.31 m including the winglets. Its mean aerodynamic chord, the reference for the centre-of-gravity limits, is 4.09 m (161 in) long (EASA). The leading edge is fixed: there are no slats, and the leading edge is kept free of ice with hot air bled from the engines.",
+          "The sealed wing box forms the fuel tanks, which hold up to 13,721 kg (30,250 lb) of fuel. On the trailing edge are the flaps, the ailerons and the spoiler panels. Ailerons and spoilers are moved by actuators commanded by the fly-by-wire computers; the flaps run on tracks driven by their own actuators."
+        ],
+        "ar": [
+          "يبلغ امتداد الجناحين 26.31 متر مع الأطراف المنحنية، ويبلغ طول الوتر الديناميكي الهوائي المتوسط (MAC)، وهو المرجع لحدود مركز الثقل، 4.09 متر (161 بوصة) (EASA). والحافة الأمامية للجناح ثابتة لا شرائح فيها، وتُحمى من الجليد بالهواء الساخن المسحوب من المحركين.",
+          "يشكّل صندوق الجناح المحكم خزانات الوقود التي تتسع لما يصل إلى 13,721 كغ (30,250 رطلاً). وعلى الحافة الخلفية تقع القلابات والجنيحات وألواح مُفسدات الرفع، وتتحرك الجنيحات والمُفسدات بمشغّلات تتلقى أوامرها من حواسيب التحكم بالإشارات الكهربائية (Fly-by-Wire)، أما القلابات فتنزلق على مسارات تحركها مشغّلات خاصة بها."
+        ]
+      }
+    },
+    {
+      "id": "wingtips",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Winglets",
+        "ar": "أطراف الجناح المنحنية (Winglets)"
+      },
+      "short": {
+        "en": "Swept, upturned wingtips that reduce drag and fuel burn.",
+        "ar": "أطراف منحنية للأعلى ومائلة للخلف تقلل مقاومة الهواء واستهلاك الوقود."
+      },
+      "details": {
+        "en": [
+          "At each wingtip, high-pressure air from under the wing spills round the tip and rolls into a vortex that wastes energy. The winglet weakens that vortex and so lowers the drag in cruise.",
+          "Gulfstream describes the G500's wing as a clean wing with swept winglets, part of a design that Gulfstream rates 33% more fuel-efficient than the earlier G450 on a 3,000 nm trip with eight passengers. The winglets are included in the 26.31 m wingspan, and the red (left) and green (right) navigation lights are at the wingtips."
+        ],
+        "ar": [
+          "عند طرف كل جناح يلتف الهواء ذو الضغط المرتفع من أسفل الجناح حول الطرف، فيتكوّن دوّام يهدر الطاقة، ويعمل الطرف المنحني على إضعاف هذا الدوّام فتقل مقاومة الهواء أثناء مرحلة التحليق (Cruise).",
+          "تصف غلف ستريم جناح G500 بأنه جناح نظيف بأطراف منحنية مائلة للخلف، وهو جزء من تصميم تقدّر غلف ستريم أنه أكفأ في استهلاك الوقود بنسبة 33% من الطراز السابق G450 في رحلة طولها 3,000 ميل بحري بثمانية ركاب. والأطراف المنحنية داخلة في امتداد الجناحين البالغ 26.31 متر، وتقع أضواء الملاحة الحمراء (يساراً) والخضراء (يميناً) عند طرفي الجناحين."
+        ]
+      },
+      "location": {
+        "en": "Tip of each wing",
+        "ar": "طرف كل جناح"
+      }
+    },
+    {
+      "id": "static-dischargers",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Static dischargers",
+        "ar": "مفرّغات الشحنات الساكنة (Static Dischargers)"
+      },
+      "short": {
+        "en": "Thin wicks on the trailing edges that bleed static electricity off the airframe into the air.",
+        "ar": "أعواد رفيعة على الحواف الخلفية تُفرّغ الكهرباء الساكنة من هيكل الطائرة إلى الهواء."
+      },
+      "details": {
+        "en": [
+          "Flying through cloud, rain, snow, ice crystals and dust charges the airframe with static electricity (precipitation static). Left alone, the charge would leak off sharp edges in noisy corona discharges that blank out VHF, HF and navigation reception. Static dischargers give it a quiet way out: thin rods with a resistive core and fine metal tips, bonded to the trailing edges of the winglets, ailerons, elevators, rudder and tail, where the charge concentrates and far from the antennas.",
+          "Pilots check them on every walk-around, because they break off in service: the Master Minimum Equipment List lets an aircraft be dispatched with only a limited number missing on each surface. They are arranged as on the A320neo, which carries about 33 (five on each wingtip, four on each aileron and elevator, three on the rudder, one on each tailplane tip and on the fin tip); the exact number and positions on this type are set by the manufacturer's maintenance manual."
+        ],
+        "ar": [
+          "يكتسب هيكل الطائرة شحنات كهربائية ساكنة عند الطيران في السحب والمطر والثلج وبلورات الجليد والغبار (Precipitation Static). ولو تُركت هذه الشحنات لتسرّبت من الحواف الحادة في تفريغات إكليلية (Corona) تُحدث ضجيجاً يحجب استقبال أجهزة VHF وHF وأجهزة الملاحة. وتمنحها مفرّغات الشحنات منفذاً هادئاً، فهي أعواد رفيعة ذات قلب مقاوم كهربائياً وأطراف معدنية دقيقة، مثبتة ومربوطة كهربائياً على الحواف الخلفية لـالجنيحات الطرفية والجنيحات والرافعتين والدفة والذيل، حيث تتركز الشحنات بعيداً عن الهوائيات.",
+          "ويفحصها الطيارون في كل جولة تفقدية حول الطائرة لأنها تنكسر أثناء التشغيل، وتسمح قائمة الحد الأدنى الرئيسية للمعدات (MMEL) بإقلاع الطائرة مع فقدان عدد محدود منها فقط على كل سطح. وتتوزع كما في A320neo التي تحمل نحو 33 منها (خمسة على كل طرف جناح، وأربعة على كل جنيح وكل رافعة، وثلاثة على الدفة، وواحد على طرف كل مثبت أفقي وعلى قمة الزعنفة)، أما عددها ومواضعها الدقيقة في هذا الطراز فيحددها دليل الصيانة الصادر عن الشركة المصنّعة."
+        ]
+      },
+      "location": {
+        "en": "Trailing edges of the winglets, ailerons, elevators, rudder and fin tip",
+        "ar": "الحواف الخلفية لـالجنيحات الطرفية والجنيحات والرافعتين والدفة وقمة الزعنفة"
+      }
+    },
+    {
+      "id": "exterior-lights",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Exterior lights",
+        "ar": "الأضواء الخارجية"
+      },
+      "short": {
+        "en": "An all-LED suite by Oxley: wingtip and tail assemblies, beacons, landing, taxi and inspection lights.",
+        "ar": "مجموعة كاملة من أضواء LED من شركة Oxley: وحدات طرفي الجناحين والذيل، وأضواء منع الاصطدام والهبوط والسير وتفقد الجناح."
+      },
+      "details": {
+        "en": [
+          "Oxley supplies the complete exterior lighting of the G500 and G600. Each wingtip assembly combines a navigation light (red on the left, green on the right), an anti-collision strobe and a separate forward-facing flood light; the tail assembly combines the white navigation light and an anti-collision light. Red beacons on the top and bottom of the fuselage complete the anti-collision lighting.",
+          "The LED landing light meets the 400,000 candela industry standard while drawing 115 W, against about 450 W for a halogen lamp, and is rated for 27,000 hours between failures. The light assemblies report their own end of life so they can be replaced at planned maintenance (Oxley). The landing, taxi and wing inspection light positions in this model are approximate."
+        ],
+        "ar": [
+          "تورّد شركة Oxley الإضاءة الخارجية الكاملة لطائرتي G500 وG600. وتجمع كل وحدة في طرف الجناح ضوء ملاحة (أحمر يساراً وأخضر يميناً) وضوء وميض لمنع الاصطدام وضوءاً كاشفاً منفصلاً موجّهاً إلى الأمام، فيما تجمع وحدة الذيل ضوء الملاحة الأبيض وضوءاً لمنع الاصطدام. وتكمل أضواءُ منع الاصطدام الحمراء أعلى جسم الطائرة وأسفله منظومةَ أضواء منع الاصطدام.",
+          "ويبلغ سطوع ضوء الهبوط من نوع LED المعيار الصناعي البالغ 400,000 شمعة بقدرة 115 واط فقط، مقابل نحو 450 واط لمصباح الهالوجين، ويُقدَّر متوسط عمره بين الأعطال بـ27,000 ساعة. وتُبلغ وحدات الإضاءة عن قرب نهاية عمرها لتُستبدل في الصيانة المخططة (وفق Oxley). ومواضع أضواء الهبوط والسير وتفقد الجناح في هذا النموذج تقريبية."
+        ]
+      },
+      "location": {
+        "en": "Wingtips, tail cone, fuselage top and bottom, nose-gear well and wing roots",
+        "ar": "طرفا الجناحين، ومخروط الذيل، وأعلى جسم الطائرة وأسفله، وحجرة العجلة الأمامية، وجذرا الجناحين"
+      }
+    },
+    {
+      "id": "antennas",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Antennas",
+        "ar": "الهوائيات (Antennas)"
+      },
+      "short": {
+        "en": "Blade, flat and patch antennas on the crown and the belly for radios, navigation and surveillance.",
+        "ar": "هوائيات شفرية ومسطحة على ظهر جسم الطائرة وبطنه لأجهزة الاتصال والملاحة والمراقبة."
+      },
+      "details": {
+        "en": [
+          "Blade antennas serve the VHF radios, the transponders (one on the top and one on the bottom of the fuselage) and the emergency locator transmitter. Flat directional antennas on the crown and the belly give TCAS the bearing of nearby traffic, small patches on the crown receive GPS, and flat pads under the rear fuselage carry the radio altimeter signals.",
+          "The weather radar antenna is behind the radome rather than on the skin. The G500 is approved for RVSM and IFR operations (EASA), which needs this dual radio and navigation fit. The antenna positions in this model are approximate."
+        ],
+        "ar": [
+          "تخدم الهوائياتُ الشفرية أجهزة اللاسلكي VHF والمرسلات المستجيبة (بهوائي أعلى الجسم وآخر أسفله) وجهاز إرسال تحديد الموقع في الطوارئ. وتعطي الهوائيات الاتجاهية المسطحة على الظهر والبطن نظامَ TCAS اتجاه الطائرات القريبة، وتستقبل رقع صغيرة على الظهر إشارات GPS، وتحمل ألواح مسطحة تحت مؤخرة الجسم إشارات مقياس الارتفاع اللاسلكي.",
+          "أما هوائي رادار الطقس فيقع خلف القبة الأنفية لا على السطح. والطائرة G500 معتمدة لعمليات RVSM والطيران الآلي IFR (وفق EASA)، وهو ما يتطلب هذا التجهيز المزدوج للاتصال والملاحة. ومواضع الهوائيات في هذا النموذج تقريبية."
+        ]
+      },
+      "location": {
+        "en": "Crown and belly of the fuselage",
+        "ar": "ظهر جسم الطائرة وبطنه"
+      }
+    },
+    {
+      "id": "air-data-probes",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Air data probes and vanes",
+        "ar": "مجسّات بيانات الهواء ودواراتها"
+      },
+      "short": {
+        "en": "A pitot probe and an angle-of-attack vane on each side of the nose.",
+        "ar": "أنبوب بيتو ودوّارة لزاوية الهجوم على كل جانب من المقدمة."
+      },
+      "details": {
+        "en": [
+          "Pitot probes measure the total pressure of the oncoming air and static ports the surrounding pressure; from them the air data computers work out airspeed and altitude. The angle-of-attack vanes turn into the airflow, and the flight control computers use their signal for the stall protection (the alpha limiter).",
+          "EASA added a special condition to the GVII's certification requiring the angle-of-attack and air data sensors to keep working in ice crystals and mixed-phase icing, and they are heated for that. The positions in this model are approximate; the vanes also appear in the flight controls system view."
+        ],
+        "ar": [
+          "تقيس أنابيب بيتو الضغط الكلي للهواء المندفع، وتقيس فتحات الضغط الساكن ضغط الهواء المحيط، ومنهما تحسب حواسيب بيانات الهواء السرعة الجوية والارتفاع. أما دوّارات زاوية الهجوم فتدور مع اتجاه تيار الهواء، وتستخدم حواسيب التحكم بالطيران إشارتها في الحماية من الانهيار (محدِّد زاوية الهجوم Alpha Limiter).",
+          "وأضافت EASA إلى اعتماد طراز GVII شرطاً خاصاً يُلزم مجسّات زاوية الهجوم وبيانات الهواء بمواصلة العمل في بلورات الجليد والتجمد المختلط، ولذلك تُسخَّن. ومواضعها في هذا النموذج تقريبية، وتظهر الدوّارات أيضاً في منظور نظام أدوات التحكم بالطيران."
+        ]
+      },
+      "location": {
+        "en": "Both sides of the nose, below and ahead of the windshield",
+        "ar": "جانبا المقدمة، أسفل الزجاج الأمامي وأمامه"
+      }
+    },
+    {
+      "id": "fc-spoilers",
+      "kind": "exterior",
+      "system": "flight-controls",
+      "name": {
+        "en": "Spoilers",
+        "ar": "مُفسدات الرفع (Spoilers)"
+      },
+      "short": {
+        "en": "Panels on top of the wing that rise to cut lift, add drag and help the ailerons roll the aircraft.",
+        "ar": "ألواح أعلى الجناح ترتفع لتقليل الرفع وزيادة المقاومة ومساعدة الجنيحات في إمالة الطائرة."
+      },
+      "details": {
+        "en": [
+          "The spoilers sit on the upper surface just ahead of the flaps. In flight they rise together as speed brakes to slow the aircraft or steepen a descent. After touchdown they deploy fully to dump lift, so the weight settles on the wheels and the brakes work better.",
+          "On the G500 they are part of the fly-by-wire system, and the computers can also raise them on one wing to help the ailerons roll the aircraft. Each panel has its own actuator; if the computers detect an actuator fault they shut that surface down into a damped bypass mode (FAA airworthiness directive 2020-02-18)."
+        ],
+        "ar": [
+          "تقع مُفسدات الرفع على السطح العلوي أمام القلابات مباشرة، وترتفع معاً أثناء الطيران بوصفها كوابح هوائية لإبطاء الطائرة أو زيادة حدة الهبوط، وبعد ملامسة المدرج تنفتح كلياً لإسقاط الرفع، فينتقل الوزن إلى العجلات وتعمل المكابح بكفاءة أكبر.",
+          "وهي في G500 جزء من نظام التحكم بالإشارات الكهربائية، إذ يمكن للحواسيب رفعها على جناح واحد لمساعدة الجنيحات في إمالة الطائرة. ولكل لوح مشغّله الخاص، وإذا اكتشفت الحواسيب عطلاً في أحد المشغّلات أوقفت ذلك السطح في وضع التجاوز المخمَّد (Damped Bypass) (توجيه الصلاحية 2020-02-18 من FAA)."
+        ]
+      },
+      "location": {
+        "en": "Upper surface of each wing, ahead of the flaps",
+        "ar": "السطح العلوي لكل جناح أمام القلابات"
+      }
+    },
+    {
+      "id": "flaps",
+      "kind": "exterior",
+      "system": "flight-controls",
+      "name": {
+        "en": "Flaps",
+        "ar": "القلابات (Flaps)"
+      },
+      "short": {
+        "en": "Trailing-edge surfaces that move aft and down to give more lift at low speed.",
+        "ar": "أسطح على الحافة الخلفية للجناح تتحرك للخلف وللأسفل لزيادة الرفع عند السرعات المنخفضة."
+      },
+      "details": {
+        "en": [
+          "Each wing has an inboard and an outboard flap that run on tracks. Extending them increases the wing's area and curvature, so the aircraft can fly slower for take-off and landing. Because the wing has no slats, the flaps are its only high-lift devices.",
+          "The G500 is approved for steep approaches, which demand precise flap and speed control. During a steep-approach test flight the left flap's \"B\" track yoke failed, and the FAA later required new inboard and outboard flap yoke fittings with a life limit of 20,000 flight cycles (airworthiness directive 2021-15-03).",
+          "The flaps have four settings: 0°, 10°, 20° and 39°. 10° and 20° are the take-off settings, for which the minimum control speeds are published; 39° is the normal landing setting, with a maximum speed of 180 knots (KCAS). The flight manual gives landing data at 20°, 10° and 0° only for abnormal landings, and a flapless landing is flown with the wing anti-ice on (FAA airworthiness directive 2022-10-05; FAA Flight Standardization Board report)."
+        ],
+        "ar": [
+          "يحتوي كل جناح على قلاب داخلي وآخر خارجي ينزلقان على مسارات، ومدّهما يزيد مساحة الجناح وانحناءه، فتتمكن الطائرة من الطيران بسرعة أقل في الإقلاع والهبوط. ولأن الجناح بلا شرائح أمامية، فالقلابات هي وسيلته الوحيدة لزيادة الرفع.",
+          "وG500 معتمدة للاقتراب الحاد الذي يتطلب تحكماً دقيقاً في القلابات والسرعة. وفي رحلة تجريبية للاقتراب الحاد انكسرت وصلة (Yoke) المسار \"B\" للقلاب الأيسر، فاشترطت FAA لاحقاً وصلات جديدة للقلابات الداخلية والخارجية بعمر أقصى قدره 20,000 دورة طيران (توجيه الصلاحية 2021-15-03).",
+          "للقلابات أربعة أوضاع: 0° و10° و20° و39°. والوضعان 10° و20° للإقلاع، وتُنشر لهما سرعات التحكم الدنيا، أما 39° فهو وضع الهبوط العادي وأقصى سرعة فيه 180 عقدة معايرة (KCAS). ولا يعطي دليل الطيران بيانات الهبوط بالأوضاع 20° و10° و0° إلا لحالات الهبوط غير العادية، ويُنفَّذ الهبوط دون قلابات مع تشغيل منع تجمد الجناح (توجيه الصلاحية 2022-10-05 من FAA؛ تقرير مجلس التوحيد القياسي للطيران التابع لـ FAA)."
+        ]
+      },
+      "location": {
+        "en": "Inboard trailing edge of each wing",
+        "ar": "الجزء الداخلي من الحافة الخلفية لكل جناح"
+      }
+    },
+    {
+      "id": "ailerons",
+      "kind": "exterior",
+      "system": "flight-controls",
+      "name": {
+        "en": "Ailerons",
+        "ar": "الجنيحات (Ailerons)"
+      },
+      "short": {
+        "en": "Outboard trailing-edge surfaces that roll the aircraft into a turn.",
+        "ar": "أسطح على الجزء الخارجي من الحافة الخلفية تُميل الطائرة لتنفيذ الانعطاف."
+      },
+      "details": {
+        "en": [
+          "When one aileron rises the other goes down, so one wing gains lift, the other loses it, and the aircraft rolls. On the G500 the sidestick does not move the ailerons directly: it sends a roll command to the flight control computers, which drive the surfaces.",
+          "The computers watch every actuator. If actuators start to fight each other or a surface runs away, they put that surface into a damped bypass mode, in which it trails freely with damping instead of being driven. They never do this to a second surface on the same axis, so roll control remains (FAA airworthiness directive 2020-02-18)."
+        ],
+        "ar": [
+          "عندما يرتفع أحد الجنيحين ينخفض الآخر، فيزداد رفع أحد الجناحين ويقل رفع الآخر فتميل الطائرة. وفي G500 لا تحرك عصا التحكم الجانبية الجنيحات مباشرة، بل ترسل أمر ميلان إلى حواسيب التحكم في الطيران التي تتولى تحريك الأسطح.",
+          "تراقب الحواسيب كل مشغّل، فإذا بدأت المشغّلات تتعارض فيما بينها أو انفلت أحد الأسطح، وضعت ذلك السطح في وضع التجاوز المخمَّد، فيتحرك حراً مع تخميد بدلاً من أن يُدار. ولا تفعل ذلك أبداً لسطح ثانٍ على المحور نفسه، فيبقى التحكم في الميلان متاحاً (توجيه الصلاحية 2020-02-18 من FAA)."
+        ]
+      },
+      "location": {
+        "en": "Outboard trailing edge of each wing",
+        "ar": "الجزء الخارجي من الحافة الخلفية لكل جناح"
+      }
+    },
+    {
+      "id": "engine-1",
+      "kind": "exterior",
+      "system": "powerplant",
+      "name": {
+        "en": "Engine 1 (left)",
+        "ar": "المحرك رقم 1 (الأيسر)"
+      },
+      "short": {
+        "en": "...67.36 kN (15,144 lbf) of take-off thrust as rated by Gulfstream.",
+        "ar": "محرك مروحي توربيني من برات آند ويتني كندا طراز PW814GA، بقوة دفع للإقلاع تبلغ 67.36 كيلونيوتن (15,144 رطل قوة) وفق تصنيف غلف ستريم."
+      },
+      "details": {
+        "en": [
+          "The PW814GA is a two-spool, high-bypass turbofan of the PW800 family. A single fan, two booster stages and a five-stage low-pressure turbine share one shaft; the core has an eight-stage axial compressor, a low-emission annular combustor and a two-stage high-pressure turbine. A dual-channel FADEC controls it. It is about 3.31 m long and 1.26 m across the fan case, and weighs about 1,408 kg dry (EASA engine data sheet).",
+          "The engines hang on pylons on the rear fuselage and are numbered from the left, so engine 1 is on the left. Its gearbox drives an integrated drive generator and a hydraulic pump; the engine starts with an air turbine starter and supplies bleed air for air conditioning and anti-icing. The nacelle carries a hydraulically operated thrust reverser built by NORDAM (EASA).",
+          "Thrust is set and limited by N1, the fan speed. Each engine has two igniters fed by a dual-channel exciter, and the FADEC has its own permanent-magnet alternator, so it powers itself once the engine turns. The main limits are an ITT of 965 °C for take-off (5 minutes), 956 °C maximum continuous and 975 °C during start, with N1 at 101.2% and N2 at 100% (EASA engine data sheet). Vibration sensors feed the engine vibration monitor; under the icing limitations, a reading above 0.15 in/s after start means the engine must be shut down (FAA Flight Standardization Board report)."
+        ],
+        "ar": [
+          "المحرك PW814GA محرك مروحي توربيني ذو عمودين ونسبة التفاف عالية من عائلة PW800، تشترك فيه المروحة الأمامية ومرحلتا الضاغط المعزِّز والتوربين منخفض الضغط ذو المراحل الخمس في عمود واحد، ويضم قلبه ضاغطاً محورياً من ثماني مراحل وغرفة احتراق حلقية منخفضة الانبعاثات وتوربيناً عالي الضغط من مرحلتين، ويتحكم فيه حاسوب FADEC ثنائي القناة. ويبلغ طوله نحو 3.31 متر وقطر غلاف مروحته نحو 1.26 متر، ووزنه الجاف نحو 1,408 كغ (وثيقة بيانات المحرك من EASA).",
+          "يُعلَّق المحركان على دعامتين (Pylons) في مؤخرة جسم الطائرة، ويُرقَّمان من اليسار، فالمحرك رقم 1 هو الأيسر. ويدير صندوق تروسه المولد المتكامل (IDG) ومضخة هيدروليكية، ويُشغَّل بمحرك بدء يعمل بالهواء المضغوط (Air Turbine Starter)، ويوفر الهواء المسحوب (Bleed Air) للتكييف ومنع التجمد. ويحمل غلافه عاكس دفع (Thrust Reverser) يعمل هيدروليكياً من صنع شركة NORDAM (EASA).",
+          "يُضبط الدفع ويُحدّ بسرعة المروحة N1. ولكل محرك شمعتا إشعال تغذيهما وحدة إشعال ثنائية القناة، وللحاسوب FADEC مولّد خاص بمغناطيس دائم يغذيه بالكهرباء ما دام المحرك يدور. وأهم الحدود حرارة ما بين التوربينين (ITT) البالغة 965 °م للإقلاع (5 دقائق) و956 °م للتشغيل المستمر الأقصى و975 °م أثناء البدء، مع N1 عند 101.2% وN2 عند 100% (وثيقة بيانات المحرك من EASA). وتغذّي حساسات الاهتزاز نظام مراقبة اهتزاز المحرك، وبموجب حدود التشغيل في ظروف التجمد يجب إطفاء المحرك إذا تجاوزت القراءة 0.15 بوصة/ثانية بعد التشغيل (تقرير مجلس التوحيد القياسي للطيران التابع لـ FAA)."
+        ]
+      },
+      "location": {
+        "en": "Left side of the rear fuselage",
+        "ar": "الجانب الأيسر من مؤخرة جسم الطائرة"
+      },
+      "subModel": null
+    },
+    {
+      "id": "engine-2",
+      "kind": "exterior",
+      "system": "powerplant",
+      "name": {
+        "en": "Engine 2 (right)",
+        "ar": "المحرك رقم 2 (الأيمن)"
+      },
+      "short": {
+        "en": "The right-hand engine, identical to engine 1.",
+        "ar": "المحرك الأيمن، وهو مطابق للمحرك رقم 1."
+      },
+      "details": {
+        "en": [
+          "Both engines are PW814GA. The engine data sheet rates it at 68.63 kN (15,429 lbf) for five minutes at take-off, flat-rated up to 33 °C, and 62.96 kN (14,155 lbf) maximum continuous; Gulfstream quotes 67.36 kN (15,144 lbf) for the G500. The PW815GA of the G600 is the same engine with a higher thrust rating selected by software.",
+          "In one case the engine software treats the two sides differently. Flight tests in icing showed that ice could make the fan rub its casing near its resonance speed, so with the landing gear down the software keeps the engines out of the zone between about 41% and 46% N1: if the commanded thrust falls in that band, the right engine is held at or above 46% and the left at or below 41%, so that together they still give the thrust asked for (EASA).",
+          "Each engine hangs from mount points inside its pylon. In January 2024 a G600 crew noticed an engine out of line during a walk-around: the upper aft mount strut was held only by a hollow pin because a nut and cotter pin had not been refitted after an engine change. The FAA then required the mount hardware in both pylons of G500s and G600s to be inspected and revised the engine installation procedures (airworthiness directive 2024-10-15)."
+        ],
+        "ar": [
+          "المحركان كلاهما من طراز PW814GA، وتحدد وثيقة بيانات المحرك قوة الإقلاع بـ 68.63 كيلونيوتن (15,429 رطل قوة) لمدة خمس دقائق مع ثبات هذا التصنيف حتى 33 درجة مئوية، و62.96 كيلونيوتن (14,155 رطل قوة) للدفع الأقصى المستمر، بينما تذكر غلف ستريم 67.36 كيلونيوتن (15,144 رطل قوة) لطائرة G500. والمحرك PW815GA في G600 هو المحرك نفسه بتصنيف دفع أعلى يُختار بالبرمجيات.",
+          "وفي حالة واحدة يعامل برنامج المحرك الجانبين بشكل مختلف، فقد أظهرت الاختبارات الجوية في ظروف التجمد أن الجليد قد يجعل المروحة تحتك بغلافها قرب سرعة رنينها، لذا يُبعد البرنامج المحركين عند إنزال عجلات الهبوط عن النطاق الواقع بين نحو 41 و46% من سرعة N1، فإذا وقع الدفع المطلوب في هذا النطاق أُبقي المحرك الأيمن عند 46% أو أكثر والأيسر عند 41% أو أقل، ليعطيا معاً الدفع المطلوب (EASA).",
+          "يُعلَّق كل محرك على نقاط تثبيت داخل حامله (Pylon). وفي يناير 2024 لاحظ طاقم طائرة G600 أثناء الفحص الخارجي أن أحد المحركين مائل عن موضعه، إذ لم يعد يثبّت الدعامة الخلفية العلوية سوى مسمار مجوّف لأن صامولة ومسمار تأمين لم يُعادا إلى مكانهما بعد تغيير المحرك، فاشترطت FAA فحص قطع التثبيت في الحاملين على طائرات G500 وG600 وعدّلت إجراءات تركيب المحرك (توجيه الصلاحية 2024-10-15)."
+        ]
+      },
+      "location": {
+        "en": "Right side of the rear fuselage",
+        "ar": "الجانب الأيمن من مؤخرة جسم الطائرة"
+      },
+      "subModel": null
+    },
+    {
+      "id": "apu",
+      "kind": "exterior",
+      "system": "powerplant",
+      "name": {
+        "en": "Auxiliary power unit (APU)",
+        "ar": "وحدة الطاقة المساعدة (APU)"
+      },
+      "short": {
+        "en": "A Honeywell HGT400 gas turbine in the tail cone that supplies electricity and compressed air.",
+        "ar": "توربين غازي من هانيويل طراز HGT400 في مخروط الذيل يوفّر الكهرباء والهواء المضغوط."
+      },
+      "details": {
+        "en": [
+          "The G500's APU is a Honeywell HGT400[G], the next generation of Honeywell's RE220 family, producing 300 to 350 horsepower. Its generator gives 60 kVA, more than the 40 kVA usual in its class, and its air supply runs the air conditioning and starts the engines, on the ground or in flight (Honeywell).",
+          "Because the flight controls depend on electrical power, the certification rules say that if the APU is relied on after a loss of the normal generators, it must be able to start in flight before the batteries run down (FAA special conditions). For fire protection it shares the second fire bottle with the engines, which gives it one discharge (EASA). Its exhaust is the opening at the end of the tail cone. The flight manual limits APU operation to a total air temperature of 47 °C in flight and an outside air temperature of 45 °C for take-off (FAA Flight Standardization Board report)."
+        ],
+        "ar": [
+          "وحدة الطاقة المساعدة في G500 هي HGT400[G] من هانيويل، وهي الجيل التالي لعائلة RE220، وتنتج ما بين 300 و350 حصاناً. ويعطي مولّدها 60 كيلو فولت أمبير، أي أكثر من 40 كيلو فولت أمبير المعتادة في فئتها، ويشغّل هواؤها التكييف ويبدأ تشغيل المحركين على الأرض أو أثناء الطيران (هانيويل).",
+          "ولأن أسطح التحكم تعتمد على الطاقة الكهربائية، تشترط قواعد الاعتماد أنه إذا اعتُمد على الوحدة بعد فقدان المولدات العادية، فيجب أن تبدأ العمل أثناء الطيران قبل نفاد البطاريات (الشروط الخاصة من FAA). وللحماية من الحريق تشترك مع المحركين في قارورة الإطفاء الثانية التي تمنحها دفعة إطفاء واحدة (EASA)، وفتحة عادمها هي الفتحة في نهاية مخروط الذيل. ويحدّ دليل الطيران تشغيل وحدة APU بحرارة هواء كلية لا تتجاوز 47 °م أثناء الطيران وبحرارة هواء خارجية لا تتجاوز 45 °م عند الإقلاع (تقرير مجلس التوحيد القياسي للطيران التابع لـ FAA)."
+        ]
+      },
+      "location": {
+        "en": "Tail cone",
+        "ar": "مخروط الذيل"
+      }
+    },
+    {
+      "id": "horizontal-stabilizer",
+      "kind": "exterior",
+      "system": "empennage",
+      "name": {
+        "en": "Horizontal stabiliser",
+        "ar": "المثبت الأفقي (Horizontal Stabiliser)"
+      },
+      "short": {
+        "en": "The tailplane on top of the fin, which keeps the aircraft stable in pitch and trims it.",
+        "ar": "الجناح الخلفي فوق الزعنفة، ويحافظ على استقرار الطائرة في الميل الطولي ويوازنها."
+      },
+      "details": {
+        "en": [
+          "The G500 has a T-tail: the horizontal stabiliser sits on top of the fin, above the engine exhaust and out of the wing's wake. The whole stabiliser moves to trim the aircraft in pitch.",
+          "In normal fly-by-wire mode the pilots do not trim it themselves. Whenever the elevators hold a deflection, the flight control computers move the stabiliser to take over that load, so the aircraft always flies in trim and cannot become out of trim; EASA and the FAA accepted this as equivalent to the classic out-of-trim requirements."
+        ],
+        "ar": [
+          "ذيل G500 على شكل حرف T، إذ يقع المثبت الأفقي فوق الزعنفة بعيداً عن عادم المحركين وعن الهواء المضطرب خلف الجناح. ويتحرك المثبت بأكمله لموازنة الطائرة في الميل الطولي.",
+          "في الوضع العادي لنظام التحكم بالإشارات الكهربائية لا يوازن الطيارون المثبت بأنفسهم، فكلما احتفظت الروافع بانحراف ما حرّكت حواسيب التحكم في الطيران المثبت ليتحمل ذلك الحمل، فتبقى الطائرة متوازنة دائماً ولا تخرج عن الموازنة، وقد قبلت EASA وFAA ذلك بديلاً مكافئاً لمتطلبات الخروج عن الموازنة التقليدية."
+        ]
+      },
+      "location": {
+        "en": "Top of the fin",
+        "ar": "أعلى الزعنفة"
+      }
+    },
+    {
+      "id": "elevators",
+      "kind": "exterior",
+      "system": "flight-controls",
+      "name": {
+        "en": "Elevators",
+        "ar": "الروافع (Elevators)"
+      },
+      "short": {
+        "en": "Hinged surfaces on the tailplane that pitch the nose up or down.",
+        "ar": "أسطح مفصلية على المثبت الأفقي ترفع مقدمة الطائرة أو تخفضها."
+      },
+      "details": {
+        "en": [
+          "Pulling back on the sidestick asks the flight control computers for nose-up pitch, and they raise the elevators to push the tail down. The elevators are driven by hydraulic actuators inside the tailplane.",
+          "They are also where the envelope protections act. The angle-of-attack limiter commands nose-down elevator if the computers predict the wing is about to stall, and above the maximum operating speed a high-speed protection limits how far the nose can be pushed down. After two hard landings in gusty air, the FAA required new computer software that changes when the limiter engages (airworthiness directive 2023-11-09)."
+        ],
+        "ar": [
+          "عند سحب عصا التحكم الجانبية للخلف يُطلب من حواسيب التحكم في الطيران رفع المقدمة، فترفع الحواسيب الروافعَ ليندفع الذيل إلى الأسفل. وتتحرك الروافع بمشغّلات هيدروليكية داخل المثبت الأفقي.",
+          "وعلى الروافع تعمل أيضاً حمايات حدود الطيران، فمحدِّد زاوية الهجوم (Alpha Limiter) يأمر بخفض المقدمة إذا توقعت الحواسيب أن الجناح على وشك الانهيار، وفوق السرعة القصوى للتشغيل تحدّ حماية السرعة العالية من مقدار خفض المقدمة. وبعد هبوطين قاسيين في هواء عاصف، اشترطت FAA برنامجاً جديداً للحواسيب يغيّر توقيت تدخّل المحدِّد (توجيه الصلاحية 2023-11-09)."
+        ]
+      },
+      "location": {
+        "en": "Trailing edge of the horizontal stabiliser",
+        "ar": "الحافة الخلفية للمثبت الأفقي"
+      }
+    },
+    {
+      "id": "vertical-stabilizer",
+      "kind": "exterior",
+      "system": "empennage",
+      "name": {
+        "en": "Vertical stabiliser (fin)",
+        "ar": "المثبت العمودي (الزعنفة)"
+      },
+      "short": {
+        "en": "The swept tail fin that keeps the aircraft straight and carries the tailplane.",
+        "ar": "زعنفة الذيل المائلة للخلف، تحافظ على استقامة الطائرة وتحمل المثبت الأفقي."
+      },
+      "details": {
+        "en": [
+          "The fin gives the aircraft directional stability: if the nose swings sideways, the airflow on the fin pushes it back. On the G500 it also carries the horizontal stabiliser at its top, so it is built to take the tailplane's loads as well.",
+          "The top of the tail is the highest point of the aircraft, 7.77 m above the ground. Inside the fin run the control wiring and hydraulic lines to the rudder and to the tailplane."
+        ],
+        "ar": [
+          "تمنح الزعنفة الطائرة الاستقرار الاتجاهي، فإذا انحرفت المقدمة جانباً دفعها الهواء المار على الزعنفة إلى وضعها. وهي في G500 تحمل أيضاً المثبت الأفقي في أعلاها، لذا صُممت لتتحمل أحمال الذيل الأفقي أيضاً.",
+          "وقمة الذيل هي أعلى نقطة في الطائرة، على ارتفاع 7.77 متر عن الأرض، وتمر داخل الزعنفة أسلاك التحكم والخطوط الهيدروليكية إلى الدفة والمثبت الأفقي."
+        ]
+      },
+      "location": {
+        "en": "Top of the rear fuselage",
+        "ar": "أعلى مؤخرة جسم الطائرة"
+      }
+    },
+    {
+      "id": "rudder",
+      "kind": "exterior",
+      "system": "flight-controls",
+      "name": {
+        "en": "Rudder",
+        "ar": "الدفة (Rudder)"
+      },
+      "short": {
+        "en": "The hinged surface on the fin that yaws the nose left or right.",
+        "ar": "السطح المفصلي على الزعنفة الذي يوجّه المقدمة يميناً أو يساراً."
+      },
+      "details": {
+        "en": [
+          "The rudder pedals send their commands to the flight control computers, which move the rudder through its actuators: the G500's fly-by-wire system controls all three axes, pitch, roll and yaw (FAA special conditions).",
+          "The rudder keeps the aircraft straight in a crosswind and after an engine failure. The certified normal take-off crosswind limit is 22 knots; if the flight controls are in a mode other than normal, the landing crosswind limit drops to 10 knots (EASA)."
+        ],
+        "ar": [
+          "ترسل دواسات الدفة أوامرها إلى حواسيب التحكم في الطيران التي تحرك الدفة عبر مشغّلاتها، فنظام التحكم بالإشارات الكهربائية في G500 يتحكم في المحاور الثلاثة: الميل الطولي والميلان والانعراج (الشروط الخاصة من FAA).",
+          "تحافظ الدفة على استقامة الطائرة في الرياح الجانبية وبعد تعطل أحد المحركين. وحد الرياح الجانبية المعتمد للإقلاع العادي 22 عقدة، وإذا كان نظام التحكم في وضع غير الوضع العادي ينخفض حد الرياح الجانبية للهبوط إلى 10 عقد (EASA)."
+        ]
+      },
+      "location": {
+        "en": "Trailing edge of the fin",
+        "ar": "الحافة الخلفية للزعنفة"
+      }
+    },
+    {
+      "id": "nose-gear",
+      "kind": "exterior",
+      "system": "landing-gear",
+      "name": {
+        "en": "Nose landing gear",
+        "ar": "عجلات الهبوط الأمامية"
+      },
+      "short": {
+        "en": "The steerable front gear with two wheels.",
+        "ar": "عجلات الهبوط الأمامية القابلة للتوجيه، وتتكون من عجلتين."
+      },
+      "details": {
+        "en": [
+          "The nose gear has a shock-absorbing leg and twin wheels with 12 × 7.5 R10 tyres, inflated to 182 psi (±9 psi) (EASA). It retracts forward into a wheel well under the flight deck, which is closed by doors in flight.",
+          "On the ground the pilots steer with a tiller and, at higher speed, with the rudder pedals. The nose wheel well also holds the levelling points used to level the aircraft for weighing and rigging: lugs on the left wheel-well door longeron and on the rear face of the wheel-well bulkhead (EASA)."
+        ],
+        "ar": [
+          "تتكون عجلات الهبوط الأمامية من ساق ماصة للصدمات وعجلتين بإطارات مقاس 12 × 7.5 R10 مضغوطة إلى 182 رطلاً/بوصة² (±9 أرطال/بوصة²) (EASA)، وتنطوي للأمام داخل تجويف أسفل قمرة القيادة تُغلقه أبواب أثناء الطيران.",
+          "يوجّه الطيارون الطائرة على الأرض بمقبض التوجيه (Tiller)، وبدواسات الدفة عند السرعات الأعلى. ويضم تجويف العجلات الأمامية أيضاً نقاط التسوية المستخدمة لضبط استواء الطائرة عند الوزن والمعايرة: مساند على عارضة باب التجويف الأيسر وعلى الوجه الخلفي لحاجز التجويف (EASA)."
+        ]
+      },
+      "location": {
+        "en": "Under the forward fuselage",
+        "ar": "أسفل الجزء الأمامي من جسم الطائرة"
+      }
+    },
+    {
+      "id": "main-gear",
+      "kind": "exterior",
+      "system": "landing-gear",
+      "name": {
+        "en": "Main landing gear",
+        "ar": "عجلات الهبوط الرئيسية"
+      },
+      "short": {
+        "en": "Two legs under the wing roots that carry most of the aircraft's weight.",
+        "ar": "ساقان أسفل جذري الجناحين تحملان معظم وزن الطائرة."
+      },
+      "details": {
+        "en": [
+          "Each main gear leg carries twin wheels with H34 × 9.5 R18 tyres, inflated to 223 psi (±10 psi) (EASA). The legs retract inboard, so the wheels stow in bays in the lower fuselage.",
+          "The wheels have brakes with anti-skid protection. The aircraft is certified for runway slopes up to ±2% and a tailwind of up to 10 knots for take-off and landing; with the flaps at 10° or less, no tailwind at all is allowed for landing (EASA)."
+        ],
+        "ar": [
+          "تحمل كل ساق رئيسية عجلتين بإطارات مقاس H34 × 9.5 R18 مضغوطة إلى 223 رطلاً/بوصة² (±10 أرطال/بوصة²) (EASA)، وتنطوي الساقان نحو الداخل فتستقر العجلات في تجاويف أسفل جسم الطائرة.",
+          "وللعجلات مكابح مع حماية من الانزلاق (Anti-skid). والطائرة معتمدة لمدارج يصل ميلها إلى ±2% ولرياح خلفية حتى 10 عقد في الإقلاع والهبوط، أما إذا كانت القلابات عند 10 درجات أو أقل فلا يُسمح بأي رياح خلفية عند الهبوط (EASA)."
+        ]
+      },
+      "location": {
+        "en": "Under the wing roots",
+        "ar": "أسفل جذري الجناحين"
+      }
+    },
+    {
+      "id": "passenger-doors",
+      "kind": "exterior",
+      "system": "doors",
+      "name": {
+        "en": "Main entry door (airstair)",
+        "ar": "باب الدخول الرئيسي ذو السلّم (Airstair)"
+      },
+      "short": {
+        "en": "The forward left door, with built-in stairs, through which crew and passengers board.",
+        "ar": "الباب الأمامي الأيسر ذو السلّم المدمج، ومنه يصعد الطاقم والركاب."
+      },
+      "details": {
+        "en": [
+          "The G500 has one main door, at the front of the cabin on the left side. It is an airstair door: it folds down and its inner side forms the steps, so no ground stairs are needed.",
+          "For evacuation it counts as a Type I exit (EASA). On earlier Gulfstreams, a Type I door larger than the regulations require was one of the compensating features that allowed overwing exits of Gulfstream's own design in place of standard Type III exits."
+        ],
+        "ar": [
+          "لطائرة G500 باب رئيسي واحد في مقدمة المقصورة على الجانب الأيسر، وهو باب بسلّم مدمج (Airstair) ينطوي للأسفل فيشكّل جانبه الداخلي الدرجات، فلا حاجة إلى سلّم أرضي.",
+          "ويُصنَّف في الإخلاء مخرجاً من النوع الأول (Type I) (EASA). وفي طائرات غلف ستريم السابقة كان باب النوع الأول، الأكبر مما تشترطه اللوائح، من الميزات التعويضية التي سمحت بمخارج فوق الجناح من تصميم غلف ستريم بدلاً من مخارج النوع الثالث القياسية."
+        ]
+      },
+      "location": {
+        "en": "Forward left side of the fuselage",
+        "ar": "الجانب الأيسر الأمامي من جسم الطائرة"
+      }
+    },
+    {
+      "id": "emergency-exits",
+      "kind": "exterior",
+      "system": "doors",
+      "name": {
+        "en": "Overwing emergency exits",
+        "ar": "مخارج الطوارئ فوق الجناح"
+      },
+      "short": {
+        "en": "Four window exits over the wings, two on each side.",
+        "ar": "أربعة مخارج على هيئة نوافذ فوق الجناحين، اثنان على كل جانب."
+      },
+      "details": {
+        "en": [
+          "Each exit is a removable hatch built around a cabin window, leaving a 66 × 76 cm (26 × 30 in) rectangular opening with its long side horizontal. From the cabin floor the step up to the sill is about 64 cm (25 in), and the step down onto the wing is about 89 cm (35 in) or 81 cm (31.8 in), depending on the exit (EASA).",
+          "The regulations ask for one Type III exit on each side of a 10- to 19-seat aircraft. EASA and the FAA accepted Gulfstream's four overwing exits, two on each side, as providing an equivalent level of safety."
+        ],
+        "ar": [
+          "كل مخرج غطاء قابل للفك مبني حول إحدى نوافذ المقصورة، ويترك فتحة مستطيلة مقاسها 66 × 76 سم (26 × 30 بوصة) يكون ضلعها الأطول أفقياً. ويبلغ ارتفاع العتبة عن أرضية المقصورة نحو 64 سم (25 بوصة)، أما النزول منها إلى سطح الجناح فنحو 89 سم (35 بوصة) أو 81 سم (31.8 بوصة) بحسب المخرج (EASA).",
+          "تشترط اللوائح مخرجاً من النوع الثالث (Type III) على كل جانب في الطائرات ذات 10 إلى 19 مقعداً، وقد قبلت EASA وFAA مخارج غلف ستريم الأربعة فوق الجناح، اثنين على كل جانب، على أنها توفر مستوى أمان مكافئاً."
+        ]
+      },
+      "location": {
+        "en": "Over the wings, both sides",
+        "ar": "فوق الجناحين، على الجانبين"
+      }
+    },
+    {
+      "id": "cargo-doors",
+      "kind": "exterior",
+      "system": "doors",
+      "name": {
+        "en": "Baggage door",
+        "ar": "باب حجرة الأمتعة"
+      },
+      "short": {
+        "en": "External door to the aft baggage compartment, which stays reachable in flight.",
+        "ar": "باب خارجي لحجرة الأمتعة الخلفية التي يمكن الوصول إليها أثناء الطيران."
+      },
+      "details": {
+        "en": [
+          "The baggage compartment, 4.96 m³ (175 cu ft), is at the rear of the pressurised cabin, so passengers can reach their bags during the flight. On the ground it is loaded through this door on the left side of the rear fuselage.",
+          "Because the compartment is inside the pressure vessel, the door is a pressure door and must be closed and checked before every flight. The G400 has the same 4.96 m³ compartment."
+        ],
+        "ar": [
+          "تقع حجرة الأمتعة، وحجمها 4.96 م³ (175 قدماً مكعبة)، في مؤخرة المقصورة المضغوطة، فيستطيع الركاب الوصول إلى حقائبهم أثناء الرحلة، وتُحمَّل على الأرض من هذا الباب في الجانب الأيسر من مؤخرة جسم الطائرة.",
+          "ولأن الحجرة داخل الجزء المضغوط من الطائرة، فالباب باب ضغط يجب إغلاقه والتحقق منه قبل كل رحلة. ولطائرة G400 حجرة الأمتعة نفسها بحجم 4.96 م³."
+        ]
+      },
+      "location": {
+        "en": "Left side of the rear fuselage",
+        "ar": "الجانب الأيسر من مؤخرة جسم الطائرة"
+      }
+    },
+    {
+      "id": "int-flight-deck-panels",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Symmetry Flight Deck displays",
+        "ar": "شاشات قمرة القيادة Symmetry"
+      },
+      "short": {
+        "en": "Four large display units and touch-screen controllers through which the pilots fly and manage the aircraft.",
+        "ar": "أربع وحدات عرض كبيرة وشاشات تحكم تعمل باللمس، يقود الطيارون من خلالها الطائرة ويديرون أنظمتها."
+      },
+      "details": {
+        "en": [
+          "Four large primary display units span the instrument panel (FAA). Touch-screen controllers with 8-inch screens handle flight planning, radios, checklists and system control, and the overhead panel is also made of touch screens, so most of the switches of older cockpits are gone: Gulfstream counts ten touch screens in all. The G500 was the first aircraft to use Honeywell's new touch-screen technology (Honeywell).",
+          "The avionics are Honeywell Primus Epic, tailored by Gulfstream. SmartView synthetic vision draws a 3D image of terrain and runways on the primary flight display, airport moving maps show runways and taxiways, and nearby ADS-B traffic appears on the multifunction display. A high-speed data concentration network links the systems, and the engine gauges mark their normal range with white needles instead of the usual green arcs (EASA). The electronic checklist holds the normal procedures; non-normal procedures are flown from the checklist manual, and the flight management system computes the take-off and landing data (FAA Flight Standardization Board report)."
+        ],
+        "ar": [
+          "تمتد على لوحة العدادات أربع وحدات عرض رئيسية كبيرة (FAA)، وتتولى شاشات تحكم تعمل باللمس بقياس 8 بوصات تخطيط الرحلة وأجهزة الاتصال وقوائم التحقق والتحكم في الأنظمة، كما أن اللوحة العلوية مكوّنة من شاشات لمس، فاختفت معظم مفاتيح قمرات القيادة الأقدم، وتبلغ شاشات اللمس عشراً بحسب غلف ستريم. وكانت G500 أول طائرة تستخدم تقنية شاشات اللمس الجديدة من هانيويل (هانيويل).",
+          "إلكترونيات الطيران من نظام Primus Epic من هانيويل بعد أن كيّفته غلف ستريم، إذ يرسم نظام الرؤية الاصطناعية SmartView صورة ثلاثية الأبعاد للتضاريس والمدارج على شاشة الطيران الرئيسية، وتعرض خرائط المطارات المتحركة المدارج والممرات، وتظهر الطائرات القريبة المزودة بنظام ADS-B على الشاشة متعددة الوظائف. وتربط شبكة عالية السرعة لتجميع البيانات (Data Concentration Network) الأنظمة ببعضها، وتُظهر عدادات المحركين نطاقها العادي بإبرة بيضاء بدلاً من القوس الأخضر المعتاد (EASA). وتضم قائمة التحقق الإلكترونية الإجراءات العادية فقط، أما الإجراءات غير العادية فتُنفَّذ من دليل قوائم التحقق، ويحسب نظام إدارة الرحلة بيانات الإقلاع والهبوط (تقرير مجلس التوحيد القياسي للطيران التابع لـ FAA)."
+        ]
+      },
+      "location": {
+        "en": "Instrument panel, centre pedestal and overhead panel",
+        "ar": "لوحة العدادات والمنصة الوسطى واللوحة العلوية"
+      }
+    },
+    {
+      "id": "int-cockpit-seats",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Pilot seats",
+        "ar": "مقعدا الطيارين"
+      },
+      "short": {
+        "en": "Seats for the captain (left) and first officer (right), the minimum crew of two.",
+        "ar": "مقعدا قائد الطائرة (يساراً) والمساعد (يميناً)، وهما الحد الأدنى للطاقم."
+      },
+      "details": {
+        "en": [
+          "The type certificate requires two pilots and no cabin crew, although the basic operating weight that Gulfstream publishes includes a crew of three.",
+          "Each seat has a sidestick on its outboard side, rudder pedals in front and a quick-donning oxygen mask within reach. Above 41,000 ft one of the two pilots must wear a sealed oxygen mask at all times (EASA)."
+        ],
+        "ar": [
+          "تشترط شهادة الطراز طيارَين دون طاقم مقصورة، وإن كان وزن التشغيل الأساسي الذي تنشره غلف ستريم يشمل طاقماً من ثلاثة أفراد.",
+          "لكل مقعد عصا تحكم جانبية على جانبه الخارجي ودواسات دفة أمامه وقناع أكسجين سريع الارتداء في متناول اليد، وفوق 41,000 قدم يجب أن يرتدي أحد الطيارين قناع أكسجين محكماً طوال الوقت (EASA)."
+        ]
+      },
+      "location": {
+        "en": "Flight deck",
+        "ar": "قمرة القيادة"
+      }
+    },
+    {
+      "id": "int-hud",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Head-up display and EFVS",
+        "ar": "شاشة العرض الأمامية ونظام الرؤية المحسّنة (HUD / EFVS)"
+      },
+      "short": {
+        "en": "A see-through display in front of the pilot that shows flight data and an infrared picture of the runway.",
+        "ar": "شاشة شفافة أمام الطيار تعرض بيانات الطيران وصورة للمدرج بالأشعة تحت الحمراء."
+      },
+      "details": {
+        "en": [
+          "The head-up display, made by Rockwell Collins (now Collins Aerospace), projects flight symbols onto a glass combiner, so the pilot can read them while looking outside. It also shows the enhanced flight vision system (EFVS): a forward-looking infrared image that reveals the runway, its lights and the terrain in darkness, haze or fog (EASA).",
+          "Compared with the G650, the GVII sends the image to the HUD over a faster digital fibre-optic link at a higher resolution. Because an image laid over the windshield could hide or distort the real view, the FAA and EASA set special conditions for the installation. The G500 has one HUD, Gulfstream's Head-Up Display II, with a third-generation enhanced vision system, and it was the first aircraft certified to use enhanced vision to land (Gulfstream; FAA Flight Standardization Board report)."
+        ],
+        "ar": [
+          "شاشة العرض الأمامية من صنع روكويل كولينز (Collins Aerospace حالياً)، تُسقط رموز الطيران على زجاج شفاف (Combiner) فيقرؤها الطيار وهو ينظر إلى الخارج. وتعرض أيضاً نظام الرؤية المحسّنة (EFVS)، وهو صورة بالأشعة تحت الحمراء للأمام تكشف المدرج وأضواءه والتضاريس في الظلام أو الغشاوة أو الضباب (EASA).",
+          "مقارنة بطائرة G650، ترسل GVII الصورة إلى الشاشة عبر وصلة ألياف ضوئية رقمية أسرع وبدقة أعلى. ولأن الصورة المعروضة فوق الزجاج الأمامي قد تحجب المنظر الحقيقي أو تشوّهه، وضعت FAA وEASA شروطاً خاصة لتركيبها. وفي G500 شاشة عرض أمامية واحدة هي HUD II من غلف ستريم مع نظام رؤية محسّنة من الجيل الثالث، وكانت أول طائرة تُعتمد لاستخدام الرؤية المحسّنة في الهبوط (غلف ستريم؛ تقرير مجلس التوحيد القياسي للطيران التابع لـ FAA)."
+        ]
+      },
+      "location": {
+        "en": "Above the instrument panel, in front of the pilot",
+        "ar": "فوق لوحة العدادات أمام الطيار"
+      }
+    },
+    {
+      "id": "int-standby-instruments",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Standby instruments",
+        "ar": "أجهزة الطيران الاحتياطية"
+      },
+      "short": {
+        "en": "Two independent electric standby instruments; the GVII has no conventional magnetic compass.",
+        "ar": "جهازان احتياطيان كهربائيان مستقلان، ولا توجد في GVII بوصلة مغناطيسية تقليدية."
+      },
+      "details": {
+        "en": [
+          "If the main displays were lost, the pilots would still have two independent standby instruments for attitude, airspeed, altitude and heading. Both are fully electric, using solid-state (MEMS) gyroscopes and remotely mounted magnetometers.",
+          "Because of them the GVII does without the non-stabilised magnetic compass that the rules normally require; the FAA and EASA accepted the design as equivalent, as they had on the G650 (EASA equivalent safety finding F-37)."
+        ],
+        "ar": [
+          "إذا فُقدت الشاشات الرئيسية يبقى لدى الطيارين جهازان احتياطيان مستقلان لعرض وضع الطائرة (Attitude) والسرعة الجوية والارتفاع والاتجاه، وكلاهما كهربائي بالكامل، يستخدم جيروسكوبات صلبة دقيقة (MEMS) ومقاييس مغناطيسية مركّبة بعيداً عن القمرة.",
+          "وبفضلهما تستغني GVII عن البوصلة المغناطيسية غير المثبّتة التي تشترطها اللوائح عادة، وقد قبلت FAA وEASA هذا التصميم بديلاً مكافئاً كما قبلتاه في G650 (نتيجة الأمان المكافئ F-37 من EASA)."
+        ]
+      },
+      "location": {
+        "en": "Instrument panel",
+        "ar": "لوحة العدادات"
+      }
+    },
+    {
+      "id": "int-flight-recorders",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Flight recorders and ELT",
+        "ar": "مسجلات الرحلة وجهاز تحديد الموقع في الطوارئ (CVR / FDR / ELT)"
+      },
+      "short": {
+        "en": "The cockpit voice recorder, the flight data recorder and the emergency locator transmitter.",
+        "ar": "مسجل صوت قمرة القيادة ومسجل بيانات الرحلة وجهاز الإرسال لتحديد الموقع في الطوارئ."
+      },
+      "details": {
+        "en": [
+          "The G500 carries a cockpit voice recorder and a flight data recorder. Its certification added two items: data-link messages between the crew and air traffic control must be recorded too (EASA special condition F-15), and the way vertical acceleration is recorded was accepted as equivalent to the rule (EASA equivalent safety finding F-24).",
+          "A fixed emergency locator transmitter is installed (FAA MMEL). Small non-rechargeable lithium batteries, like those in locator transmitters, are covered by a special condition so that a battery fire or leak cannot harm the aircraft (EASA F-33; FAA). Positions in this view are approximate."
+        ],
+        "ar": [
+          "تحمل G500 مسجلاً لصوت قمرة القيادة (CVR) ومسجلاً لبيانات الرحلة (FDR). وأضاف اعتمادها بندين: يجب أيضاً تسجيل رسائل وصلة البيانات بين الطاقم والمراقبة الجوية (الشرط الخاص F-15 من EASA)، وقُبلت طريقة تسجيل التسارع العمودي بديلاً مكافئاً لما تشترطه القاعدة (نتيجة السلامة المكافئة F-24 من EASA).",
+          "ويوجد جهاز ثابت للإرسال لتحديد الموقع في الطوارئ (ELT) (القائمة الرئيسية للحد الأدنى من المعدات MMEL الصادرة عن FAA). وتخضع بطاريات الليثيوم الصغيرة غير القابلة لإعادة الشحن، مثل بطاريات أجهزة الإرسال هذه، لشرط خاص يمنع أن يؤذي حريقها أو تسرّبها الطائرة (الشرط الخاص F-33 من EASA وFAA). والمواقع في هذا العرض تقريبية."
+        ]
+      },
+      "location": {
+        "en": "Rear fuselage (approximate)",
+        "ar": "الجزء الخلفي من جسم الطائرة (تقريبي)"
+      }
+    },
+    {
+      "id": "int-crew-oxygen",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Oxygen cylinder",
+        "ar": "أسطوانة الأكسجين"
+      },
+      "short": {
+        "en": "Stores the oxygen for the pilots' masks and the passengers' masks.",
+        "ar": "تخزّن الأكسجين لأقنعة الطيارين وأقنعة الركاب."
+      },
+      "details": {
+        "en": [
+          "Each pilot has a quick-donning mask, and supplemental oxygen is available to every passenger if the cabin loses pressure. For flight up to 51,000 ft EASA also set how quickly the cabin altitude must come down after a decompression, assuming an emergency descent begins 17 seconds after the warning (EASA special condition D-25).",
+          "On the derived G400, Gulfstream fitted a shared supply that also provides therapeutic oxygen for medical use while keeping a reserved quantity for the flight crew (FAA special conditions). The cylinder's position in this view is approximate."
+        ],
+        "ar": [
+          "لكل طيار قناع سريع الارتداء، ويتوفر الأكسجين الإضافي لكل راكب إذا فقدت المقصورة ضغطها. وللطيران حتى 51,000 قدم حددت EASA أيضاً سرعة خفض ارتفاع ضغط المقصورة بعد فقدان الضغط، على افتراض أن النزول الطارئ (Emergency Descent) يبدأ بعد 17 ثانية من التحذير (الشرط الخاص D-25 من EASA).",
+          "وفي الطراز المشتق G400 ركّبت غلف ستريم مصدراً مشتركاً يوفر أيضاً الأكسجين العلاجي للاستخدام الطبي، مع الاحتفاظ بكمية محجوزة لطاقم القيادة (الشروط الخاصة من FAA). وموضع الأسطوانة في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Forward fuselage, under the floor",
+        "ar": "مقدمة جسم الطائرة، أسفل الأرضية"
+      }
+    },
+    {
+      "id": "int-pax-oxygen",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Passenger oxygen masks",
+        "ar": "أقنعة أكسجين الركاب (Passenger Oxygen Masks)"
+      },
+      "short": {
+        "en": "Masks presented automatically at every seat if the cabin loses pressure.",
+        "ar": "أقنعة تسقط تلقائياً عند كل مقعد إذا فقدت المقصورة ضغطها."
+      },
+      "details": {
+        "en": [
+          "Because the G500 is certified above 30,000 ft, the rules require oxygen masks to be presented automatically to every occupant before the cabin altitude passes 15,000 ft, with at least 10% more masks than seats spread through the cabin and at least two in each lavatory (14 CFR and CS 25.1447).",
+          "The masks are fed from the aircraft's oxygen system, which also supplies the pilots' quick-donning masks. On the derived G400 Gulfstream went further, certifying a shared supply that can also give therapeutic oxygen to a passenger while a reserve stays protected for the flight crew (FAA special conditions). Positions in this view are approximate."
+        ],
+        "ar": [
+          "لأن G500 معتمدة للطيران فوق 30,000 قدم، تشترط القواعد أن تُقدَّم أقنعة الأكسجين تلقائياً لكل شخص على متنها قبل أن يتجاوز ارتفاع ضغط المقصورة 15,000 قدم، وأن يزيد عدد الأقنعة الموزعة في المقصورة على عدد المقاعد بنسبة 10% على الأقل، وأن يوجد قناعان على الأقل في كل دورة مياه (البند 25.1447 من 14 CFR وCS-25).",
+          "وتُغذّى الأقنعة من نظام الأكسجين في الطائرة الذي يغذّي أيضاً أقنعة الطيارين سريعة الارتداء. وفي الطراز المشتق G400 اعتمدت غلف ستريم مصدراً مشتركاً يمكنه أيضاً تزويد أحد الركاب بالأكسجين العلاجي مع حجز كمية احتياطية مخصّصة لطاقم القيادة (الشروط الخاصة الصادرة عن FAA). والمواقع في هذا العرض تقريبية."
+        ]
+      },
+      "location": {
+        "en": "Cabin ceiling above the seats, and the lavatories",
+        "ar": "سقف المقصورة فوق المقاعد، ودورات المياه"
+      }
+    },
+    {
+      "id": "int-galley",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Galley",
+        "ar": "المطبخ (Galley)"
+      },
+      "short": {
+        "en": "Where the crew stores and prepares food and drinks; on the G500 it can be forward or aft.",
+        "ar": "يخزّن فيه الطاقم الطعام والمشروبات ويجهزها، ويمكن أن يكون في G500 أمامياً أو خلفياً."
+      },
+      "details": {
+        "en": [
+          "Gulfstream offers the G500 galley either at the front of the cabin, near the main door, or at the rear. This view shows a forward galley on the right side, just inside the entry, where the crew can work without passing through the living areas.",
+          "A galley typically holds ovens, a coffee maker, a sink, chilled storage and stowage for tableware; it draws water from the potable water tank and power from the aircraft's electrical system. The G400 has a forward galley only."
+        ],
+        "ar": [
+          "تتيح غلف ستريم مطبخ G500 إما في مقدمة المقصورة قرب الباب الرئيسي أو في مؤخرتها، ويُظهر هذا العرض مطبخاً أمامياً على الجانب الأيمن بعد المدخل مباشرة، حيث يعمل الطاقم دون المرور عبر مناطق المعيشة.",
+          "يضم المطبخ عادة أفراناً وآلة لتحضير القهوة ومغسلة ومساحة مبرّدة وخزائن لأدوات المائدة، ويأخذ الماء من خزان مياه الشرب والطاقة من النظام الكهربائي للطائرة. أما G400 فمطبخها أمامي فقط."
+        ]
+      },
+      "location": {
+        "en": "Forward cabin, right side",
+        "ar": "مقدمة المقصورة، الجانب الأيمن"
+      }
+    },
+    {
+      "id": "int-lavatories",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Lavatories",
+        "ar": "دورات المياه (Lavatories)"
+      },
+      "short": {
+        "en": "Two vacuum lavatories, one forward and one aft.",
+        "ar": "دورتا مياه تعملان بنظام التفريغ (Vacuum)، إحداهما أمامية والأخرى خلفية."
+      },
+      "details": {
+        "en": [
+          "The G500 has a forward lavatory near the entry door and a larger aft lavatory at the end of the cabin. The aft lavatory leads to the baggage compartment, which passengers can reach in flight.",
+          "Vacuum toilets use the pressure difference between the cabin and the outside air, or a vacuum blower on the ground and at low altitude, to draw waste through pipes to the waste tank. The G400 has an aft lavatory and an optional forward one."
+        ],
+        "ar": [
+          "في G500 دورة مياه أمامية قرب باب الدخول ودورة مياه خلفية أكبر في نهاية المقصورة، وتؤدي الخلفية إلى حجرة الأمتعة التي يستطيع الركاب الوصول إليها أثناء الطيران.",
+          "تستخدم مراحيض التفريغ فرق الضغط بين المقصورة والهواء الخارجي، أو مروحة تفريغ على الأرض وعلى الارتفاعات المنخفضة، لسحب الفضلات عبر الأنابيب إلى خزان الصرف. أما G400 ففيها دورة مياه خلفية وأخرى أمامية اختيارية."
+        ]
+      },
+      "location": {
+        "en": "Forward left, and at the rear of the cabin",
+        "ar": "في المقدمة يساراً، وفي مؤخرة المقصورة"
+      }
+    },
+    {
+      "id": "int-club-seats",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Club seating (forward living area)",
+        "ar": "مقاعد النادي (Club) في منطقة المعيشة الأمامية"
+      },
+      "short": {
+        "en": "Four seats facing each other in pairs across tables, the classic business-jet club.",
+        "ar": "أربعة مقاعد متقابلة في أزواج حول طاولات، وهو ترتيب النادي التقليدي في طائرات رجال الأعمال."
+      },
+      "details": {
+        "en": [
+          "The G500 cabin is divided into up to three living areas. The forward one is a four-seat club: two seats face aft and two face forward, each pair sharing a fold-out table. The seats slide, swivel and recline, and facing seats can be made up into a bed.",
+          "Every seat used for take-off and landing must pass dynamic crash tests, including a 16 g forward impact. The cabin can be laid out for up to 19 passengers, and up to 8 can sleep."
+        ],
+        "ar": [
+          "تنقسم مقصورة G500 إلى ما يصل إلى ثلاث مناطق معيشة، والأمامية منها مجموعة نادٍ من أربعة مقاعد: مقعدان يواجهان الخلف ومقعدان يواجهان الأمام، ولكل زوج طاولة قابلة للطي. وتنزلق المقاعد وتدور وتميل للخلف، ويمكن تحويل المقعدين المتقابلين إلى سرير.",
+          "يجب أن يجتاز كل مقعد يُستخدم في الإقلاع والهبوط اختبارات تصادم ديناميكية، منها اصطدام أمامي بتسارع 16 ضعف الجاذبية. ويمكن تجهيز المقصورة لما يصل إلى 19 راكباً، ويمكن أن ينام فيها ما يصل إلى 8 أشخاص."
+        ]
+      },
+      "location": {
+        "en": "Forward cabin",
+        "ar": "مقدمة المقصورة"
+      }
+    },
+    {
+      "id": "int-conference-seats",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Conference group (middle living area)",
+        "ar": "مجموعة الاجتماعات (منطقة المعيشة الوسطى)"
+      },
+      "short": {
+        "en": "Four facing seats around tables, used for meetings and dining.",
+        "ar": "أربعة مقاعد متقابلة حول طاولات، تُستخدم للاجتماعات وتناول الطعام."
+      },
+      "details": {
+        "en": [
+          "The middle living area is shown here as a four-seat conference group whose tables extend so that the passengers can work or dine together. Gulfstream's G500 layouts include dining for six.",
+          "This area is over the wing: the first pair of overwing exits opens between these facing seats and the second pair just behind them, so the furniture must leave the way out clear. The certification accepted, with compensating features, that seats beside the exits may deform slightly into the openings in a crash (EASA equivalent safety finding D-17)."
+        ],
+        "ar": [
+          "تظهر منطقة المعيشة الوسطى هنا على هيئة مجموعة اجتماعات من أربعة مقاعد تمتد طاولاتها ليعمل الركاب أو يتناولوا الطعام معاً، وتشمل تصاميم غلف ستريم لطائرة G500 مائدة طعام لستة أشخاص.",
+          "تقع هذه المنطقة فوق الجناح، إذ ينفتح الزوج الأول من مخارج الطوارئ بين هذه المقاعد المتقابلة والزوج الثاني خلفها مباشرة، لذا يجب أن يترك الأثاث طريق الخروج مفتوحاً. وقد قبلت جهات الاعتماد، مع ميزات تعويضية، أن تتشوه المقاعد المجاورة للمخارج قليلاً نحو فتحاتها عند التصادم (نتيجة الأمان المكافئ D-17 من EASA)."
+        ]
+      },
+      "location": {
+        "en": "Mid cabin, over the wing",
+        "ar": "وسط المقصورة فوق الجناح"
+      }
+    },
+    {
+      "id": "int-divan",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Divan (aft living area)",
+        "ar": "الأريكة (منطقة المعيشة الخلفية)"
+      },
+      "short": {
+        "en": "A three-place sofa along the cabin wall that converts into a bed.",
+        "ar": "أريكة لثلاثة أشخاص على امتداد جدار المقصورة تتحول إلى سرير."
+      },
+      "details": {
+        "en": [
+          "Divans are side-facing seats: the occupant faces the aisle, at 90 degrees to the direction of flight, so a sudden stop loads the body sideways. The FAA and EASA set special conditions for them, and on the G500 side-facing seats approved for take-off and landing have an airbag in the shoulder belt.",
+          "At night the divan becomes a full-length bed; with the facing seats also made up as beds, the G500 sleeps up to eight. Gulfstream's G500 layouts include a lounge with two divans."
+        ],
+        "ar": [
+          "الأرائك مقاعد جانبية الاتجاه، يواجه الجالس عليها الممر بزاوية 90 درجة عن اتجاه الطيران، فيتعرض جسمه لحمل جانبي عند التوقف المفاجئ. لذلك وضعت FAA وEASA شروطاً خاصة لها، وفي G500 تُزوَّد المقاعد الجانبية المعتمدة للإقلاع والهبوط بوسادة هوائية في حزام الكتف.",
+          "وفي الليل تتحول الأريكة إلى سرير كامل الطول، ومع تحويل المقاعد المتقابلة إلى أسرّة أيضاً تتسع G500 لنوم ما يصل إلى ثمانية أشخاص. وتشمل تصاميم غلف ستريم لطائرة G500 صالة بأريكتين."
+        ]
+      },
+      "location": {
+        "en": "Aft cabin, left side",
+        "ar": "مؤخرة المقصورة، الجانب الأيسر"
+      }
+    },
+    {
+      "id": "int-lounge-seats",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Facing seats (aft living area)",
+        "ar": "المقعدان المتقابلان (منطقة المعيشة الخلفية)"
+      },
+      "short": {
+        "en": "Two facing seats across the aisle from the divan.",
+        "ar": "مقعدان متقابلان على الجانب الآخر من الممر قبالة الأريكة."
+      },
+      "details": {
+        "en": [
+          "Opposite the divan, two seats face each other across a table and complete the aft living area. With four seats forward, four in the middle, three on the divan and these two, this layout seats 13 passengers.",
+          "Gulfstream installs the cabin interior after the aircraft is built: the type certificate covers a \"green\" aircraft without an interior, and each finished layout of up to 19 passengers is approved through a completion supplemental type certificate (EASA)."
+        ],
+        "ar": [
+          "مقابل الأريكة يتواجه مقعدان حول طاولة ليكتمل بهما ترتيب منطقة المعيشة الخلفية. ومع أربعة مقاعد في المقدمة وأربعة في الوسط وثلاثة على الأريكة وهذين المقعدين، يتسع هذا التخطيط لثلاثة عشر راكباً.",
+          "تركّب غلف ستريم التجهيزات الداخلية بعد بناء الطائرة، فشهادة الطراز تغطي طائرة \"خضراء\" بلا تجهيزات داخلية، ويُعتمد كل تخطيط مكتمل يصل إلى 19 راكباً بشهادة طراز إضافية للتجهيز (Completion STC) (EASA)."
+        ]
+      },
+      "location": {
+        "en": "Aft cabin, right side",
+        "ar": "مؤخرة المقصورة، الجانب الأيمن"
+      }
+    },
+    {
+      "id": "int-tables",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Tables",
+        "ar": "الطاولات"
+      },
+      "short": {
+        "en": "Fold-out tables between facing seats, for work and meals.",
+        "ar": "طاولات قابلة للطي بين المقاعد المتقابلة للعمل وتناول الطعام."
+      },
+      "details": {
+        "en": [
+          "Each pair of facing seats has a table that folds out from the sidewall. In the conference group the tables can be extended to form one dining surface.",
+          "Like all cabin furniture, the tables must stay in place in a crash and must be stowed for take-off and landing so that they do not block the way to the exits."
+        ],
+        "ar": [
+          "لكل زوج من المقاعد المتقابلة طاولة تُفرَد من جدار المقصورة، وفي مجموعة الاجتماعات يمكن مدّ الطاولات لتشكّل سطحاً واحداً لتناول الطعام.",
+          "وكسائر أثاث المقصورة، يجب أن تبقى الطاولات ثابتة في مكانها عند التصادم، وأن تُطوى في الإقلاع والهبوط حتى لا تعيق الطريق إلى المخارج."
+        ]
+      },
+      "location": {
+        "en": "Between facing seats",
+        "ar": "بين المقاعد المتقابلة"
+      }
+    },
+    {
+      "id": "int-windows",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Panoramic Oval Windows",
+        "ar": "النوافذ البيضاوية البانورامية (Panoramic Oval Windows)"
+      },
+      "short": {
+        "en": "Fourteen large oval cabin windows, seven on each side, a Gulfstream signature.",
+        "ar": "أربع عشرة نافذة بيضاوية كبيرة، سبع على كل جانب، وهي علامة مميزة لغلف ستريم."
+      },
+      "details": {
+        "en": [
+          "Gulfstream describes its Panoramic Oval Windows as the largest in business aviation. The G500 has fourteen and the shorter G400 ten, so counting the windows is a quick way to tell the two apart.",
+          "Four of the windows are built into the overwing emergency exits, two on each side, and come out with the exit hatch. As part of the pressurised skin, each window sits in a strong frame with several panes."
+        ],
+        "ar": [
+          "تصف غلف ستريم نوافذها البيضاوية البانورامية بأنها الأكبر في طيران رجال الأعمال، وفي G500 أربع عشرة منها وفي G400 الأقصر عشر، فعدّ النوافذ طريقة سريعة للتمييز بين الطرازين.",
+          "أربع من هذه النوافذ مدمجة في مخارج الطوارئ فوق الجناح، اثنتان على كل جانب، وتُنزع مع غطاء المخرج. ولأنها جزء من القشرة المضغوطة، تُركّب كل نافذة في إطار متين بعدة طبقات من الزجاج."
+        ]
+      },
+      "location": {
+        "en": "Both sides of the cabin",
+        "ar": "على جانبي المقصورة"
+      }
+    },
+    {
+      "id": "int-baggage",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Baggage compartment",
+        "ar": "حجرة الأمتعة"
+      },
+      "short": {
+        "en": "4.96 m³ (175 cu ft) of pressurised baggage space behind the cabin, reachable in flight.",
+        "ar": "مساحة أمتعة مضغوطة حجمها 4.96 م³ (175 قدماً مكعبة) خلف المقصورة، يمكن الوصول إليها أثناء الطيران."
+      },
+      "details": {
+        "en": [
+          "The baggage compartment is inside the pressure vessel, at the aft end of the cabin, so bags travel heated and pressurised and passengers can reach them during the flight. It is loaded from outside through the baggage door on the left side.",
+          "Its volume, 4.96 m³ (175 cu ft), is the same on the G400. It adds 1.85 m to the 12.65 m cabin, giving the published 14.50 m of total interior length."
+        ],
+        "ar": [
+          "تقع حجرة الأمتعة داخل الجزء المضغوط في الطرف الخلفي للمقصورة، فتنتقل الحقائب في بيئة مدفأة ومضغوطة ويستطيع الركاب الوصول إليها أثناء الرحلة، وتُحمَّل من الخارج عبر باب حجرة الأمتعة في الجانب الأيسر.",
+          "حجمها 4.96 م³ (175 قدماً مكعبة)، وهو الحجم نفسه في G400، وتضيف 1.85 متر إلى طول المقصورة البالغ 12.65 متر، ليصبح الطول الداخلي الكلي المنشور 14.50 متر."
+        ]
+      },
+      "location": {
+        "en": "Aft end of the cabin",
+        "ar": "الطرف الخلفي للمقصورة"
+      }
+    },
+    {
+      "id": "int-cabin-floor",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Cabin floor",
+        "ar": "أرضية المقصورة"
+      },
+      "short": {
+        "en": "The flat floor of the flight deck and cabin, with space for systems beneath it.",
+        "ar": "الأرضية المستوية لقمرة القيادة والمقصورة، وتحتها مساحة للأنظمة."
+      },
+      "details": {
+        "en": [
+          "Floor panels rest on beams fixed to the fuselage frames. Beneath them run wiring, air ducts and pipes, and the floor passes over the wing centre section and the main gear bays.",
+          "With a finished height of 1.88 m, the cabin lets most people stand upright. Seats and furniture are fixed to the floor during completion, after the aircraft leaves the production line."
+        ],
+        "ar": [
+          "ترتكز ألواح الأرضية على عوارض مثبتة بإطارات جسم الطائرة، وتمر تحتها الأسلاك وقنوات الهواء والأنابيب، وتمتد الأرضية فوق القسم الأوسط للجناح وتجاويف عجلات الهبوط الرئيسية.",
+          "ومع ارتفاع داخلي يبلغ 1.88 متر يستطيع معظم الأشخاص الوقوف باستقامة في المقصورة، وتُثبَّت المقاعد والأثاث على الأرضية أثناء التجهيز بعد خروج الطائرة من خط الإنتاج."
+        ]
+      }
+    },
+    {
+      "id": "int-pressure-bulkheads",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Pressure bulkheads",
+        "ar": "حواجز الضغط (Pressure Bulkheads)"
+      },
+      "short": {
+        "en": "The walls that close the pressurised fuselage at the front and at the rear.",
+        "ar": "الجداران اللذان يغلقان الجزء المضغوط من جسم الطائرة من الأمام والخلف."
+      },
+      "details": {
+        "en": [
+          "The forward bulkhead is just behind the radome and the aft bulkhead is behind the baggage compartment. Between them the fuselage is a pressure vessel holding the flight deck, the cabin and the baggage compartment.",
+          "Behind the aft bulkhead, the unpressurised tail carries the engines, the tail surfaces and the APU. Holding a cabin altitude of 3,255 ft at 41,000 ft means the skin and bulkheads take a large pressure difference on every flight, which the structure is designed and inspected for."
+        ],
+        "ar": [
+          "يقع الحاجز الأمامي خلف القبة الأنفية مباشرة، والحاجز الخلفي خلف حجرة الأمتعة، وبينهما يكون جسم الطائرة وعاءً مضغوطاً يضم قمرة القيادة والمقصورة وحجرة الأمتعة.",
+          "وخلف الحاجز الخلفي يحمل الذيل غير المضغوط المحركين وأسطح الذيل ووحدة APU. والمحافظة على ارتفاع ضغط للمقصورة قدره 3,255 قدماً عند 41,000 قدم تعني أن القشرة والحواجز تتحمل فرق ضغط كبيراً في كل رحلة، وقد صُمم الهيكل ويُفحص على هذا الأساس."
+        ]
+      },
+      "location": {
+        "en": "Behind the radome and behind the baggage compartment",
+        "ar": "خلف القبة الأنفية وخلف حجرة الأمتعة"
+      }
+    },
+    {
+      "id": "int-wing-center-box",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Wing centre section",
+        "ar": "القسم الأوسط للجناح (Wing Centre Section)"
+      },
+      "short": {
+        "en": "The structure that joins the two wings under the cabin floor.",
+        "ar": "الهيكل الذي يربط الجناحين أسفل أرضية المقصورة."
+      },
+      "details": {
+        "en": [
+          "The wing spars and skins continue through the fuselage under the cabin floor, so the two wings form one continuous structure. The centre section carries the lift of both wings and the main landing gear loads into the fuselage.",
+          "On the outside, the wing-to-body fairing smooths the airflow round the junction and covers the main gear bays behind it."
+        ],
+        "ar": [
+          "تمتد عوارض الجناحين وألواحهما عبر جسم الطائرة أسفل أرضية المقصورة، فيشكّل الجناحان هيكلاً واحداً متصلاً، وينقل القسم الأوسط رفع الجناحين وأحمال عجلات الهبوط الرئيسية إلى جسم الطائرة.",
+          "ومن الخارج يُنعّم الغطاء الانسيابي بين الجناح والجسم سريان الهواء حول نقطة الالتقاء، ويغطي تجاويف العجلات الرئيسية خلفه."
+        ]
+      },
+      "location": {
+        "en": "Under the cabin floor, between the wings",
+        "ar": "أسفل أرضية المقصورة بين الجناحين"
+      }
+    },
+    {
+      "id": "int-nlg-bay",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Nose wheel well",
+        "ar": "تجويف العجلات الأمامية"
+      },
+      "short": {
+        "en": "The bay under the flight deck into which the nose gear retracts.",
+        "ar": "التجويف أسفل قمرة القيادة الذي تنطوي فيه عجلات الهبوط الأمامية."
+      },
+      "details": {
+        "en": [
+          "The nose gear retracts forward into this well, which is closed by doors in flight. The well lies outside the pressure vessel: its walls are part of the pressure boundary.",
+          "It is also where the aircraft is levelled for weighing and rigging: the lateral levelling lugs are on the rear face of the wheel-well bulkhead and the longitudinal lugs on the left door longeron (EASA). Its drawn size and position are approximate."
+        ],
+        "ar": [
+          "تنطوي عجلات الهبوط الأمامية للأمام في هذا التجويف، وتغلقه أبواب أثناء الطيران. ويقع التجويف خارج الوعاء المضغوط، فجدرانه جزء من حدود الضغط.",
+          "وفيه أيضاً يُضبط استواء الطائرة عند الوزن والمعايرة، إذ تقع مساند التسوية العرضية على الوجه الخلفي لحاجز التجويف، ومساند التسوية الطولية على عارضة الباب الأيسر (EASA). وحجمه وموقعه في هذا العرض تقريبيان."
+        ]
+      },
+      "location": {
+        "en": "Under the flight deck",
+        "ar": "أسفل قمرة القيادة"
+      }
+    },
+    {
+      "id": "int-mlg-bay",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Main gear bays",
+        "ar": "تجاويف عجلات الهبوط الرئيسية"
+      },
+      "short": {
+        "en": "Bays in the lower fuselage that take the main wheels when the gear retracts.",
+        "ar": "تجاويف في الجزء السفلي من جسم الطائرة تستقر فيها العجلات الرئيسية عند طي العجلات."
+      },
+      "details": {
+        "en": [
+          "The main gear legs swing inboard and the wheels stow side by side in the lower fuselage, just behind the wing centre section, under the wing-to-body fairing.",
+          "As on all transport aircraft, there is an alternate way to lower the gear if normal hydraulic power is lost: the gear is unlocked and falls into place under its own weight and the airflow."
+        ],
+        "ar": [
+          "تدور سيقان العجلات الرئيسية نحو الداخل، فتستقر العجلات جنباً إلى جنب في الجزء السفلي من جسم الطائرة خلف القسم الأوسط للجناح مباشرة، تحت الغطاء الانسيابي بين الجناح والجسم.",
+          "وكما في جميع طائرات النقل، توجد طريقة بديلة لإنزال العجلات إذا فُقدت القدرة الهيدروليكية العادية، إذ تُحرَّر الأقفال فتنزل العجلات إلى موضعها بفعل وزنها وتيار الهواء."
+        ]
+      },
+      "location": {
+        "en": "Lower fuselage, behind the wing centre section",
+        "ar": "الجزء السفلي من جسم الطائرة خلف القسم الأوسط للجناح"
+      }
+    },
+    {
+      "id": "int-aft-equipment-bay",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Tail compartment (aft equipment bay)",
+        "ar": "حجرة الذيل (حجرة المعدات الخلفية)"
+      },
+      "short": {
+        "en": "The unpressurised compartment behind the aft pressure bulkhead that holds much of the aircraft's system equipment.",
+        "ar": "الحجرة غير المضغوطة خلف حاجز الضغط الخلفي، وتضم كثيراً من معدات أنظمة الطائرة."
+      },
+      "details": {
+        "en": [
+          "Behind the aft pressure bulkhead, between the engines and below the fin, the rear fuselage is not pressurised. In this illustration it holds the air-conditioning packs, the hydraulic reservoirs, the batteries, the fire bottles and the outflow valve, with the APU further aft in the tail cone; their exact positions on the G500 are approximate.",
+          "Because it sits between both engines, the compartment is crossed by bleed-air ducts, fuel and hydraulic lines and the fire-extinguishing plumbing, which is why EASA required that those pipes and connectors cannot be cross-connected during maintenance (special condition E-41)."
+        ],
+        "ar": [
+          "خلف حاجز الضغط الخلفي، بين المحركين وتحت الزعنفة، يكون الجزء الخلفي من جسم الطائرة غير مضغوط. وفي هذا الرسم التوضيحي يضم وحدات التكييف وخزانات السائل الهيدروليكي والبطاريات وقوارير الإطفاء وصمام التصريف، وتقع وحدة APU أبعد منها في مخروط الذيل، ومواقعها الدقيقة في G500 تقريبية.",
+          "ولأن الحجرة تقع بين المحركين، تمر بها قنوات الهواء المسحوب وخطوط الوقود والسائل الهيدروليكي وأنابيب إطفاء الحريق، ولهذا اشترطت EASA ألا يمكن توصيل هذه الأنابيب والموصلات توصيلاً متقاطعاً خطأً أثناء الصيانة (الشرط الخاص E-41)."
+        ]
+      },
+      "location": {
+        "en": "Rear fuselage, behind the aft pressure bulkhead",
+        "ar": "الجزء الخلفي من جسم الطائرة، خلف حاجز الضغط الخلفي"
+      }
+    },
+    {
+      "id": "int-water-tank",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Potable water tank",
+        "ar": "خزان مياه الشرب"
+      },
+      "short": {
+        "en": "Supplies water to the galley and the lavatory sinks.",
+        "ar": "يزوّد المطبخ ومغاسل دورات المياه بالماء."
+      },
+      "details": {
+        "en": [
+          "The tank feeds the galley and the lavatory sinks. It is filled through a service panel on the outside of the fuselage and drained before the aircraft is parked unheated in freezing weather.",
+          "Water lines are insulated and heated where they could freeze. The tank's position in this view is approximate."
+        ],
+        "ar": [
+          "يغذي الخزان المطبخ ومغاسل دورات المياه، ويُملأ عبر لوحة خدمة على السطح الخارجي لجسم الطائرة، ويُفرَّغ قبل ركن الطائرة دون تدفئة في الطقس شديد البرودة.",
+          "وتُعزل خطوط المياه وتُدفأ في المواضع المعرضة للتجمد، وموضع الخزان في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Under the aft cabin floor",
+        "ar": "أسفل أرضية مؤخرة المقصورة"
+      }
+    },
+    {
+      "id": "int-waste-tank",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Waste tank",
+        "ar": "خزان الصرف"
+      },
+      "short": {
+        "en": "Collects the waste from the vacuum toilets.",
+        "ar": "يجمع الفضلات من مراحيض التفريغ."
+      },
+      "details": {
+        "en": [
+          "The vacuum toilets draw waste through pipes into this sealed tank. It is emptied on the ground through the lavatory service panel, then rinsed and given a fresh chemical charge.",
+          "Its level is monitored so that the toilets are not used once it is full. The tank's position in this view is approximate."
+        ],
+        "ar": [
+          "تسحب مراحيض التفريغ الفضلات عبر الأنابيب إلى هذا الخزان المحكم، ويُفرَّغ على الأرض عبر لوحة خدمة دورات المياه، ثم يُشطف ويُعاد شحنه بالمادة الكيميائية.",
+          "ويُراقَب مستواه حتى لا تُستخدم المراحيض بعد امتلائه، وموضع الخزان في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Under the aft cabin floor",
+        "ar": "أسفل أرضية مؤخرة المقصورة"
+      }
+    },
+    {
+      "id": "int-fire-extinguishers",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "Engine and APU fire bottles",
+        "ar": "قوارير إطفاء حريق المحركين ووحدة APU"
+      },
+      "short": {
+        "en": "Two extinguisher bottles that can discharge into either engine; the second also serves the APU.",
+        "ar": "قارورتا إطفاء يمكن تفريغهما في أي من المحركين، والثانية تخدم وحدة APU أيضاً."
+      },
+      "details": {
+        "en": [
+          "The G500 has a shared fire-extinguishing system: one bottle can discharge into the left or the right engine, and the other into either engine or the APU. That gives two shots for each engine and one for the APU (EASA).",
+          "Because one bottle serves several fire zones, EASA set a special condition on the plumbing and wiring: on other aircraft, pipes and connectors had been found crossed between left and right, so the GVII's connections must be designed and checked so that they cannot be mixed up (EASA special condition E-41). Their position in this view is approximate."
+        ],
+        "ar": [
+          "في G500 نظام إطفاء مشترك، فإحدى القارورتين يمكن تفريغها في المحرك الأيسر أو الأيمن، والأخرى في أي من المحركين أو في وحدة APU، فيكون لكل محرك دفعتا إطفاء ولوحدة APU دفعة واحدة (EASA).",
+          "ولأن القارورة الواحدة تخدم عدة مناطق حريق، وضعت EASA شرطاً خاصاً لتمديدات الأنابيب والأسلاك، إذ وُجدت في طائرات أخرى أنابيب وموصلات مبدّلة بين اليسار واليمين، فيجب أن تُصمم وصلات GVII وتُفحص بحيث يستحيل الخلط بينها (الشرط الخاص E-41 من EASA). وموضعهما في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Rear fuselage",
+        "ar": "مؤخرة جسم الطائرة"
+      }
+    },
+    {
+      "id": "int-fire-detection",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "Fire and smoke detection",
+        "ar": "كشف الحريق والدخان (Fire and Smoke Detection)"
+      },
+      "short": {
+        "en": "Fire detectors in the engine core and APU compartments, and smoke detectors in the lavatories.",
+        "ar": "كواشف حريق في حجرتي قلب المحركين وحجرة وحدة APU، وكواشف دخان في دورات المياه."
+      },
+      "details": {
+        "en": [
+          "Each engine's core compartment is a designated fire zone, watched by fire detectors and protected by the shared fire bottles; the APU compartment is protected the same way. The fan section is classed as a flammable-fluid leakage zone rather than a fire zone, and the thrust reverser actuator compartment behind the firewall has no detector; in both cases EASA accepted compensating design features (equivalent safety findings E-12 and E-33).",
+          "In the cabin the lavatories have smoke detectors, and a lavatory fire extinguisher is optional equipment (FAA MMEL comment log). Pulling an engine fire handle closes that engine's fuel and bleed shutoff valves before a bottle is fired. Positions in this view are approximate."
+        ],
+        "ar": [
+          "تُعدّ حجرة قلب كل محرك منطقة حريق محددة (Designated Fire Zone) تراقبها كواشف الحريق وتحميها قوارير الإطفاء المشتركة، وتُحمى حجرة وحدة APU بالطريقة نفسها. أما قسم المروحة فمصنَّف منطقةً لاحتمال تسرّب السوائل القابلة للاشتعال لا منطقة حريق، وحجرة مشغّلات عاكس الدفع خلف الجدار الناري لا كاشف فيها، وفي الحالتين قبلت EASA ميزات تصميمية تعويضية (نتيجتا السلامة المكافئة E-12 وE-33).",
+          "وفي المقصورة تحتوي دورات المياه على كواشف دخان، أما طفاية الحريق في دورة المياه فتجهيز اختياري (سجل ملاحظات MMEL الصادر عن FAA). وعند سحب مقبض حريق المحرك تُغلَق صمامات قطع الوقود والهواء المسحوب لذلك المحرك قبل تفريغ القارورة. والمواقع في هذا العرض تقريبية."
+        ]
+      },
+      "location": {
+        "en": "Engine nacelles, APU compartment and lavatories",
+        "ar": "كنّتا المحركين وحجرة وحدة APU ودورات المياه"
+      }
+    },
+    {
+      "id": "hyd-left-edp",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Left engine-driven pump",
+        "ar": "المضخة اليسرى المُدارة بالمحرك (EDP)"
+      },
+      "short": {
+        "en": "Pressurises the left hydraulic system whenever engine 1 is running.",
+        "ar": "تضغط النظام الهيدروليكي الأيسر كلما كان المحرك رقم 1 يعمل."
+      },
+      "details": {
+        "en": [
+          "The pump is mounted on the accessory gearbox of the left engine and turns whenever the engine turns. It draws fluid from the left reservoir and delivers it under pressure to the left system's users.",
+          "Hydraulic power moves the flight-control surfaces, the landing gear and the thrust reversers. The flight control computers command each actuator electrically and watch it all the time; an actuator that misbehaves is switched to a damped bypass so that it cannot fight the others (FAA airworthiness directive 2020-02-18)."
+        ],
+        "ar": [
+          "تُركّب المضخة على صندوق التروس الملحقة بالمحرك الأيسر فتدور كلما دار المحرك، وتسحب السائل من الخزان الأيسر وتدفعه تحت الضغط إلى مستخدمي النظام الأيسر.",
+          "تحرك القدرة الهيدروليكية أسطح التحكم في الطيران وعجلات الهبوط وعاكسي الدفع، وترسل حواسيب التحكم في الطيران أوامرها إلى كل مشغّل كهربائياً وتراقبه باستمرار، فإذا أساء أحد المشغّلات العمل نُقل إلى وضع التجاوز المخمَّد حتى لا يتعارض مع غيره (توجيه الصلاحية 2020-02-18 من FAA)."
+        ]
+      },
+      "location": {
+        "en": "Engine 1 accessory gearbox",
+        "ar": "صندوق التروس الملحقة بالمحرك رقم 1"
+      }
+    },
+    {
+      "id": "hyd-right-edp",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Right engine-driven pump",
+        "ar": "المضخة اليمنى المُدارة بالمحرك (EDP)"
+      },
+      "short": {
+        "en": "Pressurises the right hydraulic system whenever engine 2 is running.",
+        "ar": "تضغط النظام الهيدروليكي الأيمن كلما كان المحرك رقم 2 يعمل."
+      },
+      "details": {
+        "en": [
+          "This pump is mounted on the gearbox of the right engine and supplies the right system. The two systems are kept separate, with their own pumps, reservoirs and lines, so a leak in one cannot drain the other.",
+          "With one pump on each engine, losing an engine still leaves one system pressurised. The thrust reverser on each engine is operated hydraulically and controlled electrically (EASA)."
+        ],
+        "ar": [
+          "تُركّب هذه المضخة على صندوق تروس المحرك الأيمن وتغذي النظام الأيمن، ويبقى النظامان منفصلين بمضخاتهما وخزاناتهما وخطوطهما، فلا يستنزف التسرب في أحدهما الآخر.",
+          "ومع وجود مضخة على كل محرك، يبقى أحد النظامين مضغوطاً عند تعطل أحد المحركين، ويعمل عاكس الدفع في كل محرك هيدروليكياً ويُتحكم فيه كهربائياً (EASA)."
+        ]
+      },
+      "location": {
+        "en": "Engine 2 accessory gearbox",
+        "ar": "صندوق التروس الملحقة بالمحرك رقم 2"
+      }
+    },
+    {
+      "id": "hyd-left-reservoir",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Left system reservoir",
+        "ar": "خزان النظام الأيسر"
+      },
+      "short": {
+        "en": "Stores the hydraulic fluid of the left system.",
+        "ar": "يخزّن السائل الهيدروليكي للنظام الأيسر."
+      },
+      "details": {
+        "en": [
+          "Each system has its own reservoir, which holds the fluid, allows for its expansion as it warms and keeps a steady supply for the pump. Fluid returning from the actuators flows back into it.",
+          "The approved hydraulic fluid is set out in the aircraft's manuals (EASA). The fluid level is shown to the crew and checked during servicing. The reservoir's position in this view is approximate."
+        ],
+        "ar": [
+          "لكل نظام خزانه الخاص الذي يحفظ السائل ويستوعب تمدده عند ارتفاع حرارته ويؤمّن إمداداً ثابتاً للمضخة، ويعود إليه السائل الراجع من المشغّلات.",
+          "يُحدَّد السائل الهيدروليكي المعتمد في أدلة الطائرة (EASA)، ويُعرض مستوى السائل للطاقم ويُفحص أثناء الخدمة، وموضع الخزان في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Rear fuselage, behind the aft pressure bulkhead",
+        "ar": "مؤخرة جسم الطائرة خلف حاجز الضغط الخلفي"
+      }
+    },
+    {
+      "id": "hyd-right-reservoir",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Right system reservoir",
+        "ar": "خزان النظام الأيمن"
+      },
+      "short": {
+        "en": "Stores the hydraulic fluid of the right system.",
+        "ar": "يخزّن السائل الهيدروليكي للنظام الأيمن."
+      },
+      "details": {
+        "en": [
+          "The right reservoir supplies the right engine-driven pump. Keeping the two reservoirs separate means that a leak empties only one system.",
+          "Before flight the crew checks the hydraulic quantities on the system pages of the flight deck displays. The reservoir's position in this view is approximate."
+        ],
+        "ar": [
+          "يغذي الخزان الأيمن المضخة اليمنى المُدارة بالمحرك، وفصل الخزانين يعني أن التسرب لا يُفرغ إلا نظاماً واحداً.",
+          "وقبل الطيران يتحقق الطاقم من كميات السائل الهيدروليكي في صفحات الأنظمة على شاشات قمرة القيادة، وموضع الخزان في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Rear fuselage, behind the aft pressure bulkhead",
+        "ar": "مؤخرة جسم الطائرة خلف حاجز الضغط الخلفي"
+      }
+    },
+    {
+      "id": "hyd-aux-pump",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Auxiliary hydraulic pump",
+        "ar": "المضخة الهيدروليكية المساعدة (Auxiliary Pump)"
+      },
+      "short": {
+        "en": "An electric pump on the left system that gives hydraulic pressure with the engines stopped and backs up the left engine-driven pump.",
+        "ar": "مضخة كهربائية على النظام الأيسر توفر الضغط الهيدروليكي والمحركان متوقفان، وتدعم المضخة المُدارة بالمحرك الأيسر."
+      },
+      "details": {
+        "en": [
+          "Besides the two engine-driven pumps, the left system has an electrically driven auxiliary pump. On the ground it gives hydraulic pressure with the engines stopped, for example for braking and maintenance, and in flight it is a back-up source for the left system.",
+          "Both systems normally run at 3,000 psi. The auxiliary pump draws on the left reservoir and is controlled from the overhead touch screens. Its position in this view is approximate. Aviation Week reported this back-up arrangement at the G500/G600 launch; the G650 has the same pair."
+        ],
+        "ar": [
+          "إلى جانب المضختين المُدارتين بالمحركين، في النظام الأيسر مضخة مساعدة تُدار كهربائياً. فعلى الأرض توفر الضغط الهيدروليكي والمحركان متوقفان، مثلاً للكبح وأعمال الصيانة، وفي الجو هي مصدر احتياطي للنظام الأيسر.",
+          "ويعمل النظامان عادة بضغط 3,000 رطل/بوصة²، وتسحب المضخة المساعدة السائل من خزان النظام الأيسر ويُتحكَّم فيها من شاشات اللمس العلوية. وموقعها في هذا العرض تقريبي. وقد ذكرت مجلة Aviation Week هذا الترتيب الاحتياطي عند إطلاق G500 وG600، ولطائرة G650 الزوج نفسه."
+        ]
+      },
+      "location": {
+        "en": "Rear fuselage, next to the left reservoir",
+        "ar": "الجزء الخلفي من جسم الطائرة بجوار الخزان الأيسر"
+      }
+    },
+    {
+      "id": "hyd-ptu",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Power transfer unit (PTU)",
+        "ar": "وحدة نقل القدرة (PTU)"
+      },
+      "short": {
+        "en": "Lets the right hydraulic system pressurise the left one without any fluid passing between them.",
+        "ar": "تسمح للنظام الهيدروليكي الأيمن بضغط النظام الأيسر دون انتقال أي سائل بينهما."
+      },
+      "details": {
+        "en": [
+          "The PTU couples a hydraulic motor driven by right-system pressure to a pump on the left system. If the left engine or its pump is lost, it keeps the left system's users, such as the landing gear and brakes, working.",
+          "Only power crosses between the systems, never fluid, so a leak in one still cannot drain the other. Its position in this view is approximate. Aviation Week reported this back-up arrangement at the G500/G600 launch; the G650 has the same pair."
+        ],
+        "ar": [
+          "تربط وحدة نقل القدرة محركاً هيدروليكياً يديره ضغط النظام الأيمن بمضخة على النظام الأيسر، فإذا فُقد المحرك الأيسر أو مضخته واصلت مستخدمات النظام الأيسر، مثل عجلات الهبوط والمكابح، عملها.",
+          "ولا تنتقل بين النظامين إلا القدرة دون السائل، فيبقى التسرب في أحدهما عاجزاً عن تفريغ الآخر. وموقعها في هذا العرض تقريبي. وقد ذكرت مجلة Aviation Week هذا الترتيب الاحتياطي عند إطلاق G500 وG600، ولطائرة G650 الزوج نفسه."
+        ]
+      },
+      "location": {
+        "en": "Rear fuselage, between the reservoirs",
+        "ar": "الجزء الخلفي من جسم الطائرة بين الخزانين"
+      }
+    },
+    {
+      "id": "hyd-aileron-actuators",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Aileron actuators",
+        "ar": "مشغّلات الجنيحات"
+      },
+      "short": {
+        "en": "Hydraulic actuators that move each aileron on command from the flight control computers.",
+        "ar": "مشغّلات هيدروليكية تحرك كل جنيح بأوامر من حواسيب التحكم في الطيران."
+      },
+      "details": {
+        "en": [
+          "Each aileron is driven by more than one actuator, so a single failure does not leave it uncontrolled. The actuators receive electrical commands from the flight control computers; there is no cable from the sidestick.",
+          "If the computers detect a fault, they put the surface into damped bypass: it is free to move, but its motion is damped, which protects the wing from flutter (FAA airworthiness directive 2020-02-18)."
+        ],
+        "ar": [
+          "يتحرك كل جنيح بأكثر من مشغّل واحد، فلا يتركه عطل منفرد بلا تحكم، وتتلقى المشغّلات أوامرها كهربائياً من حواسيب التحكم في الطيران، فلا كابل يصلها بعصا التحكم الجانبية.",
+          "وإذا اكتشفت الحواسيب عطلاً وضعت السطح في وضع التجاوز المخمَّد، فيتحرك بحرية لكن حركته مخمَّدة، مما يحمي الجناح من الرفرفة (Flutter) (توجيه الصلاحية 2020-02-18 من FAA)."
+        ]
+      },
+      "location": {
+        "en": "Inside each wing, ahead of the aileron",
+        "ar": "داخل كل جناح أمام الجنيح"
+      }
+    },
+    {
+      "id": "hyd-spoiler-actuators",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Spoiler actuators",
+        "ar": "مشغّلات مُفسدات الرفع"
+      },
+      "short": {
+        "en": "One hydraulic actuator under each spoiler panel.",
+        "ar": "مشغّل هيدروليكي واحد أسفل كل لوح من ألواح مُفسدات الرفع."
+      },
+      "details": {
+        "en": [
+          "Each spoiler panel is raised by its own actuator. The flight control computers use the panels as speed brakes in flight, as ground spoilers after touchdown and to help the ailerons in roll.",
+          "The actuators sit in the wing just ahead of the flaps, between the rear spar and the flap. Like the other surfaces, a faulty panel can be shut down by the computers."
+        ],
+        "ar": [
+          "يرتفع كل لوح من ألواح مُفسدات الرفع بمشغّله الخاص، وتستخدم حواسيب التحكم في الطيران الألواح كوابحَ هوائية أثناء الطيران، ومُفسدات أرضية بعد ملامسة المدرج، ولمساعدة الجنيحات في الميلان.",
+          "تقع المشغّلات داخل الجناح أمام القلابات مباشرة بين العارضة الخلفية والقلاب، وكما في الأسطح الأخرى، يمكن للحواسيب إيقاف أي لوح معطل."
+        ]
+      },
+      "location": {
+        "en": "Inside each wing, ahead of the flaps",
+        "ar": "داخل كل جناح أمام القلابات"
+      }
+    },
+    {
+      "id": "hyd-elevator-actuators",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Elevator actuators",
+        "ar": "مشغّلات الروافع"
+      },
+      "short": {
+        "en": "Hydraulic actuators inside the tailplane that move the elevators.",
+        "ar": "مشغّلات هيدروليكية داخل المثبت الأفقي تحرك الروافع."
+      },
+      "details": {
+        "en": [
+          "The elevators are at the top of the T-tail, so the hydraulic lines and control wiring run up through the fin to reach these actuators.",
+          "In normal mode the flight control computers combine the pilot's pitch command with the envelope protections, the angle-of-attack limiter and the high-speed protection, and act on the aircraft through these actuators."
+        ],
+        "ar": [
+          "تقع الروافع في أعلى الذيل ذي الشكل T، لذا تصعد الخطوط الهيدروليكية وأسلاك التحكم عبر الزعنفة لتصل إلى هذه المشغّلات.",
+          "وفي الوضع العادي تجمع حواسيب التحكم في الطيران بين أمر الطيار للميل الطولي وحمايات حدود الطيران، أي محدِّد زاوية الهجوم وحماية السرعة العالية، وتؤثر في الطائرة عبر هذه المشغّلات."
+        ]
+      },
+      "location": {
+        "en": "Inside the horizontal stabiliser",
+        "ar": "داخل المثبت الأفقي"
+      }
+    },
+    {
+      "id": "hyd-rudder-actuators",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Rudder actuators",
+        "ar": "مشغّلات الدفة"
+      },
+      "short": {
+        "en": "Hydraulic actuators in the fin that move the rudder.",
+        "ar": "مشغّلات هيدروليكية في الزعنفة تحرك الدفة."
+      },
+      "details": {
+        "en": [
+          "The pedals and the yaw-damping functions of the flight control computers command the rudder through these actuators.",
+          "They must be strong enough to hold full rudder against an engine failure at low speed, the most demanding case for the rudder."
+        ],
+        "ar": [
+          "تأمر الدواساتُ ووظائفُ تخميد الانعراج في حواسيب التحكم في الطيران الدفةَ عبر هذه المشغّلات.",
+          "ويجب أن تكون قوية بما يكفي لتثبيت الدفة عند أقصى انحراف لمواجهة تعطل أحد المحركين عند السرعة المنخفضة، وهي أصعب حالة تواجهها الدفة."
+        ]
+      },
+      "location": {
+        "en": "Inside the fin, near the rudder hinge",
+        "ar": "داخل الزعنفة قرب مفصلة الدفة"
+      }
+    },
+    {
+      "id": "hyd-ebha",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Electric backup hydraulic actuators (EBHA)",
+        "ar": "المشغّلات الهيدروليكية ذات الاحتياط الكهربائي (EBHA)"
+      },
+      "short": {
+        "en": "Surface actuators that run on aircraft hydraulic pressure but carry their own electric pump, so they keep working if hydraulic pressure is lost.",
+        "ar": "مشغّلات لأسطح التحكم تعمل بالضغط الهيدروليكي للطائرة، لكنها تحمل مضخة كهربائية خاصة بها فتواصل العمل إذا فُقد الضغط الهيدروليكي."
+      },
+      "details": {
+        "en": [
+          "Parker Aerospace, which supplies the GVII family's fly-by-wire actuation, describes it as a digital flight control system with electric backup hydraulic actuators, and the G500 shares this architecture with the G600. In normal operation an EBHA works like the other servo actuators, powered by one of the aircraft's hydraulic systems and commanded by the flight control computers.",
+          "Inside each EBHA an electric motor drives a small pump. If the hydraulic system that feeds it loses pressure, the actuator switches to this backup mode and keeps moving its surface on electrical power alone. It is one of the layers that keep a fly-by-wire aircraft with no mechanical back-up controllable after hydraulic failures. Gulfstream does not publish which surfaces carry one; the positions in this view follow the G650 arrangement and are approximate."
+        ],
+        "ar": [
+          "تصف شركة باركر للفضاء الجوي (Parker Aerospace)، المورِّدة لمنظومة تشغيل أسطح التحكم في عائلة GVII، هذه المنظومة بأنها نظام تحكم رقمي في الطيران مزوّد بمشغّلات هيدروليكية ذات احتياط كهربائي، وتشترك G500 في هذه البنية مع G600. وفي التشغيل العادي يعمل هذا المشغّل مثل المشغّلات المؤازرة الأخرى، إذ يستمد قدرته من أحد النظامين الهيدروليكيين في الطائرة وتصدر إليه الأوامر من حواسيب التحكم في الطيران.",
+          "يحتوي كل مشغّل من هذا النوع على محرك كهربائي يدير مضخة صغيرة، فإذا فقد النظام الهيدروليكي المغذّي له ضغطه انتقل المشغّل إلى وضع الاحتياط وواصل تحريك السطح بالطاقة الكهربائية وحدها. وهذه إحدى طبقات الحماية التي تُبقي الطائرة المزوّدة بالتحكم الكهربائي دون احتياط ميكانيكي قابلة للتحكم بعد الأعطال الهيدروليكية. ولا تنشر غلف ستريم الأسطح التي تحمل هذه المشغّلات، فمواقعها في هذا العرض تتبع ترتيب G650 وهي تقريبية."
+        ]
+      },
+      "location": {
+        "en": "Primary flight-control surfaces (positions approximate)",
+        "ar": "أسطح التحكم الرئيسية (المواقع تقريبية)"
+      }
+    },
+    {
+      "id": "hyd-reverser-actuators",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Thrust reverser actuators",
+        "ar": "مشغّلات عاكسي الدفع"
+      },
+      "short": {
+        "en": "Hydraulic actuators that deploy each engine's thrust reverser after landing.",
+        "ar": "مشغّلات هيدروليكية تفتح عاكس الدفع في كل محرك بعد الهبوط."
+      },
+      "details": {
+        "en": [
+          "The thrust reversers are built by NORDAM, operated hydraulically and controlled electrically (EASA). They are part of the nacelle, not of the engine: Pratt & Whitney Canada ran its engine endurance test with substitute ducts instead of the actual reverser.",
+          "The actuators sit in the thrust reverser actuation system (TRAS) compartment behind the engine firewall. That compartment has no fire detector, so Gulfstream had to show extra fire resistance and very limited fluid release as compensation (EASA equivalent safety finding E-33)."
+        ],
+        "ar": [
+          "عاكسا الدفع من صنع شركة NORDAM، ويعملان هيدروليكياً ويُتحكم فيهما كهربائياً (EASA)، وهما جزء من غلاف المحرك لا من المحرك نفسه، إذ أجرت برات آند ويتني كندا اختبار التحمل للمحرك بقنوات بديلة بدلاً من العاكس الفعلي.",
+          "تقع المشغّلات في حجرة نظام تشغيل عاكس الدفع (TRAS) خلف الجدار الناري للمحرك، ولا يوجد في هذه الحجرة كاشف حريق، لذا كان على غلف ستريم أن تثبت مقاومة أعلى للحريق وتسرباً محدوداً جداً للسوائل تعويضاً عن ذلك (نتيجة الأمان المكافئ E-33 من EASA)."
+        ]
+      },
+      "location": {
+        "en": "Rear part of each engine nacelle",
+        "ar": "الجزء الخلفي من غلاف كل محرك"
+      }
+    },
+    {
+      "id": "hyd-gear-actuators",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Landing gear actuators",
+        "ar": "مشغّلات عجلات الهبوط"
+      },
+      "short": {
+        "en": "Hydraulic actuators that retract and extend the main and nose landing gear.",
+        "ar": "مشغّلات هيدروليكية تطوي عجلات الهبوط الرئيسية والأمامية وتنزلها."
+      },
+      "details": {
+        "en": [
+          "A retraction actuator swings each main gear leg inboard into its bay, and locks hold the gear in the up and down positions. A separate actuator retracts the nose gear into its well under the flight deck.",
+          "If normal hydraulic power is lost, the alternate extension releases the locks and the gear falls and locks down under its own weight and the airflow, as required on all transport aircraft."
+        ],
+        "ar": [
+          "يدير مشغّل الطي كل ساق من سيقان العجلات الرئيسية نحو الداخل إلى تجويفها، وتثبّت الأقفال العجلات في وضعي الطي والإنزال. ويطوي مشغّل منفصل عجلات الهبوط الأمامية إلى تجويفها أسفل قمرة القيادة.",
+          "وإذا فُقدت القدرة الهيدروليكية العادية يحرر نظام الإنزال البديل الأقفال، فتنزل العجلات وتُقفل بفعل وزنها وتيار الهواء، كما يُشترط في جميع طائرات النقل."
+        ]
+      },
+      "location": {
+        "en": "Main gear legs and nose gear well",
+        "ar": "سيقان العجلات الرئيسية وتجويف العجلات الأمامية"
+      }
+    },
+    {
+      "id": "hyd-brakes",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Wheel brakes and autobrake",
+        "ar": "مكابح العجلات والكبح الآلي (Autobrake)"
+      },
+      "short": {
+        "en": "Carbon brakes on the four main wheels, controlled by wire, with anti-skid, autobrake, and tyre-pressure and brake-temperature monitoring.",
+        "ar": "مكابح كربونية على العجلات الرئيسية الأربع يُتحكَّم فيها كهربائياً، مع منع الانزلاق والكبح الآلي ومراقبة ضغط الإطارات وحرارة المكابح."
+      },
+      "details": {
+        "en": [
+          "Meggitt (now part of Parker) supplies the G500's wheels and its compact carbon brakes. The brakes are controlled by wire: pressing the tops of the rudder pedals sends an electrical signal to the brake control system, which sets the brake pressure on each wheel and releases any wheel that starts to skid. An automatic braking mode, selected on the touch screens, holds a chosen deceleration from touchdown.",
+          "The same system monitors tyre pressure and sends brake temperatures to the flight deck displays. The main tyres are H34 × 9.5 R18 at 223 psi (EASA), and the flight manual warns that touching down faster than 195 knots groundspeed exceeds the tyre speed limit (FAA airworthiness directive 2022-10-05)."
+        ],
+        "ar": [
+          "تورّد شركة ميغيت (Meggitt)، التي أصبحت جزءاً من باركر، عجلات G500 ومكابحها الكربونية المدمجة. ويُتحكَّم في المكابح كهربائياً (Brake-by-Wire): فالضغط على الجزء العلوي من دواسات الدفة يرسل إشارة كهربائية إلى نظام التحكم في الكبح، الذي يضبط ضغط الكبح على كل عجلة ويحرّر أي عجلة تبدأ في الانزلاق. ويُختار الكبح الآلي من شاشات اللمس ليحافظ على معدل تباطؤ محدد منذ لحظة ملامسة المدرج.",
+          "ويراقب النظام نفسه ضغط الإطارات ويرسل حرارة المكابح إلى شاشات قمرة القيادة. والإطارات الرئيسية من مقاس H34 × 9.5 R18 بضغط 223 رطلاً/بوصة² (EASA)، ويحذّر دليل الطيران من أن ملامسة المدرج بسرعة أرضية تزيد على 195 عقدة تتجاوز حد سرعة الإطارات (توجيه الصلاحية 2022-10-05 من FAA)."
+        ]
+      },
+      "location": {
+        "en": "Main wheels",
+        "ar": "العجلات الرئيسية"
+      }
+    },
+    {
+      "id": "hyd-nose-steering",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Nose wheel steering",
+        "ar": "توجيه العجلة الأمامية"
+      },
+      "short": {
+        "en": "Turns the nose wheels for taxiing, commanded by the tiller and the rudder pedals.",
+        "ar": "يدير العجلتين الأماميتين أثناء السير على الأرض بأوامر من مقبض التوجيه ودواسات الدفة."
+      },
+      "details": {
+        "en": [
+          "A steering actuator on the nose gear leg turns the wheels. The tiller is used for tight turns while taxiing; through the rudder pedals the steering can command up to ±40° at low groundspeed, reducing progressively to ±7° as the aircraft accelerates (FAA Flight Standardization Board report).",
+          "For towing, the steering is disengaged so that the tug can turn the nose gear without fighting the system."
+        ],
+        "ar": [
+          "يدير مشغّل التوجيه المركّب على ساق العجلات الأمامية العجلتين. ويُستخدم مقبض التوجيه (Tiller) للمنعطفات الحادة أثناء السير، أما عبر دواسات الدفة فيمكن أن يصل أمر التوجيه إلى ±40° عند السرعات الأرضية المنخفضة، ثم يتناقص تدريجياً إلى ±7° مع تسارع الطائرة (تقرير مجلس التوحيد القياسي للطيران التابع لـ FAA).",
+          "وعند القطر يُفصل التوجيه حتى تستطيع القاطرة إدارة العجلات الأمامية دون مقاومة من النظام."
+        ]
+      },
+      "location": {
+        "en": "Nose gear leg",
+        "ar": "ساق العجلات الأمامية"
+      }
+    },
+    {
+      "id": "hyd-left-lines",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Left system lines",
+        "ar": "خطوط النظام الأيسر"
+      },
+      "short": {
+        "en": "Pipes that carry the left system's fluid from the pump to the actuators and back.",
+        "ar": "أنابيب تنقل سائل النظام الأيسر من المضخة إلى المشغّلات وتعيده."
+      },
+      "details": {
+        "en": [
+          "Pressure lines carry the fluid from the engine-driven pump through the pylon into the tail; from there lines run up the fin to the tail surfaces and forward under the cabin floor to the wings and the landing gear. Return lines bring the fluid back to the reservoir.",
+          "Lines of the two systems are kept apart as far as possible, so that damage in one area cannot take out both. The routing in this view is simplified."
+        ],
+        "ar": [
+          "تنقل خطوط الضغط السائل من المضخة المُدارة بالمحرك عبر الدعامة إلى الذيل، ومن هناك تصعد الخطوط في الزعنفة إلى أسطح الذيل وتمتد أماماً أسفل أرضية المقصورة إلى الجناحين وعجلات الهبوط، وتعيد خطوط الرجوع السائل إلى الخزان.",
+          "وتُباعد خطوط النظامين قدر الإمكان حتى لا يعطّلهما ضرر في منطقة واحدة معاً، ومسار الخطوط في هذا العرض مبسّط."
+        ]
+      }
+    },
+    {
+      "id": "hyd-right-lines",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Right system lines",
+        "ar": "خطوط النظام الأيمن"
+      },
+      "short": {
+        "en": "Pipes that carry the right system's fluid from the pump to the actuators and back.",
+        "ar": "أنابيب تنقل سائل النظام الأيمن من المضخة إلى المشغّلات وتعيده."
+      },
+      "details": {
+        "en": [
+          "The right system follows the same pattern from the right engine: through the right pylon into the tail, up the fin and forward to the wings.",
+          "Because the flight control surfaces are driven by more than one actuator, hydraulic power reaches them by separate paths. The routing in this view is simplified."
+        ],
+        "ar": [
+          "يتبع النظام الأيمن النمط نفسه انطلاقاً من المحرك الأيمن: عبر الدعامة اليمنى إلى الذيل، ثم صعوداً في الزعنفة وأماماً إلى الجناحين.",
+          "ولأن أسطح التحكم في الطيران تتحرك بأكثر من مشغّل، تصلها القدرة الهيدروليكية عبر مسارات منفصلة، ومسار الخطوط في هذا العرض مبسّط."
+        ]
+      }
+    },
+    {
+      "id": "hyd-service-panel",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Hydraulic service point",
+        "ar": "نقطة خدمة النظام الهيدروليكي"
+      },
+      "short": {
+        "en": "Where ground crews check and replenish the hydraulic fluid.",
+        "ar": "المكان الذي يفحص فيه الفنيون السائل الهيدروليكي ويعيدون تعبئته."
+      },
+      "details": {
+        "en": [
+          "Ground crews check the reservoir levels and add fluid here with a servicing cart, which keeps air and dirt out of the system.",
+          "Only the fluid specified in the aircraft's manuals may be used, because the wrong fluid damages the seals. Its position in this view is approximate."
+        ],
+        "ar": [
+          "يفحص الفنيون هنا مستويات الخزانين ويضيفون السائل بعربة خدمة، مما يمنع دخول الهواء والأوساخ إلى النظام.",
+          "ولا يُستخدم إلا السائل المحدد في أدلة الطائرة، لأن السائل الخاطئ يُتلف موانع التسرب، وموضع النقطة في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Lower rear fuselage",
+        "ar": "الجزء السفلي من مؤخرة جسم الطائرة"
+      }
+    },
+    {
+      "id": "fuel-wing-tanks",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Wing fuel tanks",
+        "ar": "خزانات الوقود في الجناحين"
+      },
+      "short": {
+        "en": "Integral tanks in the wings that hold up to 13,721 kg (30,250 lb) of fuel.",
+        "ar": "خزانات مدمجة في الجناحين تتسع لما يصل إلى 13,721 كغ (30,250 رطلاً) من الوقود."
+      },
+      "details": {
+        "en": [
+          "The fuel is carried in the sealed wing boxes, left and right. The G500 holds up to 13,721 kg (30,250 lb), against 11,499 kg (25,350 lb) in the G400 (Gulfstream).",
+          "Approved fuels include Jet A, Jet A-1, JP-8, JP-5, TS-1, RT and China's No. 3 jet fuel (EASA). The fuel quantity management system compares the two sides and warns of an imbalance, which would make the aircraft roll."
+        ],
+        "ar": [
+          "يُحمل الوقود في صندوقي الجناحين المحكمين الأيسر والأيمن، وتتسع G500 لما يصل إلى 13,721 كغ (30,250 رطلاً) مقابل 11,499 كغ (25,350 رطلاً) في G400 (غلف ستريم).",
+          "تشمل أنواع الوقود المعتمدة Jet A وJet A-1 وJP-8 وJP-5 وTS-1 وRT ووقود الطائرات الصيني رقم 3 (EASA)، ويقارن نظام إدارة كمية الوقود بين الجانبين وينبّه إلى أي اختلال في التوازن قد يجعل الطائرة تميل."
+        ]
+      },
+      "location": {
+        "en": "Inside each wing",
+        "ar": "داخل كل جناح"
+      }
+    },
+    {
+      "id": "fuel-boost-pumps",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Fuel boost pumps",
+        "ar": "مضخات تعزيز الوقود (Boost Pumps)"
+      },
+      "short": {
+        "en": "Electric pumps inside the tanks that deliver fuel to the engines.",
+        "ar": "مضخات كهربائية داخل الخزانات توصل الوقود إلى المحركين."
+      },
+      "details": {
+        "en": [
+          "The boost pumps push fuel from the tanks to the engines at positive pressure. On the engine, the PW800 control system includes its own integrated fuel pump with fuel metering and filtering (EASA engine data sheet).",
+          "Because the pumps run inside the tanks, they must never become an ignition source. After pumps with misassembled impellers were found in production, the FAA required an inspection of each pump's impeller shaft key and the marking of the pumps that pass (airworthiness directive 2024-05-04)."
+        ],
+        "ar": [
+          "تدفع مضخات التعزيز الوقود من الخزانات إلى المحركين بضغط موجب، وعلى المحرك نفسه يضم نظام التحكم في PW800 مضخة وقود مدمجة مع قياس الوقود وترشيحه (وثيقة بيانات المحرك من EASA).",
+          "ولأن المضخات تعمل داخل الخزانات، يجب ألا تصبح مصدراً للاشتعال أبداً، وبعد العثور على مضخات ذات دفّاعات (Impellers) مُجمَّعة بشكل خاطئ أثناء الإنتاج، اشترطت FAA فحص خابور عمود الدفّاع في كل مضخة ووسم المضخات السليمة (توجيه الصلاحية 2024-05-04)."
+        ]
+      },
+      "location": {
+        "en": "Inboard part of each wing tank",
+        "ar": "الجزء الداخلي من كل خزان جناح"
+      }
+    },
+    {
+      "id": "fuel-quantity-probes",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Fuel quantity probes",
+        "ar": "مجسات كمية الوقود"
+      },
+      "short": {
+        "en": "Probes inside the tanks that measure the fuel for the quantity management system.",
+        "ar": "مجسات داخل الخزانات تقيس الوقود لنظام إدارة كمية الوقود."
+      },
+      "details": {
+        "en": [
+          "Probes spread through each tank measure the fuel level. The fuel quantity management system (FQMS) turns their readings into quantities, shown on the overhead touch screens and on the touch-screen controllers. Their signals are processed by a fuel quantity signal conditioner, whose FQMS software is updated as a whole (FAA).",
+          "On early G500s, probe drift and an over-current condition could make the two displays disagree. The FQMS software was updated across the fleet, and the FAA then withdrew the directive it had proposed (2021)."
+        ],
+        "ar": [
+          "تقيس مجسات موزعة داخل كل خزان مستوى الوقود، ويحوّل نظام إدارة كمية الوقود (FQMS) قراءاتها إلى كميات تُعرض على شاشات اللمس العلوية وشاشات التحكم باللمس. وتعالج إشاراتها وحدةُ تكييف إشارات كمية الوقود (Fuel Quantity Signal Conditioner)، ويُحدَّث برنامج نظام إدارة الوقود فيها كاملاً (FAA).",
+          "وفي طائرات G500 الأولى كان انحراف المجسات وحالة تيار زائد قد يُحدثان اختلافاً بين العرضين، فحُدّث برنامج النظام في الأسطول كله، ثم سحبت FAA التوجيه الذي كانت قد اقترحته (2021)."
+        ]
+      },
+      "location": {
+        "en": "Inside the wing tanks",
+        "ar": "داخل خزانات الجناحين"
+      }
+    },
+    {
+      "id": "fuel-crossfeed-valve",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Crossfeed valve",
+        "ar": "صمام التغذية المتقاطعة (Crossfeed)"
+      },
+      "short": {
+        "en": "Connects the left and right feed lines so that either tank can feed either engine.",
+        "ar": "يصل خطي التغذية الأيسر والأيمن، فيستطيع أي خزان تغذية أي من المحركين."
+      },
+      "details": {
+        "en": [
+          "Normally each tank feeds the engine on its own side. Opening the crossfeed lets one tank feed both engines, which the crew uses to correct a fuel imbalance or after an engine failure.",
+          "An imbalance between the wings creates a rolling moment, so it is monitored and the crew is alerted. The valve's position in this view is approximate."
+        ],
+        "ar": [
+          "في الوضع العادي يغذي كل خزان المحرك الذي في جانبه، وفتح صمام التغذية المتقاطعة يتيح لخزان واحد تغذية المحركين معاً، ويستخدمه الطاقم لتصحيح اختلال توازن الوقود أو بعد تعطل أحد المحركين.",
+          "واختلال التوازن بين الجناحين يولّد عزماً يُميل الطائرة حول محورها الطولي، لذا يُراقَب ويُنبَّه الطاقم إليه، وموضع الصمام في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Under the cabin floor, at the wing centre section",
+        "ar": "أسفل أرضية المقصورة عند القسم الأوسط للجناح"
+      }
+    },
+    {
+      "id": "fuel-shutoff-valves",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Engine fuel shutoff valves",
+        "ar": "صمامات قطع الوقود عن المحركين"
+      },
+      "short": {
+        "en": "Stop the fuel to each engine outside its fire zone, at shutdown or in a fire.",
+        "ar": "تقطع الوقود عن كل محرك خارج منطقة حريقه، عند الإيقاف أو في حالة الحريق."
+      },
+      "details": {
+        "en": [
+          "Each engine has a shutoff valve outside its fire zone, in the pylon. Pulling the engine fire handle closes it, together with the other isolation valves, before the fire bottles are discharged.",
+          "Beyond the valve the fuel passes the engine's fuel-oil heat exchanger, which warms the fuel and cools the oil (EASA engine data sheet)."
+        ],
+        "ar": [
+          "لكل محرك صمام قطع يقع خارج منطقة حريقه داخل الدعامة، وسحب مقبض حريق المحرك يغلقه مع صمامات العزل الأخرى قبل تفريغ قوارير الإطفاء.",
+          "وبعد الصمام يمر الوقود عبر المبادل الحراري بين الوقود والزيت في المحرك، فيدفئ الوقود ويبرّد الزيت (وثيقة بيانات المحرك من EASA)."
+        ]
+      },
+      "location": {
+        "en": "In each engine pylon",
+        "ar": "داخل دعامة كل محرك"
+      }
+    },
+    {
+      "id": "fuel-engine-feed",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Engine feed lines",
+        "ar": "خطوط تغذية المحركين"
+      },
+      "short": {
+        "en": "Pipes that carry fuel from the wing tanks through the rear fuselage and the pylons to the engines.",
+        "ar": "أنابيب تنقل الوقود من خزانات الجناحين عبر مؤخرة جسم الطائرة والدعامتين إلى المحركين."
+      },
+      "details": {
+        "en": [
+          "Because the engines are on the rear fuselage, the feed lines run from the wing roots aft under the cabin floor and then up through the pylons to the engines.",
+          "On the engine, the high-pressure pump takes the fuel and the FADEC meters exactly what the engine needs (EASA engine data sheet). The routing in this view is simplified."
+        ],
+        "ar": [
+          "لأن المحركين مركّبان على مؤخرة جسم الطائرة، تمتد خطوط التغذية من جذري الجناحين إلى الخلف أسفل أرضية المقصورة، ثم تصعد عبر الدعامتين إلى المحركين.",
+          "وعلى المحرك تأخذ مضخة الضغط العالي الوقود، ويقيس حاسوب FADEC الكمية التي يحتاجها المحرك بدقة (وثيقة بيانات المحرك من EASA). ومسار الخطوط في هذا العرض مبسّط."
+        ]
+      }
+    },
+    {
+      "id": "fuel-heated-return",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Heated fuel return",
+        "ar": "إرجاع الوقود المُسخَّن (Heated Fuel Return)"
+      },
+      "short": {
+        "en": "Returns warm fuel from the engine fuel system to the wing tanks so the tank fuel stays above its freezing limits on long, cold flights.",
+        "ar": "يُعيد وقوداً دافئاً من منظومة وقود المحرك إلى خزانات الجناحين ليبقى الوقود فيها فوق حدود تجمده في الرحلات الطويلة الباردة."
+      },
+      "details": {
+        "en": [
+          "In the standard atmosphere the air above 36,000 ft is colder than −56 °C, and on a long flight the fuel in the thin wing tanks cools towards its freezing limit. The heated fuel return sends some warm fuel from the engine fuel system back to the tanks to keep the bulk fuel temperature up. On the G500 it can be used only at or above FL300 (FAA Flight Standardization Board report).",
+          "The engine's fuel-oil heat exchanger is part of the same heat management: it warms the fuel while cooling the engine oil (EASA engine data sheet). The routing in this view is simplified."
+        ],
+        "ar": [
+          "في الغلاف الجوي القياسي تقل حرارة الهواء فوق 36,000 قدم عن 56 درجة مئوية تحت الصفر، وفي الرحلات الطويلة يبرد الوقود في خزانات الجناح الرقيقة مقترباً من حد تجمّده. ولذلك يُعيد نظام إرجاع الوقود المُسخَّن جزءاً من الوقود الدافئ من منظومة وقود المحرك إلى الخزانات لرفع حرارة الوقود فيها. وفي G500 لا يُستخدم إلا عند المستوى FL300 أو أعلى منه (تقرير مجلس التوحيد القياسي للطيران التابع لـ FAA).",
+          "ويُعدّ المبادل الحراري للوقود والزيت في المحرك جزءاً من الإدارة الحرارية نفسها، إذ يسخّن الوقود بينما يبرّد زيت المحرك (وثيقة بيانات المحرك من EASA). والمسار في هذا العرض مبسّط."
+        ]
+      }
+    },
+    {
+      "id": "fuel-apu-feed",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "APU fuel line",
+        "ar": "خط وقود وحدة APU"
+      },
+      "short": {
+        "en": "Carries fuel aft to the APU in the tail cone.",
+        "ar": "ينقل الوقود إلى الخلف حتى وحدة APU في مخروط الذيل."
+      },
+      "details": {
+        "en": [
+          "The APU line branches from the feed system and runs aft through the tail to the APU, which can therefore run on the ground before the engines are started, or in flight.",
+          "A shutoff valve stops the APU fuel when the APU is shut down or its fire handle is pulled."
+        ],
+        "ar": [
+          "يتفرع خط وحدة APU من نظام التغذية ويمتد إلى الخلف عبر الذيل حتى الوحدة، فتستطيع العمل على الأرض قبل تشغيل المحركين أو أثناء الطيران.",
+          "ويقطع صمام خاص الوقود عن الوحدة عند إيقافها أو عند سحب مقبض الحريق الخاص بها."
+        ]
+      }
+    },
+    {
+      "id": "fuel-refuel-adapter",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Single-point refuelling adapter",
+        "ar": "وصلة التزود بالوقود من نقطة واحدة"
+      },
+      "short": {
+        "en": "The pressure-refuelling coupling through which a fuel truck fills both tanks.",
+        "ar": "وصلة التزود بالوقود تحت الضغط التي تملأ منها شاحنة الوقود الخزانين."
+      },
+      "details": {
+        "en": [
+          "A refuelling hose connects to this adapter and fills the tanks under pressure. The operator preselects the quantity, and valves close automatically when the tanks are full.",
+          "Before refuelling, the aircraft is bonded electrically to the truck so that no spark can jump between them. The adapter's position in this view is approximate."
+        ],
+        "ar": [
+          "يُوصَل خرطوم التزود بالوقود بهذه الوصلة فيملأ الخزانات تحت الضغط، ويحدد فني التزود بالوقود الكمية مسبقاً، وتُغلق الصمامات تلقائياً عند امتلاء الخزانات.",
+          "وقبل التزود بالوقود تُوصل الطائرة كهربائياً بالشاحنة حتى لا تقفز شرارة بينهما، وموضع الوصلة في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Lower right side of the fuselage, at the wing root",
+        "ar": "الجانب الأيمن السفلي من جسم الطائرة عند جذر الجناح"
+      }
+    },
+    {
+      "id": "fuel-gravity-fillers",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Overwing fuel filler caps",
+        "ar": "فتحات تعبئة الوقود فوق الجناح"
+      },
+      "short": {
+        "en": "Filler caps on top of the wings for refuelling by gravity where no pressure refuelling is available.",
+        "ar": "فتحات تعبئة أعلى الجناحين للتزود بالوقود بالجاذبية حيث لا يتوفر التزود تحت الضغط."
+      },
+      "details": {
+        "en": [
+          "Where no pressure refuelling is available, fuel can be poured into each tank through a filler cap on top of the wing.",
+          "The tops of the wings also had electrical grounding receptacles for bonding. Some were found cracked, and the FAA required them to be inspected and sealed over, permanently disabling them (airworthiness directive 2024-25-03)."
+        ],
+        "ar": [
+          "حيث لا يتوفر التزود بالوقود تحت الضغط، يمكن صب الوقود في كل خزان عبر فتحة تعبئة أعلى الجناح.",
+          "وكان أعلى الجناحين يضم أيضاً مقابس تأريض كهربائي للتوصيل، ووُجدت في بعضها تشققات، فاشترطت FAA فحصها وإغلاقها بمادة مانعة للتسرب، مما يعطّلها نهائياً (توجيه الصلاحية 2024-25-03)."
+        ]
+      },
+      "location": {
+        "en": "Upper surface of each wing",
+        "ar": "السطح العلوي لكل جناح"
+      }
+    },
+    {
+      "id": "fuel-vents",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Fuel vent system",
+        "ar": "نظام تهوية خزانات الوقود"
+      },
+      "short": {
+        "en": "Lets air in and out of the tanks so that their pressure stays close to the outside air.",
+        "ar": "يسمح بدخول الهواء إلى الخزانات وخروجه منها ليبقى ضغطها قريباً من ضغط الهواء الخارجي."
+      },
+      "details": {
+        "en": [
+          "As fuel is used and as the aircraft climbs and descends, air must flow in and out of the tanks; otherwise the tank structure could be overloaded. Vent lines lead to outlets on the underside of the wings.",
+          "For the fuel tank vents, Gulfstream chose to meet a newer FAA standard voluntarily (amendment 25-143 of section 25.975), as recorded on the EASA type certificate data sheet."
+        ],
+        "ar": [
+          "مع استهلاك الوقود وصعود الطائرة وهبوطها يجب أن يدخل الهواء إلى الخزانات ويخرج منها، وإلا تعرض هيكل الخزان لحمل زائد، وتؤدي خطوط التهوية إلى منافذ على السطح السفلي للجناحين.",
+          "وفي فتحات تهوية الخزانات اختارت غلف ستريم طوعاً الالتزام بمعيار أحدث صادر عن FAA (التعديل 25-143 للبند 25.975)، كما هو مسجل في وثيقة بيانات شهادة الطراز من EASA."
+        ]
+      },
+      "location": {
+        "en": "Underside of each wing, near the tip",
+        "ar": "السطح السفلي لكل جناح قرب الطرف"
+      }
+    },
+    {
+      "id": "elec-idg-1",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Integrated drive generator 1 (IDG)",
+        "ar": "المولد المتكامل رقم 1 (IDG)"
+      },
+      "short": {
+        "en": "The main generator on the left engine.",
+        "ar": "المولد الرئيسي على المحرك الأيسر."
+      },
+      "details": {
+        "en": [
+          "An integrated drive generator combines a constant-speed drive and a generator in one unit, so it gives steady AC power at a constant frequency whatever the engine speed. On the PW814GA the IDG has its own air-oil cooler, part of the engine's standard equipment (EASA engine data sheet).",
+          "With the right IDG and the APU generator it is one of the aircraft's normal power sources. Because the flight controls are fly-by-wire, the electrical system had to be shown to keep the aircraft flying with no time limit even if every normal source fails (FAA special conditions)."
+        ],
+        "ar": [
+          "يجمع المولد المتكامل بين وحدة إدارة بسرعة ثابتة (Constant-Speed Drive) ومولد كهربائي في وحدة واحدة، فيعطي تياراً متردداً بتردد ثابت أياً كانت سرعة المحرك. وفي المحرك PW814GA للمولد مبرّد زيت هوائي خاص به ضمن التجهيزات القياسية للمحرك (وثيقة بيانات المحرك من EASA).",
+          "وهو مع المولد الأيمن ومولد وحدة APU من مصادر الطاقة العادية للطائرة، ولأن أسطح التحكم تعمل بالإشارات الكهربائية، كان يجب إثبات أن النظام الكهربائي يُبقي الطائرة في الجو دون حد زمني حتى لو تعطلت جميع المصادر العادية (الشروط الخاصة من FAA)."
+        ]
+      },
+      "location": {
+        "en": "Engine 1 accessory gearbox",
+        "ar": "صندوق التروس الملحقة بالمحرك رقم 1"
+      }
+    },
+    {
+      "id": "elec-idg-2",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Integrated drive generator 2 (IDG)",
+        "ar": "المولد المتكامل رقم 2 (IDG)"
+      },
+      "short": {
+        "en": "The main generator on the right engine.",
+        "ar": "المولد الرئيسي على المحرك الأيمن."
+      },
+      "details": {
+        "en": [
+          "The right IDG is identical to the left one and normally supplies its own side of the electrical system. If one generator fails, the system reconfigures so that the remaining sources carry the loads.",
+          "Feeders from the generators run through the pylons into the fuselage. Cables from the left and right sides are kept apart, so that a single event cannot damage both."
+        ],
+        "ar": [
+          "المولد الأيمن مطابق للأيسر، ويغذي في الوضع العادي جانبه من النظام الكهربائي، وإذا تعطل أحد المولدين يعيد النظام ترتيب نفسه لتتحمل المصادر المتبقية الأحمال.",
+          "تمر كابلات التغذية من المولدين عبر الدعامتين إلى جسم الطائرة، وتُباعد كابلات الجانبين الأيسر والأيمن حتى لا يتلفهما حدث واحد معاً."
+        ]
+      },
+      "location": {
+        "en": "Engine 2 accessory gearbox",
+        "ar": "صندوق التروس الملحقة بالمحرك رقم 2"
+      }
+    },
+    {
+      "id": "elec-apu-generator",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "APU generator",
+        "ar": "مولّد وحدة APU"
+      },
+      "short": {
+        "en": "A 60 kVA generator on the APU, for power on the ground and back-up in flight.",
+        "ar": "مولد بقدرة 60 كيلو فولت أمبير على وحدة APU، للطاقة على الأرض وكمصدر احتياطي أثناء الطيران."
+      },
+      "details": {
+        "en": [
+          "Honeywell rates the HGT400's electrical output at 60 kVA. It powers the aircraft on the ground without ground equipment and can stand in for an engine generator in flight.",
+          "If the APU is relied on after a loss of the main generators, the rules require it to start in any foreseeable flight condition before the batteries run down, and this has to be demonstrated in flight (FAA special conditions)."
+        ],
+        "ar": [
+          "تحدد هانيويل القدرة الكهربائية لوحدة HGT400 بـ 60 كيلو فولت أمبير، وهي تزوّد الطائرة بالطاقة على الأرض دون معدات أرضية، ويمكنها أن تحل محل مولد أحد المحركين أثناء الطيران.",
+          "وإذا اعتُمد على الوحدة بعد فقدان المولدات الرئيسية، تشترط القواعد أن تبدأ العمل في أي ظرف طيران متوقع قبل نفاد البطاريات، ويجب إثبات ذلك في الطيران الفعلي (الشروط الخاصة من FAA)."
+        ]
+      },
+      "location": {
+        "en": "APU, tail cone",
+        "ar": "وحدة APU في مخروط الذيل"
+      }
+    },
+    {
+      "id": "elec-ext-power",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "External power receptacle",
+        "ar": "مقبس الطاقة الخارجية"
+      },
+      "short": {
+        "en": "The socket for a ground power unit.",
+        "ar": "المقبس الذي يُوصل به مصدر الطاقة الأرضي."
+      },
+      "details": {
+        "en": [
+          "On the ground a ground power unit can be plugged in here to power the aircraft without running the APU, which saves fuel and noise at the stand or in the hangar.",
+          "The aircraft accepts external power only when its voltage and frequency are within limits, to protect the avionics. The receptacle's position in this view is approximate."
+        ],
+        "ar": [
+          "على الأرض يمكن توصيل مصدر طاقة أرضي هنا لتزويد الطائرة بالكهرباء دون تشغيل وحدة APU، مما يوفر الوقود ويقلل الضجيج في موقف الطائرة أو داخل الحظيرة.",
+          "ولا تقبل الطائرة الطاقة الخارجية إلا إذا كان جهدها وترددها ضمن الحدود المسموح بها حمايةً لإلكترونيات الطيران، وموضع المقبس في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Lower right side of the rear fuselage",
+        "ar": "الجانب الأيمن السفلي من مؤخرة جسم الطائرة"
+      }
+    },
+    {
+      "id": "elec-batteries",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Batteries",
+        "ar": "البطاريات"
+      },
+      "short": {
+        "en": "Store energy to start the APU and to power the essential systems if all generators fail.",
+        "ar": "تخزّن الطاقة لبدء تشغيل وحدة APU ولتغذية الأنظمة الأساسية عند تعطل جميع المولدات."
+      },
+      "details": {
+        "en": [
+          "The batteries power the essential equipment while the aircraft is being prepared, and start the APU. In flight they are the first back-up if the generators fail.",
+          "For the G500's fly-by-wire controls, the batteries and the ram air turbine count as alternate sources, not normal ones, and the system must keep the aircraft flying while normal power is restored (FAA special conditions). Smaller non-rechargeable lithium batteries, in items such as emergency locator transmitters, have special conditions of their own. Their position in this view is approximate."
+        ],
+        "ar": [
+          "تغذي البطاريات المعدات الأساسية أثناء تجهيز الطائرة، وتبدأ تشغيل وحدة APU، وهي أثناء الطيران أول مصدر احتياطي عند تعطل المولدات.",
+          "وفي نظام التحكم بالإشارات الكهربائية في G500 تُعد البطاريات وتوربين الهواء الاحتياطي مصادر بديلة لا مصادر عادية، وكان على النظام أن يُبقي الطائرة في الجو ريثما تُستعاد الطاقة العادية (الشروط الخاصة من FAA). أما بطاريات الليثيوم الصغيرة غير القابلة لإعادة الشحن، في أجهزة مثل جهاز إرسال تحديد الموقع في الطوارئ، فلها شروطها الخاصة. وموضع البطاريات في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Rear fuselage",
+        "ar": "مؤخرة جسم الطائرة"
+      }
+    },
+    {
+      "id": "elec-rat",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Ram air turbine (RAT)",
+        "ar": "توربين الهواء الاحتياطي (RAT)"
+      },
+      "short": {
+        "en": "A small wind turbine that swings into the airflow to make electricity in an emergency.",
+        "ar": "توربين هوائي صغير يندفع إلى تيار الهواء لتوليد الكهرباء في الطوارئ."
+      },
+      "details": {
+        "en": [
+          "If the engine and APU generators are all lost, the RAT deploys into the airstream and its propeller drives a generator, keeping the essential systems and the fly-by-wire controls powered.",
+          "With the batteries, it must give enough power to glide at the best-range speed from the maximum altitude down to the engine restart envelope, and then for several engine and APU start attempts (FAA special conditions). Its position in this view is approximate."
+        ],
+        "ar": [
+          "إذا فُقدت مولدات المحركين ووحدة APU جميعها، يندفع التوربين إلى تيار الهواء وتدير مروحته مولداً يُبقي الأنظمة الأساسية ونظام التحكم بالإشارات الكهربائية مزوّدَين بالطاقة.",
+          "ويجب أن يعطي مع البطاريات طاقة تكفي للانزلاق بسرعة أفضل مدى من الارتفاع الأقصى حتى نطاق إعادة تشغيل المحركين، ثم لعدة محاولات لتشغيل المحركين ووحدة APU (الشروط الخاصة من FAA)، وموضعه في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Lower fuselage",
+        "ar": "الجزء السفلي من جسم الطائرة"
+      }
+    },
+    {
+      "id": "elec-pmg",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Flight control power generators (PMG)",
+        "ar": "مولدات طاقة التحكم في الطيران (PMG)"
+      },
+      "short": {
+        "en": "Permanent-magnet generators that give the flight control system its own, independent power.",
+        "ar": "مولدات بمغناطيس دائم تعطي نظام التحكم في الطيران طاقة مستقلة خاصة به."
+      },
+      "details": {
+        "en": [
+          "Besides the main generators, the G500 has an independent flight-control permanent-magnet generating system that feeds the fly-by-wire system on its own (FAA special conditions). A permanent-magnet generator needs no external excitation, so it produces power whenever it turns.",
+          "This independence is one of the layers that keep the flight controls powered after electrical failures. Their position on the engine gearboxes in this view is approximate."
+        ],
+        "ar": [
+          "إلى جانب المولدات الرئيسية، في G500 نظام توليد مستقل بمغناطيس دائم خاص بالتحكم في الطيران يغذي نظام التحكم بالإشارات الكهربائية وحده (الشروط الخاصة من FAA)، ولا يحتاج مولد المغناطيس الدائم إلى إثارة خارجية، فيولّد الطاقة كلما دار.",
+          "وهذا الاستقلال طبقة من طبقات الحماية التي تُبقي أسطح التحكم مزوّدة بالطاقة بعد الأعطال الكهربائية، وموضعها على صناديق تروس المحركين في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Engine accessory gearboxes",
+        "ar": "صناديق التروس الملحقة بالمحركين"
+      }
+    },
+    {
+      "id": "elec-equipment-racks",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Electronic equipment racks",
+        "ar": "خزائن المعدات الإلكترونية"
+      },
+      "short": {
+        "en": "Left and right cabinets that house the avionics and the flight control computers.",
+        "ar": "خزانتان يسرى ويمنى تضمان إلكترونيات الطيران وحواسيب التحكم في الطيران."
+      },
+      "details": {
+        "en": [
+          "The flight control computer modules are installed in the left and right electronic equipment racks; technicians open the rack doors to reach them (FAA airworthiness directive 2023-11-09). The racks also hold other avionics modules of the Symmetry Flight Deck.",
+          "The equipment in them is cooled by forced air and powered from both the normal and the essential electrical buses. Their position in this view, at the back of the flight deck, is approximate."
+        ],
+        "ar": [
+          "تُركّب وحدات حواسيب التحكم في الطيران في خزانتي المعدات الإلكترونية اليسرى واليمنى، ويفتح الفنيون أبواب الخزانتين للوصول إليها (توجيه الصلاحية 2023-11-09 من FAA)، وتضم الخزانتان أيضاً وحدات أخرى من إلكترونيات قمرة القيادة Symmetry.",
+          "تُبرَّد المعدات فيهما بالهواء المدفوع، وتُغذّى من الموزعات الكهربائية العادية والأساسية معاً، وموضعهما في هذا العرض، في مؤخرة قمرة القيادة، تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Back of the flight deck, left and right",
+        "ar": "مؤخرة قمرة القيادة، يساراً ويميناً"
+      }
+    },
+    {
+      "id": "elec-power-distribution",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Power distribution and SSPCs",
+        "ar": "توزيع الطاقة ووحدات التحكم ذات الحالة الصلبة (SSPC)"
+      },
+      "short": {
+        "en": "Electronic power controllers that switch and protect most electrical loads in place of thermal circuit breakers.",
+        "ar": "وحدات تحكم إلكترونية في الطاقة تشغّل الأحمال الكهربائية وتحميها بدلاً من قواطع الدوائر الحرارية."
+      },
+      "details": {
+        "en": [
+          "Power from the generators reaches the systems through distribution units in which most loads are fed by solid-state power controllers (SSPCs): electronic switches that turn a load on and off and trip it if the current is too high, like a circuit breaker without moving parts.",
+          "Dispatch and maintenance procedures treat an SSPC like a breaker: the SSPC of an inoperative item is 'pulled and collared' to isolate it (FAA MMEL comment log). Their position in this view is approximate."
+        ],
+        "ar": [
+          "تصل الطاقة من المولّدات إلى الأنظمة عبر وحدات توزيع تُغذّى فيها معظم الأحمال من خلال وحدات التحكم في الطاقة ذات الحالة الصلبة (SSPC): وهي مفاتيح إلكترونية تشغّل الحمل وتطفئه وتفصله إذا ارتفع التيار أكثر من اللازم، أي إنها تعمل عمل قاطع الدائرة دون أجزاء متحركة.",
+          "وتتعامل إجراءات الإقلاع بمعدات معطلة وإجراءات الصيانة مع وحدة SSPC كما تتعامل مع القاطع التقليدي، إذ تُفصَل وحدة الجهاز المعطل وتُثبَّت في وضع الفصل (Pulled and Collared) لعزله (سجل ملاحظات MMEL الصادر عن FAA). وموقعها في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Electronic equipment racks (approximate)",
+        "ar": "خزانتا المعدات الإلكترونية (تقريبي)"
+      }
+    },
+    {
+      "id": "elec-feeders",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Main power feeders",
+        "ar": "كابلات التغذية الرئيسية"
+      },
+      "short": {
+        "en": "Heavy cables that bring generator power to the electrical distribution.",
+        "ar": "كابلات ثقيلة تنقل طاقة المولدات إلى نظام التوزيع الكهربائي."
+      },
+      "details": {
+        "en": [
+          "Feeders run from the IDGs through the pylons and from the APU generator through the tail into the fuselage, and on to the distribution equipment and the equipment racks.",
+          "They are routed and protected so that a single fire, burst tyre or engine failure cannot cut both sides. The routing in this view is simplified."
+        ],
+        "ar": [
+          "تمتد كابلات التغذية من المولدات المتكاملة عبر الدعامتين، ومن مولد وحدة APU عبر الذيل إلى جسم الطائرة، ثم إلى معدات التوزيع وخزائن المعدات.",
+          "وتُمدَّد وتُحمى بحيث لا يقطع حريق واحد أو انفجار إطار أو تعطل محرك الجانبين معاً، ومسارها في هذا العرض مبسّط."
+        ]
+      }
+    },
+    {
+      "id": "elec-backup-cables",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Emergency and flight control power cables",
+        "ar": "كابلات طاقة الطوارئ والتحكم في الطيران"
+      },
+      "short": {
+        "en": "Cables from the batteries, the RAT and the flight-control generators to the essential equipment.",
+        "ar": "كابلات من البطاريات وتوربين الهواء الاحتياطي ومولدات التحكم في الطيران إلى المعدات الأساسية."
+      },
+      "details": {
+        "en": [
+          "These cables connect the alternate sources to the equipment that must keep working in an emergency: the flight control computers, the essential displays and the radios.",
+          "The FAA required the analysis of these paths to cover common-cause and cascading failures and zonal threats, such as a fire damaging several cables in one area (FAA special conditions). The routing in this view is simplified."
+        ],
+        "ar": [
+          "تصل هذه الكابلات المصادر البديلة بالمعدات التي يجب أن تستمر في العمل في الطوارئ: حواسيب التحكم في الطيران والشاشات الأساسية وأجهزة الاتصال.",
+          "واشترطت FAA أن يشمل تحليل هذه المسارات الأعطال ذات السبب المشترك والأعطال المتتالية والتهديدات المكانية، مثل حريق يتلف عدة كابلات في منطقة واحدة (الشروط الخاصة من FAA)، ومسارها في هذا العرض مبسّط."
+        ]
+      }
+    },
+    {
+      "id": "air-bleed-valves",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Engine bleed valves",
+        "ar": "صمامات سحب هواء المحركين"
+      },
+      "short": {
+        "en": "Take hot compressed air from each engine for air conditioning and anti-icing.",
+        "ar": "تسحب الهواء المضغوط الساخن من كل محرك للتكييف ومنع التجمد."
+      },
+      "details": {
+        "en": [
+          "Air is bled from the PW814GA's high-pressure compressor. The engine data sheet allows up to 24% of the core airflow to be taken for the cabin air system, wing anti-ice and nacelle anti-ice together (EASA). The air is taken from two compressor stations, P2.8 and P3.1 (EASA engine data sheet).",
+          "The valves regulate the air pressure and shut it off if a duct leaks or overheats or if the engine is on fire."
+        ],
+        "ar": [
+          "يُسحب الهواء من الضاغط عالي الضغط في المحرك PW814GA، وتسمح وثيقة بيانات المحرك بسحب ما يصل إلى 24% من هواء القلب لنظام هواء المقصورة ومنع تجمد الجناح وغلاف المحرك مجتمعة (EASA). ويُسحب الهواء من محطتين على الضاغط هما P2.8 وP3.1 (وثيقة بيانات المحرك من EASA).",
+          "وتنظم الصمامات ضغط الهواء وتقطعه إذا تسربت إحدى القنوات أو ارتفعت حرارتها أو نشب حريق في المحرك."
+        ]
+      },
+      "location": {
+        "en": "In each engine pylon",
+        "ar": "داخل دعامة كل محرك"
+      }
+    },
+    {
+      "id": "air-bleed-ducts",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Bleed air ducts",
+        "ar": "قنوات الهواء المسحوب"
+      },
+      "short": {
+        "en": "Carry hot air from the engines and the APU to the packs and the anti-ice systems.",
+        "ar": "تنقل الهواء الساخن من المحركين ووحدة APU إلى وحدات التكييف وأنظمة منع التجمد."
+      },
+      "details": {
+        "en": [
+          "The ducts run from the engines through the pylons into the tail, where the packs are, and forward to the wing leading edges. They are insulated and monitored for leaks, because the air is hot enough to damage the structure around them.",
+          "On the ground the APU feeds the same ducts. The routing in this view is simplified."
+        ],
+        "ar": [
+          "تمتد القنوات من المحركين عبر الدعامتين إلى الذيل حيث وحدات التكييف، ثم أماماً إلى الحواف الأمامية للجناحين، وهي معزولة وتُراقَب لكشف التسرب لأن الهواء فيها ساخن بدرجة قد تتلف الهيكل المحيط بها.",
+          "وعلى الأرض تغذي وحدة APU القنوات نفسها، ومسارها في هذا العرض مبسّط."
+        ]
+      }
+    },
+    {
+      "id": "air-apu-bleed",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "APU air supply",
+        "ar": "إمداد هواء وحدة APU"
+      },
+      "short": {
+        "en": "Compressed air from the APU for air conditioning and engine starting.",
+        "ar": "هواء مضغوط من وحدة APU للتكييف وبدء تشغيل المحركين."
+      },
+      "details": {
+        "en": [
+          "The HGT400 supplies pneumatic as well as electrical power, so on the ground it runs the air conditioning and starts the engines without ground carts (Honeywell).",
+          "The PW814GA starts with an air turbine starter driven by this air (EASA engine data sheet), and Honeywell states that the APU can also be used to restart the engines in flight."
+        ],
+        "ar": [
+          "توفر وحدة HGT400 طاقة هوائية إلى جانب الطاقة الكهربائية، فتشغّل التكييف على الأرض وتبدأ تشغيل المحركين دون عربات أرضية (هانيويل).",
+          "ويُشغَّل المحرك PW814GA بمحرك بدء يعمل بالهواء المضغوط (Air Turbine Starter) يديره هذا الهواء (وثيقة بيانات المحرك من EASA)، وتذكر هانيويل أن الوحدة تُستخدم أيضاً لإعادة تشغيل المحركين أثناء الطيران."
+        ]
+      },
+      "location": {
+        "en": "APU, tail cone",
+        "ar": "وحدة APU في مخروط الذيل"
+      }
+    },
+    {
+      "id": "air-packs",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Air conditioning packs",
+        "ar": "وحدات التكييف (Packs)"
+      },
+      "short": {
+        "en": "Cool and condition the bleed air before it enters the cabin.",
+        "ar": "تبرّد الهواء المسحوب وتهيئه قبل دخوله المقصورة."
+      },
+      "details": {
+        "en": [
+          "The packs cool the hot bleed air in heat exchangers and an air-cycle machine, remove the water and deliver air at the right temperature. Gulfstream supplies the cabin with 100% fresh air, renewed every two to three minutes (G500 specification sheet).",
+          "For flight above 41,000 ft EASA set ventilation and cooling standards: at least 0.55 lb (0.25 kg) of fresh air per person per minute, and cabin temperature limits after a failure (EASA special condition D-25). The packs' position in this view, in the tail, is approximate."
+        ],
+        "ar": [
+          "تبرّد وحدات التكييف الهواء المسحوب الساخن في مبادلات حرارية وآلة دورة هوائية (Air Cycle Machine)، وتزيل منه الماء، وتوصله بدرجة الحرارة المناسبة. وتزوّد غلف ستريم المقصورة بهواء نقي بنسبة 100% يتجدد كل دقيقتين إلى ثلاث دقائق (ورقة مواصفات G500).",
+          "وللطيران فوق 41,000 قدم وضعت EASA معايير للتهوية والتبريد: 0.55 رطل (0.25 كغ) على الأقل من الهواء النقي لكل شخص في الدقيقة، وحدوداً لحرارة المقصورة بعد أي عطل (الشرط الخاص D-25 من EASA). وموضع الوحدات في الذيل في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Rear fuselage, behind the aft pressure bulkhead",
+        "ar": "مؤخرة جسم الطائرة خلف حاجز الضغط الخلفي"
+      }
+    },
+    {
+      "id": "air-distribution",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Cabin air distribution",
+        "ar": "توزيع هواء المقصورة"
+      },
+      "short": {
+        "en": "Ducts that carry conditioned air to the flight deck and along the cabin.",
+        "ar": "قنوات تنقل الهواء المكيّف إلى قمرة القيادة وعلى امتداد المقصورة."
+      },
+      "details": {
+        "en": [
+          "Conditioned air rises from the packs at the rear and runs forward along both sides of the cabin ceiling to outlets in each living area and on to the flight deck. The air conditioning controls three cabin temperature zones (FAA Flight Standardization Board report).",
+          "Fresh air enters continuously and the same amount leaves through the outflow valve; that is how the cabin is both ventilated and pressurised. The G400 adds plasma-ionisation technology to purify the cabin air (G400 specification sheet)."
+        ],
+        "ar": [
+          "يصعد الهواء المكيّف من وحدات التكييف في المؤخرة، ويمتد أماماً على جانبي سقف المقصورة إلى الفتحات في كل منطقة معيشة، ثم إلى قمرة القيادة. ويتحكم نظام التكييف في ثلاث مناطق حرارية في المقصورة (تقرير مجلس التوحيد القياسي للطيران التابع لـ FAA).",
+          "ويدخل الهواء النقي باستمرار ويخرج قدر مماثل منه عبر صمام التصريف، وبذلك تُهوّى المقصورة وتُضغط في الوقت نفسه. وتضيف G400 تقنية التأيين بالبلازما لتنقية هواء المقصورة (ورقة مواصفات G400)."
+        ]
+      }
+    },
+    {
+      "id": "air-outflow-valve",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Outflow valve",
+        "ar": "صمام تصريف هواء المقصورة (Outflow Valve)"
+      },
+      "short": {
+        "en": "Controls the cabin pressure by letting air out of the fuselage at a regulated rate.",
+        "ar": "يتحكم في ضغط المقصورة بإخراج الهواء من جسم الطائرة بمعدل منظَّم."
+      },
+      "details": {
+        "en": [
+          "One of the two pressurisation controllers opens or closes the valve to hold the cabin altitude: 3,255 ft (992 m) when flying at 41,000 ft, which Gulfstream calls the best in its class.",
+          "On the GVII the outflow valves also provide the positive pressure relief that protects the fuselage from over-pressure, a combined design that the FAA and EASA accepted as equivalent (EASA equivalent safety finding D-48). Its position in this view is approximate."
+        ],
+        "ar": [
+          "يفتح أحد متحكمَي الضغط الصمام أو يغلقه للمحافظة على ارتفاع ضغط المقصورة: 3,255 قدماً (992 متراً) عند الطيران على 41,000 قدم، وتصفه غلف ستريم بأنه الأفضل في فئته.",
+          "وفي GVII توفر صمامات التصريف أيضاً وظيفة تنفيس الضغط الزائد التي تحمي جسم الطائرة، وهو تصميم مدمج قبلته FAA وEASA بديلاً مكافئاً (نتيجة الأمان المكافئ D-48 من EASA)، وموضعه في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Lower rear fuselage, near the aft pressure bulkhead",
+        "ar": "الجزء السفلي من مؤخرة جسم الطائرة قرب حاجز الضغط الخلفي"
+      }
+    },
+    {
+      "id": "air-pressure-controllers",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Cabin pressure controllers (CPCS 1 and 2)",
+        "ar": "وحدتا التحكم في ضغط المقصورة CPCS 1 وCPCS 2"
+      },
+      "short": {
+        "en": "Two automatic pressurisation controllers that drive the outflow valves to hold the cabin altitude.",
+        "ar": "وحدتا تحكم آليتان في الضغط تحرّكان صمامات التصريف للمحافظة على ارتفاع ضغط المقصورة."
+      },
+      "details": {
+        "en": [
+          "The G500 has two automatic cabin pressure control systems, CPCS 1 and CPCS 2 (FAA master minimum equipment list). They schedule the cabin altitude for each phase of flight and open or close the outflow valves, holding a cabin altitude of 3,255 ft at 41,000 ft; having two means one can fail without losing automatic control.",
+          "Pressurisation is tied to the flight guidance: if the cabin loses pressure at high altitude, an automatic emergency descent mode can take the aircraft down without pilot input (Gulfstream). On the G500 this mode activates above FL400; the later G700 lowered it to FL250 (FAA Flight Standardization Board report). Their position in this view is approximate."
+        ],
+        "ar": [
+          "في G500 نظامان آليان للتحكم في ضغط المقصورة هما CPCS 1 وCPCS 2 (القائمة الرئيسية للحد الأدنى من المعدات MMEL الصادرة عن FAA). ويحددان ارتفاع ضغط المقصورة المناسب لكل مرحلة من مراحل الرحلة ويفتحان صمامات التصريف أو يغلقانها، فيُبقيان ارتفاع ضغط المقصورة عند 3,255 قدماً أثناء الطيران على 41,000 قدم، ووجود نظامين يعني أن تعطل أحدهما لا يُفقد التحكم الآلي.",
+          "ويرتبط نظام الضغط بتوجيه الطيران: فإذا فقدت المقصورة ضغطها على ارتفاع عالٍ، يستطيع وضع الهبوط الاضطراري الآلي (Emergency Descent Mode) أن يُنزل الطائرة دون تدخل الطيار (غلف ستريم). وفي G500 يعمل هذا الوضع فوق المستوى FL400، بينما خفّضته G700 اللاحقة إلى FL250 (تقرير مجلس التوحيد القياسي للطيران التابع لـ FAA). وموقعهما في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Electronic equipment racks (approximate)",
+        "ar": "خزانتا المعدات الإلكترونية (تقريبي)"
+      }
+    },
+    {
+      "id": "air-wing-anti-ice",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Wing anti-ice",
+        "ar": "منع تجمد الجناح"
+      },
+      "short": {
+        "en": "Hot bleed air ducted along the wing leading edges to stop ice forming.",
+        "ar": "هواء مسحوب ساخن يُمرَّر على امتداد الحواف الأمامية للجناحين لمنع تكوّن الجليد."
+      },
+      "details": {
+        "en": [
+          "The wing has no slats and no rubber de-icing boots: its leading edge is heated with bleed air from the engines, carried in a duct inside the leading edge.",
+          "The anti-ice air is part of the up to 24% of core airflow that each engine may supply (EASA engine data sheet). The system keeps the wing clean in icing conditions, for which the G500 is approved. On the G500 one selection on the overhead touch screens controls the anti-ice for both wings, and an automatic mode can switch it on between 400 ft above the ground and FL350 (FAA Flight Standardization Board report)."
+        ],
+        "ar": [
+          "ليس للجناح شرائح أمامية ولا أغطية مطاطية لإزالة الجليد، بل تُدفأ حافته الأمامية بالهواء المسحوب من المحركين عبر قناة داخل الحافة الأمامية.",
+          "وهواء منع التجمد جزء من نسبة تصل إلى 24% من هواء القلب يمكن لكل محرك أن يوفرها (وثيقة بيانات المحرك من EASA)، ويُبقي النظام الجناح نظيفاً في ظروف التجمد التي اعتُمدت G500 للطيران فيها. وفي G500 يتحكم اختيار واحد على شاشات اللمس العلوية في منع تجمد الجناحين معاً، ويمكن لوضع آلي أن يشغّله بين ارتفاع 400 قدم فوق الأرض والمستوى FL350 (تقرير مجلس التوحيد القياسي للطيران التابع لـ FAA)."
+        ]
+      },
+      "location": {
+        "en": "Leading edge of each wing",
+        "ar": "الحافة الأمامية لكل جناح"
+      }
+    },
+    {
+      "id": "air-inlet-anti-ice",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Engine inlet anti-ice",
+        "ar": "منع تجمد مدخل المحرك"
+      },
+      "short": {
+        "en": "Hot air that keeps the engine intake lips free of ice.",
+        "ar": "هواء ساخن يُبقي حواف مدخلي المحركين خالية من الجليد."
+      },
+      "details": {
+        "en": [
+          "Bleed air heats the lip of each engine intake so that ice cannot build up there and break off into the fan.",
+          "In icing conditions with the gear up, the engine software also raises idle above the fan's resonance speed of about 43% N1, because flight tests showed that ice could make the fan rub its casing there (EASA). The cowl (inlet) anti-ice is likewise one selection for both engines, with the same automatic mode (FAA Flight Standardization Board report)."
+        ],
+        "ar": [
+          "يدفئ الهواء المسحوب حافة مدخل كل محرك حتى لا يتراكم الجليد عليها ثم ينفصل ويدخل المروحة.",
+          "وفي ظروف التجمد مع طي العجلات يرفع برنامج المحرك أيضاً سرعة الخمول فوق سرعة رنين المروحة البالغة نحو 43% من N1، لأن الاختبارات الجوية أظهرت أن الجليد قد يجعل المروحة تحتك بغلافها عند هذه السرعة (EASA). وكذلك يُشغَّل منع تجمد غلاف المدخل (Cowl Anti-Ice) باختيار واحد للمحركين معاً، مع الوضع الآلي نفسه (تقرير مجلس التوحيد القياسي للطيران التابع لـ FAA)."
+        ]
+      },
+      "location": {
+        "en": "Lip of each engine intake",
+        "ar": "حافة مدخل كل محرك"
+      }
+    },
+    {
+      "id": "fc-sidesticks",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Active control sidesticks",
+        "ar": "عصي التحكم الجانبية النشطة (Active Control Sidesticks)"
+      },
+      "short": {
+        "en": "Electronically coupled sidesticks: each pilot feels what the other pilot and the autopilot are doing.",
+        "ar": "عصوان جانبيتان مقترنتان إلكترونياً، يشعر كل طيار من خلالهما بحركة الطيار الآخر والطيار الآلي."
+      },
+      "details": {
+        "en": [
+          "Gulfstream calls the active control sidesticks an industry first. Each is worked with one hand, by wrist movement only, and the two are coupled electronically: when one pilot moves a stick, the other moves too, and both follow the autopilot's commands, much as linked control wheels would. The sticks are BAE Systems active inceptors, first developed for military aircraft; their certification on the G500 completed an eight-year development programme (BAE Systems).",
+          "The sticks are not linked mechanically to the control surfaces; their signals go to the flight control computers (FAA special conditions). Because the classic rules on pilot forces assume two-handed control columns, the FAA set special limits for the forces a sidestick must withstand."
+        ],
+        "ar": [
+          "تصف غلف ستريم عصي التحكم الجانبية النشطة بأنها الأولى في هذه الصناعة، وتُستخدم كل منها بيد واحدة بحركة الرسغ فقط، والعصوان مقترنتان إلكترونياً، فإذا حرّك أحد الطيارين عصاه تحركت الأخرى أيضاً، وتتبع كلتاهما أوامر الطيار الآلي كما تفعل مقاود التحكم المترابطة. والعصوان من نوع المتحكمات النشطة (Active Inceptors) من شركة BAE Systems، وقد طُوِّرت أولاً للطائرات العسكرية، واكتمل باعتمادها على G500 برنامج تطوير استمر ثماني سنوات (BAE Systems).",
+          "لا ترتبط العصوان ميكانيكياً بأسطح التحكم، بل تذهب إشاراتهما إلى حواسيب التحكم في الطيران (الشروط الخاصة من FAA)، ولأن القواعد التقليدية لقوى الطيار تفترض أعمدة تحكم تُستخدم باليدين، وضعت FAA حدوداً خاصة للقوى التي يجب أن تتحملها العصا الجانبية."
+        ]
+      },
+      "location": {
+        "en": "Outboard side of each pilot seat",
+        "ar": "الجانب الخارجي لكل مقعد طيار"
+      }
+    },
+    {
+      "id": "fc-pedals",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Rudder pedals",
+        "ar": "دواسات الدفة"
+      },
+      "short": {
+        "en": "Command the rudder through the computers, steer on the ground and apply the brakes.",
+        "ar": "تتحكم في الدفة عبر الحواسيب، وتوجّه الطائرة على الأرض وتشغّل المكابح."
+      },
+      "details": {
+        "en": [
+          "The pedals send yaw commands to the flight control computers, which move the rudder; there is no mechanical link between pedals and rudder.",
+          "On the ground they also steer the nose wheel, up to ±40° at low speed and reducing to ±7° as groundspeed rises (FAA Flight Standardization Board report), and pressing the tops of the pedals applies the wheel brakes through the brake-by-wire system."
+        ],
+        "ar": [
+          "ترسل الدواسات أوامر الانعراج إلى حواسيب التحكم في الطيران التي تحرك الدفة، فلا رابط ميكانيكياً بين الدواسات والدفة.",
+          "وعلى الأرض توجّه الدواسات العجلات الأمامية بزاوية تصل إلى ±40° عند السرعات المنخفضة وتتناقص إلى ±7° مع ازدياد السرعة الأرضية (تقرير مجلس التوحيد القياسي للطيران التابع لـ FAA)، ويؤدي الضغط على أعلاها إلى تشغيل مكابح العجلات عبر نظام الكبح الكهربائي."
+        ]
+      },
+      "location": {
+        "en": "Flight deck floor, in front of each pilot",
+        "ar": "أرضية قمرة القيادة أمام كل طيار"
+      }
+    },
+    {
+      "id": "fc-fcc",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Flight control computers (FCC)",
+        "ar": "حواسيب التحكم في الطيران (FCC)"
+      },
+      "short": {
+        "en": "The two computers of the three-axis fly-by-wire system, with four control-law modes and the envelope protections.",
+        "ar": "حاسوبا نظام التحكم بالإشارات الكهربائية في المحاور الثلاثة، بأربعة أوضاع لقوانين التحكم وبحمايات حدود الطيران."
+      },
+      "details": {
+        "en": [
+          "The flight control computers turn the pilots' sidestick and pedal inputs into surface commands in pitch, roll and yaw. There are two FCCs, one in each electronic equipment rack, and each is a command/monitor (COM-MON) module supplied by Thales: one channel computes the commands and the other checks them (FAA airworthiness directive 2023-11-09).",
+          "The system has four control-law modes: Normal, Alternate, Direct and Backup (FAA airworthiness directive 2022-10-05). The envelope protections belong to Normal mode: an alpha limiter that the crew cannot override, so no conventional stall warning is needed in normal flight, plus high-speed protection and automatic pitch trim. If failures remove the high-incidence protection, a conventional stall warning is provided, and outside Normal mode the landing crosswind limit drops to 10 knots (FAA special conditions; EASA).",
+          "Gulfstream calls the system Intelligence-by-Wire: it links the active control sidesticks and the touch-screen controllers with the autopilot, the autothrottle, the autobrakes and an automatic emergency descent mode that protects against a loss of cabin pressure. The FCCs also watch every actuator and put a misbehaving surface into damped bypass (FAA airworthiness directive 2020-02-18)."
+        ],
+        "ar": [
+          "تحوّل حواسيب التحكم في الطيران مدخلات الطيارين من العصا الجانبية والدواسات إلى أوامر للأسطح في الميل الطولي والميلان والانعراج. وفي الطائرة حاسوبان، واحد في كل خزانة من خزانتي المعدات الإلكترونية، وكل منهما وحدة قيادة ومراقبة (COM-MON) من توريد شركة تاليس (Thales): تحسب إحدى قناتيها الأوامر وتتحقق الأخرى منها (توجيه الصلاحية 2023-11-09 من FAA).",
+          "وللنظام أربعة أوضاع لقوانين التحكم: العادي (Normal) والبديل (Alternate) والمباشر (Direct) والاحتياطي (Backup) (توجيه الصلاحية 2022-10-05 من FAA). وحمايات حدود الطيران من خصائص الوضع العادي: محدِّد زاوية الهجوم الذي لا يستطيع الطاقم تجاوزه، فلا حاجة إلى إنذار انهيار تقليدي في الطيران العادي، إضافة إلى حماية السرعة العالية والموازنة الآلية في الميل الطولي. وإذا أزالت الأعطال حماية زاوية الهجوم العالية يُوفَّر إنذار انهيار تقليدي، وخارج الوضع العادي ينخفض حد الرياح الجانبية للهبوط إلى 10 عقد (الشروط الخاصة من FAA؛ EASA).",
+          "وتسمّي غلف ستريم هذا النظام «التحكم الذكي بالإشارات الكهربائية» (Intelligence-by-Wire)، إذ يربط عصي التحكم الجانبية النشطة وشاشات التحكم باللمس بالطيار الآلي ومنظِّم الدفع الآلي (Autothrottle) والكبح الآلي ووضع النزول الطارئ الآلي (Emergency Descent) الذي يحمي من فقدان ضغط المقصورة. وتراقب الحواسيب أيضاً كل مشغّل، وتضع أي سطح يسيء العمل في وضع التجاوز المخمَّد (توجيه الصلاحية 2020-02-18 من FAA)."
+        ]
+      },
+      "location": {
+        "en": "Left and right electronic equipment racks",
+        "ar": "خزانتا المعدات الإلكترونية اليسرى واليمنى"
+      }
+    },
+    {
+      "id": "fc-stab-actuator",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Horizontal stabiliser actuator",
+        "ar": "مشغّل المثبت الأفقي"
+      },
+      "short": {
+        "en": "Moves the whole horizontal stabiliser to trim the aircraft in pitch.",
+        "ar": "يحرك المثبت الأفقي بأكمله لموازنة الطائرة في الميل الطولي."
+      },
+      "details": {
+        "en": [
+          "In normal mode the flight control computers drive this actuator automatically, moving the stabiliser so that the elevators return to neutral and the aircraft stays in trim (EASA equivalent safety finding B-12).",
+          "It sits at the top of the fin, where the stabiliser pivots, and is monitored by the flight control system like every other surface drive."
+        ],
+        "ar": [
+          "في الوضع العادي تشغّل حواسيب التحكم في الطيران هذا المشغّل تلقائياً، فتحرك المثبت حتى تعود الروافع إلى وضعها المحايد وتبقى الطائرة متوازنة (نتيجة الأمان المكافئ B-12 من EASA).",
+          "ويقع في أعلى الزعنفة حيث يدور المثبت، ويراقبه نظام التحكم في الطيران كما يراقب مشغّلات الأسطح الأخرى."
+        ]
+      },
+      "location": {
+        "en": "Top of the fin",
+        "ar": "أعلى الزعنفة"
+      }
+    },
+    {
+      "id": "fc-flap-actuators",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Flap actuators",
+        "ar": "مشغّلات القلابات"
+      },
+      "short": {
+        "en": "Drive the inboard and outboard flaps along their tracks.",
+        "ar": "تحرك القلابات الداخلية والخارجية على مساراتها."
+      },
+      "details": {
+        "en": [
+          "Each flap is moved along its tracks by actuators attached through yoke fittings. The G500 fittings have a life limit of 20,000 flight cycles (airworthiness directive 2021-15-03); on the larger G600 the inboard flap actuator yokes are limited to 4,000 cycles (airworthiness directive 2023-14-08).",
+          "The pilots select the flap position with a lever, and the system keeps the left and right flaps together; if they disagree, the asymmetry is detected and the flaps stop."
+        ],
+        "ar": [
+          "يتحرك كل قلاب على مساراته بمشغّلات مثبتة عبر وصلات (Yoke Fittings)، وعمر هذه الوصلات في G500 محدد بـ 20,000 دورة طيران (توجيه الصلاحية 2021-15-03)، أما في G600 الأكبر فعمر وصلات مشغّلات القلابات الداخلية محدد بـ 4,000 دورة (توجيه الصلاحية 2023-14-08).",
+          "يختار الطيارون وضع القلابات بذراع، ويُبقي النظام القلابات اليسرى واليمنى متطابقة، فإذا اختلفت اكتُشف عدم التماثل وتوقفت القلابات."
+        ]
+      },
+      "location": {
+        "en": "Trailing edge of each wing, at the flap tracks",
+        "ar": "الحافة الخلفية لكل جناح عند مسارات القلابات"
+      }
+    },
+    {
+      "id": "fc-aoa-sensors",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Angle-of-attack sensors",
+        "ar": "مجسات زاوية الهجوم"
+      },
+      "short": {
+        "en": "Vanes on the nose that measure the angle of attack for the stall protection.",
+        "ar": "ريَش صغيرة على جانبي المقدمة تقيس زاوية الهجوم لحماية الطائرة من الانهيار."
+      },
+      "details": {
+        "en": [
+          "The flight control computers use the angle of attack, how fast it is changing and the stick input to decide when the alpha limiter acts (FAA airworthiness directive 2022-10-05).",
+          "Like the pitot and static probes, these sensors must work in ice crystals and mixed-phase icing, which EASA added to the GVII's certification as a special condition (F-18). Their position in this view is approximate."
+        ],
+        "ar": [
+          "تستخدم حواسيب التحكم في الطيران زاوية الهجوم وسرعة تغيرها ومدخلات العصا لتقرر متى يتدخل محدِّد زاوية الهجوم (توجيه الصلاحية 2022-10-05 من FAA).",
+          "وكما في مجسات الضغط الكلي والثابت، يجب أن تعمل هذه المجسات في بلورات الجليد وظروف التجمد المختلطة، وهو ما أضافته EASA إلى اعتماد GVII شرطاً خاصاً (F-18)، وموضعها في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Both sides of the forward fuselage",
+        "ar": "جانبا الجزء الأمامي من جسم الطائرة"
+      }
+    },
+    {
+      "id": "fc-signal-wiring",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Fly-by-wire signal wiring",
+        "ar": "أسلاك إشارات التحكم (Fly-by-Wire)"
+      },
+      "short": {
+        "en": "Electrical signal paths from the sticks and pedals to the computers and on to every surface actuator.",
+        "ar": "مسارات الإشارات الكهربائية من العصي والدواسات إلى الحواسيب ثم إلى مشغّل كل سطح."
+      },
+      "details": {
+        "en": [
+          "There are no cables or pushrods from the flight deck to the control surfaces: the pilots' inputs travel as electrical signals to the flight control computers, which command the actuators.",
+          "Because these signals are flight-critical, the system is protected against lightning and high-intensity radiated fields (HIRF), and the aircraft's networks against unauthorised access, under special conditions (EASA, FAA). The routing in this view is simplified."
+        ],
+        "ar": [
+          "لا توجد كابلات أو قضبان دفع من قمرة القيادة إلى أسطح التحكم، فمدخلات الطيارين تنتقل إشاراتٍ كهربائية إلى حواسيب التحكم في الطيران التي ترسل الأوامر إلى المشغّلات.",
+          "ولأن هذه الإشارات حرجة لسلامة الطيران، يُحمى النظام من الصواعق ومن الحقول الإشعاعية عالية الشدة (HIRF)، وتُحمى شبكات الطائرة من الوصول غير المصرح به، بموجب شروط خاصة من EASA وFAA، ومسارها في هذا العرض مبسّط."
+        ]
+      }
+    },
+    {
+      "id": "gs-engine-oil",
+      "kind": "component",
+      "system": "ground",
+      "name": {
+        "en": "Engine oil filler",
+        "ar": "فتحة تعبئة زيت المحرك"
+      },
+      "short": {
+        "en": "Where the oil tank of each engine is checked and topped up.",
+        "ar": "المكان الذي يُفحص فيه خزان زيت كل محرك ويُستكمل."
+      },
+      "details": {
+        "en": [
+          "Each PW814GA holds 9.5 L of oil in total, of which 3.6 L is usable (EASA engine data sheet). The level is checked after shutdown and topped up with an approved oil.",
+          "Oil pressure is measured relative to the number 4 bearing compartment, and under negative g it may drop out for up to 7 seconds (EASA engine data sheet). The filler's position in this view is approximate."
+        ],
+        "ar": [
+          "يتسع كل محرك PW814GA لـ 9.5 لتر من الزيت إجمالاً، منها 3.6 لتر قابلة للاستخدام (وثيقة بيانات المحرك من EASA)، ويُفحص المستوى بعد إيقاف المحرك ويُستكمل بزيت معتمد.",
+          "ويُقاس ضغط الزيت نسبةً إلى حجرة المحمل رقم 4، ويُسمح بانقطاعه تحت تسارع الجاذبية السالب لمدة تصل إلى 7 ثوانٍ (وثيقة بيانات المحرك من EASA)، وموضع الفتحة في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Outboard side of each engine nacelle",
+        "ar": "الجانب الخارجي لغلاف كل محرك"
+      }
+    },
+    {
+      "id": "gs-potable-water",
+      "kind": "component",
+      "system": "ground",
+      "name": {
+        "en": "Potable water service panel",
+        "ar": "لوحة خدمة مياه الشرب"
+      },
+      "short": {
+        "en": "Where the water tank is filled and drained.",
+        "ar": "المكان الذي يُملأ منه خزان المياه ويُفرَّغ."
+      },
+      "details": {
+        "en": [
+          "A water cart connects here to fill the potable water tank, and the tank can be drained through the same panel.",
+          "In freezing weather the water system is drained if the aircraft will be parked without heat. The panel's position in this view is approximate."
+        ],
+        "ar": [
+          "تُوصل عربة المياه هنا لملء خزان مياه الشرب، ويمكن تفريغ الخزان عبر اللوحة نفسها.",
+          "وفي الطقس شديد البرودة يُفرَّغ نظام المياه إذا كانت الطائرة ستُركن دون تدفئة، وموضع اللوحة في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Lower aft fuselage",
+        "ar": "الجزء السفلي من مؤخرة جسم الطائرة"
+      }
+    },
+    {
+      "id": "gs-waste-service",
+      "kind": "component",
+      "system": "ground",
+      "name": {
+        "en": "Lavatory service panel",
+        "ar": "لوحة خدمة دورات المياه"
+      },
+      "short": {
+        "en": "Where the waste tank is emptied and rinsed.",
+        "ar": "المكان الذي يُفرَّغ منه خزان الصرف ويُشطف."
+      },
+      "details": {
+        "en": [
+          "A lavatory service truck connects here to empty the waste tank, rinse it and add a fresh chemical charge.",
+          "Ground crews keep this service strictly separate from the potable water service. The panel's position in this view is approximate."
+        ],
+        "ar": [
+          "تُوصل شاحنة خدمة دورات المياه هنا لتفريغ خزان الصرف وشطفه وإضافة شحنة كيميائية جديدة.",
+          "ويفصل الفنيون هذه الخدمة تماماً عن خدمة مياه الشرب، وموضع اللوحة في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Lower aft fuselage",
+        "ar": "الجزء السفلي من مؤخرة جسم الطائرة"
+      }
+    },
+    {
+      "id": "gs-oxygen-fill",
+      "kind": "component",
+      "system": "ground",
+      "name": {
+        "en": "Oxygen service point",
+        "ar": "نقطة خدمة الأكسجين"
+      },
+      "short": {
+        "en": "Where the oxygen cylinder is recharged from outside.",
+        "ar": "المكان الذي يُعاد منه شحن أسطوانة الأكسجين من الخارج."
+      },
+      "details": {
+        "en": [
+          "Technicians recharge the oxygen cylinder through an external filling point without removing it, using clean equipment free of oil and grease, because oil and high-pressure oxygen can ignite.",
+          "The cylinder pressure is checked against the temperature before flight. The service point's position in this view is approximate."
+        ],
+        "ar": [
+          "يعيد الفنيون شحن أسطوانة الأكسجين عبر نقطة تعبئة خارجية دون نزعها، باستخدام معدات نظيفة خالية من الزيت والشحم، لأن الزيت مع الأكسجين عالي الضغط قد يشتعل.",
+          "ويُقارَن ضغط الأسطوانة بدرجة الحرارة قبل الطيران، وموضع النقطة في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Forward fuselage, left side",
+        "ar": "الجزء الأمامي من جسم الطائرة، الجانب الأيسر"
+      }
+    },
+    {
+      "id": "fire-discharge-lines",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "Extinguisher discharge lines",
+        "ar": "خطوط تفريغ مادة الإطفاء"
+      },
+      "short": {
+        "en": "Pipes from the two bottles to both engines and to the APU.",
+        "ar": "أنابيب من الأسطوانتين إلى المحركين وإلى وحدة الطاقة المساعدة."
+      },
+      "details": {
+        "en": [
+          "One bottle is piped to the left and the right engine, the other to either engine and to the APU, which gives two shots for each engine and one for the APU (EASA).",
+          "Because a crossed pipe or connector would send the agent to the wrong fire zone, EASA's special condition E-41 requires the GVII's discharge plumbing and wiring to be designed and checked so they cannot be mixed up. The routing in this view is approximate."
+        ],
+        "ar": [
+          "تتصل إحدى الأسطوانتين بأنابيب إلى المحركين الأيسر والأيمن، والأخرى إلى أيٍّ من المحركين وإلى وحدة الطاقة المساعدة، فيتوفر لكل محرك دفعتان وللوحدة دفعة واحدة (وفق EASA).",
+          "ولأن الأنبوب أو الموصل المعكوس يوجّه مادة الإطفاء إلى منطقة الحريق الخطأ، يفرض الشرط الخاص E-41 من EASA أن تُصمَّم أنابيب التفريغ وأسلاكها في طراز GVII وتُفحص بحيث لا يمكن تبديلها. ومسار الأنابيب في هذا العرض تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Rear fuselage to the engine pylons and the APU",
+        "ar": "من مؤخرة جسم الطائرة إلى صاريتي المحركين ووحدة الطاقة المساعدة"
+      }
+    },
+    {
+      "id": "fire-portable-extinguishers",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "Portable fire extinguishers",
+        "ar": "طفايات الحريق المحمولة"
+      },
+      "short": {
+        "en": "Hand extinguishers on the flight deck and in the cabin.",
+        "ar": "طفايات يدوية في قمرة القيادة والمقصورة."
+      },
+      "details": {
+        "en": [
+          "The certification rules require at least one hand fire extinguisher on the flight deck and, for an aircraft with 7 to 30 passenger seats such as the G500, at least one in the passenger compartment, within easy reach (14 CFR / CS 25.851).",
+          "They are for fires the fixed systems cannot reach, such as in the galley, a closet or an electrical item in the cabin. Positions in this view are approximate."
+        ],
+        "ar": [
+          "تفرض قواعد الاعتماد طفاية يدوية واحدة على الأقل في قمرة القيادة، وطفاية واحدة على الأقل في مقصورة الركاب لطائرة تضم من 7 إلى 30 مقعداً للركاب مثل G500، في متناول اليد (14 CFR / CS 25.851).",
+          "وهي لمكافحة الحرائق التي لا تبلغها الأنظمة الثابتة، كما في المطبخ أو الخزانة أو جهاز كهربائي في المقصورة. ومواضعها في هذا العرض تقريبية."
+        ]
+      },
+      "location": {
+        "en": "Flight deck and cabin",
+        "ar": "قمرة القيادة والمقصورة"
+      }
+    }
+  ]
+}

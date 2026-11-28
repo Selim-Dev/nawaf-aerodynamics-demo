@@ -105,6 +105,9 @@ a { color: #8fc0ff; }
 }
 @keyframes pop { from { opacity: 0; transform: translateY(6px) scale(0.98); } }
 
+/* ---------- Page shells ---------- */
+.boot, .app-loading { position: fixed; inset: 0; background: var(--bg); }
+
 /* ---------- App grid ---------- */
 .app {
   --side-col: var(--side-w);
@@ -154,29 +157,47 @@ a { color: #8fc0ff; }
 .brand-text { display: grid; line-height: 1.15; }
 .brand-text strong { font: 600 15px/1.2 var(--font-display); letter-spacing: 0.01em; }
 .brand-text small { font-size: 11px; color: var(--muted); }
-.aircraft-select { position: relative; display: flex; align-items: center; color: var(--ink-2); }
-.aircraft-select select {
-  appearance: none; background: var(--raised); color: var(--ink); border: 1px solid var(--line); border-radius: 999px;
-  padding: 8px 14px; padding-inline-end: 32px; font: 500 13.5px/1.2 var(--font-display); max-width: 210px; cursor: pointer;
+.fleet-nav { display: flex; align-items: center; gap: 6px; min-width: 0; }
+a.chip { text-decoration: none; }
+.fleet-back { padding: 7px 12px; }
+.fleet-back svg { color: var(--gold); }
+.switcher { position: relative; min-width: 0; }
+.switcher-btn {
+  display: inline-flex; align-items: baseline; gap: 9px; max-width: 320px; padding: 8px 12px 8px 14px; border-radius: 12px;
+  border: 1px solid var(--line); background: rgba(0, 0, 0, 0.22); color: var(--ink); font: 500 13px/1.1 var(--font-display);
+  transition: border-color 0.15s, background 0.15s;
 }
-.aircraft-select select:hover { border-color: var(--line-strong); }
-.aircraft-select select option { background: var(--card-solid); color: var(--ink); }
-.aircraft-select svg { position: absolute; inset-inline-end: 12px; pointer-events: none; }
+.switcher-btn:hover, .switcher-btn[aria-expanded='true'] { border-color: rgba(231, 201, 138, 0.55); background: rgba(231, 201, 138, 0.06); }
+.switcher-btn .sw-code { font: 600 15px/1 var(--font-display); letter-spacing: 0.04em; color: #f8e7bf; }
+.switcher-btn .sw-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink-2); }
+.switcher-btn svg { align-self: center; flex-shrink: 0; color: var(--muted); transition: transform 0.2s var(--ease); }
+.switcher-btn[aria-expanded='true'] svg { transform: rotate(180deg); }
+.switcher-pop {
+  inset-block-start: calc(100% + 8px); inset-inline-start: 0; width: min(560px, 86vw); padding: 10px;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px;
+}
+.sw-item {
+  display: flex; align-items: center; gap: 10px; padding: 7px 10px 7px 7px; border-radius: 11px; border: 1px solid transparent;
+  color: var(--ink-2); text-decoration: none; transition: background 0.15s, border-color 0.15s;
+}
+/* The fleet page row: shown on phones only, where the Fleet chip is hidden. */
+.sw-fleet { display: none; grid-column: 1 / -1; }
+.sw-fleet .sw-thumb { display: grid; place-items: center; color: var(--gold); }
+.lang-short { display: none; }
+.sw-item:hover, .sw-item:focus-visible { background: var(--hover); color: var(--ink); outline: none; border-color: var(--line); }
+.sw-item[aria-current='true'] { border-color: rgba(231, 201, 138, 0.45); background: rgba(231, 201, 138, 0.07); }
+.sw-thumb {
+  flex-shrink: 0; width: 84px; height: 47px; border-radius: 8px; overflow: hidden;
+  background: radial-gradient(120% 90% at 50% 75%, #1b2c48 0%, #0b1322 70%);
+}
+.sw-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sw-item-text { display: grid; gap: 3px; min-width: 0; }
+.sw-item-text strong { font: 600 14px/1 var(--font-display); letter-spacing: 0.04em; color: var(--ink); }
+.sw-item[aria-current='true'] .sw-item-text strong { color: #f8e7bf; }
+.sw-item-text small { font-size: 11.5px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .toolbar-mid { flex: 1; min-width: 0; display: flex; justify-content: center; overflow: hidden; }
 .toolbar-end { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
 .toolbar-end .chip.lang { margin-inline-start: 6px; }
-
-.client-badge {
-  display: inline-flex; align-items: center; gap: 9px; white-space: nowrap; color: var(--gold);
-  padding: 7px 16px; padding-inline-start: 12px; border-radius: 999px;
-  border: 1px solid rgba(231, 201, 138, 0.42);
-  background: linear-gradient(180deg, rgba(231, 201, 138, 0.16), rgba(231, 201, 138, 0.04));
-  box-shadow: 0 0 26px rgba(231, 201, 138, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.08);
-}
-.client-badge .cb-label { font: 500 10.5px/1 var(--font-display); letter-spacing: 0.18em; text-transform: uppercase; color: rgba(231, 201, 138, 0.82); }
-.client-badge strong { font: 600 14.5px/1 var(--font-display); color: #f8e7bf; letter-spacing: 0.02em; }
-:root[lang='ar'] .client-badge .cb-label { letter-spacing: 0; font-size: 12.5px; }
-:root[lang='ar'] .client-badge strong { font-size: 15px; }
 
 .sound { position: relative; display: flex; align-items: center; }
 .sound-pop { inset-block-start: calc(100% + 12px); inset-inline-end: 0; width: 220px; display: grid; gap: 12px; }
@@ -241,7 +262,6 @@ button.group-title:hover { background: var(--raised); }
 }
 .legend { list-style: none; margin: 0; padding: 0 8px; display: flex; flex-wrap: wrap; gap: 6px; font-size: 12.5px; color: var(--ink-2); }
 .legend li { display: inline-flex; align-items: center; gap: 6px; padding: 4px 9px; border-radius: 999px; background: var(--raised); border: 1px solid var(--line); }
-.side-foot { padding: 18px 4px 4px; justify-content: center; }
 
 /* ---------- Stage ---------- */
 .stage {
@@ -317,6 +337,8 @@ button.group-title:hover { background: var(--raised); }
 }
 .hotspot:hover { scale: 1.25; box-shadow: 0 0 0 7px rgba(76, 155, 255, 0.34), 0 2px 8px rgba(0, 0, 0, 0.5); }
 .hotspot[data-hidden='true'] { opacity: 0.26; }
+/* Too close to a dot placed before it (Hotspots.tsx): out of the way until the view opens up. */
+.hotspot[data-crowded='true'] { opacity: 0; pointer-events: none; }
 .hotspot[data-selected='true'] { background: var(--select); animation: beacon 1.8s ease-out infinite; }
 @keyframes beacon {
   from { box-shadow: 0 0 0 0 rgba(255, 165, 58, 0.6), 0 2px 8px rgba(0, 0, 0, 0.5); }
@@ -330,7 +352,8 @@ button.group-title:hover { background: var(--raised); }
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45); font: 500 13px/1.2 var(--font-display); white-space: nowrap; opacity: 0; transition: opacity 0.12s;
 }
 .tooltip[data-visible='true'] { opacity: 1; }
-.tooltip[data-oncanvas='false'] { opacity: 0; }
+/* Only over the 3D view, and only once the pointer has moved there (until then it has no position). */
+.tooltip:not([data-oncanvas='true']) { opacity: 0; }
 @media (hover: none) { .tooltip { display: none; } }
 
 /* ---------- Panel ---------- */
@@ -344,8 +367,10 @@ button.group-title:hover { background: var(--raised); }
 .sheet-head p { color: var(--muted); font-size: 13.5px; }
 .tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding: 6px 18px 4px; }
 .tile { display: grid; gap: 5px; padding: 12px 10px 10px; border-radius: 12px; background: var(--raised); border: 1px solid var(--line); }
-.tile dd { font: 500 20px/1 var(--font-display); color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.tile dd small { font-size: 11.5px; font-weight: 500; color: var(--muted); margin-inline-start: 3px; }
+/* The figure never breaks; a long unit ("ميل بحري", "nm") may drop below it instead of being cut off. */
+.tile dd { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 3px; row-gap: 2px; font: 500 20px/1 var(--font-display); color: var(--ink); font-variant-numeric: tabular-nums; min-width: 0; }
+.tile dd bdi { white-space: nowrap; }
+.tile dd small { font-size: 11.5px; font-weight: 500; color: var(--muted); white-space: nowrap; }
 .tile dt { font-size: 11.5px; line-height: 1.25; color: var(--muted); }
 .hint-card { display: flex; gap: 12px; margin: 14px 18px 6px; padding: 13px 14px; border-radius: 12px; border: 1px dashed rgba(76, 155, 255, 0.4); background: rgba(76, 155, 255, 0.07); color: #9cc6ff; }
 .hint-card svg { flex-shrink: 0; margin-block-start: 2px; }
@@ -355,9 +380,10 @@ button.group-title:hover { background: var(--raised); }
 .specs { padding: 0 20px 28px; }
 .spec-group h3, .spec-sources h3 { font: 600 11px/1.2 var(--font-display); color: var(--muted); text-transform: uppercase; letter-spacing: 0.18em; margin-block: 22px 6px; }
 :root[lang='ar'] .spec-group h3, :root[lang='ar'] .spec-sources h3 { letter-spacing: 0; text-transform: none; font-size: 13px; }
-.spec-row { display: flex; justify-content: space-between; gap: 12px; padding-block: 7px; border-block-end: 1px solid rgba(160, 190, 235, 0.09); font-size: 13.5px; }
-.spec-row dt { color: var(--ink-2); }
-.spec-row dd { font-weight: 600; color: var(--ink); text-align: end; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.spec-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-block: 7px; border-block-end: 1px solid rgba(160, 190, 235, 0.09); font-size: 13.5px; }
+.spec-row dt { color: var(--ink-2); flex: 1 1 0; min-width: 0; }
+/* Short figures stay on one line; long values (two engine options, "G400 / G500" pairs) wrap instead of being clipped. */
+.spec-row dd { flex: 0 0 auto; font-weight: 600; color: var(--ink); text-align: end; font-variant-numeric: tabular-nums; max-width: 60%; overflow-wrap: anywhere; text-wrap: balance; }
 .spec-sources ul { margin: 0; padding-inline-start: 16px; font-size: 12.5px; color: var(--muted); }
 .spec-sources li { margin-block-end: 8px; }
 .spec-sources p { margin: 2px 0 0; }
@@ -425,6 +451,18 @@ button.group-title:hover { background: var(--raised); }
   background: linear-gradient(180deg, #ffffff 34%, #a9c4ea 100%); -webkit-background-clip: text; background-clip: text; color: transparent;
   animation: title-in 1.5s var(--ease) 0.45s both;
 }
+.intro-family { margin-block-start: 10px; font: 500 12px/1.2 var(--font-display); letter-spacing: 0.24em; text-transform: uppercase; color: rgba(233, 240, 250, 0.62); animation: rise 0.9s var(--ease) 0.4s both; }
+:root[lang='ar'] .intro-family { letter-spacing: 0; font-size: 13px; }
+/* Arriving from the fleet the card continues by itself: the Start button fills like a countdown. */
+.intro[data-mode='arrival'][data-ready='true'] .btn-start { position: relative; overflow: hidden; animation: rise 0.5s var(--ease) both; }
+.intro[data-mode='arrival'][data-ready='true'] .btn-start::after {
+  content: ''; position: absolute; inset: 0; background: rgba(255, 255, 255, 0.42); transform-origin: left; transform: scaleX(0);
+  animation: countdown 1.7s linear forwards; pointer-events: none;
+}
+:root[dir='rtl'] .intro[data-mode='arrival'] .btn-start::after { transform-origin: right; }
+@keyframes countdown { to { transform: scaleX(1); } }
+.intro[data-mode='arrival'] { cursor: default; }
+.intro[data-mode='arrival'][data-ready='true'] { cursor: pointer; }
 .intro-tag { font-size: clamp(14px, 1.45vw, 18px); color: rgba(233, 240, 250, 0.8); animation: rise 0.9s var(--ease) 0.85s both; }
 .intro-figures { display: flex; margin-block-start: clamp(14px, 2.6vh, 24px); animation: rise 0.9s var(--ease) 1s both; }
 .intro-figures > div { display: grid; gap: 5px; padding-inline: clamp(12px, 2vw, 26px); border-inline-start: 1px solid rgba(255, 255, 255, 0.16); }
@@ -439,7 +477,7 @@ button.group-title:hover { background: var(--raised); }
   transition: transform 0.2s var(--ease), box-shadow 0.2s; animation: rise 0.7s var(--ease) both, glow 2.6s ease-in-out 0.8s infinite;
 }
 .btn-start:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 18px 54px rgba(217, 181, 111, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.7); }
-.btn-start:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+.btn-start:focus-visible { outline: 1.5px solid rgba(251, 236, 200, 0.8); outline-offset: 5px; }
 .btn-start svg { transition: translate 0.2s var(--ease); }
 .btn-start:hover svg { translate: 4px 0; }
 :root[dir='rtl'] .btn-start:hover svg { translate: -4px 0; }
@@ -501,7 +539,7 @@ button.group-title:hover { background: var(--raised); }
 
 @media (max-width: 1180px) and (min-width: 1025px) {
   :root { --side-w: 236px; --panel-w: 312px; }
-  .brand-text small, .client-badge .cb-label { display: none; }
+  .brand-text small { display: none; }
   .tile dd { font-size: 18px; }
 }
 
@@ -516,7 +554,9 @@ button.group-title:hover { background: var(--raised); }
   .menu-btn { display: grid; }
   .desktop-only { display: none !important; }
   .mobile-only { display: flex !important; }
-  .brand-text, .aircraft-select, .toolbar-mid { display: none; }
+  .brand-text, .toolbar-mid, .switcher-btn .sw-name, .fleet-back span { display: none; }
+  .fleet-back { padding: 7px 9px; }
+  .switcher-pop { position: fixed; inset-inline: 8px; inset-block-start: 58px; width: auto; grid-template-columns: minmax(0, 1fr); max-height: 70dvh; overflow: auto; }
   .toolbar-end { margin-inline-start: auto; }
   .stage { border-radius: 0; }
   .stage::after { box-shadow: inset 0 0 90px rgba(0, 0, 0, 0.4); }
@@ -575,6 +615,13 @@ button.group-title:hover { background: var(--raised); }
 @media (max-width: 520px) {
   .segmented.level button { padding-inline: 11px; }
   .toolbar { gap: 6px; }
+  /* Room for the essentials: the logo and the Fleet chip give way (the switcher menu leads back to the fleet). */
+  .toolbar > .brand, .fleet-back { display: none; }
+  .sw-fleet { display: flex; }
+  .switcher-btn { padding: 8px 10px; gap: 6px; }
+  .toolbar .chip.lang { padding-inline: 11px; }
+  .toolbar .chip.lang .lang-long { display: none; }
+  .toolbar .chip.lang .lang-short { display: inline; }
   .segmented.level svg, .sound .slim, .backdrop-btn { display: none; }
   /* Icons only: the labels do not fit beside the Credits button on a phone. */
   .dock { max-width: calc(100% - 170px); }

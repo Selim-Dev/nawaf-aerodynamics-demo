@@ -1,0 +1,1877 @@
+{
+  "systems": [
+    {
+      "id": "airframe",
+      "name": {
+        "en": "Airframe",
+        "ar": "هيكل المروحية"
+      },
+      "color": "#5b7fa6"
+    },
+    {
+      "id": "rotors",
+      "name": {
+        "en": "Rotors",
+        "ar": "الدوّارات"
+      },
+      "color": "#f472b6"
+    },
+    {
+      "id": "powerplant",
+      "name": {
+        "en": "Power plant",
+        "ar": "المحركات ومصادر الطاقة"
+      },
+      "color": "#d1495b"
+    },
+    {
+      "id": "landing-gear",
+      "name": {
+        "en": "Landing gear",
+        "ar": "عجلات الهبوط"
+      },
+      "color": "#2a9d8f"
+    },
+    {
+      "id": "doors",
+      "name": {
+        "en": "Doors and exits",
+        "ar": "الأبواب والمخارج"
+      },
+      "color": "#e9a23b"
+    },
+    {
+      "id": "empennage",
+      "name": {
+        "en": "Tail (empennage)",
+        "ar": "مجموعة الذيل"
+      },
+      "color": "#3d5a80"
+    },
+    {
+      "id": "cabin",
+      "name": {
+        "en": "Cabin and compartments",
+        "ar": "المقصورة والحجرات الداخلية"
+      },
+      "color": "#6d8dfa",
+      "circuits": [
+        {
+          "id": "cockpit",
+          "name": {
+            "en": "Flight deck",
+            "ar": "قمرة القيادة"
+          },
+          "color": "#22d3ee"
+        },
+        {
+          "id": "cabin",
+          "name": {
+            "en": "Passenger cabin",
+            "ar": "مقصورة الركاب"
+          },
+          "color": "#818cf8"
+        },
+        {
+          "id": "cargo",
+          "name": {
+            "en": "Baggage",
+            "ar": "الأمتعة"
+          },
+          "color": "#f59e0b"
+        },
+        {
+          "id": "bays",
+          "name": {
+            "en": "Equipment bays",
+            "ar": "حجرات المعدات"
+          },
+          "color": "#34d399"
+        },
+        {
+          "id": "structure",
+          "name": {
+            "en": "Structure",
+            "ar": "الهيكل الإنشائي"
+          },
+          "color": "#94a3b8"
+        },
+        {
+          "id": "safety",
+          "name": {
+            "en": "Ditching equipment",
+            "ar": "معدات الهبوط على الماء"
+          },
+          "color": "#fb7185"
+        },
+        {
+          "id": "mission",
+          "name": {
+            "en": "Mission equipment (options)",
+            "ar": "معدات المهام (اختيارية)"
+          },
+          "color": "#a3e635"
+        }
+      ],
+      "components": [
+        {
+          "partId": "int-cabin-floor",
+          "circuit": "structure",
+          "shape": "box",
+          "style": "volume",
+          "position": [3.9, 0.98, 0],
+          "size": [2.7, 0.05, 2.0]
+        },
+        {
+          "partId": "int-upper-deck",
+          "circuit": "structure",
+          "shape": "box",
+          "style": "volume",
+          "position": [5.125, 2.59, 0],
+          "size": [3.65, 0.05, 1.26]
+        },
+        {
+          "partId": "int-instrument-panel",
+          "circuit": "cockpit",
+          "shape": "box",
+          "position": [1.36, 1.62, 0],
+          "size": [0.18, 0.5, 1.55],
+          "rotation": [0, 0, -12]
+        },
+        {
+          "partId": "int-crew-seats",
+          "circuit": "cockpit",
+          "shape": "box",
+          "position": [2.12, 1.35, 0.5],
+          "size": [0.55, 0.8, 0.5],
+          "mirror": true
+        },
+        {
+          "partId": "int-interseat-console",
+          "circuit": "cockpit",
+          "shape": "box",
+          "position": [1.82, 1.18, 0],
+          "size": [0.75, 0.42, 0.3]
+        },
+        {
+          "partId": "int-overhead-panel",
+          "circuit": "cockpit",
+          "shape": "box",
+          "position": [2.12, 2.47, 0],
+          "size": [0.5, 0.06, 0.62],
+          "rotation": [0, 0, 8]
+        },
+        {
+          "partId": "int-seats",
+          "circuit": "cabin",
+          "shape": "seats",
+          "position": [2.95, 0.98, 0],
+          "rows": 3,
+          "pitch": 0.78,
+          "blocks": [5],
+          "seatWidth": 0.4
+        },
+        {
+          "partId": "int-baggage",
+          "circuit": "cargo",
+          "shape": "box",
+          "style": "volume",
+          "position": [6.68, 1.8, 0],
+          "size": [1.55, 1.06, 1.24]
+        },
+        {
+          "partId": "elec-mau",
+          "circuit": "bays",
+          "shape": "box",
+          "position": [6.5, 1.75, 0.79],
+          "size": [0.45, 0.5, 0.18],
+          "mirror": true
+        },
+        {
+          "partId": "int-nlg-bay",
+          "circuit": "bays",
+          "shape": "box",
+          "style": "volume",
+          "position": [1.12, 0.94, 0],
+          "size": [1.1, 0.24, 0.55]
+        },
+        {
+          "partId": "int-floats",
+          "circuit": "safety",
+          "shape": "box",
+          "position": [2.1, 0.86, 1.0],
+          "size": [0.75, 0.13, 0.12],
+          "mirror": true
+        },
+        {
+          "partId": "int-floats",
+          "circuit": "safety",
+          "shape": "box",
+          "position": [6.85, 1.2, 0.86],
+          "size": [0.6, 0.12, 0.1],
+          "mirror": true,
+          "rotation": [0, 20, 0]
+        },
+        {
+          "partId": "int-life-rafts",
+          "circuit": "safety",
+          "shape": "box",
+          "position": [5.75, 0.95, 1.32],
+          "size": [0.9, 0.1, 0.38],
+          "mirror": true
+        },
+        {
+          "partId": "mission-hoist",
+          "circuit": "mission",
+          "shape": "box",
+          "position": [3.9, 2.45, -0.93],
+          "size": [0.55, 0.18, 0.16]
+        },
+        {
+          "partId": "mission-cargo-hook",
+          "circuit": "mission",
+          "shape": "box",
+          "position": [4.18, 0.8, 0],
+          "size": [0.3, 0.05, 0.07]
+        },
+        {
+          "partId": "int-rear-avionics-bays",
+          "circuit": "bays",
+          "shape": "box",
+          "style": "volume",
+          "position": [6.45, 1.75, 0.76],
+          "size": [0.8, 0.7, 0.2],
+          "mirror": true
+        }
+      ],
+      "routes": []
+    },
+    {
+      "id": "hydraulic",
+      "name": {
+        "en": "Hydraulic",
+        "ar": "النظام الهيدروليكي"
+      },
+      "color": "#14a39a",
+      "circuits": [
+        {
+          "id": "sys1",
+          "name": {
+            "en": "No. 1 system",
+            "ar": "النظام رقم 1"
+          },
+          "color": "#22b04f"
+        },
+        {
+          "id": "sys2",
+          "name": {
+            "en": "No. 2 system",
+            "ar": "النظام رقم 2"
+          },
+          "color": "#2f7cf6"
+        },
+        {
+          "id": "utility",
+          "name": {
+            "en": "Landing gear (utility circuit)",
+            "ar": "عجلات الهبوط (دائرة الخدمات)"
+          },
+          "color": "#f2c230"
+        },
+        {
+          "id": "brakes",
+          "name": {
+            "en": "Wheel brakes (pedal-operated)",
+            "ar": "مكابح العجلات (تُشغَّل بالدواسات)"
+          },
+          "color": "#fb923c"
+        }
+      ],
+      "components": [
+        {
+          "partId": "hyd-pcm-1",
+          "circuit": "sys1",
+          "shape": "box",
+          "position": [4.8, 2.78, 0.5],
+          "size": [0.34, 0.28, 0.24]
+        },
+        {
+          "partId": "hyd-pcm-2",
+          "circuit": "sys2",
+          "shape": "box",
+          "position": [4.8, 2.78, -0.5],
+          "size": [0.34, 0.28, 0.24]
+        },
+        {
+          "partId": "fc-mr-actuators",
+          "shape": "cylinder",
+          "position": [3.97, 3.12, 0.1],
+          "size": [0.1, 0.34, 0.1]
+        },
+        {
+          "partId": "fc-mr-actuators",
+          "shape": "cylinder",
+          "position": [4.31, 3.12, 0.21],
+          "size": [0.1, 0.34, 0.1]
+        },
+        {
+          "partId": "fc-mr-actuators",
+          "shape": "cylinder",
+          "position": [4.41, 3.12, -0.08],
+          "size": [0.1, 0.34, 0.1]
+        },
+        {
+          "partId": "fc-tr-actuator",
+          "shape": "cylinder",
+          "position": [12.97, 3.88, 0.12],
+          "size": [0.09, 0.3, 0.09],
+          "rotation": [-76, 0, 0]
+        },
+        {
+          "partId": "hyd-tail-sov",
+          "circuit": "sys2",
+          "shape": "ellipsoid",
+          "position": [5.25, 2.72, -0.22],
+          "size": [0.12, 0.12, 0.12]
+        },
+        {
+          "partId": "hyd-gear-actuators",
+          "circuit": "utility",
+          "shape": "cylinder",
+          "position": [5.62, 0.95, 1.3],
+          "size": [0.08, 0.45, 0.08],
+          "rotation": [0, 0, 90],
+          "mirror": true
+        },
+        {
+          "partId": "hyd-gear-actuators",
+          "circuit": "utility",
+          "shape": "cylinder",
+          "position": [1.3, 0.97, 0],
+          "size": [0.08, 0.4, 0.08],
+          "rotation": [0, 0, 90]
+        },
+        {
+          "partId": "hyd-wheel-brakes",
+          "circuit": "brakes",
+          "shape": "cylinder",
+          "position": [5.53, 0.23, 1.41],
+          "size": [0.28, 0.05, 0.28],
+          "rotation": [90, 0, 0],
+          "mirror": true
+        },
+        {
+          "partId": "hyd-mgb-pumps",
+          "circuit": "sys1",
+          "shape": "cylinder",
+          "position": [4.9, 2.69, 0.3],
+          "size": [0.13, 0.2, 0.13],
+          "rotation": [0, 0, 90]
+        },
+        {
+          "partId": "hyd-mgb-pumps",
+          "circuit": "sys2",
+          "shape": "cylinder",
+          "position": [4.9, 2.69, -0.3],
+          "size": [0.13, 0.2, 0.13],
+          "rotation": [0, 0, 90]
+        },
+        {
+          "partId": "hyd-mgb-pumps",
+          "circuit": "sys2",
+          "shape": "cylinder",
+          "position": [3.72, 2.75, 0],
+          "size": [0.13, 0.2, 0.13],
+          "rotation": [0, 0, 90]
+        },
+        {
+          "partId": "hyd-electric-pump",
+          "circuit": "sys1",
+          "shape": "cylinder",
+          "position": [3.45, 2.68, 0.25],
+          "size": [0.13, 0.2, 0.13],
+          "rotation": [0, 0, 90]
+        }
+      ],
+      "routes": [
+        {
+          "id": "sys1-mr-a",
+          "partId": "hyd-sys1-lines",
+          "circuit": "sys1",
+          "from": "hyd-pcm-1",
+          "to": [4.31, 2.96, 0.21],
+          "via": [
+            [4.62, 2.92, 0.42]
+          ],
+          "radius": 0.028,
+          "flow": 1
+        },
+        {
+          "id": "sys1-mr-b",
+          "partId": "hyd-sys1-lines",
+          "circuit": "sys1",
+          "from": [4.31, 2.96, 0.21],
+          "to": [3.97, 2.96, 0.1],
+          "via": [
+            [4.12, 2.96, 0.2]
+          ],
+          "radius": 0.028,
+          "flow": 1
+        },
+        {
+          "id": "sys1-mr-c",
+          "partId": "hyd-sys1-lines",
+          "circuit": "sys1",
+          "from": [4.31, 2.96, 0.21],
+          "to": [4.41, 2.96, -0.08],
+          "via": [],
+          "radius": 0.028,
+          "flow": 1
+        },
+        {
+          "id": "sys1-tail",
+          "partId": "hyd-sys1-lines",
+          "circuit": "sys1",
+          "from": "hyd-pcm-1",
+          "to": "fc-tr-actuator",
+          "via": [
+            [5.15, 2.7, 0.2],
+            [7.9, 2.5, 0.14],
+            [10.6, 2.45, 0.12],
+            [11.5, 2.68, 0.08],
+            [12.15, 3.12, 0.06],
+            [12.6, 3.55, 0.07],
+            [12.9, 3.8, 0.1]
+          ],
+          "radius": 0.028,
+          "flow": 1
+        },
+        {
+          "id": "sys2-mr-a",
+          "partId": "hyd-sys2-lines",
+          "circuit": "sys2",
+          "from": "hyd-pcm-2",
+          "to": [4.41, 2.93, -0.08],
+          "via": [
+            [4.62, 2.9, -0.4]
+          ],
+          "radius": 0.028,
+          "flow": 1
+        },
+        {
+          "id": "sys2-mr-b",
+          "partId": "hyd-sys2-lines",
+          "circuit": "sys2",
+          "from": [4.41, 2.93, -0.08],
+          "to": [3.97, 2.93, 0.1],
+          "via": [
+            [4.15, 2.93, -0.05]
+          ],
+          "radius": 0.028,
+          "flow": 1
+        },
+        {
+          "id": "sys2-mr-c",
+          "partId": "hyd-sys2-lines",
+          "circuit": "sys2",
+          "from": [4.41, 2.93, -0.08],
+          "to": [4.31, 2.93, 0.21],
+          "via": [],
+          "radius": 0.028,
+          "flow": 1
+        },
+        {
+          "id": "sys2-tail",
+          "partId": "hyd-sys2-lines",
+          "circuit": "sys2",
+          "from": "hyd-pcm-2",
+          "to": "fc-tr-actuator",
+          "via": [
+            [5.25, 2.72, -0.22],
+            [7.9, 2.5, -0.14],
+            [10.6, 2.45, -0.12],
+            [11.5, 2.68, -0.08],
+            [12.15, 3.12, -0.06],
+            [12.6, 3.55, -0.04],
+            [12.9, 3.8, 0.05]
+          ],
+          "radius": 0.028,
+          "flow": 1
+        },
+        {
+          "id": "utility-normal",
+          "partId": "hyd-utility-lines",
+          "circuit": "utility",
+          "from": "hyd-pcm-2",
+          "to": [5.62, 1.0, -1.28],
+          "via": [
+            [5.2, 2.55, -0.8],
+            [5.3, 1.15, -0.92],
+            [5.45, 1.0, -1.12]
+          ],
+          "radius": 0.025,
+          "flow": 1
+        },
+        {
+          "id": "utility-cross",
+          "partId": "hyd-utility-lines",
+          "circuit": "utility",
+          "from": [5.3, 0.93, -0.88],
+          "to": [5.62, 1.0, 1.28],
+          "via": [
+            [5.3, 0.93, 0.88],
+            [5.45, 1.0, 1.12]
+          ],
+          "radius": 0.025,
+          "flow": 1
+        },
+        {
+          "id": "utility-nose",
+          "partId": "hyd-utility-lines",
+          "circuit": "utility",
+          "from": [5.3, 0.93, -0.3],
+          "to": [1.3, 0.97, 0],
+          "via": [
+            [2.6, 0.9, -0.3],
+            [1.6, 0.95, -0.15]
+          ],
+          "radius": 0.025,
+          "flow": 1
+        },
+        {
+          "id": "utility-emergency",
+          "partId": "hyd-utility-lines",
+          "circuit": "utility",
+          "from": "hyd-pcm-1",
+          "to": [5.62, 1.0, 1.28],
+          "via": [
+            [5.2, 2.55, 0.8],
+            [5.3, 1.15, 0.92],
+            [5.45, 1.0, 1.12]
+          ],
+          "radius": 0.025,
+          "flow": 1
+        },
+        {
+          "id": "brake-lines",
+          "partId": "hyd-wheel-brakes",
+          "circuit": "brakes",
+          "from": [1.5, 0.95, 0.5],
+          "to": "hyd-wheel-brakes",
+          "via": [
+            [1.6, 0.92, 0.55],
+            [2.6, 0.9, 0.62],
+            [5.2, 0.92, 0.9],
+            [5.45, 1.0, 1.12],
+            [5.53, 0.6, 1.38]
+          ],
+          "radius": 0.02,
+          "flow": 1,
+          "mirror": true
+        }
+      ]
+    },
+    {
+      "id": "fuel",
+      "name": {
+        "en": "Fuel",
+        "ar": "نظام الوقود"
+      },
+      "color": "#ef7d22",
+      "circuits": [
+        {
+          "id": "tanks",
+          "name": {
+            "en": "Tanks",
+            "ar": "الخزانات"
+          },
+          "color": "#f4a259"
+        },
+        {
+          "id": "feed",
+          "name": {
+            "en": "Engine feed",
+            "ar": "تغذية المحركين"
+          },
+          "color": "#e4572e"
+        },
+        {
+          "id": "transfer",
+          "name": {
+            "en": "Crossfeed and transfer",
+            "ar": "التغذية المتقاطعة والنقل"
+          },
+          "color": "#ffd166"
+        }
+      ],
+      "components": [
+        {
+          "partId": "fuel-cells",
+          "circuit": "tanks",
+          "shape": "box",
+          "position": [5.95, 1.085, 0.46],
+          "size": [1.1, 0.37, 0.78],
+          "mirror": true
+        },
+        {
+          "partId": "fuel-aux-tank",
+          "circuit": "tanks",
+          "shape": "box",
+          "position": [5.6, 1.8, 0],
+          "size": [0.4, 1.0, 1.3]
+        },
+        {
+          "partId": "fuel-booster-pumps",
+          "circuit": "feed",
+          "shape": "cylinder",
+          "position": [5.6, 0.95, 0.46],
+          "size": [0.12, 0.13, 0.12],
+          "mirror": true
+        },
+        {
+          "partId": "fuel-pressure-transducers",
+          "circuit": "feed",
+          "shape": "box",
+          "position": [6.05, 2.0, 0.79],
+          "size": [0.08, 0.08, 0.08]
+        },
+        {
+          "partId": "fuel-engine-pumps",
+          "circuit": "feed",
+          "shape": "box",
+          "position": [5.85, 2.75, 0.5],
+          "size": [0.18, 0.13, 0.13],
+          "mirror": true
+        },
+        {
+          "partId": "fuel-shutoff-valves",
+          "circuit": "feed",
+          "shape": "ellipsoid",
+          "position": [6.0, 1.38, 0.72],
+          "size": [0.13, 0.13, 0.13]
+        },
+        {
+          "partId": "fuel-shutoff-valves",
+          "circuit": "feed",
+          "shape": "ellipsoid",
+          "position": [6.4, 1.38, 0.72],
+          "size": [0.13, 0.13, 0.13]
+        },
+        {
+          "partId": "fuel-crossfeed-valve",
+          "circuit": "transfer",
+          "shape": "ellipsoid",
+          "position": [6.2, 1.38, 0.72],
+          "size": [0.14, 0.14, 0.14]
+        },
+        {
+          "partId": "fuel-pressure-transducers",
+          "circuit": "feed",
+          "shape": "box",
+          "position": [6.45, 2.0, 0.7],
+          "size": [0.08, 0.08, 0.08]
+        },
+        {
+          "partId": "fuel-quantity-probes",
+          "circuit": "tanks",
+          "shape": "cylinder",
+          "position": [4.6, 0.885, 0.46],
+          "size": [0.04, 0.14, 0.04],
+          "mirror": true
+        }
+      ],
+      "routes": [
+        {
+          "id": "engine-feed-1",
+          "partId": "fuel-feed-lines",
+          "circuit": "feed",
+          "from": "fuel-booster-pumps",
+          "to": [5.85, 2.75, 0.5],
+          "via": [
+            [5.9, 1.2, 0.72],
+            [6.0, 1.38, 0.72],
+            [6.05, 2.3, 0.8],
+            [5.95, 2.6, 0.6]
+          ],
+          "radius": 0.035,
+          "flow": 1
+        },
+        {
+          "id": "engine-feed-2",
+          "partId": "fuel-feed-lines",
+          "circuit": "feed",
+          "from": [5.6, 0.95, -0.46],
+          "to": [5.85, 2.75, -0.5],
+          "via": [
+            [5.75, 0.98, 0],
+            [6.3, 1.2, 0.72],
+            [6.4, 1.38, 0.72],
+            [6.45, 2.35, 0.7],
+            [6.3, 2.5, 0],
+            [6.0, 2.6, -0.45]
+          ],
+          "radius": 0.035,
+          "flow": 1
+        },
+        {
+          "id": "crossfeed",
+          "partId": "fuel-crossfeed-valve",
+          "circuit": "transfer",
+          "from": [6.0, 1.38, 0.72],
+          "to": [6.4, 1.38, 0.72],
+          "via": [
+            [6.2, 1.38, 0.72]
+          ],
+          "radius": 0.03
+        },
+        {
+          "id": "aux-transfer",
+          "partId": "fuel-aux-tank",
+          "circuit": "transfer",
+          "from": "fuel-aux-tank",
+          "to": [5.6, 1.2, 0.35],
+          "via": [
+            [5.6, 1.3, 0.35]
+          ],
+          "radius": 0.03,
+          "flow": 1,
+          "mirror": true
+        }
+      ]
+    },
+    {
+      "id": "electrical",
+      "name": {
+        "en": "Electrical and avionics",
+        "ar": "النظام الكهربائي وإلكترونيات الطيران"
+      },
+      "color": "#e3a008",
+      "circuits": [
+        {
+          "id": "dc",
+          "name": {
+            "en": "DC power (28 V)",
+            "ar": "تيار مستمر (28 فولت)"
+          },
+          "color": "#a855f7"
+        },
+        {
+          "id": "avionics",
+          "name": {
+            "en": "Avionics and data",
+            "ar": "إلكترونيات الطيران والبيانات"
+          },
+          "color": "#22d3ee"
+        },
+        {
+          "id": "ac",
+          "name": {
+            "en": "Ice protection power (option)",
+            "ar": "تغذية الحماية من الجليد (اختيارية)"
+          },
+          "color": "#f59e0b"
+        }
+      ],
+      "components": [
+        {
+          "partId": "elec-starter-generators",
+          "circuit": "dc",
+          "shape": "cylinder",
+          "position": [6.1, 2.72, 0.62],
+          "size": [0.16, 0.24, 0.16],
+          "rotation": [0, 0, 90],
+          "mirror": true
+        },
+        {
+          "partId": "elec-dc-power",
+          "circuit": "dc",
+          "shape": "box",
+          "position": [3.25, 2.38, 0.32],
+          "size": [0.3, 0.07, 0.22],
+          "mirror": true
+        },
+        {
+          "partId": "int-overhead-panel",
+          "circuit": "dc",
+          "shape": "box",
+          "position": [2.12, 2.47, 0],
+          "size": [0.5, 0.06, 0.62],
+          "rotation": [0, 0, 8]
+        },
+        {
+          "partId": "elec-mau",
+          "circuit": "avionics",
+          "shape": "box",
+          "position": [6.5, 1.75, 0.79],
+          "size": [0.45, 0.5, 0.18],
+          "mirror": true
+        },
+        {
+          "partId": "elec-fips-atru",
+          "circuit": "ac",
+          "shape": "box",
+          "position": [7.62, 2.0, 0],
+          "size": [0.25, 0.25, 0.3]
+        },
+        {
+          "partId": "elec-batteries",
+          "circuit": "dc",
+          "shape": "box",
+          "position": [0.6, 1.13, 0.42],
+          "size": [0.25, 0.22, 0.2]
+        },
+        {
+          "partId": "elec-batteries",
+          "circuit": "dc",
+          "shape": "box",
+          "position": [0.6, 1.13, -0.42],
+          "size": [0.2, 0.18, 0.16]
+        },
+        {
+          "partId": "elec-fips-generators",
+          "circuit": "ac",
+          "shape": "cylinder",
+          "position": [4.0, 2.72, 0.5],
+          "size": [0.16, 0.22, 0.16],
+          "rotation": [0, 0, 90],
+          "mirror": true
+        },
+        {
+          "partId": "elec-cvfdr",
+          "circuit": "avionics",
+          "shape": "box",
+          "position": [7.95, 1.9, 0.35],
+          "size": [0.3, 0.16, 0.13]
+        },
+        {
+          "partId": "elec-adelt",
+          "circuit": "avionics",
+          "shape": "box",
+          "position": [8.0, 2.0, 0.44],
+          "size": [0.3, 0.12, 0.05]
+        }
+      ],
+      "routes": [
+        {
+          "id": "generator-feeders",
+          "partId": "elec-feeders",
+          "circuit": "dc",
+          "from": "elec-starter-generators",
+          "to": [3.25, 2.4, 0.32],
+          "via": [
+            [5.75, 2.62, 0.72],
+            [5.4, 2.45, 0.86],
+            [4.4, 2.42, 0.75],
+            [3.6, 2.4, 0.45]
+          ],
+          "radius": 0.03,
+          "flow": 1,
+          "mirror": true
+        },
+        {
+          "id": "overhead-feeders",
+          "partId": "elec-feeders",
+          "circuit": "dc",
+          "from": [3.25, 2.4, 0.32],
+          "to": "int-overhead-panel",
+          "via": [
+            [2.6, 2.44, 0.22]
+          ],
+          "radius": 0.025,
+          "flow": 1,
+          "mirror": true
+        },
+        {
+          "id": "mau-buses",
+          "partId": "elec-data-buses",
+          "circuit": "avionics",
+          "from": "elec-mau",
+          "to": [2.3, 2.42, 0.2],
+          "via": [
+            [6.35, 2.2, 0.78],
+            [5.4, 2.42, 0.7],
+            [3.6, 2.44, 0.55],
+            [2.6, 2.44, 0.3]
+          ],
+          "radius": 0.02,
+          "flow": 1,
+          "mirror": true
+        },
+        {
+          "id": "battery-feeders",
+          "partId": "elec-batteries",
+          "circuit": "dc",
+          "from": "elec-batteries",
+          "to": [3.25, 2.4, 0.32],
+          "via": [
+            [0.95, 1.3, 0.5],
+            [1.3, 1.75, 0.66],
+            [2.0, 2.3, 0.6],
+            [2.6, 2.44, 0.42]
+          ],
+          "radius": 0.03
+        }
+      ]
+    },
+    {
+      "id": "air",
+      "name": {
+        "en": "Heating, ventilation and ice protection",
+        "ar": "التدفئة والتهوية والحماية من الجليد"
+      },
+      "color": "#0ea5e9",
+      "circuits": [
+        {
+          "id": "bleed",
+          "name": {
+            "en": "Hot bleed air",
+            "ar": "الهواء الساخن المسحوب"
+          },
+          "color": "#ef4444"
+        },
+        {
+          "id": "heat",
+          "name": {
+            "en": "Heating, demisting and ventilation",
+            "ar": "التدفئة وإزالة الضباب والتهوية"
+          },
+          "color": "#38bdf8"
+        },
+        {
+          "id": "cooling",
+          "name": {
+            "en": "Air conditioning (option)",
+            "ar": "التكييف (اختياري)"
+          },
+          "color": "#67e8f9"
+        },
+        {
+          "id": "ice",
+          "name": {
+            "en": "Ice and sand protection",
+            "ar": "الحماية من الجليد والرمال"
+          },
+          "color": "#c084fc"
+        }
+      ],
+      "components": [
+        {
+          "partId": "air-heater-sovs",
+          "circuit": "bleed",
+          "shape": "ellipsoid",
+          "position": [6.45, 2.72, 0.3],
+          "size": [0.12, 0.12, 0.12],
+          "mirror": true
+        },
+        {
+          "partId": "air-heater-unit",
+          "circuit": "bleed",
+          "shape": "box",
+          "position": [5.4, 2.42, 0],
+          "size": [0.3, 0.2, 0.36]
+        },
+        {
+          "partId": "air-cockpit-vent",
+          "circuit": "heat",
+          "shape": "box",
+          "position": [1.45, 1.28, 0.62],
+          "size": [0.2, 0.18, 0.22],
+          "mirror": true
+        },
+        {
+          "partId": "air-cabin-vent",
+          "circuit": "heat",
+          "shape": "box",
+          "position": [5.18, 2.3, 0.55],
+          "size": [0.14, 0.14, 0.3]
+        },
+        {
+          "partId": "air-ac-units",
+          "circuit": "cooling",
+          "shape": "box",
+          "position": [0.85, 1.3, 0],
+          "size": [0.35, 0.22, 0.5]
+        },
+        {
+          "partId": "air-ac-units",
+          "circuit": "cooling",
+          "shape": "box",
+          "position": [5.2, 2.28, -0.55],
+          "size": [0.3, 0.16, 0.3]
+        },
+        {
+          "partId": "air-windshield-heat",
+          "circuit": "ice",
+          "shape": "box",
+          "position": [1.55, 2.12, 0.42],
+          "size": [0.03, 0.75, 0.62],
+          "rotation": [0, 0, -48],
+          "mirror": true
+        },
+        {
+          "partId": "air-intake-protection",
+          "circuit": "ice",
+          "shape": "box",
+          "position": [6.05, 2.95, 0.87],
+          "size": [0.34, 0.6, 0.04],
+          "mirror": true
+        },
+        {
+          "partId": "air-fips-rotor-heating",
+          "circuit": "ice",
+          "shape": "cylinder",
+          "position": [4.18, 3.7, 0],
+          "size": [0.22, 0.06, 0.22]
+        },
+        {
+          "partId": "air-fips-rotor-heating",
+          "circuit": "ice",
+          "shape": "cylinder",
+          "position": [13.0, 3.95, -0.26],
+          "size": [0.1, 0.05, 0.1],
+          "rotation": [-76, 0, 0]
+        }
+      ],
+      "routes": [
+        {
+          "id": "bleed-ducts",
+          "partId": "air-bleed-ducts",
+          "circuit": "bleed",
+          "from": "air-heater-sovs",
+          "to": "air-heater-unit",
+          "via": [
+            [6.2, 2.64, 0.3],
+            [5.65, 2.55, 0.15]
+          ],
+          "radius": 0.04,
+          "flow": 1,
+          "mirror": true
+        },
+        {
+          "id": "cockpit-heating",
+          "partId": "air-distribution",
+          "circuit": "heat",
+          "from": "air-heater-unit",
+          "to": [1.6, 1.42, 0.55],
+          "via": [
+            [5.25, 2.38, 0.35],
+            [3.2, 2.38, 0.62],
+            [2.4, 2.25, 0.85],
+            [1.95, 1.55, 0.88]
+          ],
+          "radius": 0.045,
+          "flow": 1,
+          "mirror": true
+        },
+        {
+          "id": "cabin-heating",
+          "partId": "air-distribution",
+          "circuit": "heat",
+          "from": "air-heater-unit",
+          "to": [2.9, 2.36, 0.45],
+          "via": [
+            [5.0, 2.38, 0.45]
+          ],
+          "radius": 0.04,
+          "flow": 1,
+          "mirror": true
+        }
+      ]
+    },
+    {
+      "id": "flight-controls",
+      "name": {
+        "en": "Flight controls and autopilot",
+        "ar": "أدوات التحكم في الطيران والطيار الآلي"
+      },
+      "color": "#7b61ff",
+      "circuits": [
+        {
+          "id": "mech",
+          "name": {
+            "en": "Mechanical controls",
+            "ar": "أدوات التحكم الميكانيكية"
+          },
+          "color": "#cbd5e1"
+        },
+        {
+          "id": "servo",
+          "name": {
+            "en": "Actuators and swashplate",
+            "ar": "المشغّلات والصفيحة المتأرجحة"
+          },
+          "color": "#ec4899"
+        },
+        {
+          "id": "afcs",
+          "name": {
+            "en": "Autopilot (AFCS)",
+            "ar": "الطيار الآلي (AFCS)"
+          },
+          "color": "#8b5cf6"
+        }
+      ],
+      "components": [
+        {
+          "partId": "fc-cyclic",
+          "circuit": "mech",
+          "shape": "box",
+          "position": [1.86, 1.28, 0.5],
+          "size": [0.05, 0.55, 0.05],
+          "mirror": true
+        },
+        {
+          "partId": "fc-collective",
+          "circuit": "mech",
+          "shape": "box",
+          "position": [2.05, 1.15, 0.8],
+          "size": [0.5, 0.05, 0.05],
+          "rotation": [0, 0, 14]
+        },
+        {
+          "partId": "fc-collective",
+          "circuit": "mech",
+          "shape": "box",
+          "position": [2.05, 1.15, -0.2],
+          "size": [0.5, 0.05, 0.05],
+          "rotation": [0, 0, 14]
+        },
+        {
+          "partId": "fc-pedals",
+          "circuit": "mech",
+          "shape": "box",
+          "position": [1.47, 1.06, 0.5],
+          "size": [0.12, 0.18, 0.3],
+          "mirror": true
+        },
+        {
+          "partId": "fc-mixing-unit",
+          "circuit": "mech",
+          "shape": "box",
+          "position": [2.78, 2.45, -0.42],
+          "size": [0.32, 0.16, 0.36]
+        },
+        {
+          "partId": "fc-tr-bellcrank",
+          "circuit": "mech",
+          "shape": "box",
+          "position": [11.0, 2.52, 0.06],
+          "size": [0.12, 0.12, 0.08]
+        },
+        {
+          "partId": "fc-mr-actuators",
+          "circuit": "servo",
+          "shape": "cylinder",
+          "position": [3.97, 3.12, 0.1],
+          "size": [0.1, 0.34, 0.1]
+        },
+        {
+          "partId": "fc-mr-actuators",
+          "circuit": "servo",
+          "shape": "cylinder",
+          "position": [4.31, 3.12, 0.21],
+          "size": [0.1, 0.34, 0.1]
+        },
+        {
+          "partId": "fc-mr-actuators",
+          "circuit": "servo",
+          "shape": "cylinder",
+          "position": [4.41, 3.12, -0.08],
+          "size": [0.1, 0.34, 0.1]
+        },
+        {
+          "partId": "swashplate",
+          "circuit": "servo",
+          "shape": "cylinder",
+          "position": [4.18, 3.4, 0.03],
+          "size": [0.48, 0.035, 0.48]
+        },
+        {
+          "partId": "fc-tr-actuator",
+          "circuit": "servo",
+          "shape": "cylinder",
+          "position": [12.97, 3.88, 0.12],
+          "size": [0.09, 0.3, 0.09],
+          "rotation": [-76, 0, 0]
+        },
+        {
+          "partId": "elec-mau",
+          "circuit": "afcs",
+          "shape": "box",
+          "position": [6.5, 1.75, 0.79],
+          "size": [0.45, 0.5, 0.18],
+          "mirror": true
+        },
+        {
+          "partId": "fc-trim-actuators",
+          "circuit": "afcs",
+          "shape": "box",
+          "position": [1.45, 0.9, 0.5],
+          "size": [0.18, 0.1, 0.12]
+        },
+        {
+          "partId": "fc-trim-actuators",
+          "circuit": "afcs",
+          "shape": "box",
+          "position": [1.65, 0.9, 0.5],
+          "size": [0.18, 0.1, 0.12]
+        },
+        {
+          "partId": "fc-trim-actuators",
+          "circuit": "afcs",
+          "shape": "box",
+          "position": [1.85, 0.9, 0.5],
+          "size": [0.18, 0.1, 0.12]
+        },
+        {
+          "partId": "fc-afcs-actuators",
+          "circuit": "afcs",
+          "shape": "box",
+          "position": [2.45, 2.4, -0.6],
+          "size": [0.07, 0.07, 0.5]
+        },
+        {
+          "partId": "fc-afcs-actuators",
+          "circuit": "afcs",
+          "shape": "box",
+          "position": [2.56, 2.4, -0.6],
+          "size": [0.07, 0.07, 0.5]
+        },
+        {
+          "partId": "fc-afcs-actuators",
+          "circuit": "afcs",
+          "shape": "box",
+          "position": [2.45, 2.32, -0.6],
+          "size": [0.07, 0.07, 0.5]
+        },
+        {
+          "partId": "fc-afcs-actuators",
+          "circuit": "afcs",
+          "shape": "box",
+          "position": [2.56, 2.32, -0.6],
+          "size": [0.07, 0.07, 0.5]
+        },
+        {
+          "partId": "fc-afcs-actuators",
+          "circuit": "afcs",
+          "shape": "box",
+          "position": [8.6, 2.2, 0.08],
+          "size": [0.3, 0.07, 0.07]
+        },
+        {
+          "partId": "fc-afcs-actuators",
+          "circuit": "afcs",
+          "shape": "box",
+          "position": [9.0, 2.2, 0.08],
+          "size": [0.3, 0.07, 0.07]
+        }
+      ],
+      "routes": [
+        {
+          "id": "collective-c1",
+          "partId": "fc-control-rods",
+          "circuit": "mech",
+          "from": [2.3, 0.92, 0.85],
+          "to": [2.3, 0.92, -0.25],
+          "via": [],
+          "radius": 0.022
+        },
+        {
+          "id": "collective-c2-c3",
+          "partId": "fc-control-rods",
+          "circuit": "mech",
+          "from": [2.3, 0.92, 0.85],
+          "to": "fc-mixing-unit",
+          "via": [
+            [2.5, 0.95, 0.95],
+            [2.5, 2.38, 0.95],
+            [2.55, 2.45, 0.6],
+            [2.6, 2.45, -0.2]
+          ],
+          "radius": 0.022
+        },
+        {
+          "id": "cyclic-left",
+          "partId": "fc-control-rods",
+          "circuit": "mech",
+          "from": [1.86, 1.0, 0.5],
+          "to": [2.5, 0.95, -0.95],
+          "via": [
+            [1.95, 0.88, 0.5],
+            [2.35, 0.88, -0.3]
+          ],
+          "radius": 0.02
+        },
+        {
+          "id": "cyclic-right",
+          "partId": "fc-control-rods",
+          "circuit": "mech",
+          "from": [1.86, 1.0, -0.5],
+          "to": [2.5, 0.95, -0.95],
+          "via": [
+            [1.95, 0.88, -0.5],
+            [2.35, 0.88, -0.8]
+          ],
+          "radius": 0.02
+        },
+        {
+          "id": "mixer-to-servo-a",
+          "partId": "fc-control-rods",
+          "circuit": "mech",
+          "from": "fc-mixing-unit",
+          "to": [3.97, 2.96, 0.1],
+          "via": [
+            [3.3, 2.68, -0.25],
+            [3.85, 2.92, 0.0]
+          ],
+          "radius": 0.02
+        },
+        {
+          "id": "mixer-to-servo-b",
+          "partId": "fc-control-rods",
+          "circuit": "mech",
+          "from": [3.3, 2.68, -0.25],
+          "to": [4.31, 2.96, 0.21],
+          "via": [
+            [4.1, 2.9, 0.1]
+          ],
+          "radius": 0.02
+        },
+        {
+          "id": "mixer-to-servo-c",
+          "partId": "fc-control-rods",
+          "circuit": "mech",
+          "from": [3.3, 2.68, -0.25],
+          "to": [4.41, 2.96, -0.08],
+          "via": [
+            [4.15, 2.9, -0.2]
+          ],
+          "radius": 0.02
+        },
+        {
+          "id": "tail-run-boom",
+          "partId": "fc-tail-controls",
+          "circuit": "mech",
+          "from": "fc-pedals",
+          "to": "fc-tr-bellcrank",
+          "via": [
+            [1.55, 0.9, 0.5],
+            [1.8, 0.88, 0.35],
+            [1.85, 0.88, 0.0],
+            [5.3, 0.88, 0.0],
+            [6.4, 0.92, 0.0],
+            [7.4, 1.4, 0.05],
+            [8.1, 2.0, 0.05],
+            [10.5, 2.35, 0.1]
+          ],
+          "radius": 0.02
+        },
+        {
+          "id": "tail-run-fin",
+          "partId": "fc-tail-controls",
+          "circuit": "mech",
+          "from": "fc-tr-bellcrank",
+          "to": "fc-tr-actuator",
+          "via": [
+            [11.6, 2.78, 0.06],
+            [12.15, 3.15, 0.07],
+            [12.6, 3.55, 0.09],
+            [12.9, 3.82, 0.12]
+          ],
+          "radius": 0.02
+        },
+        {
+          "partId": "fc-afcs-wiring",
+          "circuit": "afcs",
+          "radius": 0.015,
+          "flow": 1,
+          "id": "afcs-linear-pr",
+          "from": [6.5, 1.75, -0.79],
+          "to": [2.5, 2.4, -0.6],
+          "via": [
+            [6.35, 2.2, -0.75],
+            [5.4, 2.45, -0.62],
+            [3.6, 2.44, -0.5]
+          ]
+        },
+        {
+          "partId": "fc-afcs-wiring",
+          "circuit": "afcs",
+          "radius": 0.015,
+          "flow": 1,
+          "id": "afcs-linear-yaw",
+          "from": [6.5, 1.75, 0.79],
+          "to": [8.6, 2.2, 0.08],
+          "via": [
+            [6.9, 2.0, 0.6],
+            [7.6, 2.1, 0.3],
+            [8.2, 2.2, 0.1]
+          ]
+        },
+        {
+          "partId": "fc-afcs-wiring",
+          "circuit": "afcs",
+          "radius": 0.015,
+          "flow": 1,
+          "id": "afcs-trim",
+          "from": "elec-mau",
+          "to": [1.65, 0.9, 0.5],
+          "via": [
+            [6.3, 1.2, 0.85],
+            [5.3, 0.9, 0.8],
+            [2.0, 0.9, 0.75]
+          ]
+        },
+        {
+          "id": "cyclic-up",
+          "partId": "fc-control-rods",
+          "circuit": "mech",
+          "from": [2.5, 0.95, -0.95],
+          "to": "fc-mixing-unit",
+          "via": [
+            [2.5, 2.38, -0.95],
+            [2.6, 2.45, -0.75]
+          ],
+          "radius": 0.02
+        },
+        {
+          "id": "pedal-cross-tube",
+          "partId": "fc-tail-controls",
+          "circuit": "mech",
+          "from": [1.5, 1.1, 0.5],
+          "to": [1.5, 1.1, -0.5],
+          "via": [],
+          "radius": 0.02
+        }
+      ]
+    },
+    {
+      "id": "drive",
+      "name": {
+        "en": "Drive train",
+        "ar": "منظومة نقل الحركة"
+      },
+      "color": "#c084fc",
+      "circuits": [
+        {
+          "id": "mgb",
+          "name": {
+            "en": "Main transmission",
+            "ar": "ناقل الحركة الرئيسي"
+          },
+          "color": "#c084fc"
+        },
+        {
+          "id": "tail",
+          "name": {
+            "en": "Tail-rotor drive",
+            "ar": "إدارة الدوّار الذيلي"
+          },
+          "color": "#818cf8"
+        },
+        {
+          "id": "lube",
+          "name": {
+            "en": "Cooling and monitoring",
+            "ar": "التبريد والمراقبة"
+          },
+          "color": "#fbbf24"
+        },
+        {
+          "id": "engines",
+          "name": {
+            "en": "Engines",
+            "ar": "المحركان"
+          },
+          "color": "#d1495b"
+        }
+      ],
+      "components": [
+        {
+          "partId": "drive-mgb",
+          "circuit": "mgb",
+          "shape": "box",
+          "position": [4.25, 2.86, 0],
+          "size": [0.95, 0.5, 0.85]
+        },
+        {
+          "partId": "drive-mast",
+          "circuit": "mgb",
+          "shape": "cylinder",
+          "position": [4.18, 3.33, 0],
+          "size": [0.16, 0.5, 0.16]
+        },
+        {
+          "partId": "drive-input-modules",
+          "circuit": "mgb",
+          "shape": "cylinder",
+          "position": [4.9, 2.85, 0.3],
+          "size": [0.17, 0.3, 0.17],
+          "rotation": [0, 0, 90],
+          "mirror": true
+        },
+        {
+          "partId": "drive-accessory-gearbox",
+          "circuit": "mgb",
+          "shape": "box",
+          "position": [4.85, 2.66, 0],
+          "size": [0.22, 0.14, 0.3]
+        },
+        {
+          "partId": "drive-rotor-brake",
+          "circuit": "mgb",
+          "shape": "cylinder",
+          "position": [5.05, 2.82, 0],
+          "size": [0.2, 0.04, 0.2],
+          "rotation": [0, 0, 90]
+        },
+        {
+          "partId": "drive-mgb-mounts",
+          "circuit": "mgb",
+          "shape": "box",
+          "position": [4.25, 2.61, 0],
+          "size": [0.9, 0.025, 0.95]
+        },
+        {
+          "partId": "drive-oil-cooler",
+          "circuit": "lube",
+          "shape": "box",
+          "position": [4.95, 3.15, 0],
+          "size": [0.3, 0.22, 0.45]
+        },
+        {
+          "partId": "drive-igb",
+          "circuit": "tail",
+          "shape": "box",
+          "position": [11.38, 2.74, 0],
+          "size": [0.22, 0.18, 0.16]
+        },
+        {
+          "partId": "drive-tgb",
+          "circuit": "tail",
+          "shape": "box",
+          "position": [12.95, 3.92, -0.1],
+          "size": [0.3, 0.24, 0.26]
+        },
+        {
+          "partId": "drive-hums",
+          "circuit": "lube",
+          "shape": "box",
+          "position": [4.25, 3.13, 0.32],
+          "size": [0.06, 0.06, 0.06]
+        },
+        {
+          "partId": "drive-hums",
+          "circuit": "lube",
+          "shape": "box",
+          "position": [4.6, 2.75, -0.44],
+          "size": [0.06, 0.06, 0.06]
+        },
+        {
+          "partId": "drive-hums",
+          "circuit": "lube",
+          "shape": "box",
+          "position": [9.2, 2.74, 0.03],
+          "size": [0.05, 0.05, 0.05]
+        },
+        {
+          "partId": "drive-hums",
+          "circuit": "lube",
+          "shape": "box",
+          "position": [11.38, 2.8, 0.1],
+          "size": [0.05, 0.05, 0.05]
+        },
+        {
+          "partId": "drive-hums",
+          "circuit": "lube",
+          "shape": "box",
+          "position": [12.95, 4.05, -0.05],
+          "size": [0.05, 0.05, 0.05]
+        },
+        {
+          "partId": "drive-hums",
+          "circuit": "lube",
+          "shape": "box",
+          "position": [1.85, 1.42, 0],
+          "size": [0.12, 0.06, 0.1]
+        },
+        {
+          "partId": "engine-1",
+          "circuit": "engines",
+          "shape": "cylinder",
+          "position": [6.37, 2.95, 0.42],
+          "size": [0.5, 1.3, 0.5],
+          "rotation": [0, 0, 90]
+        },
+        {
+          "partId": "engine-2",
+          "circuit": "engines",
+          "shape": "cylinder",
+          "position": [6.37, 2.95, -0.42],
+          "size": [0.5, 1.3, 0.5],
+          "rotation": [0, 0, 90]
+        }
+      ],
+      "routes": [
+        {
+          "id": "engine-shafts",
+          "partId": "drive-engine-shafts",
+          "circuit": "mgb",
+          "from": [5.72, 2.88, 0.42],
+          "to": "drive-input-modules",
+          "via": [
+            [5.3, 2.86, 0.36]
+          ],
+          "radius": 0.045,
+          "flow": 1,
+          "mirror": true
+        },
+        {
+          "id": "tail-shafts-1-2",
+          "partId": "drive-tr-shafts",
+          "circuit": "tail",
+          "from": "drive-rotor-brake",
+          "to": "drive-igb",
+          "via": [
+            [6.2, 2.8, 0],
+            [7.6, 2.78, 0],
+            [8.2, 2.72, 0],
+            [10.7, 2.72, 0],
+            [11.1, 2.72, 0]
+          ],
+          "radius": 0.035,
+          "flow": 1
+        },
+        {
+          "id": "tail-shaft-3",
+          "partId": "drive-tr-shafts",
+          "circuit": "tail",
+          "from": "drive-igb",
+          "to": "drive-tgb",
+          "via": [
+            [11.6, 2.85, 0],
+            [12.15, 3.12, -0.02],
+            [12.55, 3.5, -0.05],
+            [12.85, 3.8, -0.08]
+          ],
+          "radius": 0.03,
+          "flow": 1
+        },
+        {
+          "id": "mgb-struts-front",
+          "partId": "drive-mgb-mounts",
+          "circuit": "mgb",
+          "from": [3.82, 2.62, 0.45],
+          "to": [4.05, 3.02, 0.25],
+          "via": [],
+          "radius": 0.022,
+          "mirror": true
+        },
+        {
+          "id": "mgb-struts-rear",
+          "partId": "drive-mgb-mounts",
+          "circuit": "mgb",
+          "from": [4.68, 2.62, 0.45],
+          "to": [4.45, 3.02, 0.25],
+          "via": [],
+          "radius": 0.022,
+          "mirror": true
+        }
+      ]
+    },
+    {
+      "id": "fire",
+      "name": {
+        "en": "Fire protection",
+        "ar": "الحماية من الحريق"
+      },
+      "color": "#dc2626",
+      "circuits": [
+        {
+          "id": "detection",
+          "name": {
+            "en": "Fire and smoke detection",
+            "ar": "كشف الحريق والدخان"
+          },
+          "color": "#f97316"
+        },
+        {
+          "id": "extinguishing",
+          "name": {
+            "en": "Extinguishing",
+            "ar": "الإطفاء"
+          },
+          "color": "#ef4444"
+        }
+      ],
+      "components": [
+        {
+          "partId": "fire-engine-detectors",
+          "circuit": "detection",
+          "shape": "box",
+          "position": [6.5, 2.9, 0.55],
+          "size": [1.0, 0.03, 0.03],
+          "mirror": true
+        },
+        {
+          "partId": "fire-bottles",
+          "circuit": "extinguishing",
+          "shape": "cylinder",
+          "position": [7.5, 2.55, 0.3],
+          "size": [0.16, 0.3, 0.16],
+          "rotation": [0, 0, 90],
+          "mirror": true
+        },
+        {
+          "partId": "fire-baggage-smoke-detector",
+          "circuit": "detection",
+          "shape": "box",
+          "position": [6.68, 2.28, 0],
+          "size": [0.1, 0.05, 0.1]
+        },
+        {
+          "partId": "fire-portable-extinguishers",
+          "circuit": "extinguishing",
+          "shape": "cylinder",
+          "position": [2.45, 1.15, 0.85],
+          "size": [0.09, 0.35, 0.09]
+        },
+        {
+          "partId": "fire-portable-extinguishers",
+          "circuit": "extinguishing",
+          "shape": "cylinder",
+          "position": [5.15, 1.2, -0.85],
+          "size": [0.09, 0.35, 0.09]
+        }
+      ],
+      "routes": [
+        {
+          "id": "discharge-own",
+          "partId": "fire-discharge-lines",
+          "circuit": "extinguishing",
+          "from": "fire-bottles",
+          "to": [6.55, 2.92, 0.55],
+          "via": [
+            [7.2, 2.68, 0.45],
+            [6.85, 2.88, 0.55]
+          ],
+          "radius": 0.018,
+          "flow": 1,
+          "mirror": true
+        },
+        {
+          "id": "discharge-cross",
+          "partId": "fire-discharge-lines",
+          "circuit": "extinguishing",
+          "from": "fire-bottles",
+          "to": [6.55, 2.92, -0.55],
+          "via": [
+            [7.35, 2.5, 0.1],
+            [7.25, 2.5, -0.25],
+            [6.85, 2.85, -0.55]
+          ],
+          "radius": 0.018,
+          "flow": 1,
+          "mirror": true
+        }
+      ]
+    },
+    {
+      "id": "ground",
+      "name": {
+        "en": "Ground servicing points",
+        "ar": "نقاط الخدمة الأرضية"
+      },
+      "color": "#fb7185",
+      "markers": true,
+      "circuits": [
+        {
+          "id": "fluids",
+          "name": {
+            "en": "Oil and hydraulic fluid",
+            "ar": "الزيت والسائل الهيدروليكي"
+          },
+          "color": "#fb7185"
+        },
+        {
+          "id": "access",
+          "name": {
+            "en": "Doors and handling",
+            "ar": "الأبواب والمناولة"
+          },
+          "color": "#38bdf8"
+        }
+      ],
+      "components": [
+        {
+          "partId": "gs-mgb-oil",
+          "circuit": "fluids",
+          "shape": "box",
+          "position": [4.75, 2.9, 0],
+          "size": [0.12, 0.12, 0.12]
+        },
+        {
+          "partId": "hyd-pcm-1",
+          "circuit": "fluids",
+          "shape": "box",
+          "position": [4.8, 2.78, 0.5],
+          "size": [0.34, 0.28, 0.24]
+        },
+        {
+          "partId": "hyd-pcm-2",
+          "circuit": "fluids",
+          "shape": "box",
+          "position": [4.8, 2.78, -0.5],
+          "size": [0.34, 0.28, 0.24]
+        },
+        {
+          "partId": "gs-engine-oil",
+          "circuit": "fluids",
+          "shape": "box",
+          "position": [6.5, 2.85, 0.68],
+          "size": [0.1, 0.1, 0.1],
+          "mirror": true
+        },
+        {
+          "partId": "gs-gearbox-sight-gauges",
+          "circuit": "fluids",
+          "shape": "box",
+          "position": [11.38, 2.72, 0.13],
+          "size": [0.08, 0.08, 0.06]
+        },
+        {
+          "partId": "gs-gearbox-sight-gauges",
+          "circuit": "fluids",
+          "shape": "box",
+          "position": [12.95, 3.85, 0.12],
+          "size": [0.08, 0.08, 0.06]
+        },
+        {
+          "partId": "baggage-doors",
+          "circuit": "access",
+          "shape": "box",
+          "position": [7.0, 1.55, 0.82],
+          "size": [0.8, 0.5, 0.03],
+          "mirror": true,
+          "rotation": [0, 19, 0]
+        },
+        {
+          "partId": "gs-mooring",
+          "circuit": "access",
+          "shape": "box",
+          "position": [5.53, 0.23, 1.62],
+          "size": [0.06, 0.08, 0.06],
+          "mirror": true
+        },
+        {
+          "partId": "gs-mooring",
+          "circuit": "access",
+          "shape": "box",
+          "position": [1.46, 0.2, 0.22],
+          "size": [0.06, 0.08, 0.06]
+        }
+      ],
+      "routes": []
+    }
+  ]
+}

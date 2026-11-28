@@ -2,8 +2,15 @@
  * Aircraft registry. Every folder under src/data/aircraft/ that contains the
  * four JSON files becomes an aircraft the app can show. Adding an aircraft is
  * a data task: copy a folder, change the files, no code changes.
+ *
+ * aircraft.json files are small and bundled with the app: they are the fleet
+ * manifest (names, figures, model paths) that the landing page shows. The
+ * heavy files (parts, mapping, systems) are split into one chunk per aircraft
+ * and loaded only when that aircraft is opened.
+ *
+ * Aircraft marked "draft": true appear on the dev server only.
  */
-import type { Aircraft, Mapping, Part, System } from '../schema'
+import type { Aircraft, Category, Mapping, Part, System } from '../schema'
 
 export interface AircraftData {
   aircraft: Aircraft
@@ -16,34 +23,68 @@ export interface AircraftData {
 
 type Json<T> = { default: T }
 const aircraftFiles = import.meta.glob<Json<Aircraft>>('./*/aircraft.json', { eager: true })
-const partFiles = import.meta.glob<Json<{ parts: Part[] }>>('./*/parts.json', { eager: true })
-const mappingFiles = import.meta.glob<Json<Mapping>>('./*/mapping.json', { eager: true })
-const systemFiles = import.meta.glob<Json<{ systems: System[] }>>('./*/systems.json', { eager: true })
+const partFiles = import.meta.glob<Json<{ parts: Part[] }>>('./*/parts.json')
+const mappingFiles = import.meta.glob<Json<Mapping>>('./*/mapping.json')
+const systemFiles = import.meta.glob<Json<{ systems: System[] }>>('./*/systems.json')
 
-const registry = new Map<string, AircraftData>()
+const folderOf = new Map<string, string>()
+const manifest: Aircraft[] = []
 for (const [path, mod] of Object.entries(aircraftFiles)) {
-  const dir = path.slice(0, path.lastIndexOf('/'))
-  const parts = partFiles[`${dir}/parts.json`]?.default.parts ?? []
-  const systems = (systemFiles[`${dir}/systems.json`]?.default.systems ?? []).map((s) => ({
-    ...s,
-    components: s.components ?? [],
-    routes: s.routes ?? [],
-  }))
-  const mapping = mappingFiles[`${dir}/mapping.json`]?.default ?? { fallback: 'fuselage', entries: [] }
-  registry.set(mod.default.id, {
-    aircraft: { ...mod.default, credits: mod.default.credits ?? [], specs: mod.default.specs ?? [], sources: mod.default.sources ?? [] },
-    parts,
-    partsById: new Map(parts.map((p) => [p.id, p])),
-    mapping,
-    systems,
-    systemsById: new Map(systems.map((s) => [s.id, s])),
-  })
+  const a = mod.default
+  if (a.draft && !import.meta.env.DEV) continue
+  folderOf.set(a.id, path.slice(0, path.lastIndexOf('/')))
+  manifest.push({ ...a, credits: a.credits ?? [], specs: a.specs ?? [], sources: a.sources ?? [] })
 }
 
-export const aircraftList = [...registry.values()].map((d) => d.aircraft)
+/** Every aircraft, in fleet order. */
+export const fleet: readonly Aircraft[] = manifest.sort((a, b) => a.order - b.order)
+/** @deprecated use `fleet` */
+export const aircraftList = fleet
 
-export function getAircraft(id: string): AircraftData {
-  return registry.get(id) ?? registry.values().next().value!
+export function findAircraft(id: string | null | undefined): Aircraft | undefined {
+  return id ? fleet.find((a) => a.id === id) : undefined
+}
+
+export const categoryOrder: Category[] = ['narrowbody', 'widebody', 'bizjet', 'helicopter']
+
+/** The studio poster of an aircraft: `poster` in aircraft.json, or aircraft/<id>/poster.webp by convention. */
+export function posterOf(a: Aircraft) {
+  return import.meta.env.BASE_URL + (a.poster ?? `aircraft/${a.id}/poster.webp`)
+}
+
+const pending = new Map<string, Promise<AircraftData>>()
+const loaded = new Map<string, AircraftData>()
+
+/** Loads an aircraft's parts, mapping and systems (once; later calls share the same promise). */
+export function loadAircraftData(id: string): Promise<AircraftData> {
+  const aircraft = findAircraft(id) ?? fleet[0]
+  let p = pending.get(aircraft.id)
+  if (!p) {
+    const dir = folderOf.get(aircraft.id)!
+    p = Promise.all([partFiles[`${dir}/parts.json`]?.(), mappingFiles[`${dir}/mapping.json`]?.(), systemFiles[`${dir}/systems.json`]?.()]).then(
+      ([partsMod, mappingMod, systemsMod]) => {
+        const parts = partsMod?.default.parts ?? []
+        const systems = (systemsMod?.default.systems ?? []).map((s) => ({ ...s, components: s.components ?? [], routes: s.routes ?? [] }))
+        const data: AircraftData = {
+          aircraft,
+          parts,
+          partsById: new Map(parts.map((x) => [x.id, x])),
+          mapping: mappingMod?.default ?? { fallback: 'fuselage', entries: [] },
+          systems,
+          systemsById: new Map(systems.map((s) => [s.id, s])),
+        }
+        loaded.set(aircraft.id, data)
+        return data
+      },
+    )
+    pending.set(aircraft.id, p)
+  }
+  return p
+}
+
+/** An aircraft's data if it has already been loaded, without waiting. */
+export function peekAircraftData(id: string): AircraftData | undefined {
+  return loaded.get(id)
 }
 
 /** Ids of the parts a system draws, in the order they first appear (components before pipes). */

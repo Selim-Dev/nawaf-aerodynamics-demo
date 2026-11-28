@@ -1,0 +1,183 @@
+{
+  "$comment": "Where every third-party 3D model comes from. `npm run fetch-models` downloads these into assets-src/<id>/ (git-ignored) and checks the sha256. All URLs are pinned to a commit, so the files cannot change under us. The CC BY models are copies of Sketchfab originals re-hosted on GitHub together with their original license.txt; `original` is the author's page that must be credited. Evaluated and not used: \"Gulfstream G650ER\" by Luca Martina (the only free copy, an OBJ in github.com/joeblau/stint, is decimated to a 6k-triangle airframe) and \"Airbus -A330-300PW\" by CloudHub (64k triangles; the GeoAE A330-900neo has far more detail). The G650 and G500 are built in code (scripts/build-gulfstream.ts).",
+  "models": {
+    "b737": {
+      "title": "Boeing 737 MAX 8",
+      "author": "Dlourine (fDlruosne)",
+      "authorUrl": "https://sketchfab.com/fDlruosne",
+      "license": "CC BY 4.0",
+      "original": "https://sketchfab.com/3d-models/boeing-737-max-8-380d0315b8774117a3b1820f4857e00e",
+      "via": "https://github.com/masonzeng702550/my.msfs-flightlog24.com/tree/1822d80006e475769ecfe6c1a8001d32bf39e654/site/assets/models",
+      "files": [
+        {
+          "path": "source.glb",
+          "url": "https://raw.githubusercontent.com/masonzeng702550/my.msfs-flightlog24.com/1822d80006e475769ecfe6c1a8001d32bf39e654/site/assets/models/b737.glb",
+          "sha256": "ca7fb1ac1d79b6207c047779672e8cb58c89ebfa483788f3e7be77389e2124e9"
+        },
+        {
+          "path": "license.txt",
+          "url": "https://raw.githubusercontent.com/masonzeng702550/my.msfs-flightlog24.com/1822d80006e475769ecfe6c1a8001d32bf39e654/site/assets/models/b737.license.txt",
+          "sha256": "9548b04cc1a2f416cb63a09cb50c93dbfff51157bfab447e5b60df5dd460fb77"
+        }
+      ]
+    },
+    "b787": {
+      "title": "Boeing 787-8",
+      "author": "rocket0314",
+      "authorUrl": "https://sketchfab.com/rocket0314",
+      "license": "CC BY 4.0",
+      "original": "https://sketchfab.com/3d-models/boeing-787-8-22a06131abdf4158a81f9ad2ddfde5b9",
+      "via": "https://github.com/masonzeng702550/my.msfs-flightlog24.com/tree/1822d80006e475769ecfe6c1a8001d32bf39e654/site/assets/models",
+      "files": [
+        {
+          "path": "source.glb",
+          "url": "https://raw.githubusercontent.com/masonzeng702550/my.msfs-flightlog24.com/1822d80006e475769ecfe6c1a8001d32bf39e654/site/assets/models/787.glb",
+          "sha256": "79a5a035053dc7f66b01a13e28db6c5a4acb354a7b46aceeec9830c1510acce0"
+        },
+        {
+          "path": "license.txt",
+          "url": "https://raw.githubusercontent.com/masonzeng702550/my.msfs-flightlog24.com/1822d80006e475769ecfe6c1a8001d32bf39e654/site/assets/models/787.license.txt",
+          "sha256": "98909657e991052f7e8c47f43459e8e9c0db2e2a171d968a542bf932edd03813"
+        }
+      ]
+    },
+    "b777": {
+      "title": "Boeing 777-300ER Model",
+      "author": "hakai315",
+      "authorUrl": "https://sketchfab.com/hakai315",
+      "license": "CC BY 4.0",
+      "original": "https://sketchfab.com/3d-models/boeing-777-300er-model-322e7961d2024bba834887878d2d49a2",
+      "via": "https://github.com/masonzeng702550/my.msfs-flightlog24.com/tree/1822d80006e475769ecfe6c1a8001d32bf39e654/site/assets/models",
+      "files": [
+        {
+          "path": "source.glb",
+          "url": "https://raw.githubusercontent.com/masonzeng702550/my.msfs-flightlog24.com/1822d80006e475769ecfe6c1a8001d32bf39e654/site/assets/models/777.glb",
+          "sha256": "1df19ca5e2c98cf3e7f2b061037850064d869eff8c15a8e631a72d0ceb291b59"
+        },
+        {
+          "path": "license.txt",
+          "url": "https://raw.githubusercontent.com/masonzeng702550/my.msfs-flightlog24.com/1822d80006e475769ecfe6c1a8001d32bf39e654/site/assets/models/777.license.txt",
+          "sha256": "23e30a29d5bb070b0a7989a5bf0b7c5e25d00fe85400a6b92b4a810f4e97109c"
+        }
+      ]
+    },
+    "a330": {
+      "title": "A330-941neo",
+      "author": "GeoAE",
+      "authorUrl": "https://sketchfab.com/GeoAE",
+      "license": "CC BY 4.0",
+      "original": "https://sketchfab.com/3d-models/a330-941neo-87d5b4104c50481a86fdfbb08241c408",
+      "via": "https://github.com/masonzeng702550/my.msfs-flightlog24.com/tree/1822d80006e475769ecfe6c1a8001d32bf39e654/site/assets/models",
+      "files": [
+        {
+          "path": "source.glb",
+          "url": "https://raw.githubusercontent.com/masonzeng702550/my.msfs-flightlog24.com/1822d80006e475769ecfe6c1a8001d32bf39e654/site/assets/models/a330neo.glb",
+          "sha256": "a52abebab6d4536e99e2401c19f12ac5dfae8c890efc83d60868e87078c90c6e"
+        }
+      ]
+    },
+    "aw139": {
+      "title": "AgustaWestland AW139 for FlightGear",
+      "author": "Heiko Schulz and FlightGear contributors (maintained by Paolo Amoroso)",
+      "authorUrl": "https://github.com/PaoloAmoroso/aw139",
+      "license": "GPL-2.0",
+      "original": "https://github.com/PaoloAmoroso/aw139",
+      "via": "https://github.com/PaoloAmoroso/aw139/tree/89f244a0cbc5a8a3fc0f39705b87dbc437f08326",
+      "base": "https://raw.githubusercontent.com/PaoloAmoroso/aw139/89f244a0cbc5a8a3fc0f39705b87dbc437f08326/",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "path": "aw139-set.xml",
+          "sha256": "321fe99a5844a4119c63c653cc6dc63fc0762c3235cfe55f0d4549f65307f1c2"
+        },
+        {
+          "path": "Models/AW139.ac",
+          "sha256": "410bd85089bd84e0497e5ac6c63f6bec0ed67e48de295c6dd66880a05cb8db21"
+        },
+        {
+          "path": "Models/AW139.xml",
+          "sha256": "412792d703b8de72128a29f01dcf25c74e160bea5d09dd3a7d6cf31203f0b890"
+        },
+        {
+          "path": "Models/defaultaw139ext.png",
+          "sha256": "2b1bc9519064be39c0fcb2849787d76de4681c314e70f76a7e748dbcb82861a5"
+        },
+        {
+          "path": "Models/Liveries/Grey.png",
+          "sha256": "ed6094310088997f4016b7761727578e8692cb2952420caa6ce25dcf06ced67e"
+        },
+        {
+          "path": "Models/Liveries/Credits.txt",
+          "sha256": "ad0e7f8e32fea71c005c55bfd26c05f1c13c5dc65771e1ee98c67790a555cf54"
+        },
+        {
+          "path": "Models/main-rotor/mainrotor.xml",
+          "sha256": "2f0fe7c6b7caf2e48dbf191d463c541ec9f54ff98e48a7b2b08101438e013171"
+        },
+        {
+          "path": "Models/main-rotor/main-rotor.ac",
+          "sha256": "49c84805e57ea1ba13eb2bdb1797bddba7d91f13c4d5ac0a26a13b03c0dac686"
+        },
+        {
+          "path": "Models/main-rotor/blade-assemb.ac",
+          "sha256": "91e95696474b1d8bdaea4e71c81d93bd6c4bf9b01236df9fb27cba29fbdbd53f"
+        },
+        {
+          "path": "Models/main-rotor/blade1.xml",
+          "sha256": "5a54092cae0057e13d91aa9b305d9cce164c8214c8971d04708a2cff54c9e2e2"
+        },
+        {
+          "path": "Models/main-rotor/blade2.xml",
+          "sha256": "c945d8c45360f192cf00b52df9e8d6fbac36f98414ea90bf747c5e0fc7034df3"
+        },
+        {
+          "path": "Models/main-rotor/blade3.xml",
+          "sha256": "231e7867e209ba9dbf4e7f2f8115ad1e57b742dbfc74ee741d7b7f963ab8167e"
+        },
+        {
+          "path": "Models/main-rotor/blade4.xml",
+          "sha256": "69d6fb3f2a91f32494b56fc08bfcc583229e065584bd0005926f0cd453d66a81"
+        },
+        {
+          "path": "Models/main-rotor/blade5.xml",
+          "sha256": "16f9d0109db2efacb1a5a2436b0f836ef08514e44ff8e99ef8c46da1ae593e81"
+        },
+        {
+          "path": "Models/main-rotor/aw139ext.png",
+          "sha256": "f0e49dcf0f20d9fd2e7da0bae2f536ca84c3d4030ef82b3d61b2929f38ff75f0"
+        },
+        {
+          "path": "Models/main-rotor/prop.png",
+          "sha256": "7c464cfbd3d6ef90d1bf86890f60d3aa01ea758878a69dee183ff483ad7ef316"
+        },
+        {
+          "path": "Models/tailrotor/tailrotor.xml",
+          "sha256": "dc30b16359afd8d908be1e86b1e3b386a6bebce10aced97b6d34db7c65b108ae"
+        },
+        {
+          "path": "Models/tailrotor/tailrotor.ac",
+          "sha256": "9f443be5493fc323ad1589b51578ad85e3665c516f401649d307e7fd6f18edd8"
+        },
+        {
+          "path": "Models/tailrotor/blade.xml",
+          "sha256": "db4804327f1fd6fc61bed58f3b79eb87afe488c3b07578efcc38e6eb8defabad"
+        },
+        {
+          "path": "Models/tailrotor/blade.ac",
+          "sha256": "6e4d34d84ee5a62096abf03a9e6356e024169b703006726f198a69fd627dcd44"
+        },
+        {
+          "path": "Models/tailrotor/colors.png",
+          "sha256": "fc8a6060e971d654598027ea2f97fd10c2ac20c5bed7f644941c14da939c7813"
+        },
+        {
+          "path": "Models/tailrotor/prop.png",
+          "sha256": "7c464cfbd3d6ef90d1bf86890f60d3aa01ea758878a69dee183ff483ad7ef316"
+        }
+      ]
+    }
+  }
+}

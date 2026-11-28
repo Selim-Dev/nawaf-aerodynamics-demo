@@ -1,5 +1,7 @@
 {
   "id": "a320",
+  "category": "narrowbody",
+  "order": 1,
   "name": {
     "en": "Airbus A320",
     "ar": "إيرباص A320"
@@ -11,15 +13,75 @@
   "designation": "A320",
   "tagline": {
     "en": "Single-aisle, twin-engine jet airliner",
-    "ar": "طائرة نفاثة بممر واحد ومحركين"
+    "ar": "طائرة ركاب نفاثة بممر واحد ومحركين"
   },
+  "dimensions": {
+    "length": 37.57,
+    "span": 34.1,
+    "height": 11.76
+  },
+  "preview": "aircraft/a320/preview.glb",
   "highlights": [
-    { "label": { "en": "Length", "ar": "الطول" }, "value": { "en": "37.57 m", "ar": "37.57 م" } },
-    { "label": { "en": "Wingspan", "ar": "امتداد الجناحين" }, "value": { "en": "34.10 m", "ar": "34.10 م" } },
-    { "label": { "en": "Height", "ar": "الارتفاع" }, "value": { "en": "11.76 m", "ar": "11.76 م" } },
-    { "label": { "en": "Seats", "ar": "المقاعد" }, "value": { "en": "180", "ar": "180" } },
-    { "label": { "en": "Max take-off", "ar": "أقصى وزن للإقلاع" }, "value": { "en": "78 t", "ar": "78 طناً" } },
-    { "label": { "en": "Max Mach", "ar": "أقصى رقم ماخ" }, "value": { "en": "0.82", "ar": "0.82" } }
+    {
+      "label": {
+        "en": "Length",
+        "ar": "الطول"
+      },
+      "value": {
+        "en": "37.57 m",
+        "ar": "37.57 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Wingspan",
+        "ar": "امتداد الجناحين"
+      },
+      "value": {
+        "en": "34.10 m",
+        "ar": "34.10 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Height",
+        "ar": "الارتفاع"
+      },
+      "value": {
+        "en": "11.76 m",
+        "ar": "11.76 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Seats",
+        "ar": "المقاعد"
+      },
+      "value": {
+        "en": "180",
+        "ar": "180"
+      }
+    },
+    {
+      "label": {
+        "en": "Max take-off",
+        "ar": "أقصى وزن للإقلاع"
+      },
+      "value": {
+        "en": "78 t",
+        "ar": "78 طناً"
+      }
+    },
+    {
+      "label": {
+        "en": "Max Mach",
+        "ar": "أقصى رقم ماخ"
+      },
+      "value": {
+        "en": "0.82",
+        "ar": "0.82"
+      }
+    }
   ],
   "model": "aircraft/a320/model.glb",
   "frame": {
@@ -127,12 +189,19 @@
     "ky": 1.06,
     "from": 6,
     "to": 24,
-    "floor": 3.5
+    "floor": 3.5,
+    "beams": [
+      4.2,
+      31.2
+    ]
+  },
+  "cutaway": {
+    "top": 4.7
   },
   "credits": [
     {
       "title": "Airbus A320-200",
-      "author": "fDlruosne",
+      "author": "Dlourine (fDlruosne)",
       "license": "CC BY 4.0",
       "url": "https://sketchfab.com/3d-models/02470bf974e645f78f5d9385a333e9e0"
     }
@@ -171,7 +240,7 @@
         {
           "label": {
             "en": "Wingspan (wingtip fences)",
-            "ar": "امتداد الجناحين (بحواجز الأطراف)"
+            "ar": "امتداد الجناحين (مع حواجز الأطراف)"
           },
           "value": {
             "en": "34.10 m",
@@ -376,12 +445,12 @@
         },
         {
           "label": {
-            "en": "Total usable fuel",
-            "ar": "إجمالي الوقود القابل للاستخدام"
+            "en": "Total usable fuel (CFM)",
+            "ar": "إجمالي الوقود القابل للاستخدام (CFM)"
           },
           "value": {
             "en": "24,209 L",
-            "ar": "24,209 لتراً"
+            "ar": "24,209 لترات"
           }
         }
       ]
@@ -418,8 +487,8 @@
             "ar": "المحركات (A320ceo)"
           },
           "value": {
-            "en": "CFM56-5B or IAE V2500",
-            "ar": "CFM56-5B أو IAE V2500"
+            "en": "CFM56-5A, CFM56-5B or IAE V2500",
+            "ar": "CFM56-5A أو CFM56-5B أو IAE V2500"
           }
         }
       ]
@@ -440,6 +509,54 @@
       "note": {
         "en": "Height, cabin length and width, weights, range, MMO.",
         "ar": "الارتفاع وطول المقصورة وعرضها والأوزان والمدى وأقصى رقم ماخ."
+      }
+    },
+    {
+      "title": "Airbus, Red, green and white: Shedding light on aircraft illumination (2017)",
+      "url": "https://airbus.com/en/newsroom/news/2017-05-red-green-and-white-shedding-light-on-aircraft-illumination",
+      "note": {
+        "en": "Navigation, anti-collision, strobe, landing, taxi and logo lights on Airbus aircraft.",
+        "ar": "أضواء الملاحة ومنع الاصطدام والوميض والهبوط والسير على الأرض والشعار في طائرات إيرباص."
+      }
+    },
+    {
+      "title": "HAW Hamburg (Prof. D. Scholz), Aircraft Systems lecture notes: Fire Protection, ATA 26 (A321 examples)",
+      "url": "https://www.fzt.haw-hamburg.de/pers/Scholz/materialFS/FS-Notes-ATA26.pdf",
+      "note": {
+        "en": "Continuous-loop and smoke detectors, cargo compartment classes, extinguisher bottles.",
+        "ar": "كواشف الحلقات المستمرة وكواشف الدخان، وفئات عنابر الشحن، وأسطوانات الإطفاء."
+      }
+    },
+    {
+      "title": "14 CFR 25.851, Fire extinguishers",
+      "url": "https://www.law.cornell.edu/cfr/text/14/25.851",
+      "note": {
+        "en": "Minimum number of hand fire extinguishers by passenger seats, and one in the flight deck.",
+        "ar": "الحد الأدنى لعدد طفايات الحريق اليدوية حسب مقاعد الركاب، وواحدة في قمرة القيادة."
+      }
+    },
+    {
+      "title": "14 CFR 25.854, Lavatory fire protection",
+      "url": "https://www.law.cornell.edu/cfr/text/14/25.854",
+      "note": {
+        "en": "Smoke detector in each lavatory and a built-in extinguisher for each waste receptacle.",
+        "ar": "كاشف دخان في كل دورة مياه ومطفأة مدمجة لكل سلة نفايات."
+      }
+    },
+    {
+      "title": "14 CFR 25.857 and 25.858, Cargo compartment classification and fire detection",
+      "url": "https://www.law.cornell.edu/cfr/text/14/25.857",
+      "note": {
+        "en": "Class C holds: smoke or fire detection and a built-in extinguishing system.",
+        "ar": "عنابر الفئة C: كشف الدخان أو الحريق ونظام إطفاء مدمج."
+      }
+    },
+    {
+      "title": "Aerospace Global News, What are the metal sticks on aircraft wings for? (static dischargers; secondary)",
+      "url": "https://aerospaceglobalnews.com/?p=35835",
+      "note": {
+        "en": "About 33 static dischargers on an A320neo and where they are.",
+        "ar": "نحو 33 مفرّغاً للشحنات الساكنة في A320neo ومواضعها."
       }
     }
   ]

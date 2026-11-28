@@ -1,0 +1,756 @@
+{
+  "id": "b777",
+  "category": "widebody",
+  "order": 3,
+  "name": {
+    "en": "Boeing 777-300ER",
+    "ar": "بوينغ ‎777-300ER"
+  },
+  "manufacturer": {
+    "en": "Boeing",
+    "ar": "بوينغ"
+  },
+  "designation": "B777",
+  "tagline": {
+    "en": "Long-range, twin-engine, twin-aisle airliner",
+    "ar": "طائرة ركاب بعيدة المدى بمحركين وممرين"
+  },
+  "dimensions": {
+    "length": 73.86,
+    "span": 64.8,
+    "height": 18.5
+  },
+  "preview": "aircraft/b777/preview.glb",
+  "highlights": [
+    {
+      "label": {
+        "en": "Length",
+        "ar": "الطول"
+      },
+      "value": {
+        "en": "73.86 m",
+        "ar": "73.86 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Wingspan",
+        "ar": "امتداد الجناحين"
+      },
+      "value": {
+        "en": "64.80 m",
+        "ar": "64.80 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Height",
+        "ar": "الارتفاع"
+      },
+      "value": {
+        "en": "18.5 m",
+        "ar": "18.5 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Seats (3-class)",
+        "ar": "المقاعد (3 درجات)"
+      },
+      "value": {
+        "en": "370",
+        "ar": "370"
+      }
+    },
+    {
+      "label": {
+        "en": "Max take-off",
+        "ar": "أقصى وزن للإقلاع"
+      },
+      "value": {
+        "en": "351.5 t",
+        "ar": "351.5 طناً"
+      }
+    },
+    {
+      "label": {
+        "en": "Max Mach",
+        "ar": "أقصى رقم ماخ"
+      },
+      "value": {
+        "en": "0.89",
+        "ar": "0.89"
+      }
+    }
+  ],
+  "model": "aircraft/b777/model.glb",
+  "frame": {
+    "scale": 1.510482,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "offset": [
+      34.4725,
+      0.3523,
+      -0.7424
+    ]
+  },
+  "camera": {
+    "position": [
+      -37.29,
+      31.87,
+      90.43
+    ],
+    "target": [
+      35.45,
+      5.92,
+      0
+    ],
+    "fov": 38
+  },
+  "surfaces": {
+    "wing": {
+      "rootLE": [
+        26.88,
+        4.15,
+        3.4
+      ],
+      "rootChord": 11.44,
+      "tipLE": [
+        45.06,
+        7.54,
+        30.0
+      ],
+      "tipChord": 2.24,
+      "thickness": [
+        0.16,
+        0.1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "mirror": true
+    },
+    "hstab": {
+      "rootLE": [
+        64.22,
+        6.79,
+        1.88
+      ],
+      "rootChord": 6.22,
+      "tipLE": [
+        71.22,
+        7.88,
+        10.4
+      ],
+      "tipChord": 2.55,
+      "thickness": [
+        0.1,
+        0.09
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "mirror": true
+    },
+    "fin": {
+      "rootLE": [
+        60.86,
+        8.7,
+        0
+      ],
+      "rootChord": 8.36,
+      "tipLE": [
+        70.11,
+        18.0,
+        0
+      ],
+      "tipChord": 2.68,
+      "thickness": [
+        0.09,
+        0.09
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "fuselage": {
+    "yc": 5.86,
+    "r": 3.1,
+    "ky": 1.0,
+    "from": 9.5,
+    "to": 55.0,
+    "floor": 5.3,
+    "beams": [
+      4.6,
+      61.4
+    ],
+    "framePitch": 0.508
+  },
+  "cutaway": {
+    "top": 6.6
+  },
+  "credits": [
+    {
+      "title": "Boeing 777-300ER Model",
+      "author": "hakai315",
+      "license": "CC BY 4.0",
+      "url": "https://sketchfab.com/3d-models/boeing-777-300er-model-322e7961d2024bba834887878d2d49a2"
+    }
+  ],
+  "disclaimer": {
+    "en": "Training illustration. The exterior is a third-party 3D model (see credits). Dimensions, door and cargo-door stations and service-point positions follow Boeing's public airport-planning data; system descriptions follow public Boeing, EASA and accident-investigation documents. Internal layouts and system routing are simplified and are not for maintenance or operational use.",
+    "ar": "رسم توضيحي لأغراض التدريب. الشكل الخارجي نموذج ثلاثي الأبعاد من طرف ثالث (انظر المصادر). الأبعاد ومواقع الأبواب وأبواب الشحن ونقاط الخدمة مأخوذة من بيانات بوينغ المنشورة لتخطيط المطارات، ووصف الأنظمة مأخوذ من وثائق منشورة لبوينغ ووكالة EASA وتقارير التحقيق في الحوادث، أما التخطيط الداخلي ومسارات الأنظمة فمبسطة ولا تُستخدم لأعمال الصيانة أو التشغيل."
+  },
+  "specs": [
+    {
+      "title": {
+        "en": "Dimensions",
+        "ar": "الأبعاد"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Overall length",
+            "ar": "الطول الكلي"
+          },
+          "value": {
+            "en": "73.86 m",
+            "ar": "73.86 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Fuselage length",
+            "ar": "طول جسم الطائرة"
+          },
+          "value": {
+            "en": "73.08 m",
+            "ar": "73.08 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Wingspan (raked tips)",
+            "ar": "امتداد الجناحين (بالأطراف المائلة)"
+          },
+          "value": {
+            "en": "64.80 m",
+            "ar": "64.80 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Wing area",
+            "ar": "مساحة الجناح"
+          },
+          "value": {
+            "en": "427.8 m²",
+            "ar": "427.8 م²"
+          }
+        },
+        {
+          "label": {
+            "en": "Height",
+            "ar": "الارتفاع"
+          },
+          "value": {
+            "en": "18.5 m",
+            "ar": "18.5 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Fin tip above ground (by load)",
+            "ar": "ارتفاع قمة الزعنفة (بحسب التحميل)"
+          },
+          "value": {
+            "en": "18.24–18.85 m",
+            "ar": "18.24–18.85 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Fuselage width",
+            "ar": "عرض جسم الطائرة"
+          },
+          "value": {
+            "en": "6.20 m",
+            "ar": "6.20 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Tailplane span",
+            "ar": "امتداد المثبت الأفقي"
+          },
+          "value": {
+            "en": "21.53 m",
+            "ar": "21.53 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Wheelbase",
+            "ar": "قاعدة العجلات"
+          },
+          "value": {
+            "en": "31.22 m",
+            "ar": "31.22 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Main gear track",
+            "ar": "المسافة بين العجلات الرئيسية"
+          },
+          "value": {
+            "en": "10.97 m",
+            "ar": "10.97 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Engine to centreline",
+            "ar": "بُعد المحرك عن محور الطائرة"
+          },
+          "value": {
+            "en": "9.61 m",
+            "ar": "9.61 م"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Cabin and cargo",
+        "ar": "المقصورة والشحن"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Cabin width (seat level)",
+            "ar": "عرض المقصورة (عند المقاعد)"
+          },
+          "value": {
+            "en": "5.82 m",
+            "ar": "5.82 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Seats, typical three class",
+            "ar": "المقاعد، تخطيط نموذجي بثلاث درجات"
+          },
+          "value": {
+            "en": "370 (12 + 42 + 316)",
+            "ar": "370 (12 + 42 + 316)"
+          }
+        },
+        {
+          "label": {
+            "en": "Seats, typical two class",
+            "ar": "المقاعد، تخطيط نموذجي بدرجتين"
+          },
+          "value": {
+            "en": "350–425 (Boeing)",
+            "ar": "350–425 (بوينغ)"
+          }
+        },
+        {
+          "label": {
+            "en": "Maximum passengers (exit limit)",
+            "ar": "الحد الأقصى للركاب (سعة المخارج)"
+          },
+          "value": {
+            "en": "550",
+            "ar": "550"
+          }
+        },
+        {
+          "label": {
+            "en": "Passenger doors",
+            "ar": "أبواب الركاب"
+          },
+          "value": {
+            "en": "10 Type A, 1.07 × 1.88 m",
+            "ar": "10 من النوع A، ‏1.07 × 1.88 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Forward cargo hold",
+            "ar": "عنبر الشحن الأمامي"
+          },
+          "value": {
+            "en": "24 LD-3 containers",
+            "ar": "24 حاوية LD-3"
+          }
+        },
+        {
+          "label": {
+            "en": "Aft cargo hold",
+            "ar": "عنبر الشحن الخلفي"
+          },
+          "value": {
+            "en": "20 LD-3 containers",
+            "ar": "20 حاوية LD-3"
+          }
+        },
+        {
+          "label": {
+            "en": "Bulk hold",
+            "ar": "عنبر البضائع السائبة"
+          },
+          "value": {
+            "en": "17.0 m³",
+            "ar": "17.0 م³"
+          }
+        },
+        {
+          "label": {
+            "en": "Lower deck, total",
+            "ar": "إجمالي سعة الطابق السفلي"
+          },
+          "value": {
+            "en": "213.8 m³",
+            "ar": "213.8 م³"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Weights and fuel",
+        "ar": "الأوزان والوقود"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Max taxi weight",
+            "ar": "أقصى وزن للسير على الأرض"
+          },
+          "value": {
+            "en": "352,441 kg",
+            "ar": "352,441 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max take-off weight",
+            "ar": "أقصى وزن للإقلاع"
+          },
+          "value": {
+            "en": "351,534 kg",
+            "ar": "351,534 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max landing weight",
+            "ar": "أقصى وزن للهبوط"
+          },
+          "value": {
+            "en": "251,290 kg",
+            "ar": "251,290 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max zero-fuel weight",
+            "ar": "أقصى وزن بلا وقود"
+          },
+          "value": {
+            "en": "237,682 kg (EASA TCDS: up to 239,950 kg)",
+            "ar": "237,682 كغ (شهادة EASA: حتى 239,950 كغ)"
+          }
+        },
+        {
+          "label": {
+            "en": "Centre tank",
+            "ar": "الخزان المركزي"
+          },
+          "value": {
+            "en": "103,290 L",
+            "ar": "103,290 لتراً"
+          }
+        },
+        {
+          "label": {
+            "en": "Main tanks",
+            "ar": "الخزانات الرئيسية"
+          },
+          "value": {
+            "en": "2 × 38,990 L",
+            "ar": "2 × 38,990 لتراً"
+          }
+        },
+        {
+          "label": {
+            "en": "Total usable fuel",
+            "ar": "إجمالي الوقود القابل للاستخدام"
+          },
+          "value": {
+            "en": "181,283 L (about 145,540 kg)",
+            "ar": "181,283 لتراً (نحو 145,540 كغ)"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Performance",
+        "ar": "الأداء"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Range",
+            "ar": "المدى"
+          },
+          "value": {
+            "en": "up to 13,890 km (7,500 nmi)",
+            "ar": "حتى 13,890 كم (7,500 ميل بحري)"
+          }
+        },
+        {
+          "label": {
+            "en": "Cruise Mach (planning data)",
+            "ar": "رقم ماخ للتطواف (بيانات التخطيط)"
+          },
+          "value": {
+            "en": "M 0.84",
+            "ar": "0.84 ماخ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max operating Mach / speed",
+            "ar": "أقصى رقم ماخ / سرعة تشغيلية"
+          },
+          "value": {
+            "en": "M 0.89 / 330 kt",
+            "ar": "0.89 ماخ / 330 عقدة"
+          }
+        },
+        {
+          "label": {
+            "en": "Max operating altitude",
+            "ar": "أقصى ارتفاع تشغيلي"
+          },
+          "value": {
+            "en": "13,140 m (43,100 ft)",
+            "ar": "13,140 م (43,100 قدم)"
+          }
+        },
+        {
+          "label": {
+            "en": "Engines",
+            "ar": "المحركات"
+          },
+          "value": {
+            "en": "2 × GE90-115B, 514 kN (115,540 lbf) each",
+            "ar": "2 × GE90-115B، 514 كيلونيوتن (115,540 رطل) لكل منهما"
+          }
+        },
+        {
+          "label": {
+            "en": "Certified / first delivery",
+            "ar": "الاعتماد / أول تسليم"
+          },
+          "value": {
+            "en": "March 2004 / April 2004",
+            "ar": "مارس 2004 / أبريل 2004"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boeing, 777-200LR / -300ER / -Freighter Airplane Characteristics for Airport Planning, D6-58329-2 Rev G (December 2024)",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/777-200LR-300ER-F_Rev_G.pdf",
+      "note": {
+        "en": "Dimensions, ground clearances, weights, fuel, cabin layouts and cross-sections, door and cargo-door positions and sizes, cargo holds, tyres, steering, cockpit visibility, ground service connections, engine-start air and payload-range.",
+        "ar": "الأبعاد والارتفاعات عن الأرض والأوزان والوقود وتخطيط المقصورة ومقاطعها ومواقع الأبواب وأبواب الشحن ومقاساتها وعنابر الشحن والإطارات والتوجيه ورؤية قمرة القيادة ووصلات الخدمة الأرضية وهواء تشغيل المحركات والحمولة والمدى."
+      }
+    },
+    {
+      "title": "Boeing, 777 product page (technical specifications)",
+      "url": "https://www.boeing.com/commercial/777",
+      "note": {
+        "en": "Range, typical two-class seating, height, maximum take-off weight.",
+        "ar": "المدى والمقاعد النموذجية بدرجتين والارتفاع وأقصى وزن للإقلاع."
+      }
+    },
+    {
+      "title": "EASA, Type-Certificate Data Sheet IM.A.003, Boeing 777, Issue 20.0 (13 May 2026)",
+      "url": "https://www.easa.europa.eu/en/downloads/7521/en",
+      "note": {
+        "en": "Wing area, mean aerodynamic chord, maximum operating altitude, maximum passengers, exits, cargo compartment classes and volumes, tyres, APU model, fuel tank flammability reduction system.",
+        "ar": "مساحة الجناح والوتر الديناميكي الهوائي المتوسط وأقصى ارتفاع تشغيلي والحد الأقصى للركاب والمخارج وفئات عنابر الشحن وأحجامها والإطارات وطراز وحدة APU ونظام خفض قابلية اشتعال خزانات الوقود."
+      }
+    },
+    {
+      "title": "Japan Civil Aviation Bureau, Type Certificate Data Sheet No. 37, Boeing 777, Rev. 15 (June 2026)",
+      "url": "https://asims.cab.mlit.go.jp/fsdb/a_katashikisyoumei.nsf/6b3e09b1290c32b7492574fd0029b17c/85c1cde1123af932492575850030a170/$FILE/JCAB%20TCDS%20No37_Rev.15_June%203%2C%202026.pdf",
+      "note": {
+        "en": "777-300ER airspeed limits (330 kt / M 0.89) and the 550-passenger limit.",
+        "ar": "حدود السرعة لطائرة ‎777-300ER (330 عقدة / 0.89 ماخ) والحد الأقصى البالغ 550 راكباً."
+      }
+    },
+    {
+      "title": "EASA, Type-Certificate Data Sheet IM.E.002, GE90 series engines, Issue 05",
+      "url": "https://www.easa.europa.eu/en/downloads/7799/en",
+      "note": {
+        "en": "GE90-115B take-off thrust rating, architecture, FADEC and 120 kVA integrated drive generator.",
+        "ar": "قوة الدفع المعتمدة لمحرك GE90-115B وبنيته ونظام FADEC والمولد المتكامل بقدرة 120 كيلو فولت أمبير."
+      }
+    },
+    {
+      "title": "GE Aerospace, GE90 engine page and news releases (2001, 2003, 2015)",
+      "url": "https://www.geaerospace.com/commercial/aircraft-engines/ge90",
+      "note": {
+        "en": "Fan diameter, composite fan blades, pressure ratio and the 127,900 lbf thrust record.",
+        "ar": "قطر المروحة وشفراتها المركّبة ونسبة الضغط والرقم القياسي للدفع البالغ 127,900 رطل."
+      }
+    },
+    {
+      "title": "ICAO Aircraft Engine Emissions Databank (hosted by EASA)",
+      "url": "https://www.easa.europa.eu/en/downloads/131424/en",
+      "note": {
+        "en": "GE90-115B bypass ratio (about 7).",
+        "ar": "نسبة الالتفاف لمحرك GE90-115B (نحو 7)."
+      }
+    },
+    {
+      "title": "Boeing, 777 Airplane Rescue and Fire Fighting Information (April 2024)",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/arff/arff777.pdf",
+      "note": {
+        "en": "Tank capacities, battery locations, hydraulic reservoir and accumulator locations, crew rest areas and floor height.",
+        "ar": "سعات الخزانات ومواقع البطاريات ومواقع الخزانات الهيدروليكية والمركم واستراحات الطاقم وارتفاع الأرضية."
+      }
+    },
+    {
+      "title": "Malaysian ICAO Annex 13 Safety Investigation Team, Safety Investigation Report MH370 (9M-MRO), 2018, section 1.6 (777 systems description reprinted with Boeing's permission)",
+      "url": "https://web.archive.org/web/20210620063136/http://mh370.mot.gov.my/MH370SafetyInvestigationReport.pdf",
+      "note": {
+        "en": "Equipment centres, electrical, hydraulic, fuel, air-conditioning, fly-by-wire and APU systems of the 777.",
+        "ar": "مراكز المعدات والأنظمة الكهربائية والهيدروليكية والوقود والتكييف والتحكم بالإشارات الكهربائية ووحدة APU في 777."
+      }
+    },
+    {
+      "title": "UK Air Accidents Investigation Branch, Aircraft Accident Report 1/2010, Boeing 777-236ER G-YMMM",
+      "url": "https://assets.publishing.service.gov.uk/media/5422f3dbe5274a1314000495/1-2010_G-YMMM.pdf",
+      "note": {
+        "en": "Fuel feed, scavenge and vent systems, hydraulic heat exchangers, ram air turbine, landing gear, flap detents and crew oxygen.",
+        "ar": "أنظمة تغذية الوقود وسحبه وتهويته والمبادلات الحرارية الهيدروليكية وتوربين الهواء وعجلات الهبوط ومواضع القلابات وأكسجين الطاقم."
+      }
+    },
+    {
+      "title": "NTSB, Aircraft Accident Report AAR-14/01 (Boeing 777-200ER, 2013)",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1401.pdf",
+      "note": {
+        "en": "777 stall protection.",
+        "ar": "الحماية من الانهيار في 777."
+      }
+    },
+    {
+      "title": "Boeing news releases on the 777-300ER: raked wingtips (1 Oct 2002), semi-levered gear (18 Jun 2003), new technology (16 Oct 2003), certification (16 Mar 2004), first delivery (29 Apr 2004)",
+      "url": "https://boeing.mediaroom.com/2003-10-16-New-Boeing-777-300ER-Bristles-with-Technology",
+      "note": {
+        "en": "Raked wingtips, semi-levered main gear, new nose gear, crown crew rests and key dates.",
+        "ar": "الأطراف المائلة للأجنحة والساق الرئيسية شبه الرافعة وساق المقدمة الجديدة واستراحات الطاقم العلوية والتواريخ الرئيسية."
+      }
+    },
+    {
+      "title": "Boeing, In-Flight Fuel Jettison Capability",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/faq/fueldump.pdf",
+      "note": {
+        "en": "Fuel jettison fitted on all 777 models.",
+        "ar": "تفريغ الوقود جواً متوفر في جميع طرازات 777."
+      }
+    },
+    {
+      "title": "Civil Aviation Authority of New Zealand, Type Acceptance Report 5/21B/17, Boeing 777, Rev 4 (February 2026)",
+      "url": "https://www.aviation.govt.nz/assets/aircraft/type-acceptance-reports/Boeing-777.pdf",
+      "note": {
+        "en": "Composite floor and tail structure, 777-300ER nose gear and main gear changes, flight crew rest occupancy.",
+        "ar": "استخدام المواد المركّبة في الأرضية والذيل، وتعديلات عجلات المقدمة والعجلات الرئيسية في ‎777-300ER، وإشغال استراحة طاقم القيادة."
+      }
+    },
+    {
+      "title": "14 CFR 25.841, Pressurized cabins",
+      "url": "https://www.law.cornell.edu/cfr/text/14/25.841",
+      "note": {
+        "en": "8,000 ft maximum cabin altitude in normal operation.",
+        "ar": "الحد الأقصى لارتفاع المقصورة 8,000 قدم في التشغيل العادي."
+      }
+    },
+    {
+      "title": "FAA Airworthiness Directive 2006-17-11, Boeing 777, cargo fire extinguishing metered bottles",
+      "url": "https://ad.easa.europa.eu/blob/20061711.pdf/AD_US-2006-17-11_1",
+      "note": {
+        "en": "Metered cargo fire bottles with filter/regulators in the forward cargo area.",
+        "ar": "أسطوانات إطفاء الشحن المقنّنة بمرشحات ومنظّمات في منطقة الشحن الأمامية."
+      }
+    },
+    {
+      "title": "FAA SAFO 08014, Boeing 777 cargo fire suppression capability and ETOPS",
+      "url": "https://www.faa.gov/sites/faa.gov/files/other_visit/aviation_industry/airline_operators/airline_safety/SAFO08014.pdf",
+      "note": {
+        "en": "Cargo fire suppression time and its effect on ETOPS planning.",
+        "ar": "زمن إخماد حريق الشحن وأثره على تخطيط رحلات ETOPS."
+      }
+    },
+    {
+      "title": "Aircraft Systems Tech, Boeing 777 fire detection and extinguishing (secondary)",
+      "url": "https://aircraftsystemstech.com/p/boeing-777-aircraft-fire-detection-and.html",
+      "note": {
+        "en": "Engine fire bottles behind the right sidewall of the forward cargo compartment, aft of the cargo door.",
+        "ar": "أسطوانتا إطفاء المحركين خلف الجدار الأيمن لعنبر الشحن الأمامي، خلف باب الشحن."
+      }
+    },
+    {
+      "title": "14 CFR 25.851, Fire extinguishers",
+      "url": "https://www.law.cornell.edu/cfr/text/14/25.851",
+      "note": {
+        "en": "Minimum number of hand fire extinguishers by passenger seats, and one in the flight deck.",
+        "ar": "الحد الأدنى لعدد طفايات الحريق اليدوية حسب مقاعد الركاب، وواحدة في قمرة القيادة."
+      }
+    },
+    {
+      "title": "14 CFR 25.854, Lavatory fire protection",
+      "url": "https://www.law.cornell.edu/cfr/text/14/25.854",
+      "note": {
+        "en": "Smoke detector in each lavatory and a built-in extinguisher for each waste receptacle.",
+        "ar": "كاشف دخان في كل دورة مياه ومطفأة مدمجة لكل سلة نفايات."
+      }
+    },
+    {
+      "title": "14 CFR 25.857 and 25.858, Cargo compartment classification and fire detection",
+      "url": "https://www.law.cornell.edu/cfr/text/14/25.857",
+      "note": {
+        "en": "Class C holds: smoke or fire detection and a built-in extinguishing system.",
+        "ar": "عنابر الفئة C: كشف الدخان أو الحريق ونظام إطفاء مدمج."
+      }
+    },
+    {
+      "title": "Aerospace Global News, What are the metal sticks on aircraft wings for? (static dischargers; secondary)",
+      "url": "https://aerospaceglobalnews.com/?p=35835",
+      "note": {
+        "en": "About 33 static dischargers on an A320neo and where they are.",
+        "ar": "نحو 33 مفرّغاً للشحنات الساكنة في A320neo ومواضعها."
+      }
+    }
+  ]
+}

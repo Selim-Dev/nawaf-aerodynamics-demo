@@ -37,7 +37,7 @@
       },
       "short": {
         "en": "The flight deck where the two pilots fly and manage the aircraft.",
-        "ar": "مقصورة القيادة التي يقود منها الطياران الطائرة ويديران أنظمتها."
+        "ar": "قمرة القيادة التي يقود منها الطياران الطائرة ويديران أنظمتها."
       },
       "details": {
         "en": [
@@ -72,7 +72,7 @@
           "The cabin is above the floor and typically seats 150 to 180 passengers. Below the floor are the cargo holds, the avionics compartment and the bays for the landing gear."
         ],
         "ar": [
-          "جسم الطائرة هيكل مضغوط من سبائك الألومنيوم من النوع شبه الأحادي (Semi-monocoque)، أي قشرة خارجية مدعّمة بإطارات دائرية وأعصاب طولية، ويبلغ عرضه نحو 3.95 متر.",
+          "جسم الطائرة هيكل مضغوط من سبائك الألومنيوم من النوع شبه أحادي القشرة (Semi-monocoque)، أي قشرة خارجية مدعّمة بإطارات دائرية وأعصاب طولية، ويبلغ عرضه نحو 3.95 متر.",
           "تقع مقصورة الركاب فوق الأرضية وتتسع عادةً لـ 150 إلى 180 راكباً، بينما تقع تحت الأرضية عنابر الشحن وحجرة الإلكترونيات وتجاويف عجلات الهبوط."
         ]
       }
@@ -91,12 +91,12 @@
       },
       "details": {
         "en": [
-          "Each wing is built around a box of front and rear spars, ribs and skin panels. The wing is swept back about 25 degrees. The span is 34.10 m with wingtip fences, as on this aircraft, or 35.80 m with sharklets.",
-          "The wing box doubles as the fuel tanks. The movable surfaces on its edges, slats, flaps, ailerons and spoilers, change lift and drag for take-off, landing and turns."
+          "Each wing is built around a box of front and rear spars, ribs and skin panels. The wing is swept back 25 degrees at the quarter-chord line. The span is 34.10 m with wingtip fences, as on this aircraft, or 35.80 m with sharklets.",
+          "The wing box doubles as the fuel tanks. The movable surfaces on and near its edges (slats, flaps, ailerons and spoilers) change lift and drag for take-off, landing and turns."
         ],
         "ar": [
-          "يُبنى كل جناح حول صندوق مكوّن من عارضتين أمامية وخلفية (Spars) وأضلاع (Ribs) وألواح قشرة. ويميل الجناح للخلف بنحو 25 درجة، ويبلغ امتداد الجناحين 34.10 متر بحواجز الأطراف كما في هذه الطائرة، أو 35.80 متر مع أطراف Sharklets.",
-          "يُستخدم صندوق الجناح نفسه خزاناً للوقود، أما الأسطح المتحركة على حوافه، مثل الشرائح الأمامية والقلابات والجنيحات ومُفسدات الرفع، فتغيّر الرفع والمقاومة أثناء الإقلاع والهبوط والانعطاف."
+          "يُبنى كل جناح حول صندوق مكوّن من عارضتين أمامية وخلفية (Spars) وأضلاع (Ribs) وألواح قشرة. ويميل الجناح للخلف بزاوية 25 درجة عند خط ربع الوتر، ويبلغ امتداد الجناحين 34.10 متر بحواجز الأطراف كما في هذه الطائرة، أو 35.80 متر مع أطراف الجناح المنحنية (Sharklets).",
+          "يُستخدم صندوق الجناح نفسه خزاناً للوقود، أما الأسطح المتحركة على حوافه وبالقرب منها (الشرائح الأمامية والقلابات والجنيحات ومُفسدات الرفع) فتغيّر الرفع والمقاومة أثناء الإقلاع والهبوط والانعطاف."
         ]
       }
     },
@@ -118,7 +118,7 @@
           "They are moved by the same flap lever as the flaps and are driven by hydraulic power from the Green and Blue systems."
         ],
         "ar": [
-          "يوجد خمس شرائح على كل جناح، وعند مدّها تزيد انحناء الجناح وتؤخّر حدوث الانهيار (Stall)، فتتمكن الطائرة من الطيران ببطء أثناء الإقلاع والهبوط.",
+          "توجد خمس شرائح على كل جناح، وعند مدّها تزيد انحناء الجناح وتؤخّر حدوث الانهيار (Stall)، فتتمكن الطائرة من الطيران ببطء أثناء الإقلاع والهبوط.",
           "تتحرك بواسطة ذراع القلابات نفسه، وتعمل بالقدرة الهيدروليكية من النظامين الأخضر والأزرق."
         ]
       },
@@ -168,12 +168,12 @@
       },
       "details": {
         "en": [
-          "When one aileron goes up, the other goes down, so one wing gains lift and the other loses it and the aircraft rolls.",
+          "When one aileron goes up, the other goes down, so one wing gains lift while the other loses it, and the aircraft rolls.",
           "On the A320 the ailerons are assisted by spoilers 2 to 5 for roll control. Each aileron has two hydraulic actuators, one from the Green system and one from the Blue."
         ],
         "ar": [
           "عندما يرتفع أحد الجنيحين ينخفض الآخر، فيزداد رفع أحد الجناحين ويقل رفع الآخر، فتميل الطائرة.",
-          "في A320 تساعد مُفسدات الرفع من 2 إلى 5 الجنيحات في التحكم بالميلان، ولكل جنيح مشغّلان هيدروليكيان، أحدهما من النظام الأخضر والآخر من الأزرق."
+          "في A320 تساعد مُفسدات الرفع من 2 إلى 5 الجنيحات في التحكم بالميلان الجانبي (Roll)، ولكل جنيح مشغّلان هيدروليكيان، أحدهما من النظام الأخضر والآخر من الأزرق."
         ]
       },
       "location": {
@@ -200,12 +200,39 @@
         ],
         "ar": [
           "يلتف الهواء حول طرف الجناح من أسفله حيث الضغط مرتفع إلى أعلاه حيث الضغط منخفض، فتتكوّن دوامة تهدر الطاقة، ويعمل الحاجز الممتد أعلى طرف الجناح وأسفله على إضعاف هذه الدوامة.",
-          "أما طرازات A320 الأحدث فتستخدم بدلاً منه أطرافاً أطول تسمى Sharklets، يبلغ ارتفاعها نحو 2.4 متر، وتزيد امتداد الجناحين من 34.10 إلى 35.80 متر، وتوفّر حتى نحو 4% من الوقود في الرحلات الأطول."
+          "أما طائرات A320 الأحدث فتستخدم بدلاً منه أطرافاً منحنية أطول (Sharklets)، يبلغ ارتفاعها نحو 2.4 متر، وتزيد امتداد الجناحين من 34.10 إلى 35.80 متر، وتوفّر حتى نحو 4% من الوقود في الرحلات الأطول."
         ]
       },
       "location": {
         "en": "Tip of each wing",
         "ar": "طرف كل جناح"
+      }
+    },
+    {
+      "id": "static-dischargers",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Static dischargers",
+        "ar": "مفرّغات الشحنات الساكنة (Static Dischargers)"
+      },
+      "short": {
+        "en": "Thin wicks on the trailing edges that bleed static electricity off the airframe into the air.",
+        "ar": "أعواد رفيعة على الحواف الخلفية تُفرّغ الكهرباء الساكنة من هيكل الطائرة إلى الهواء."
+      },
+      "details": {
+        "en": [
+          "Flying through cloud, rain, snow, ice crystals and dust charges the airframe with static electricity (precipitation static). Left alone, the charge would leak off sharp edges in noisy corona discharges that blank out VHF, HF and navigation reception. Static dischargers give it a quiet way out: thin rods with a resistive core and fine metal tips, bonded to the trailing edges of the wingtip fences, ailerons, elevators, rudder and tail, where the charge concentrates and far from the antennas.",
+          "Pilots check them on every walk-around, because they break off in service: the Master Minimum Equipment List lets an aircraft be dispatched with only a limited number missing on each surface. An A320neo carries about 33 of them: five on each wingtip, four on each aileron, four on each elevator, one on each tailplane tip, three on the rudder and one on the fin tip."
+        ],
+        "ar": [
+          "يكتسب هيكل الطائرة شحنات كهربائية ساكنة عند الطيران في السحب والمطر والثلج وبلورات الجليد والغبار (Precipitation Static). ولو تُركت هذه الشحنات لتسرّبت من الحواف الحادة في تفريغات إكليلية (Corona) تُحدث ضجيجاً يحجب استقبال أجهزة VHF وHF وأجهزة الملاحة. وتمنحها مفرّغات الشحنات منفذاً هادئاً، فهي أعواد رفيعة ذات قلب مقاوم كهربائياً وأطراف معدنية دقيقة، مثبتة ومربوطة كهربائياً على الحواف الخلفية لـحواجز أطراف الجناحين والجنيحات والرافعتين والدفة والذيل، حيث تتركز الشحنات بعيداً عن الهوائيات.",
+          "ويفحصها الطيارون في كل جولة تفقدية حول الطائرة لأنها تنكسر أثناء التشغيل، وتسمح قائمة الحد الأدنى الرئيسية للمعدات (MMEL) بإقلاع الطائرة مع فقدان عدد محدود منها فقط على كل سطح. وتحمل A320neo نحو 33 منها: خمسة على كل طرف جناح، وأربعة على كل جنيح، وأربعة على كل رافعة، وواحد على طرف كل مثبت أفقي، وثلاثة على الدفة، وواحد على قمة الزعنفة."
+        ]
+      },
+      "location": {
+        "en": "Trailing edges of the wingtip fences, ailerons, elevators, rudder and fin tip",
+        "ar": "الحواف الخلفية لـحواجز أطراف الجناحين والجنيحات والرافعتين والدفة وقمة الزعنفة"
       }
     },
     {
@@ -227,7 +254,7 @@
         ],
         "ar": [
           "تعمل عائلة A320 بمحركات CFM56 أو IAE V2500 في طراز A320ceo، أو بمحركات CFM LEAP-1A أو Pratt & Whitney PW1100G في طراز A320neo، ويأتي معظم الدفع من المروحة الأمامية الكبيرة.",
-          "إلى جانب الدفع، يدير كل محرك مضخة هيدروليكية ومولداً كهربائياً عبر صندوق التروس الملحقة، ويوفّر الهواء المسحوب (Bleed Air) للتكييف ومنع التجمد، ويتحكم فيه حاسوب رقمي يسمى FADEC."
+          "إلى جانب الدفع، يدير كل محرك مضخة هيدروليكية ومولداً كهربائياً عبر صندوق تروس الملحقات (Accessory Gearbox)، ويوفّر الهواء المسحوب (Bleed Air) للتكييف ومنع التجمد، ويتحكم فيه حاسوب رقمي يسمى FADEC."
         ]
       },
       "location": {
@@ -282,8 +309,8 @@
           "A screw jack driven by hydraulic motors moves it, and the flight control computers trim it automatically. The pilots can also move it with the mechanical trim wheels in the cockpit."
         ],
         "ar": [
-          "في A320 يتحرك المثبت الأفقي بأكمله لموازنة الطائرة في حركة الميل الطولي، لذلك يسمى المثبت الأفقي القابل للموازنة (THS).",
-          "يحرّكه مشغّل لولبي (Screw Jack) تديره محركات هيدروليكية، وتقوم حواسيب التحكم بالموازنة تلقائياً، كما يمكن للطيارين تحريكه بعجلات الموازنة الميكانيكية في قمرة القيادة."
+          "في A320 يتحرك المثبت الأفقي بأكمله لموازنة الطائرة في حركة الميل الطولي (Pitch)، لذلك يسمى المثبت الأفقي القابل للموازنة (THS).",
+          "يحرّكه مشغّل لولبي (Screw Jack) تديره محركات هيدروليكية، وتتولى حواسيب التحكم في الطيران موازنته تلقائياً، كما يمكن للطيارين تحريكه بعجلات الموازنة الميكانيكية في قمرة القيادة."
         ]
       },
       "location": {
@@ -386,12 +413,12 @@
       },
       "details": {
         "en": [
-          "The nose gear carries a shock-absorbing leg and two wheels, and retracts forward into a bay under the cockpit.",
-          "It is steered hydraulically. A tiller in the cockpit turns it up to 75 degrees for taxiing, and the rudder pedals give small corrections during the take-off and landing roll."
+          "The nose gear has a shock-absorbing leg with two wheels and retracts forward into a bay under the cockpit.",
+          "It is steered hydraulically. Two tillers, one beside each pilot, turn it up to 75 degrees for taxiing, and the rudder pedals give small corrections during the take-off and landing roll."
         ],
         "ar": [
           "تتكون عجلات الهبوط الأمامية من ساق ماصة للصدمات وعجلتين، وتنطوي للأمام داخل تجويف أسفل قمرة القيادة.",
-          "تُوجَّه هيدروليكياً، إذ يديرها مقبض توجيه (Tiller) في قمرة القيادة حتى 75 درجة أثناء السير على الأرض، وتعطي الدواسات تصحيحات صغيرة أثناء الإقلاع والهبوط."
+          "تُوجَّه هيدروليكياً، إذ يديرها مقبضا توجيه (Tillers)، واحد بجانب كل طيار، حتى 75 درجة أثناء السير على الأرض، وتعطي الدواسات تصحيحات صغيرة أثناء الإقلاع والهبوط."
         ]
       },
       "location": {
@@ -414,11 +441,11 @@
       "details": {
         "en": [
           "Each main gear leg has two wheels with carbon brakes and anti-skid protection. The legs retract sideways, inboard, into bays in the belly of the fuselage.",
-          "Retraction and extension use the Green hydraulic system. If hydraulics are lost, a handle in the cockpit releases the gear so it falls down and locks under gravity."
+          "Retraction and extension use the Green hydraulic system. If hydraulics are lost, a hand crank in the cockpit releases the gear so it falls down and locks under gravity."
         ],
         "ar": [
           "لكل ساق رئيسية عجلتان مزودتان بمكابح كربونية ونظام منع الانزلاق، وتنطوي الساقان جانبياً نحو الداخل في تجاويف ببطن جسم الطائرة.",
-          "يتم الطيّ والإنزال بالنظام الهيدروليكي الأخضر، وعند فقدان الضغط الهيدروليكي يحرر مقبض في قمرة القيادة العجلات لتنزل وتُقفل بفعل الجاذبية."
+          "يتم الطيّ والإنزال بالنظام الهيدروليكي الأخضر، وعند فقدان الضغط الهيدروليكي يحرر ذراع تدوير يدوي (Crank) في قمرة القيادة العجلات لتنزل وتُقفل بفعل الجاذبية."
         ]
       },
       "location": {
@@ -440,7 +467,7 @@
       },
       "details": {
         "en": [
-          "The doors are plug-type: cabin pressure pushes them against their frames in flight, so they cannot be opened at altitude. To open, each door lifts, moves outward and swings forward.",
+          "The doors are plug-type: cabin pressure pushes them against their frames in flight, so they cannot be opened at altitude. When opened, each door lifts, moves outward and swings forward.",
           "Each door has an escape slide. Before departure the crew arms the slides, so opening the door in an emergency inflates the slide automatically."
         ],
         "ar": [
@@ -495,11 +522,11 @@
       "details": {
         "en": [
           "The forward, aft and bulk cargo doors are all on the right-hand side, so baggage can be loaded while passengers board on the left. The two main doors are about 1.8 m wide and open upward.",
-          "They are opened by the Yellow hydraulic system. A hand pump allows them to be operated without electrical power."
+          "The forward and aft doors are opened by the Yellow hydraulic system, using the Yellow electric pump or, without electrical power, a hand pump. The small bulk door is opened by hand and swings inward and upward into the hold."
         ],
         "ar": [
           "تقع أبواب الشحن الأمامي والخلفي وباب البضائع السائبة كلها على الجانب الأيمن، بحيث يمكن تحميل الأمتعة بينما يصعد الركاب من الجانب الأيسر، ويبلغ عرض البابين الرئيسيين نحو 1.8 متر ويُفتحان للأعلى.",
-          "تُفتح بواسطة النظام الهيدروليكي الأصفر، وتسمح مضخة يدوية بتشغيلها دون طاقة كهربائية."
+          "يُفتح البابان الأمامي والخلفي بواسطة النظام الهيدروليكي الأصفر عبر المضخة الكهربائية الصفراء، أو بمضخة يدوية عند غياب الطاقة الكهربائية، أما باب البضائع السائبة الصغير فيُفتح يدوياً وينفتح نحو الداخل وللأعلى داخل العنبر."
         ]
       },
       "location": {
@@ -522,7 +549,7 @@
       "details": {
         "en": [
           "The APU provides compressed air for air conditioning and for starting the main engines, and drives a generator for electrical power, so the aircraft does not need ground equipment.",
-          "It can also be used in flight as a back-up power source. Its exhaust is the small opening at the very end of the tail cone."
+          "It can also be used in flight as a backup power source. Its exhaust is the small opening at the very end of the tail cone."
         ],
         "ar": [
           "توفّر وحدة APU الهواء المضغوط للتكييف ولتشغيل المحركات الرئيسية، وتدير مولداً للطاقة الكهربائية، فلا تحتاج الطائرة إلى معدات أرضية.",
@@ -535,6 +562,87 @@
       }
     },
     {
+      "id": "exterior-lights",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Exterior lights",
+        "ar": "الأضواء الخارجية"
+      },
+      "short": {
+        "en": "Beacons, strobes, navigation, landing, taxi, runway turnoff, wing scan and logo lights.",
+        "ar": "أضواء منع الاصطدام والوميض والملاحة والهبوط والسير على الأرض والانعطاف عن المدرج وإضاءة الجناح والشعار."
+      },
+      "details": {
+        "en": [
+          "Red anti-collision beacons on the top and bottom of the fuselage come on before engine start, and white strobes on each wingtip and below the tail cone flash on the runway and in flight. Red (left) and green (right) navigation lights and white aft position lights show other crews which way the aircraft is pointing; the flight deck's STROBE switch has an AUTO position that flashes the strobes only when the main gear is not compressed.",
+          "Two retractable landing lights extend from under the wing roots, and the nose gear carries the taxi and take-off lights and two runway turnoff lights, which go out automatically when the gear retracts. Wing and engine scan lights on the fuselage sides light the leading edges and nacelles so the crew can check for ice at night, and logo lights on the tailplane light the airline's logo on the fin."
+        ],
+        "ar": [
+          "تُضاء أضواء منع الاصطدام الحمراء (Beacons) أعلى جسم الطائرة وأسفله قبل تشغيل المحركات، وتومض أضواء الوميض البيضاء (Strobes) على طرفي الجناحين وأسفل مخروط الذيل على المدرج وأثناء الطيران. وتبيّن أضواء الملاحة الحمراء (يساراً) والخضراء (يميناً) وأضواء الموقع الخلفية البيضاء للأطقم الأخرى اتجاه الطائرة، ولمفتاح STROBE في قمرة القيادة وضع AUTO يُشغّل الوميض فقط حين لا تكون عجلات الهبوط الرئيسية مضغوطة.",
+          "ويبرز ضوءا هبوط قابلان للسحب من أسفل جذري الجناحين، وتحمل عجلة الهبوط الأمامية ضوء السير على الأرض وضوء الإقلاع وضوأي الانعطاف عن المدرج (Runway Turnoff)، وتنطفئ هذه تلقائياً عند رفع العجلة. وتضيء أضواء مسح الجناح والمحرك (Wing/Engine Scan) على جانبي جسم الطائرة الحوافَّ الأمامية والنَّسَلات ليتحقق الطاقم من تراكم الجليد ليلاً، فيما تضيء أضواء الشعار على المثبت الأفقي شعارَ شركة الطيران على الزعنفة."
+        ]
+      },
+      "location": {
+        "en": "Wingtips, fuselage top and bottom, under the wing roots, nose gear, tail cone and tailplane",
+        "ar": "طرفا الجناحين، وأعلى جسم الطائرة وأسفله، وأسفل جذري الجناحين، وعجلة الهبوط الأمامية، ومخروط الذيل، والمثبت الأفقي"
+      }
+    },
+    {
+      "id": "antennas",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Antennas",
+        "ar": "الهوائيات (Antennas)"
+      },
+      "short": {
+        "en": "Blade and flat antennas on the top and bottom of the fuselage for radio, navigation and surveillance.",
+        "ar": "هوائيات شفرية ومسطحة أعلى جسم الطائرة وأسفله للاتصال اللاسلكي والملاحة والمراقبة."
+      },
+      "details": {
+        "en": [
+          "The A320's radios use blade antennas on the crown and the belly: three VHF radios, two ATC transponders and TCAS, DME, marker beacon and the two radio altimeters, whose flat antennas under the rear fuselage measure height above the ground for the autoland and the \"RETARD\" and altitude callouts. GPS antennas on the crown feed the inertial reference units through the multimode receivers.",
+          "The ILS localizer and glide-slope antennas and the weather radar antenna sit inside the radome, the HF antenna (where fitted) is built into the fin, and the emergency locator transmitter (ELT) has its own antenna on the aft crown."
+        ],
+        "ar": [
+          "تستخدم أجهزة الاتصال والملاحة في A320 هوائيات شفرية أعلى جسم الطائرة وأسفله: ثلاثة أجهزة VHF، وجهازي مرسل مستجيب (ATC Transponder) ونظام TCAS لتفادي الاصطدام، ونظام DME، ومستقبل منارات التحديد (Marker Beacon)، ومقياسي الارتفاع اللاسلكي اللذين تقيس هوائياتهما المسطحة أسفل مؤخرة الجسم الارتفاعَ عن الأرض للهبوط الآلي وللنداءات الصوتية مثل \"RETARD\" ونداءات الارتفاع. وتغذّي هوائيات GPS أعلى الجسم وحداتِ المرجع بالقصور الذاتي عبر أجهزة الاستقبال متعددة الأنماط (MMR).",
+          "أما هوائيات محدِّد المسار (Localizer) ومنحدر الانزلاق (Glide Slope) لنظام ILS وهوائي رادار الطقس فتقع داخل القبة الأنفية، وهوائي HF (حيثما رُكّب) مدمج في الزعنفة، ولجهاز إرسال تحديد الموقع في الطوارئ (ELT) هوائي خاص به أعلى مؤخرة الجسم."
+        ]
+      },
+      "location": {
+        "en": "Top and bottom of the fuselage",
+        "ar": "أعلى جسم الطائرة وأسفله"
+      }
+    },
+    {
+      "id": "air-data-probes",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Air data probes and sensors",
+        "ar": "مجسّات بيانات الهواء (Air Data Probes)"
+      },
+      "short": {
+        "en": "Pitot probes, angle-of-attack sensors and temperature probes on the nose that measure the air around the aircraft.",
+        "ar": "أنابيب بيتو ومستشعرات زاوية الهجوم ومجسّات درجة الحرارة على مقدمة الطائرة، تقيس الهواء المحيط بها."
+      },
+      "details": {
+        "en": [
+          "Three pitot probes (1 and 3 on the left, 2 on the right), six static ports, three angle-of-attack (AoA) sensors and two total air temperature (TAT) probes measure the air around the nose. Each air data reference (ADR) part of the three ADIRUs turns them into airspeed, altitude, Mach number and angle of attack for the displays, the autopilot and the flight control laws: the fly-by-wire protections, such as alpha protection and alpha floor, depend on the AoA sensors.",
+          "The probes and AoA vanes are electrically heated by three probe heat computers, automatically when an engine is running, so ice cannot block them. Pilots check them on every walk-around for damage and that the covers are off: a blocked pitot gives unreliable airspeed, one of the most demanding failures in training."
+        ],
+        "ar": [
+          "تقيس الهواءَ حول المقدمة ثلاثةُ أنابيب بيتو (1 و3 يساراً و2 يميناً)، وست فتحات للضغط الساكن، وثلاثة مستشعرات لزاوية الهجوم (AoA)، ومجسّا درجة حرارة الهواء الكلية (TAT). ويحوّلها جزء بيانات الهواء (ADR) في كل من وحدات ADIRU الثلاث إلى سرعة جوية وارتفاع ورقم ماخ وزاوية هجوم لشاشات العرض والطيار الآلي وقوانين التحكم، إذ تعتمد حمايات نظام التحكم الإلكتروني، مثل حماية زاوية الهجوم (Alpha Protection) و(Alpha Floor)، على مستشعرات زاوية الهجوم.",
+          "وتُسخَّن المجسّات وريش زاوية الهجوم كهربائياً بثلاثة حواسيب لتسخين المجسّات (PHC)، تلقائياً عند تشغيل أي محرك، حتى لا يسدّها الجليد. ويفحصها الطيارون في كل جولة تفقدية للتأكد من سلامتها ونزع أغطيتها، فانسداد أنبوب بيتو يعطي سرعة جوية غير موثوقة، وهي من أصعب الأعطال في التدريب."
+        ]
+      },
+      "location": {
+        "en": "Both sides of the nose, below the flight deck windows",
+        "ar": "جانبا مقدمة الطائرة، أسفل نوافذ قمرة القيادة"
+      }
+    },
+    {
       "id": "hyd-green-edp",
       "kind": "component",
       "system": "hydraulic",
@@ -543,8 +651,8 @@
         "ar": "المضخة الخضراء المُدارة بالمحرك"
       },
       "short": {
-        "en": "Pressurises the Green system to 3000 psi when engine 1 is running.",
-        "ar": "تضغط النظام الأخضر إلى 3000 رطل/بوصة² عندما يعمل المحرك رقم 1."
+        "en": "Pressurises the Green system to 3,000 psi when engine 1 is running.",
+        "ar": "تضغط النظام الأخضر إلى 3,000 رطل/بوصة² عندما يعمل المحرك رقم 1."
       },
       "details": {
         "en": [
@@ -552,13 +660,13 @@
           "A fire shut-off valve on its supply line closes when the engine fire pushbutton is pressed, to stop hydraulic fluid feeding a fire."
         ],
         "ar": [
-          "تُركَّب المضخة على صندوق التروس الملحقة بالمحرك رقم 1، فتدور كلما دار المحرك.",
-          "يُغلق صمام إطفاء على خط التغذية الخاص بها عند الضغط على زر حريق المحرك، لمنع وصول السائل الهيدروليكي إلى الحريق."
+          "تُركَّب المضخة على صندوق تروس الملحقات في المحرك رقم 1، فتدور كلما دار المحرك.",
+          "يُغلق صمام القطع عند الحريق (Fire Shut-off Valve) على خط التغذية الخاص بها عند الضغط على زر حريق المحرك، لمنع وصول السائل الهيدروليكي إلى الحريق."
         ]
       },
       "location": {
         "en": "Engine 1 accessory gearbox",
-        "ar": "صندوق التروس الملحقة بالمحرك رقم 1"
+        "ar": "صندوق تروس الملحقات في المحرك رقم 1"
       }
     },
     {
@@ -570,8 +678,8 @@
         "ar": "المضخة الصفراء المُدارة بالمحرك"
       },
       "short": {
-        "en": "Pressurises the Yellow system to 3000 psi when engine 2 is running.",
-        "ar": "تضغط النظام الأصفر إلى 3000 رطل/بوصة² عندما يعمل المحرك رقم 2."
+        "en": "Pressurises the Yellow system to 3,000 psi when engine 2 is running.",
+        "ar": "تضغط النظام الأصفر إلى 3,000 رطل/بوصة² عندما يعمل المحرك رقم 2."
       },
       "details": {
         "en": [
@@ -579,13 +687,13 @@
           "Like the Green pump, it has a fire shut-off valve on its supply line."
         ],
         "ar": [
-          "تُركَّب هذه المضخة على صندوق التروس الملحقة بالمحرك رقم 2، وهي المصدر الرئيسي لضغط النظام الأصفر أثناء الطيران.",
-          "ولها مثل المضخة الخضراء صمام إطفاء على خط التغذية."
+          "تُركَّب هذه المضخة على صندوق تروس الملحقات في المحرك رقم 2، وهي المصدر الرئيسي لضغط النظام الأصفر أثناء الطيران.",
+          "ولها مثل المضخة الخضراء صمام قطع عند الحريق على خط التغذية."
         ]
       },
       "location": {
         "en": "Engine 2 accessory gearbox",
-        "ar": "صندوق التروس الملحقة بالمحرك رقم 2"
+        "ar": "صندوق تروس الملحقات في المحرك رقم 2"
       }
     },
     {
@@ -661,7 +769,7 @@
         ],
         "ar": [
           "يغذّي الخزان الأصفر مضخة المحرك رقم 2 والمضخة الكهربائية الصفراء والمضخة اليدوية المستخدمة لأبواب الشحن.",
-          "يقوم الفنيون بتعبئة الخزانات من لوحة خدمة أرضية مخصصة."
+          "يقوم فنيو الخدمة الأرضية بتعبئة الخزانات من لوحة خدمة أرضية مخصصة."
         ]
       },
       "location": {
@@ -683,11 +791,11 @@
       },
       "details": {
         "en": [
-          "This AC electric pump runs automatically once an engine is running, and keeps the Blue system at 3000 psi.",
+          "This AC electric pump runs automatically once an engine is running, and keeps the Blue system at 3,000 psi.",
           "The pilots can switch it off from the overhead hydraulic panel, for example when instructed by an ECAM procedure."
         ],
         "ar": [
-          "تعمل هذه المضخة الكهربائية بالتيار المتردد تلقائياً بمجرد تشغيل أحد المحركات، وتحافظ على ضغط النظام الأزرق عند 3000 رطل/بوصة².",
+          "تعمل هذه المضخة الكهربائية بالتيار المتردد تلقائياً بمجرد تشغيل أحد المحركات، وتحافظ على ضغط النظام الأزرق عند 3,000 رطل/بوصة².",
           "يمكن للطيارين إيقافها من اللوحة الهيدروليكية العلوية، مثلاً عندما يطلب ذلك أحد إجراءات ECAM."
         ]
       },
@@ -710,7 +818,7 @@
       },
       "details": {
         "en": [
-          "On the ground it is used to operate the cargo doors and to pressurise the system for maintenance. In flight it is a back-up pressure source.",
+          "On the ground it is used to operate the cargo doors and to pressurise the system for maintenance. In flight it is a backup pressure source.",
           "Through the power transfer unit it can also pressurise the Green system on the ground."
         ],
         "ar": [
@@ -768,8 +876,8 @@
           "The airflow spins its propeller, which drives a pump that pressurises the Blue system. Blue pressure then drives the emergency generator that powers the essential electrical buses."
         ],
         "ar": [
-          "إذا فقدت الحافلتان الكهربائيتان الرئيسيتان للتيار المتردد الطاقة أثناء الطيران، ينزل التوربين تلقائياً، ويمكن إنزاله يدوياً من قمرة القيادة أيضاً.",
-          "يدير تيار الهواء مروحته التي تشغّل مضخة تضغط النظام الأزرق، ثم يشغّل ضغط النظام الأزرق مولد الطوارئ الذي يغذّي الحافلات الكهربائية الأساسية."
+          "إذا فقد الناقلان الكهربائيان الرئيسيان للتيار المتردد (AC Buses) الطاقة أثناء الطيران، ينزل التوربين تلقائياً، ويمكن إنزاله يدوياً من قمرة القيادة أيضاً.",
+          "يدير تيار الهواء مروحته التي تشغّل مضخة تضغط النظام الأزرق، ثم يشغّل ضغط النظام الأزرق مولد الطوارئ الذي يغذّي النواقل الكهربائية الأساسية."
         ]
       },
       "location": {
@@ -795,8 +903,8 @@
           "If Green pressure is lost, the gear is extended by gravity: a hand crank in the cockpit releases the uplocks and the gear falls and locks down."
         ],
         "ar": [
-          "يُطوى الجهاز ويُنزل بواسطة النظام الأخضر، وتُغلق أبواب على التجاويف بعد الطيّ للحفاظ على انسيابية البطن.",
-          "عند فقدان ضغط النظام الأخضر تنزل العجلات بالجاذبية، إذ يحرر ذراع يدوي في قمرة القيادة الأقفال العلوية فتسقط العجلات وتُقفل في وضع الإنزال."
+          "تُطوى العجلات وتُنزل بواسطة النظام الأخضر، وتُغلق أبواب على التجاويف بعد الطيّ للحفاظ على انسيابية البطن.",
+          "عند فقدان ضغط النظام الأخضر تنزل العجلات بالجاذبية، إذ يحرر ذراع تدوير يدوي في قمرة القيادة الأقفال العلوية فتسقط العجلات وتُقفل في وضع الإنزال."
         ]
       },
       "location": {
@@ -822,7 +930,7 @@
           "Without electrical power, the Yellow hand pump can be used to open or close them."
         ],
         "ar": [
-          "يشغّل الموظفون الأرضيون أبواب الشحن من مفتاح تحكم على الباب، وتوفّر المضخة الكهربائية الصفراء الضغط اللازم.",
+          "يشغّل عمّال الخدمة الأرضية أبواب الشحن من مفتاح تحكم على الباب، وتوفّر المضخة الكهربائية الصفراء الضغط اللازم.",
           "وعند غياب الطاقة الكهربائية يمكن استخدام المضخة اليدوية الصفراء لفتحها أو إغلاقها."
         ]
       },
@@ -876,7 +984,7 @@
           "This is why the Green, Blue and Yellow lines all run the length of the fuselage."
         ],
         "ar": [
-          "تصل الأنظمة الهيدروليكية الثلاثة جميعها إلى الذيل، حتى تبقى الدفة قابلة للتحكم حتى لو تعطل نظامان.",
+          "تصل الأنظمة الهيدروليكية الثلاثة جميعها إلى الذيل، كي تبقى الدفة قابلة للتحكم ولو تعطل نظامان.",
           "ولهذا تمتد خطوط الأنظمة الأخضر والأزرق والأصفر على طول جسم الطائرة."
         ]
       },
@@ -904,7 +1012,7 @@
         ],
         "ar": [
           "في الوضع العادي يحرّك أحد المشغّلين الجنيح بينما يتبعه الآخر في وضع التخميد، وإذا تعطل المشغّل النشط تولّى الآخر المهمة.",
-          "ترسل حواسيب التحكم بالطيران الأوامر كهربائياً، بينما توفّر الهيدروليكا القوة اللازمة."
+          "ترسل حواسيب التحكم بالطيران الأوامر كهربائياً، بينما توفّر الأنظمة الهيدروليكية القوة اللازمة."
         ]
       },
       "location": {
@@ -926,12 +1034,12 @@
       },
       "details": {
         "en": [
-          "Supply lines bring fluid from the reservoir to the pump, and pressure lines carry it at 3000 psi to the users. Return lines bring it back to the reservoir.",
+          "Supply lines bring fluid from the reservoir to the pump, and pressure lines carry it at 3,000 psi to the users. Return lines bring it back to the reservoir.",
           "Main Green users include the landing gear, the normal brakes, flight controls and the THS."
         ],
         "ar": [
-          "تنقل خطوط التغذية السائل من الخزان إلى المضخة، وتنقله خطوط الضغط عند 3000 رطل/بوصة² إلى الأجهزة المستخدمة، ثم تعيده خطوط الرجوع إلى الخزان.",
-          "من أهم مستخدمي النظام الأخضر عجلات الهبوط والمكابح العادية وأسطح التحكم والمثبت الأفقي."
+          "تنقل خطوط التغذية السائل من الخزان إلى المضخة، وتنقله خطوط الضغط عند 3,000 رطل/بوصة² إلى الأجهزة التي تعمل به، ثم تعيده خطوط الرجوع إلى الخزان.",
+          "من أهم الأجهزة التي يغذّيها النظام الأخضر عجلات الهبوط والمكابح العادية وأسطح التحكم والمثبت الأفقي."
         ]
       }
     },
@@ -949,11 +1057,11 @@
       },
       "details": {
         "en": [
-          "The Blue system mainly backs up the flight controls. It also drives the emergency generator when the RAT is deployed.",
+          "The Blue system works full time: it powers one of the two slat motors, one of the three rudder actuators and spoiler 3 on each wing, and feeds one of the two actuators on each aileron and elevator. In an emergency the RAT pressurises it, and it then drives the emergency generator.",
           "Its pressure comes from the Blue electric pump or, in an emergency, from the RAT."
         ],
         "ar": [
-          "يعمل النظام الأزرق أساساً احتياطياً لأسطح التحكم، كما يشغّل مولد الطوارئ عند إنزال توربين الهواء الاحتياطي.",
+          "يعمل النظام الأزرق طوال الوقت، إذ يشغّل أحد محركَي الشرائح الأمامية وأحد مشغّلات الدفة الثلاثة ومُفسد الرفع رقم 3 في كل جناح، ويغذّي أحد المشغّلَين في كل جنيح وكل رافع، وفي الطوارئ يضغطه توربين الهواء الاحتياطي فيشغّل عندئذٍ مولد الطوارئ.",
           "يأتي ضغطه من المضخة الكهربائية الزرقاء، أو من توربين الهواء الاحتياطي في الطوارئ."
         ]
       }
@@ -976,7 +1084,7 @@
           "Its pressure comes from the engine 2 pump, the Yellow electric pump, or the PTU."
         ],
         "ar": [
-          "من مستخدمي النظام الأصفر أبواب الشحن والمكابح البديلة ومكبح الوقوف وأسطح التحكم والمثبت الأفقي.",
+          "من الأجهزة التي يغذّيها النظام الأصفر أبواب الشحن والمكابح البديلة ومكبح الوقوف وأسطح التحكم والمثبت الأفقي.",
           "يأتي ضغطه من مضخة المحرك رقم 2 أو المضخة الكهربائية الصفراء أو وحدة نقل القدرة (PTU)."
         ]
       }
@@ -996,11 +1104,11 @@
       "details": {
         "en": [
           "The centre tank sits in the part of the wing structure that passes through the fuselage. Its fuel is normally used before the wing-tank fuel.",
-          "On the A320ceo, two centre-tank pumps feed the engines directly. On the A320neo, the fuel is transferred into the inner wing tanks instead."
+          "On most A320ceo, two centre-tank pumps feed the engines directly. On A320ceo fitted with jet-pump transfer (modification 154327), and on every A320neo, the centre-tank fuel is transferred into the inner wing tanks instead."
         ],
         "ar": [
           "يقع الخزان المركزي في جزء هيكل الجناح الذي يمر عبر جسم الطائرة، ويُستهلك وقوده عادةً قبل وقود خزانات الأجنحة.",
-          "في طراز A320ceo تغذّي مضختا الخزان المركزي المحركات مباشرة، أما في A320neo فيُنقل الوقود إلى الخزانات الداخلية للأجنحة."
+          "في معظم طائرات A320ceo تغذّي مضختا الخزان المركزي المحركات مباشرة، أما في طائرات A320ceo المزوّدة بنظام النقل بالمضخات النفّاثة (التعديل 154327) وفي جميع طائرات A320neo فيُنقل وقود الخزان المركزي إلى الخزانات الداخلية للأجنحة."
         ]
       },
       "location": {
@@ -1017,8 +1125,8 @@
         "ar": "خزانات الجناح الداخلية"
       },
       "short": {
-        "en": "The largest tanks, inside each wing between the root and mid-span.",
-        "ar": "أكبر الخزانات، داخل كل جناح بين الجذر ومنتصف الامتداد."
+        "en": "The main wing tanks, one in each wing between the root and mid-span, each with the collector cell that feeds its engine.",
+        "ar": "خزانا الجناحين الرئيسيان، واحد في كل جناح بين الجذر ومنتصف الامتداد، وفي كل منهما خلية التجميع التي تغذّي محرك ذلك الجانب."
       },
       "details": {
         "en": [
@@ -1050,10 +1158,10 @@
       "details": {
         "en": [
           "Outer-tank fuel is kept until late in the flight to relieve wing bending. When an inner tank falls to about 750 kg, transfer valves open and the outer fuel drains into it by gravity.",
-          "The animated line shows that transfer from the outer tank toward the inner tank."
+          "The animated line shows that transfer from the outer tank towards the inner tank."
         ],
         "ar": [
-          "يُحتفظ بوقود الخزانات الخارجية حتى مرحلة متأخرة من الرحلة لتخفيف انحناء الجناح، وعندما ينخفض الخزان الداخلي إلى نحو 750 كغ تُفتح صمامات النقل فينساب الوقود الخارجي إليه بالجاذبية.",
+          "يُحتفظ بوقود الخزانات الخارجية حتى مرحلة متأخرة من الرحلة لتخفيف انحناء الجناح، وعندما ينخفض الوقود في الخزان الداخلي إلى نحو 750 كغ تُفتح صمامات النقل فينساب وقود الخزان الخارجي إليه بالجاذبية.",
           "يوضح الخط المتحرك عملية النقل هذه من الخزان الخارجي نحو الخزان الداخلي."
         ]
       },
@@ -1068,7 +1176,7 @@
       "system": "fuel",
       "name": {
         "en": "Vent surge tanks",
-        "ar": "خزانات التهوية"
+        "ar": "خزانات فائض التهوية (Vent Surge Tanks)"
       },
       "short": {
         "en": "Keep the fuel tanks at outside air pressure.",
@@ -1107,7 +1215,7 @@
           "Engines can also draw fuel by suction if all pumps fail, but only at lower altitudes."
         ],
         "ar": [
-          "يوجد مضختان في كل خزان داخلي، ويمكن لأي منهما تزويد المحرك بالوقود بكامل قدرته، لذا لا يؤثر تعطل إحداهما.",
+          "توجد مضختان في كل خزان داخلي، ويمكن لأي منهما تزويد المحرك بالوقود بكامل قدرته، لذا لا يؤثر تعطل إحداهما.",
           "يمكن للمحركات أيضاً سحب الوقود بالشفط إذا تعطلت جميع المضخات، لكن على ارتفاعات أقل فقط."
         ]
       },
@@ -1130,12 +1238,12 @@
       },
       "details": {
         "en": [
-          "On the A320ceo, these electric pumps feed the engines from the centre tank first. In automatic mode they stop while the slats are extended, so take-off and landing use wing-tank fuel.",
-          "On the A320neo, jet pumps transfer the centre-tank fuel into the inner wing tanks instead."
+          "On most A320ceo, these electric pumps feed the engines from the centre tank first. In automatic mode they stop while the slats are extended, so take-off and landing use wing-tank fuel.",
+          "On A320ceo with modification 154327 and on the A320neo, jet pumps transfer the centre-tank fuel into the inner wing tanks instead."
         ],
         "ar": [
-          "في طراز A320ceo تغذّي هذه المضخات الكهربائية المحركات من الخزان المركزي أولاً، وفي الوضع التلقائي تتوقف أثناء مدّ الشرائح الأمامية، فيُستخدم وقود خزانات الأجنحة في الإقلاع والهبوط.",
-          "أما في A320neo فتنقل مضخات نفّاثة وقود الخزان المركزي إلى خزانات الأجنحة الداخلية."
+          "في معظم طائرات A320ceo تغذّي هذه المضخات الكهربائية المحركات من الخزان المركزي أولاً، وفي الوضع التلقائي تتوقف أثناء مدّ الشرائح الأمامية، فيُستخدم وقود خزانات الأجنحة في الإقلاع والهبوط.",
+          "أما في طائرات A320ceo المزوّدة بالتعديل 154327 وفي A320neo فتنقل مضخات نفّاثة وقود الخزان المركزي إلى خزانات الأجنحة الداخلية."
         ]
       },
       "location": {
@@ -1149,7 +1257,7 @@
       "system": "fuel",
       "name": {
         "en": "Crossfeed valve",
-        "ar": "صمام التغذية المتقاطعة"
+        "ar": "صمام التغذية المتقاطعة (Crossfeed)"
       },
       "short": {
         "en": "Connects the left and right feed lines when needed.",
@@ -1216,7 +1324,7 @@
         ],
         "ar": [
           "يُضخ الوقود تحت الضغط عبر وصلة أسفل الجناح الأيمن، على بُعد 9.83 متر من محور الطائرة وارتفاع نحو 3.65 متر عن الأرض، وتتحكم لوحة تزود بالوقود أسفل جسم الطائرة في العملية.",
-          "يكون التزود عادةً تلقائياً، إذ يُدخل المشغّل الكمية المطلوبة فيملأ النظام كل خزان بالترتيب الصحيح."
+          "يكون التزود عادةً تلقائياً، إذ يُدخل عامل التزويد بالوقود الكمية المطلوبة فيملأ النظام كل خزان بالترتيب الصحيح."
         ]
       },
       "location": {
@@ -1239,11 +1347,11 @@
       "details": {
         "en": [
           "Each line runs from the inner tank, through the LP valve, down the pylon to the engine's fuel pump.",
-          "On the engine, the fuel also cools the engine oil before it is burned."
+          "On the way to the combustion chamber, the fuel also cools the engine oil."
         ],
         "ar": [
           "يمتد كل خط من الخزان الداخلي مروراً بصمام الضغط المنخفض ثم عبر حامل المحرك إلى مضخة الوقود في المحرك.",
-          "وفي المحرك يُستخدم الوقود أيضاً لتبريد زيت المحرك قبل احتراقه."
+          "وقبل أن يصل الوقود إلى غرفة الاحتراق، يُستخدم أيضاً لتبريد زيت المحرك."
         ]
       }
     },
@@ -1294,7 +1402,7 @@
       },
       "location": {
         "en": "Engine 1 accessory gearbox",
-        "ar": "صندوق التروس الملحقة بالمحرك رقم 1"
+        "ar": "صندوق تروس الملحقات في المحرك رقم 1"
       }
     },
     {
@@ -1315,13 +1423,13 @@
           "If one generator fails, the other, or the APU generator, automatically takes over its bus."
         ],
         "ar": [
-          "يغذّي المولد 1 عادةً الحافلة AC 1، ويغذّي المولد 2 الحافلة AC 2.",
-          "وإذا تعطل أحد المولدين تولّى المولد الآخر أو مولد وحدة APU تغذية حافلته تلقائياً."
+          "يغذّي المولد 1 عادةً الناقل AC 1، ويغذّي المولد 2 الناقل AC 2.",
+          "وإذا تعطل أحد المولدين تولّى المولد الآخر أو مولد وحدة APU تغذية ناقله تلقائياً."
         ]
       },
       "location": {
         "en": "Engine 2 accessory gearbox",
-        "ar": "صندوق التروس الملحقة بالمحرك رقم 2"
+        "ar": "صندوق تروس الملحقات في المحرك رقم 2"
       }
     },
     {
@@ -1342,7 +1450,7 @@
           "In flight it can replace either engine generator."
         ],
         "ar": [
-          "يُدار هذا المولد بقدرة 90 كيلو فولت أمبير بواسطة وحدة APU، ويمكنه تغذية الشبكة الكهربائية كاملة عندما تكون المحركات متوقفة.",
+          "يُدار هذا المولد، وقدرته 90 كيلو فولت أمبير، بواسطة وحدة APU، ويمكنه تغذية الشبكة الكهربائية كاملة عندما تكون المحركات متوقفة.",
           "وأثناء الطيران يمكنه أن يحل محل أي من مولدي المحركين."
         ]
       },
@@ -1369,7 +1477,7 @@
           "When external power is connected and selected ON, it has priority over the APU generator."
         ],
         "ar": [
-          "عند البوابة تزوّد وحدة طاقة أرضية الطائرة بتيار متردد ثلاثي الأطوار 115/200 فولت و400 هرتز (حتى 90 كيلو فولت أمبير) عبر هذا المقبس، فيمكن إبقاء وحدة APU والمحركات متوقفة. ويقع المقبس على محور الطائرة، على بُعد 2.55 متر من المقدمة وارتفاع نحو مترين عن الأرض.",
+          "عند البوابة تزوّد وحدة طاقة أرضية الطائرة بتيار متردد ثلاثي الأطوار 115/200 فولت و400 هرتز (حتى 90 كيلو فولت أمبير) عبر هذا المقبس، فيمكن إبقاء وحدة APU والمحركات متوقفة. ويقع المقبس على محور الطائرة، على بُعد 2.55 متر من المقدمة وعلى ارتفاع نحو مترين عن الأرض.",
           "وعند توصيل الطاقة الخارجية وتشغيلها تكون لها الأولوية على مولد وحدة APU."
         ]
       },
@@ -1396,7 +1504,7 @@
           "Fans and ducts cool the equipment. Technicians reach the compartment through a hatch under the forward fuselage."
         ],
         "ar": [
-          "توجد هنا حافلات التيار المتردد والمستمر والملامسات وكثير من قواطع الدوائر، إلى جانب حواسيب التحكم بالطيران والملاحة والأنظمة.",
+          "توجد هنا نواقل التيار المتردد والمستمر (Buses) والملامسات وكثير من قواطع الدوائر، إلى جانب حواسيب التحكم بالطيران والملاحة والأنظمة.",
           "تُبرَّد المعدات بمراوح وقنوات هواء، ويصل الفنيون إلى الحجرة عبر فتحة أسفل الجزء الأمامي من جسم الطائرة."
         ]
       },
@@ -1415,7 +1523,7 @@
       },
       "short": {
         "en": "Two 24 V batteries for APU start and last-resort power.",
-        "ar": "بطاريتان بجهد 24 فولت لتشغيل وحدة APU ولتوفير طاقة الملاذ الأخير."
+        "ar": "بطاريتان بجهد 24 فولت لتشغيل وحدة APU وللتغذية عند غياب أي مصدر آخر."
       },
       "details": {
         "en": [
@@ -1424,7 +1532,7 @@
         ],
         "ar": [
           "تغذّي البطاريات الطائرة عندما لا يتوفر أي مصدر آخر، مثلاً لتشغيل وحدة APU قبل توصيل الطاقة الأرضية.",
-          "وأثناء الطيران تبقى مشحونة وتدعم شبكة التيار المستمر الأساسية، ويمكن لمحوّل ثابت (Static Inverter) تحويل طاقتها إلى تيار متردد للأجهزة الأساسية."
+          "وأثناء الطيران تبقى مشحونة وتدعم شبكة التيار المستمر الأساسية، ويمكن لعاكس ثابت (Static Inverter) تحويل طاقتها إلى تيار متردد للأجهزة الأساسية."
         ]
       },
       "location": {
@@ -1450,8 +1558,8 @@
           "If one TR fails, the DC network is reconfigured automatically so the essential buses stay powered."
         ],
         "ar": [
-          "يوجد ثلاثة منها: TR 1 وTR 2 والمحوّل الأساسي ESS TR، وتغذّي حافلات التيار المستمر التي تشغّل كثيراً من الأجهزة وأدوات التحكم.",
-          "وإذا تعطل أحدها يُعاد تشكيل شبكة التيار المستمر تلقائياً حتى تبقى الحافلات الأساسية مغذّاة."
+          "يوجد ثلاثة منها: TR 1 وTR 2 والمحوّل الأساسي ESS TR، وتغذّي نواقل التيار المستمر التي تشغّل كثيراً من الأجهزة وأدوات التحكم.",
+          "وإذا تعطل أحدها يُعاد تشكيل شبكة التيار المستمر تلقائياً حتى تبقى النواقل الأساسية مغذّاة."
         ]
       },
       "location": {
@@ -1478,7 +1586,7 @@
         ],
         "ar": [
           "تمتد الكابلات من كل مولد IDG عبر الجناح وجسم الطائرة، ومن مولد وحدة APU عبر مؤخرة الجسم، ومن مقبس الطاقة الخارجية.",
-          "وتنتهي عند ملامسات في حجرة الإلكترونيات توصل كل مصدر بالحافلة المناسبة."
+          "وتنتهي عند ملامسات في حجرة الإلكترونيات توصل كل مصدر بالناقل المناسب."
         ]
       }
     },
@@ -1492,7 +1600,7 @@
       },
       "short": {
         "en": "Connect the batteries and TRs to the DC buses.",
-        "ar": "تصل البطاريات والمحوّلات المقوّمة بحافلات التيار المستمر."
+        "ar": "تصل البطاريات والمحوّلات المقوّمة بنواقل التيار المستمر."
       },
       "details": {
         "en": [
@@ -1501,7 +1609,7 @@
         ],
         "ar": [
           "تستخدم كثير من أجهزة قمرة القيادة وأنظمة التحذير وأدوات التحكم التيار المستمر بجهد 28 فولت.",
-          "وتبقى حافلة التيار المستمر الأساسية مغذّاة في معظم حالات الأعطال، باستخدام البطاريات عند الضرورة."
+          "ويبقى ناقل التيار المستمر الأساسي مغذّى في جميع حالات الأعطال تقريباً، باستخدام البطاريات عند الضرورة."
         ]
       }
     },
@@ -1519,7 +1627,7 @@
       },
       "details": {
         "en": [
-          "Airbus's typical high-density layout has 30 rows of 3 + 3 seats at 28 to 29 inch pitch. The typical two-class layout has 150 seats: 12 in first class and 138 in economy.",
+          "Airbus's typical high-density layout has 30 rows of 3 + 3 seats at a pitch of 28 to 29 inches. The typical two-class layout has 150 seats: 12 in first class and 138 in economy.",
           "Above each row a panel holds reading lights, air outlets and the oxygen masks, which drop automatically if cabin pressure is lost. Chemical generators then supply oxygen for about 15 minutes."
         ],
         "ar": [
@@ -1598,11 +1706,11 @@
       },
       "details": {
         "en": [
-          "The toilets use a vacuum system: the pressure difference between the cabin and the outside air pulls waste to a single tank at the rear. On the ground a vacuum generator does the same job.",
+          "The toilets use a vacuum system: the pressure difference between the cabin and the waste tank pulls waste to a single tank at the rear. On the ground and below about 16,000 ft a vacuum generator creates that difference; higher up, the low outside pressure is enough on its own.",
           "Each lavatory has a smoke detector and an automatic fire extinguisher in the waste bin."
         ],
         "ar": [
-          "تعمل المراحيض بنظام التفريغ، إذ يسحب فرق الضغط بين المقصورة والهواء الخارجي الفضلات إلى خزان واحد في المؤخرة، وعلى الأرض يقوم مولد تفريغ بالمهمة نفسها.",
+          "تعمل المراحيض بنظام التفريغ، إذ يسحب فرق الضغط بين المقصورة وخزان الفضلات الفضلاتِ إلى خزان واحد في المؤخرة، وعلى الأرض وتحت ارتفاع نحو 16,000 قدم يولّد مولد تفريغ هذا الفرق، أما على الارتفاعات الأعلى فيكفي انخفاض الضغط الخارجي وحده.",
           "وفي كل دورة مياه كاشف دخان وطفاية حريق تلقائية في حاوية النفايات."
         ]
       },
@@ -1653,7 +1761,7 @@
         ],
         "ar": [
           "تحمل لوحة العدادات الرئيسية ست شاشات: شاشتين أساسيتين للطيران (PFD)، وشاشتين للملاحة (ND)، وشاشتي ECAM للمحركات والأنظمة.",
-          "وتضم المنصة الوسطى بين الطيارين أذرع الدفع ولوحات إدارة الطيران (MCDU) وأجهزة الراديو وذراعي القلابات ومكابح الهواء، أما اللوحة العلوية فتجمع مفاتيح الأنظمة: الوقود والهيدروليك والكهرباء والهواء والإضاءة."
+          "وتضم المنصة الوسطى بين الطيارين أذرع الدفع ولوحات مفاتيح إدارة الطيران (MCDU) وأجهزة الراديو وذراعي القلابات والمكابح الهوائية، أما اللوحة العلوية فتجمع مفاتيح الأنظمة: الوقود والهيدروليك والكهرباء والهواء والإضاءة."
         ]
       },
       "location": {
@@ -1723,7 +1831,7 @@
       },
       "short": {
         "en": "13.28 m³ under the forward cabin: room for three containers.",
-        "ar": "13.28 م³ تحت الجزء الأمامي من المقصورة، ويتسع لثلاث حاويات."
+        "ar": "عنبر سعته 13.28 م³ تحت الجزء الأمامي من المقصورة، ويتسع لثلاث حاويات."
       },
       "details": {
         "en": [
@@ -1750,12 +1858,12 @@
       },
       "short": {
         "en": "18.26 m³ under the rear cabin: room for four containers.",
-        "ar": "18.26 م³ تحت الجزء الخلفي من المقصورة، ويتسع لأربع حاويات."
+        "ar": "عنبر سعته 18.26 م³ تحت الجزء الخلفي من المقصورة، ويتسع لأربع حاويات."
       },
       "details": {
         "en": [
           "The aft hold is the larger of the two. Together with the bulk hold behind it, it is 9.8 m long.",
-          "Loading the two holds in the right proportion keeps the aircraft's centre of gravity within limits, which is part of every load sheet."
+          "Loading the two holds in the right proportion keeps the aircraft"
         ],
         "ar": [
           "العنبر الخلفي هو الأكبر بين العنبرين، ويبلغ طوله مع عنبر البضائع السائبة خلفه 9.8 متر.",
@@ -1777,7 +1885,7 @@
       },
       "short": {
         "en": "5.88 m³ at the rear for loose baggage, with its own small door.",
-        "ar": "5.88 م³ في المؤخرة للأمتعة السائبة، وله باب صغير خاص."
+        "ar": "عنبر سعته 5.88 م³ في المؤخرة للأمتعة السائبة، وله باب صغير خاص به."
       },
       "details": {
         "en": [
@@ -1829,10 +1937,10 @@
       },
       "details": {
         "en": [
-          "The nose gear retracts forward into this bay, which is surrounded by the avionics compartment. The bay doors close again after extension to keep out spray and debris."
+          "The nose gear retracts forward into this bay, which is surrounded by the avionics compartment. The two forward doors close again after the gear is down, while the aft doors, linked to the leg, stay open."
         ],
         "ar": [
-          "تنطوي العجلات الأمامية للأمام داخل هذا التجويف الذي تحيط به حجرة الإلكترونيات، وتُغلق أبواب التجويف مجدداً بعد إنزال العجلات لمنع دخول الرذاذ والشوائب."
+          "تنطوي العجلات الأمامية للأمام داخل هذا التجويف الذي تحيط به حجرة الإلكترونيات، ويُغلق البابان الأماميان مجدداً بعد إنزال العجلات، أما البابان الخلفيان المرتبطان بالساق فيبقيان مفتوحين."
         ]
       },
       "location": {
@@ -1900,7 +2008,7 @@
       "system": "cabin",
       "name": {
         "en": "Pressure bulkheads",
-        "ar": "الحواجز الضاغطة"
+        "ar": "حواجز الضغط"
       },
       "short": {
         "en": "The front and rear walls of the pressurised part of the fuselage.",
@@ -1908,11 +2016,11 @@
       },
       "details": {
         "en": [
-          "Everything between the two bulkheads is pressurised: the cockpit, cabin, cargo holds and avionics compartment, about 330 m³ in total.",
+          "The pressure shell between the two bulkheads holds the cockpit, cabin, cargo holds and avionics compartment, about 330 m³ in total. The nose and main gear bays and the air-conditioning bay in the belly fairing lie outside it and are not pressurised.",
           "The radome ahead of the forward bulkhead and the tail cone behind the aft bulkhead are at outside air pressure."
         ],
         "ar": [
-          "كل ما يقع بين الحاجزين مضغوط: قمرة القيادة والمقصورة وعنابر الشحن وحجرة الإلكترونيات، بحجم إجمالي نحو 330 م³.",
+          "يضم الهيكل المضغوط بين الحاجزين قمرة القيادة والمقصورة وعنابر الشحن وحجرة الإلكترونيات، بحجم إجمالي نحو 330 م³، أما تجويفا العجلات الأمامية والرئيسية وحجرة وحدات التكييف في غطاء البطن فتقع خارجه وغير مضغوطة.",
           "أما القبة الأنفية أمام الحاجز الأمامي ومخروط الذيل خلف الحاجز الخلفي فضغطهما يساوي ضغط الهواء الخارجي."
         ]
       }
@@ -1931,15 +2039,15 @@
       },
       "details": {
         "en": [
-          "The tank holds about 200 litres and is pressurised with air so that water reaches the taps without a pump. It is filled through a service panel under the rear fuselage."
+          "The tank holds about 200 litres and sits under the floor just behind the forward cargo hold, ahead of the wing centre box. It is pressurised with air so that water reaches the taps without a pump. It is filled through a service panel under the rear fuselage, and its drain and overflow lines end at a panel under the fuselage 12.5 m aft of the nose."
         ],
         "ar": [
-          "يتسع الخزان لنحو 200 لتر، ويُضغط بالهواء حتى يصل الماء إلى الصنابير دون مضخة، ويُملأ عبر لوحة خدمة أسفل مؤخرة جسم الطائرة."
+          "يتسع الخزان لنحو 200 لتر، ويقع تحت الأرضية خلف عنبر الشحن الأمامي مباشرة وأمام الصندوق المركزي للجناح، ويُضغط بالهواء حتى يصل الماء إلى الصنابير دون مضخة. ويُملأ عبر لوحة خدمة أسفل مؤخرة جسم الطائرة، وينتهي خطّا التصريف والفائض عند لوحة أسفل جسم الطائرة على بُعد 12.5 متر من مقدمة الطائرة."
         ]
       },
       "location": {
-        "en": "Under the floor at the rear",
-        "ar": "تحت الأرضية في المؤخرة"
+        "en": "Under the floor, just behind the forward cargo hold",
+        "ar": "تحت الأرضية، خلف عنبر الشحن الأمامي مباشرة"
       }
     },
     {
@@ -1981,11 +2089,11 @@
       },
       "details": {
         "en": [
-          "There is one panel per system. Green and Yellow are 19.17 m aft of the nose, 1.27 m to the left and right of the centreline. Blue is 20.22 m aft, on the left. All are about 1.76 m above the ground.",
+          "There is one panel per system. Green and Yellow are 19.17 m aft of the nose, 1.27 m to the left and right of the centreline respectively. Blue is 20.22 m aft, on the left. All are about 1.76 m above the ground.",
           "All three reservoirs are filled from the Green panel, using a ground cart or the hand pump."
         ],
         "ar": [
-          "توجد لوحة لكل نظام: لوحتا النظامين الأخضر والأصفر على بُعد 19.17 متر من مقدمة الطائرة، و1.27 متر يسار محور الطائرة ويمينه، ولوحة النظام الأزرق على بُعد 20.22 متر في الجانب الأيسر، وكلها على ارتفاع نحو 1.76 متر عن الأرض.",
+          "توجد لوحة لكل نظام: لوحتا النظامين الأخضر والأصفر على بُعد 19.17 متر من مقدمة الطائرة، و1.27 متر يسار محور الطائرة ويمينه على التوالي، ولوحة النظام الأزرق على بُعد 20.22 متر في الجانب الأيسر، وكلها على ارتفاع نحو 1.76 متر عن الأرض.",
           "وتُملأ الخزانات الثلاثة من لوحة النظام الأخضر، بعربة أرضية أو بالمضخة اليدوية."
         ]
       },
@@ -2004,7 +2112,7 @@
       },
       "short": {
         "en": "Where the refueller sets the fuel quantity and watches the tanks fill.",
-        "ar": "اللوحة التي يحدد منها عامل التزويد كمية الوقود ويراقب امتلاء الخزانات."
+        "ar": "اللوحة التي يحدد منها عامل التزويد بالوقود الكمية المطلوبة ويراقب امتلاء الخزانات."
       },
       "details": {
         "en": [
@@ -2125,7 +2233,7 @@
       "system": "air",
       "name": {
         "en": "APU bleed valve and duct",
-        "ar": "صمام وقناة الهواء المسحوب من APU"
+        "ar": "صمام الهواء المسحوب من وحدة APU وقناته"
       },
       "short": {
         "en": "Brings compressed air from the APU for air conditioning and engine start.",
@@ -2172,7 +2280,7 @@
       "kind": "component",
       "system": "air",
       "name": {
-        "en": "Air conditioning packs",
+        "en": "Air-conditioning packs",
         "ar": "وحدات تكييف الهواء (Packs)"
       },
       "short": {
@@ -2209,11 +2317,11 @@
       "details": {
         "en": [
           "Flaps on the inlets open and close to control how much cooling air flows. They close during take-off and landing to keep out debris.",
-          "A separate emergency ram air inlet can ventilate the cabin directly if both packs fail."
+          "A separate emergency ram air inlet can feed outside air into the mixing unit, which ventilates the cockpit and cabin through the normal ducts if both packs fail or to clear smoke."
         ],
         "ar": [
-          "تُفتح قلابات على الفتحات وتُغلق للتحكم في كمية هواء التبريد، وتُغلق أثناء الإقلاع والهبوط لمنع دخول الشوائب.",
-          "وتوجد فتحة طوارئ منفصلة تستطيع تهوية المقصورة مباشرة إذا تعطلت وحدتا التكييف."
+          "تُفتح بوابات على الفتحات وتُغلق للتحكم في كمية هواء التبريد، وتُغلق أثناء الإقلاع والهبوط لمنع دخول الشوائب.",
+          "وتوجد فتحة طوارئ منفصلة لهواء الصدم تُدخل الهواء الخارجي إلى وحدة الخلط، فتُهوّى قمرة القيادة والمقصورة عبر القنوات العادية إذا تعطلت وحدتا التكييف أو لإزالة الدخان."
         ]
       },
       "location": {
@@ -2240,7 +2348,7 @@
         ],
         "ar": [
           "تسحب مراوح المقصورة الهواء المستخدم من تحت الأرضية وتعيده إلى وحدة الخلط، مما يقلل كمية الهواء التي يجب أن توفرها المحركات.",
-          "ومن هنا يذهب الهواء إلى ثلاث مناطق: قمرة القيادة والمقصورة الأمامية والمقصورة الخلفية، ويُضاف قليل من الهواء الساخن إلى كل منطقة لضبط حرارتها."
+          "ومن هنا يذهب الهواء إلى ثلاث مناطق: قمرة القيادة والمقصورة الأمامية والمقصورة الخلفية، ويُضاف قليل من هواء الموازنة الساخن (Trim Air) إلى كل منطقة لضبط درجة حرارتها."
         ]
       },
       "location": {
@@ -2292,7 +2400,7 @@
         ],
         "ar": [
           "تصعد قنوات رأسية بالهواء بين الإطارات إلى قنوات خلف خزائن الأمتعة العلوية، فيدخل الهواء المقصورة من الأعلى وينساب نزولاً بين الركاب ثم يخرج عبر شبكات عند مستوى الأرضية.",
-          "ولقمرة القيادة قناة إمداد خاصة حتى تُضبط حرارتها على حدة."
+          "ولقمرة القيادة قناة إمداد خاصة حتى تُضبط درجة حرارتها على حدة."
         ]
       }
     },
@@ -2306,7 +2414,7 @@
       },
       "short": {
         "en": "Hot bleed air heats the three outboard slats on each wing.",
-        "ar": "يسخّن الهواء الساخن المسحوب الشرائح الخارجية الثلاث في كل جناح."
+        "ar": "يسخّن الهواء المسحوب من المحركات الشرائح الخارجية الثلاث في كل جناح."
       },
       "details": {
         "en": [
@@ -2340,7 +2448,7 @@
         ],
         "ar": [
           "تضخ وحدات التكييف الهواء إلى الداخل باستمرار، وفتح الصمام يسمح بخروج هواء أكثر فينخفض ضغط المقصورة، وإغلاقه يرفع الضغط.",
-          "يحرّك الصمام حاسوبان تلقائيان للتحكم في ضغط المقصورة، ويمكن للطاقم تحريكه يدوياً أيضاً."
+          "يحرّك الصمام حاسوبان للتحكم التلقائي في ضغط المقصورة، ويمكن للطاقم تحريكه يدوياً أيضاً."
         ]
       },
       "location": {
@@ -2370,7 +2478,7 @@
       },
       "location": {
         "en": "Aft pressure bulkhead",
-        "ar": "الحاجز الضاغط الخلفي"
+        "ar": "حاجز الضغط الخلفي"
       }
     },
     {
@@ -2391,7 +2499,7 @@
           "Each panel has one hydraulic actuator, and the panels are shared between the three hydraulic systems."
         ],
         "ar": [
-          "تؤدي ثلاث مهام: تعمل الألواح الخمسة كلها مُفسدات أرضية عند الهبوط فتضغط العجلات على المدرج، وتعمل الألواح 2 و3 و4 مكابح هوائية أثناء الطيران، وتساعد الألواح من 2 إلى 5 الجنيحات في إمالة الطائرة.",
+          "تؤدي ثلاث مهام: تعمل الألواح الخمسة كلها مُفسدات أرضية عند الهبوط فتضغط العجلات على المدرج، وتعمل الألواح 2 و3 و4 مكابح هوائية (Speed Brakes) أثناء الطيران، وتساعد الألواح من 2 إلى 5 الجنيحات في إمالة الطائرة.",
           "ولكل لوح مشغّل هيدروليكي واحد، وتتوزع الألواح على الأنظمة الهيدروليكية الثلاثة."
         ]
       },
@@ -2406,11 +2514,11 @@
       "system": "flight-controls",
       "name": {
         "en": "Side-sticks",
-        "ar": "عصا التحكم الجانبية (Side-stick)"
+        "ar": "عصوا التحكم الجانبيتان (Side-sticks)"
       },
       "short": {
         "en": "The pilots' pitch and roll controls, sending electrical signals only.",
-        "ar": "أداة تحكم الطيارين في الميل الطولي والميلان، وترسل إشارات كهربائية فقط."
+        "ar": "أداتا تحكم الطيارين في الميل الطولي (Pitch) والميلان الجانبي (Roll)، وترسلان إشارات كهربائية فقط."
       },
       "details": {
         "en": [
@@ -2436,13 +2544,13 @@
         "ar": "دواسات الدفة"
       },
       "short": {
-        "en": "Move the rudder, steer on the runway, and apply the wheel brakes.",
+        "en": "Move the rudder, steer on the runway and apply the wheel brakes.",
         "ar": "تحرّك الدفة وتوجّه الطائرة على المدرج وتشغّل مكابح العجلات."
       },
       "details": {
         "en": [
           "The pedals are linked to the rudder actuators by cables, so the rudder can still be moved if the flight control computers are lost.",
-          "Pressing the top of the pedals applies the brakes on that side."
+          "Pressing the top of a pedal applies the brakes on that side."
         ],
         "ar": [
           "ترتبط الدواسات بمشغّلات الدفة عبر كابلات، فيمكن تحريك الدفة حتى لو فُقدت حواسيب التحكم بالطيران.",
@@ -2464,16 +2572,16 @@
       },
       "short": {
         "en": "Elevator Aileron Computers: normal control of pitch and roll.",
-        "ar": "حاسوبا الروافع والجنيحات: التحكم العادي في الميل الطولي والميلان."
+        "ar": "حاسوبا الروافع والجنيحات: التحكم العادي في الميل الطولي (Pitch) والميلان الجانبي (Roll)."
       },
       "details": {
         "en": [
-          "The two ELACs command the elevators, ailerons and the horizontal stabiliser in normal operation. One is active and the other is ready to take over.",
+          "The two ELACs share the work in normal operation: ELAC 2 controls the elevators and the horizontal stabiliser, and ELAC 1 controls the ailerons. If one ELAC fails, the other takes over its task.",
           "They also apply the flight envelope protections that stop the aircraft stalling or exceeding its load limits."
         ],
         "ar": [
-          "يتحكم حاسوبا ELAC في الروافع والجنيحات والمثبت الأفقي في التشغيل العادي، ويكون أحدهما نشطاً والآخر جاهزاً لتولي المهمة.",
-          "ويطبّقان أيضاً حمايات حدود الطيران التي تمنع انهيار الطائرة أو تجاوز حدود الأحمال."
+          "يتقاسم حاسوبا ELAC العمل في التشغيل العادي: يتحكم ELAC 2 في الروافع والمثبت الأفقي، ويتحكم ELAC 1 في الجنيحات، وإذا تعطل أحدهما تولّى الآخر مهمته.",
+          "ويطبّقان أيضاً حمايات حدود الطيران التي تمنع دخول الطائرة في حالة الانهيار (Stall) أو تجاوزها حدود الأحمال."
         ]
       },
       "location": {
@@ -2491,14 +2599,14 @@
       },
       "short": {
         "en": "Spoiler Elevator Computers: spoilers, plus backup pitch control.",
-        "ar": "حواسيب مُفسدات الرفع والروافع: التحكم في المُفسدات واحتياطي للميل الطولي."
+        "ar": "حواسيب مُفسدات الرفع والروافع: التحكم في المُفسدات، والتحكم الاحتياطي في الميل الطولي."
       },
       "details": {
         "en": [
-          "The three SECs control all the spoilers. If both ELACs fail, the SECs take over the elevators and the horizontal stabiliser."
+          "The three SECs control all the spoilers. SEC 1 and SEC 2 are also the back-up for pitch: if both ELACs fail, one of them takes over the elevators and the horizontal stabiliser. SEC 3 controls spoilers only."
         ],
         "ar": [
-          "تتحكم حواسيب SEC الثلاثة في جميع مُفسدات الرفع، وإذا تعطل حاسوبا ELAC تولّت التحكم في الروافع والمثبت الأفقي."
+          "تتحكم حواسيب SEC الثلاثة في جميع مُفسدات الرفع، ويعمل SEC 1 وSEC 2 أيضاً احتياطياً للتحكم في الميل الطولي، فإذا تعطل حاسوبا ELAC تولّى أحدهما التحكم في الروافع والمثبت الأفقي، أما SEC 3 فيقتصر عمله على مُفسدات الرفع."
         ]
       },
       "location": {
@@ -2524,7 +2632,7 @@
           "They also compute the speed limits shown on the pilots' displays."
         ],
         "ar": [
-          "يخمّد حاسوبا FAC تذبذبات الانعراج وينسّقان الانعطاف ويوازنان الدفة ويحدّان من مدى حركتها عند السرعات العالية.",
+          "يخمّد حاسوبا FAC تذبذبات الانعراج (Yaw) وينسّقان الانعطاف ويوازنان الدفة ويحدّان من مدى حركتها عند السرعات العالية.",
           "ويحسبان أيضاً حدود السرعة المعروضة على شاشات الطيارين."
         ]
       },
@@ -2614,7 +2722,7 @@
       "system": "flight-controls",
       "name": {
         "en": "Slat and flap torque shafts",
-        "ar": "أعمدة الدوران للشرائح والقلابات"
+        "ar": "أعمدة نقل العزم للشرائح والقلابات (Torque Shafts)"
       },
       "short": {
         "en": "Rotating shafts along each wing that carry the drive to every slat and flap.",
@@ -2625,7 +2733,7 @@
           "At each track a gearbox turns the shaft's rotation into movement of the surface. Brakes near the wingtips lock the shafts if the two sides move unequally, to prevent an uncontrollable roll."
         ],
         "ar": [
-          "عند كل مسار يحوّل صندوق تروس دوران العمود إلى حركة للسطح، وتقفل مكابح قرب طرفي الجناحين الأعمدة إذا تحرك الجانبان بشكل غير متساوٍ، لمنع ميلان لا يمكن التحكم فيه."
+          "عند كل مسار يحوّل صندوق تروس دوران العمود إلى حركة للسطح، وتقفل مكابح قرب طرفي الجناحين الأعمدة إذا تحرك الجانبان بشكل غير متساوٍ، لمنع ميلان جانبي لا يمكن التحكم فيه."
         ]
       }
     },
@@ -2643,7 +2751,7 @@
       },
       "details": {
         "en": [
-          "If all the flight control computers were lost, the pilots could still control pitch with the trim wheels and yaw with the rudder pedals, as long as hydraulic power is available.",
+          "If all the flight control computers are lost, the pilots can still control pitch with the trim wheels and yaw with the rudder pedals, as long as hydraulic power is available.",
           "This is enough to keep the aircraft steady while the crew restores a computer."
         ],
         "ar": [
@@ -2712,7 +2820,7 @@
       },
       "short": {
         "en": "Where the lavatory truck drains and rinses the waste tank.",
-        "ar": "النقطة التي تفرّغ منها عربة الخدمة خزان الفضلات وتشطفه."
+        "ar": "النقطة التي تفرّغ منها شاحنة خدمة دورات المياه خزان الفضلات وتشطفه."
       },
       "details": {
         "en": [
@@ -2725,6 +2833,249 @@
       "location": {
         "en": "Under the rear fuselage",
         "ar": "أسفل مؤخرة جسم الطائرة"
+      }
+    },
+    {
+      "id": "fire-engine-detectors",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "Engine fire detection loops",
+        "ar": "حلقات كشف حريق المحركين"
+      },
+      "short": {
+        "en": "Two identical detection loops, A and B, around each engine, read by a fire detection unit.",
+        "ar": "حلقتا كشف متماثلتان (A وB) حول كل محرك، تقرؤهما وحدة كشف الحريق."
+      },
+      "details": {
+        "en": [
+          "Each engine has two identical fire detection loops, A and B, mounted in parallel, with sensing elements in the pylon nacelle, the engine core and the fan section. Heat raises the pressure of the gas inside a sensing element; a Fire Detection Unit (FDU) for each engine reads both loops and gives a fire warning when both detect heat, or when one detects heat and the other has failed, so one faulty loop can neither cause a false warning nor leave the engine unprotected.",
+          "An engine fire sounds the continuous repetitive chime and shows ENG FIRE on the ECAM, with the red MASTER WARN lights, the engine's FIRE pushbutton on the overhead panel and the FIRE light by its ENG MASTER switch. The ECAM then leads the crew: thrust lever idle, engine master off, FIRE pushbutton pushed (which closes the engine's fuel, hydraulic and bleed valves and trips its generator), AGENT 1 discharged after a ten-second countdown, and AGENT 2 if the fire is still detected 30 seconds later."
+        ],
+        "ar": [
+          "لكل محرك حلقتا كشف حريق متماثلتان (A وB) مركّبتان على التوازي، مع عناصر استشعار في الصاري (Pylon) وقلب المحرك وقسم المروحة. وترفع الحرارة ضغط الغاز داخل عنصر الاستشعار، فتقرأ وحدة كشف الحريق (FDU) الخاصة بكل محرك الحلقتين معاً وتطلق إنذار الحريق حين تكتشف الحلقتان الحرارة، أو حين تكتشفها إحداهما وتكون الأخرى معطلة، فلا تستطيع حلقة معطلة واحدة أن تسبب إنذاراً كاذباً أو أن تترك المحرك بلا حماية.",
+          "ويطلق حريق المحرك الرنين المتكرر المتواصل ويُظهر ENG FIRE على شاشة ECAM، مع أضواء MASTER WARN الحمراء وزر FIRE الخاص بالمحرك في اللوحة العلوية وضوء FIRE بجوار مفتاح ENG MASTER. ثم يقود نظام ECAM الطاقم: ذراع الدفع إلى الخمول، ومفتاح المحرك الرئيسي إلى الإيقاف، والضغط على زر FIRE (الذي يغلق صمامات الوقود والسوائل الهيدروليكية والهواء المسحوب للمحرك ويفصل مولّده)، ثم تفريغ AGENT 1 بعد عدّ تنازلي مدته عشر ثوانٍ، ثم AGENT 2 إذا استمر كشف الحريق بعد 30 ثانية."
+        ]
+      },
+      "location": {
+        "en": "Around each engine and in its pylon",
+        "ar": "حول كل محرك وفي صاريه"
+      }
+    },
+    {
+      "id": "fire-apu-detector",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "APU fire detection",
+        "ar": "كشف حريق وحدة الطاقة المساعدة"
+      },
+      "short": {
+        "en": "Two detection loops in the APU compartment; on the ground an APU fire shuts the APU down and fires its bottle automatically.",
+        "ar": "حلقتا كشف في حجرة وحدة APU، وعلى الأرض يؤدي حريقها إلى إيقافها وإطلاق أسطوانتها تلقائياً."
+      },
+      "details": {
+        "en": [
+          "The APU compartment in the tail cone has the same two loops, A and B, each with one sensing element, and its own fire detection unit. An APU fire gives the APU FIRE warning and lights the APU FIRE pushbutton on the overhead panel.",
+          "On the ground the APU protects itself: a fire shuts it down and discharges its bottle automatically, and a horn in the nose gear bay sounds so the ground crew can react. They can also stop the APU from the APU SHUT OFF pushbutton on the external power panel at the nose."
+        ],
+        "ar": [
+          "تحتوي حجرة وحدة APU في مخروط الذيل على الحلقتين ذاتهما (A وB)، في كل منهما عنصر استشعار واحد، ولها وحدة كشف حريق خاصة بها. ويطلق حريق الوحدة إنذار APU FIRE ويضيء زر APU FIRE في اللوحة العلوية.",
+          "وعلى الأرض تحمي الوحدة نفسها، إذ يؤدي الحريق إلى إيقافها وتفريغ أسطوانتها تلقائياً، ويدوّي بوق في تجويف عجلة الهبوط الأمامية ليتدخل الطاقم الأرضي، ويمكنهم أيضاً إيقافها بزر APU SHUT OFF في لوحة الطاقة الخارجية عند المقدمة."
+        ]
+      },
+      "location": {
+        "en": "APU compartment, tail cone",
+        "ar": "حجرة وحدة APU في مخروط الذيل"
+      }
+    },
+    {
+      "id": "fire-engine-bottles",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "Engine fire extinguisher bottles",
+        "ar": "أسطوانات إطفاء حريق المحركين"
+      },
+      "short": {
+        "en": "Two Halon bottles for each engine, in its pylon, fired from the AGENT 1 and AGENT 2 pushbuttons.",
+        "ar": "أسطوانتا هالون لكل محرك في صاريه، تُطلقان بزري AGENT 1 وAGENT 2."
+      },
+      "details": {
+        "en": [
+          "Each engine has two fire extinguisher bottles of Halon 1301 pressurised with nitrogen, mounted in its pylon. Each bottle has an electrically fired cartridge (squib) on its discharge head, fired from the AGENT 1 or AGENT 2 pushbutton on the engine's fire panel once the FIRE pushbutton has been pushed.",
+          "Two shots per engine give the crew a second chance if the fire persists. If a bottle overheats, a safety plug releases its contents rather than letting it burst, and a pressure switch tells the crew when a bottle is empty (DISCH, or SQUIB and DISCH lights on the panel)."
+        ],
+        "ar": [
+          "لكل محرك أسطوانتا إطفاء من الهالون 1301 المضغوط بالنيتروجين، مركّبتان في صاريه. وفي رأس التفريغ لكل أسطوانة خرطوشة تُطلق كهربائياً (Squib)، تُفجَّر بزر AGENT 1 أو AGENT 2 في لوحة حريق المحرك بعد الضغط على زر FIRE.",
+          "وتمنح الشحنتان لكل محرك الطاقمَ فرصة ثانية إذا استمر الحريق. وإذا ارتفعت حرارة الأسطوانة يطلق سدادٌ أمان محتواها بدلاً من أن تنفجر، ويُعلم مفتاح ضغط الطاقمَ حين تفرغ الأسطوانة (أضواء SQUIB وDISCH في اللوحة)."
+        ]
+      },
+      "location": {
+        "en": "In each engine pylon",
+        "ar": "في صاري كل محرك"
+      }
+    },
+    {
+      "id": "fire-apu-bottle",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "APU fire extinguisher bottle",
+        "ar": "أسطوانة إطفاء حريق وحدة الطاقة المساعدة"
+      },
+      "short": {
+        "en": "One Halon bottle ahead of the APU firewall, fired by the APU AGENT pushbutton or automatically on the ground.",
+        "ar": "أسطوانة هالون واحدة أمام الجدار الناري لوحدة APU، تُطلق بزر APU AGENT أو تلقائياً على الأرض."
+      },
+      "details": {
+        "en": [
+          "A single bottle in the tail cone, ahead of the APU's front firewall, protects the APU compartment (Airbus, A320 Aircraft Characteristics, APU general layout). In flight the crew discharges it with the APU AGENT pushbutton after pushing APU FIRE, which shuts off the APU's fuel and bleed air and its generator.",
+          "On the ground it is fired automatically when the APU detects a fire, so the APU can be left running unattended during turnarounds without leaving a fire unprotected."
+        ],
+        "ar": [
+          "تحمي حجرةَ وحدة APU أسطوانةٌ واحدة في مخروط الذيل أمام الجدار الناري الأمامي للوحدة (إيرباص، خصائص الطائرة A320، المخطط العام لوحدة APU). وفي الجو يفرّغها الطاقم بزر APU AGENT بعد الضغط على APU FIRE الذي يقطع عن الوحدة وقودها وهواءها المسحوب ومولّدها.",
+          "وعلى الأرض تُطلق تلقائياً حين تكتشف الوحدة حريقاً، فيمكن ترك وحدة APU تعمل دون مراقبة أثناء التجهيز بين الرحلات دون أن يبقى أي حريق بلا حماية."
+        ]
+      },
+      "location": {
+        "en": "Tail cone, ahead of the APU firewall",
+        "ar": "مخروط الذيل، أمام الجدار الناري لوحدة APU"
+      }
+    },
+    {
+      "id": "fire-cargo-detectors",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "Cargo smoke detectors",
+        "ar": "كواشف الدخان في عنابر الشحن"
+      },
+      "short": {
+        "en": "Smoke detectors in the ceilings of the forward and aft holds, with dual channels, read by a smoke detection control unit.",
+        "ar": "كواشف دخان في أسقف العنبرين الأمامي والخلفي بقناتين مزدوجتين، تقرؤها وحدة التحكم في كشف الدخان."
+      },
+      "details": {
+        "en": [
+          "Smoke detectors in cavities in the hold ceilings, two in the forward hold and four in the aft hold, sample the air; a smoke detection control unit (SDCU) gives a warning when both detectors of a cavity see smoke, or one when the other has failed. Both holds are Class C compartments under the certification rules: inaccessible in flight, so they need detection and a built-in extinguishing system (14 CFR 25.857 and 25.858).",
+          "A hold smoke warning lights SMOKE on the CARGO SMOKE panel and shows FWD or AFT CARGO SMOKE on the ECAM, which closes the hold's ventilation isolation valves (where ventilation is fitted) before the crew discharges the agent and diverts."
+        ],
+        "ar": [
+          "تأخذ كواشف الدخان في تجاويف أسقف العنابر عينات من الهواء، اثنان في العنبر الأمامي وأربعة في العنبر الخلفي، وتطلق وحدة التحكم في كشف الدخان (SDCU) الإنذار حين يرصد كاشفا التجويف الدخانَ معاً، أو أحدهما حين يكون الآخر معطلاً. والعنبران من الفئة C وفق قواعد الاعتماد، أي لا يمكن الوصول إليهما أثناء الطيران، فيحتاجان إلى كشف ونظام إطفاء مدمج (14 CFR 25.857 و25.858).",
+          "ويضيء إنذار الدخان في العنبر ضوء SMOKE في لوحة CARGO SMOKE ويُظهر FWD أو AFT CARGO SMOKE على شاشة ECAM، فتُغلق صمامات عزل التهوية في العنبر (حيث تتوفر التهوية) قبل أن يفرّغ الطاقم مادة الإطفاء ويحوّل مسار الرحلة."
+        ]
+      },
+      "location": {
+        "en": "Ceilings of the forward and aft cargo holds",
+        "ar": "أسقف عنبري الشحن الأمامي والخلفي"
+      }
+    },
+    {
+      "id": "fire-cargo-bottle",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "Cargo fire extinguishing bottle",
+        "ar": "أسطوانة إطفاء حريق عنابر الشحن"
+      },
+      "short": {
+        "en": "One Halon bottle that the crew can discharge into either hold through nozzles in its ceiling.",
+        "ar": "أسطوانة هالون واحدة يمكن للطاقم تفريغها في أي من العنبرين عبر فوهات في سقفه."
+      },
+      "details": {
+        "en": [
+          "One Halon 1301 bottle serves both holds: two squibs, one for each hold, are fired from the guarded FWD and AFT DISCH pushbuttons on the CARGO SMOKE panel, and its pipes run along the ceilings to discharge nozzles in each hold. Some A320 Family versions carry a second bottle.",
+          "The agent knocks the fire down and then has to keep its concentration in the hold until the aircraft lands, which is why the crew diverts to the nearest suitable airport after discharging it."
+        ],
+        "ar": [
+          "تخدم أسطوانة واحدة من الهالون 1301 العنبرين معاً، ولها صمّامان متفجران (Squibs)، واحد لكل عنبر، يُطلقان بزري FWD وAFT DISCH المحميين بغطاء في لوحة CARGO SMOKE، وتمتد أنابيبها على طول الأسقف إلى فوهات التفريغ في كل عنبر. وتحمل بعض طرازات عائلة A320 أسطوانة ثانية.",
+          "وتُخمد مادة الإطفاء الحريق ثم يجب أن يبقى تركيزها في العنبر حتى هبوط الطائرة، ولهذا يحوّل الطاقم مسار الرحلة إلى أقرب مطار مناسب بعد تفريغها."
+        ]
+      },
+      "location": {
+        "en": "Lower fuselage, between the holds",
+        "ar": "أسفل جسم الطائرة، بين العنبرين"
+      }
+    },
+    {
+      "id": "fire-smoke-detectors",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "Lavatory and equipment-bay smoke detectors",
+        "ar": "كواشف الدخان في دورات المياه وحجرة المعدات"
+      },
+      "short": {
+        "en": "Smoke detectors in each lavatory and the equipment bay, and automatic extinguishers in the lavatory waste bins.",
+        "ar": "كواشف دخان في كل دورة مياه وفي حجرة المعدات، مع مطافئ تلقائية في سلال النفايات بدورات المياه."
+      },
+      "details": {
+        "en": [
+          "Each lavatory has a smoke detector in its extraction duct, which sounds an alarm in the cabin and warns the crew (14 CFR 25.854), and a small automatic extinguisher above the waste bin that discharges by itself when a heat-sensitive tip melts. The avionics compartment has its own smoke detector in the ventilation extract duct (AVIONICS SMOKE) but no fixed extinguisher: the crew follows the smoke procedure, which can blow the compartment's air overboard.",
+          "Smoking in lavatories is prohibited, and tampering with or disabling a lavatory smoke detector is a federal offence in the United States: the placard on every lavatory door says so."
+        ],
+        "ar": [
+          "في كل دورة مياه كاشف دخان في مجرى سحب الهواء يطلق إنذاراً في المقصورة وينبّه الطاقم (14 CFR 25.854)، ومطفأة تلقائية صغيرة فوق سلة النفايات تُفرغ مادتها من تلقاء نفسها حين يذوب طرفها الحساس للحرارة. ولحجرة إلكترونيات الطيران كاشف دخان خاص في مجرى سحب التهوية (AVIONICS SMOKE) دون مطفأة ثابتة، فيتبع الطاقم إجراء الدخان الذي قد يطرد هواء الحجرة إلى الخارج.",
+          "ويُحظر التدخين في دورات المياه، ويُعد العبث بكاشف الدخان أو تعطيله جريمة اتحادية في الولايات المتحدة، كما تنص اللوحة على باب كل دورة مياه."
+        ]
+      },
+      "location": {
+        "en": "Each lavatory, and the avionics compartment",
+        "ar": "كل دورة مياه، وحجرة إلكترونيات الطيران"
+      }
+    },
+    {
+      "id": "fire-discharge-lines",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "Fire extinguisher discharge lines",
+        "ar": "خطوط تفريغ مادة الإطفاء"
+      },
+      "short": {
+        "en": "Pipes that carry the extinguishing agent from the bottles to the engines, the APU and the cargo holds.",
+        "ar": "أنابيب تنقل مادة الإطفاء من الأسطوانات إلى المحركين ووحدة APU وعنابر الشحن."
+      },
+      "details": {
+        "en": [
+          "Each engine bottle's discharge head feeds a pipe that runs down the pylon into the nacelle, where nozzles spray the agent around the engine core and the fan case. The APU bottle feeds the APU compartment, and the cargo bottle's pipes run above the hold ceilings to its nozzles.",
+          "When a squib fires, the agent leaves the bottle in about a second and floods the protected zone through spray nozzles. A pressure switch on each bottle then lights its DISCH indication on the fire panel, so the crew knows the shot has gone."
+        ],
+        "ar": [
+          "يغذّي رأس التفريغ في كل أسطوانة محرك أنبوباً ينزل عبر الصاري إلى النَّسَلة، حيث ترش الفوهات مادة الإطفاء حول قلب المحرك وغلاف المروحة. وتغذّي أسطوانة وحدة APU حجرتها، وتمتد أنابيب أسطوانة الشحن فوق أسقف العنابر إلى فوهاتها.",
+          "عند انفجار الصمّام المتفجر (Squib) تخرج مادة الإطفاء من الأسطوانة في نحو ثانية وتغمر المنطقة المحمية عبر فوهات رش. ثم يضيء مفتاح الضغط في كل أسطوانة مؤشر التفريغ DISCH على لوحة الحريق، فيعرف الطاقم أن الشحنة أُطلقت."
+        ]
+      },
+      "location": {
+        "en": "From the bottles to the engines, APU and holds",
+        "ar": "من الأسطوانات إلى المحركين ووحدة APU والعنابر"
+      }
+    },
+    {
+      "id": "fire-portable-extinguishers",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "Portable fire extinguishers",
+        "ar": "طفايات الحريق المحمولة"
+      },
+      "short": {
+        "en": "Hand-held extinguishers in the flight deck and the cabin, for the crew to fight a fire on board.",
+        "ar": "طفايات يدوية في قمرة القيادة والمقصورة يستخدمها الطاقم لمكافحة أي حريق على متن الطائرة."
+      },
+      "details": {
+        "en": [
+          "Certification rules set the minimum number of hand fire extinguishers by passenger seats (14 CFR 25.851): three for 61 to 200 seats, four for 201 to 300, five for 301 to 400, and at least one in the flight deck. An A320 with 150 to 180 seats carries three in the cabin, by the doors and galleys, plus one in the flight deck.",
+          "They are usually Halon 1211 units, with water extinguishers for burning paper, fabric and seats, stowed next to protective breathing equipment (smoke hoods). Cabin crew train to fight fires, including lithium battery fires in passengers' devices, and the crew checks the extinguishers' seals and pressure gauges before flight."
+        ],
+        "ar": [
+          "تحدد قواعد الاعتماد الحد الأدنى لعدد طفايات الحريق اليدوية حسب عدد مقاعد الركاب (14 CFR 25.851): ثلاث لما بين 61 و200 مقعد، وأربع لما بين 201 و300، وخمس لما بين 301 و400، وواحدة على الأقل في قمرة القيادة. وتحمل A320 بـ150 إلى 180 مقعداً ثلاثاً في المقصورة قرب الأبواب والمطابخ، إضافة إلى واحدة في قمرة القيادة.",
+          "وهي عادة من نوع الهالون 1211، مع طفايات مائية لحرائق الورق والأقمشة والمقاعد، وتُحفظ بجوار معدات التنفس الواقية (أقنعة الدخان). ويتدرب طاقم المقصورة على مكافحة الحرائق، بما فيها حرائق بطاريات الليثيوم في أجهزة الركاب، ويتحقق الطاقم قبل الرحلة من أختام الطفايات ومقاييس ضغطها."
+        ]
+      },
+      "location": {
+        "en": "Flight deck, and the cabin by the doors and galleys",
+        "ar": "قمرة القيادة، والمقصورة قرب الأبواب والمطابخ"
       }
     }
   ]

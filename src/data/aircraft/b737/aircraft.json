@@ -1,0 +1,838 @@
+{
+  "id": "b737",
+  "category": "narrowbody",
+  "order": 5,
+  "name": {
+    "en": "Boeing 737 MAX 8",
+    "ar": "بوينغ 737 ماكس 8"
+  },
+  "manufacturer": {
+    "en": "Boeing",
+    "ar": "بوينغ"
+  },
+  "designation": "B737",
+  "tagline": {
+    "en": "Single-aisle, twin-engine jet airliner of the 737 MAX family",
+    "ar": "طائرة نفاثة بممر واحد ومحركين من عائلة 737 ماكس"
+  },
+  "dimensions": {
+    "length": 39.47,
+    "span": 35.92,
+    "height": 12.29
+  },
+  "preview": "aircraft/b737/preview.glb",
+  "highlights": [
+    {
+      "label": {
+        "en": "Length",
+        "ar": "الطول"
+      },
+      "value": {
+        "en": "39.47 m",
+        "ar": "39.47 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Wingspan",
+        "ar": "امتداد الجناحين"
+      },
+      "value": {
+        "en": "35.92 m",
+        "ar": "35.92 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Height",
+        "ar": "الارتفاع"
+      },
+      "value": {
+        "en": "12.29 m",
+        "ar": "12.29 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Seats",
+        "ar": "المقاعد"
+      },
+      "value": {
+        "en": "189",
+        "ar": "189"
+      }
+    },
+    {
+      "label": {
+        "en": "Max take-off",
+        "ar": "أقصى وزن للإقلاع"
+      },
+      "value": {
+        "en": "82.6 t",
+        "ar": "82.6 طناً"
+      }
+    },
+    {
+      "label": {
+        "en": "Max Mach",
+        "ar": "أقصى رقم ماخ"
+      },
+      "value": {
+        "en": "0.82",
+        "ar": "0.82"
+      }
+    }
+  ],
+  "model": "aircraft/b737/model.glb",
+  "frame": {
+    "scale": 0.15118,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "offset": [
+      19.1625,
+      0.0626,
+      0
+    ]
+  },
+  "camera": {
+    "position": [
+      -19.95,
+      17.82,
+      48.39
+    ],
+    "target": [
+      18.97,
+      3.93,
+      0
+    ],
+    "fov": 38
+  },
+  "surfaces": {
+    "wing": {
+      "rootLE": [
+        15.04,
+        2.37,
+        1.9
+      ],
+      "rootChord": 5.16,
+      "tipLE": [
+        22.95,
+        3.86,
+        16.5
+      ],
+      "tipChord": 1.7,
+      "thickness": [
+        0.11,
+        0.1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "mirror": true
+    },
+    "hstab": {
+      "rootLE": [
+        34.38,
+        4.52,
+        0.8
+      ],
+      "rootChord": 3.49,
+      "tipLE": [
+        38.66,
+        5.35,
+        7.0
+      ],
+      "tipChord": 0.81,
+      "thickness": [
+        0.12,
+        0.11
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "mirror": true
+    },
+    "fin": {
+      "rootLE": [
+        31.56,
+        5.3,
+        0
+      ],
+      "rootChord": 5.72,
+      "tipLE": [
+        37.38,
+        12.2,
+        0
+      ],
+      "tipChord": 1.69,
+      "thickness": [
+        0.1,
+        0.1
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "fuselage": {
+    "yc": 3.38,
+    "r": 1.87,
+    "ky": 1.075,
+    "from": 7.2,
+    "to": 27.0,
+    "floor": 2.92,
+    "beams": [
+      7.2,
+      27.0
+    ],
+    "framePitch": 0.508
+  },
+  "cutaway": {
+    "top": 4.15
+  },
+  "credits": [
+    {
+      "title": "Boeing 737 MAX 8",
+      "author": "Dlourine (fDlruosne)",
+      "license": "CC BY 4.0",
+      "url": "https://sketchfab.com/3d-models/boeing-737-max-8-380d0315b8774117a3b1820f4857e00e"
+    }
+  ],
+  "disclaimer": {
+    "en": "Training illustration. The exterior is a third-party 3D model (see credits), scaled to the 737-8's real size. Dimensions, door, gear and service-point positions follow Boeing's public airport-planning data, and the figures come from Boeing, FAA and EASA documents and the Ethiopian investigation report on the ET302 accident. Internal layouts and system routing are simplified and are not for maintenance or operational use.",
+    "ar": "رسم توضيحي لأغراض التدريب. الشكل الخارجي نموذج ثلاثي الأبعاد من طرف ثالث (انظر المصادر) مُعاير على الحجم الحقيقي لطائرة 737-8. الأبعاد ومواقع الأبواب والعجلات ونقاط الخدمة مأخوذة من بيانات بوينغ المنشورة لتخطيط المطارات، والأرقام من وثائق بوينغ وFAA وEASA ومن تقرير التحقيق الإثيوبي في حادث الرحلة ET302، أما التخطيط الداخلي ومسارات الأنظمة فمبسطة ولا تُستخدم لأعمال الصيانة أو التشغيل."
+  },
+  "specs": [
+    {
+      "title": {
+        "en": "Dimensions",
+        "ar": "الأبعاد"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Overall length",
+            "ar": "الطول الكلي"
+          },
+          "value": {
+            "en": "39.47 m",
+            "ar": "39.47 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Wingspan (AT winglets)",
+            "ar": "امتداد الجناحين (مع الجنيحات الطرفية AT)"
+          },
+          "value": {
+            "en": "35.92 m",
+            "ar": "35.92 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Height",
+            "ar": "الارتفاع"
+          },
+          "value": {
+            "en": "12.29 m",
+            "ar": "12.29 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Fuselage width",
+            "ar": "عرض جسم الطائرة"
+          },
+          "value": {
+            "en": "3.76 m",
+            "ar": "3.76 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Fuselage depth",
+            "ar": "ارتفاع جسم الطائرة"
+          },
+          "value": {
+            "en": "4.01 m",
+            "ar": "4.01 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Tailplane span",
+            "ar": "امتداد المثبت الأفقي"
+          },
+          "value": {
+            "en": "14.35 m",
+            "ar": "14.35 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Wheelbase",
+            "ar": "قاعدة العجلات"
+          },
+          "value": {
+            "en": "15.60 m",
+            "ar": "15.60 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Main gear track",
+            "ar": "المسافة بين العجلات الرئيسية"
+          },
+          "value": {
+            "en": "5.72 m",
+            "ar": "5.72 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Engine to centreline",
+            "ar": "بُعد المحرك عن محور الطائرة"
+          },
+          "value": {
+            "en": "4.82 m",
+            "ar": "4.82 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Mean aerodynamic chord",
+            "ar": "متوسط الوتر الديناميكي الهوائي"
+          },
+          "value": {
+            "en": "3.96 m",
+            "ar": "3.96 م"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Cabin and cargo",
+        "ar": "المقصورة والشحن"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Seats, two class",
+            "ar": "المقاعد، درجتان"
+          },
+          "value": {
+            "en": "178 (12 + 166)",
+            "ar": "178 (12 + 166)"
+          }
+        },
+        {
+          "label": {
+            "en": "Seats, single class",
+            "ar": "المقاعد، درجة واحدة"
+          },
+          "value": {
+            "en": "189 (6 abreast)",
+            "ar": "189 (6 في الصف)"
+          }
+        },
+        {
+          "label": {
+            "en": "Forward door sill height",
+            "ar": "ارتفاع عتبة الباب الأمامي"
+          },
+          "value": {
+            "en": "2.77 to 3.07 m",
+            "ar": "من 2.77 إلى 3.07 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Forward cargo hold",
+            "ar": "عنبر الشحن الأمامي"
+          },
+          "value": {
+            "en": "18.7 m³, 7.52 m long",
+            "ar": "18.7 م³، بطول 7.52 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Aft cargo hold",
+            "ar": "عنبر الشحن الخلفي"
+          },
+          "value": {
+            "en": "25.0 m³, 10.90 m long",
+            "ar": "25.0 م³، بطول 10.90 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Cargo door openings",
+            "ar": "فتحات أبواب الشحن"
+          },
+          "value": {
+            "en": "0.89 × 1.22 m and 0.84 × 1.22 m",
+            "ar": "0.89 × 1.22 م و0.84 × 1.22 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Total hold volume (bulk)",
+            "ar": "إجمالي حجم العنابر (شحن سائب)"
+          },
+          "value": {
+            "en": "43.7 m³",
+            "ar": "43.7 م³"
+          }
+        },
+        {
+          "label": {
+            "en": "Exits",
+            "ar": "المخارج"
+          },
+          "value": {
+            "en": "4 Type I doors, 4 Type III overwing exits",
+            "ar": "4 أبواب من النوع I و4 مخارج فوق الجناح من النوع III"
+          }
+        },
+        {
+          "label": {
+            "en": "Cabin crew (151 to 189 passengers)",
+            "ar": "طاقم المقصورة (من 151 إلى 189 راكباً)"
+          },
+          "value": {
+            "en": "4",
+            "ar": "4"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Weights and fuel",
+        "ar": "الأوزان والوقود"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Max taxi weight",
+            "ar": "أقصى وزن للتحرك على الأرض"
+          },
+          "value": {
+            "en": "up to 82.9 t",
+            "ar": "حتى 82.9 طناً"
+          }
+        },
+        {
+          "label": {
+            "en": "Max take-off weight",
+            "ar": "أقصى وزن للإقلاع"
+          },
+          "value": {
+            "en": "up to 82.6 t",
+            "ar": "حتى 82.6 طناً"
+          }
+        },
+        {
+          "label": {
+            "en": "Max landing weight",
+            "ar": "أقصى وزن للهبوط"
+          },
+          "value": {
+            "en": "up to 69.3 t",
+            "ar": "حتى 69.3 طناً"
+          }
+        },
+        {
+          "label": {
+            "en": "Max zero-fuel weight",
+            "ar": "أقصى وزن بلا وقود"
+          },
+          "value": {
+            "en": "up to 66.0 t",
+            "ar": "حتى 66.0 طناً"
+          }
+        },
+        {
+          "label": {
+            "en": "Main tanks 1 and 2",
+            "ar": "الخزانان الرئيسيان 1 و2"
+          },
+          "value": {
+            "en": "4,819 L each",
+            "ar": "4,819 لتراً لكل منهما"
+          }
+        },
+        {
+          "label": {
+            "en": "Centre tank",
+            "ar": "الخزان المركزي"
+          },
+          "value": {
+            "en": "16,179 L",
+            "ar": "16,179 لتراً"
+          }
+        },
+        {
+          "label": {
+            "en": "Total usable fuel",
+            "ar": "إجمالي الوقود القابل للاستخدام"
+          },
+          "value": {
+            "en": "25,817 L",
+            "ar": "25,817 لتراً"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Performance",
+        "ar": "الأداء"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Range",
+            "ar": "المدى"
+          },
+          "value": {
+            "en": "up to 6,480 km",
+            "ar": "حتى 6,480 كم"
+          }
+        },
+        {
+          "label": {
+            "en": "Max operating Mach",
+            "ar": "أقصى رقم ماخ تشغيلي"
+          },
+          "value": {
+            "en": "M 0.82",
+            "ar": "0.82 ماخ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max operating speed",
+            "ar": "أقصى سرعة تشغيلية"
+          },
+          "value": {
+            "en": "340 kt",
+            "ar": "340 عقدة"
+          }
+        },
+        {
+          "label": {
+            "en": "Max operating altitude",
+            "ar": "أقصى ارتفاع تشغيلي"
+          },
+          "value": {
+            "en": "41,000 ft",
+            "ar": "41,000 قدم"
+          }
+        },
+        {
+          "label": {
+            "en": "Engines",
+            "ar": "المحركات"
+          },
+          "value": {
+            "en": "2 × CFM LEAP-1B",
+            "ar": "2 × CFM LEAP-1B"
+          }
+        },
+        {
+          "label": {
+            "en": "Take-off thrust, each",
+            "ar": "قوة الدفع عند الإقلاع لكل محرك"
+          },
+          "value": {
+            "en": "up to 130.4 kN",
+            "ar": "حتى 130.4 كيلونيوتن"
+          }
+        },
+        {
+          "label": {
+            "en": "ETOPS capability",
+            "ar": "قدرة العمليات الممتدة (ETOPS)"
+          },
+          "value": {
+            "en": "up to 180 min",
+            "ar": "حتى 180 دقيقة"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Powerplant and systems",
+        "ar": "المحركات والأنظمة"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Engine ratings (737-8)",
+            "ar": "تصنيفات المحرك (737-8)"
+          },
+          "value": {
+            "en": "LEAP-1B25 to LEAP-1B28",
+            "ar": "من LEAP-1B25 إلى LEAP-1B28"
+          }
+        },
+        {
+          "label": {
+            "en": "Max continuous thrust, each",
+            "ar": "أقصى دفع مستمر لكل محرك"
+          },
+          "value": {
+            "en": "up to 127.6 kN",
+            "ar": "حتى 127.6 كيلونيوتن"
+          }
+        },
+        {
+          "label": {
+            "en": "Fan diameter",
+            "ar": "قطر المروحة"
+          },
+          "value": {
+            "en": "1.75 m (69 in)",
+            "ar": "1.75 م (69 بوصة)"
+          }
+        },
+        {
+          "label": {
+            "en": "Engine dry weight",
+            "ar": "الوزن الجاف للمحرك"
+          },
+          "value": {
+            "en": "up to 2,780 kg",
+            "ar": "حتى 2,780 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Engine oil, usable",
+            "ar": "زيت المحرك القابل للاستخدام"
+          },
+          "value": {
+            "en": "19.25 L",
+            "ar": "19.25 لتراً"
+          }
+        },
+        {
+          "label": {
+            "en": "APU",
+            "ar": "وحدة الطاقة المساعدة"
+          },
+          "value": {
+            "en": "Honeywell 131-9[B]",
+            "ar": "Honeywell 131-9[B]"
+          }
+        },
+        {
+          "label": {
+            "en": "External power",
+            "ar": "الطاقة الخارجية"
+          },
+          "value": {
+            "en": "90 kVA, 115/200 V AC, 400 Hz",
+            "ar": "90 كيلوفولت أمبير، 115/200 فولت متردد، 400 هرتز"
+          }
+        },
+        {
+          "label": {
+            "en": "Hydraulic systems",
+            "ar": "الأنظمة الهيدروليكية"
+          },
+          "value": {
+            "en": "A, B and standby",
+            "ar": "A وB والاحتياطي"
+          }
+        },
+        {
+          "label": {
+            "en": "Cabin altitude at 41,000 ft",
+            "ar": "ارتفاع المقصورة عند 41,000 قدم"
+          },
+          "value": {
+            "en": "8,000 ft (6,500 ft with LCA option)",
+            "ar": "8,000 قدم (6,500 قدم مع خيار LCA)"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boeing, 737 MAX Airplane Characteristics for Airport Planning, D6-38A004 Rev K (July 2025)",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737MAX_RevK.pdf",
+      "note": {
+        "en": "Dimensions, ground clearances, door and cargo-door positions and sizes, cabin layouts, hold volumes, weights, fuel, tyres, gear geometry, probe positions and every ground service connection.",
+        "ar": "الأبعاد والارتفاعات عن الأرض ومواقع أبواب الركاب والشحن ومقاساتها وتخطيط المقصورة وأحجام العنابر والأوزان والوقود والإطارات وهندسة عجلات الهبوط ومواقع المجسات وجميع وصلات الخدمة الأرضية."
+      }
+    },
+    {
+      "title": "Boeing, 737 MAX product pages (737max and 737max/by-design)",
+      "url": "https://www.boeing.com/commercial/737max",
+      "note": {
+        "en": "Range, seat counts, the Advanced Technology winglet, flight deck displays and cabin features.",
+        "ar": "المدى وعدد المقاعد والجنيح الطرفي AT وشاشات قمرة القيادة ومزايا المقصورة."
+      }
+    },
+    {
+      "title": "EASA Type-Certificate Data Sheet IM.A.120, Boeing 737, Issue 30",
+      "url": "https://www.easa.europa.eu/en/downloads/7297/en",
+      "note": {
+        "en": "Capacity of each fuel tank, certified masses, exits and their sizes, passenger limit, APU model, maximum altitude and cabin altitude; fuel temperature limits.",
+        "ar": "سعة كل خزان وقود والأوزان المعتمدة والمخارج ومقاساتها والحد الأقصى للركاب وطراز وحدة APU وأقصى ارتفاع وارتفاع المقصورة؛ وحدود درجة حرارة الوقود."
+      }
+    },
+    {
+      "title": "EASA Type-Certificate Data Sheet E.115, CFM International LEAP-1B, Issue 09",
+      "url": "https://www.easa.europa.eu/en/downloads/20810/en",
+      "note": {
+        "en": "Engine architecture, dual-channel FADEC, dry weight and thrust ratings.",
+        "ar": "بنية المحرك ونظام FADEC ثنائي القناة والوزن الجاف وتصنيفات الدفع."
+      }
+    },
+    {
+      "title": "FAA, Special Conditions for the Boeing 737-7, -8 and -9 (Federal Register, 6 June 2014) and for the 737-8 roll manoeuvres (11 February 2016)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2014-06-06/html/2014-13244.htm",
+      "note": {
+        "en": "The 737 MAX design changes (larger LEAP-1B fan, longer nose gear, new tail cone, fly-by-wire spoilers, new winglet) and that only the flight spoilers are fly-by-wire.",
+        "ar": "تعديلات تصميم 737 ماكس (مروحة LEAP-1B أكبر وعجلة أمامية أطول ومخروط ذيل جديد ومُفسدات رفع بالتحكم الكهربائي وجنيح طرفي جديد)، وأن مُفسدات الرفع وحدها تعمل بالتحكم الكهربائي."
+      }
+    },
+    {
+      "title": "FAA, Summary of the FAA's Review of the Boeing 737 MAX (November 2020) and Airworthiness Directive 2020-24-02",
+      "url": "https://www.faa.gov/sites/faa.gov/files/2022-08/737_RTS_Summary.pdf",
+      "note": {
+        "en": "Speed trim, MCAS, the stabiliser trim system and every design change required for the return to service.",
+        "ar": "تعديلات تصميم 737 ماكس (مروحة أكبر قطراً وساق أطول لعجلات الهبوط الأمامية ومخروط ذيل جديد ومُفسدات رفع بالتحكم الكهربائي وجنيح طرفي جديد)، وأن مُفسدات الطيران (Flight Spoilers) وحدها هي التي تعمل بالتحكم الكهربائي."
+      }
+    },
+    {
+      "title": "EASA, Boeing 737 MAX Return to Service Report and AD 2021-0039 (January 2021)",
+      "url": "https://www.easa.europa.eu/sites/default/files/dfu/B737_Max_Return_to_Service_Report.pdf",
+      "note": {
+        "en": "Fly-by-wire spoilers, the angle-of-attack sensors and EASA's additional requirements.",
+        "ar": "مُفسدات الرفع بالتحكم الكهربائي ومجسات زاوية الهجوم والمتطلبات الإضافية لوكالة EASA."
+      }
+    },
+    {
+      "title": "FAA, Boeing 737 MAX Master Minimum Equipment List, Rev. 7",
+      "url": "https://www.boeing.com/content/dam/boeing/boeingdotcom/commercial/mmel/737_MAX_FAA_MMEL_R7.pdf",
+      "note": {
+        "en": "How many of each item is installed: spoilers and their control channels, boost pumps, generators, packs, fans, leading-edge devices.",
+        "ar": "عدد الوحدات المركّبة من كل نوع: مُفسدات الرفع وقنوات التحكم فيها ومضخات التعزيز والمولدات ووحدات التكييف والمراوح وأجهزة الحافة الأمامية."
+      }
+    },
+    {
+      "title": "CFM International, The LEAP engine family",
+      "url": "https://www.cfmaeroengines.com/leap",
+      "note": {
+        "en": "LEAP-1B fan diameter, its 18 woven-composite fan blades and the TAPS combustor.",
+        "ar": "قطر مروحة LEAP-1B وشفراتها الـ18 المصنوعة من مواد مركّبة منسوجة وغرفة الاحتراق TAPS."
+      }
+    },
+    {
+      "title": "Ethiopian Aircraft Accident Investigation Bureau, Investigation Report on Accident to the B737-MAX8 Reg. ET-AVJ Operated by Ethiopian Airlines (ET302, 10 March 2019), Report No. AI-01/19 (23 December 2022)",
+      "url": "https://bea.aero/fileadmin/user_upload/ET_302__B737-8MAX_ACCIDENT_FINAL_REPORT.pdf",
+      "note": {
+        "en": "Stabiliser trim: the jackscrew and its travel (leading edge 4.7° up to 12.4° down, 17.1° in all), the single trim motor, the two stabiliser brakes and about 15 trim-wheel turns per degree; the elevator power control units on systems A and B and the elevator feel system with its two pitot probes on the fin; the autoslat function; the two resolvers in each angle-of-attack vane; VMO 340 kt and MMO 0.82.",
+        "ar": "موازنة المثبت الأفقي: اللولب ومدى حركته (الحافة الأمامية من 4.7 درجة للأعلى إلى 12.4 درجة للأسفل، أي 17.1 درجة إجمالاً) ومحرك الموازنة الواحد ومكبحا المثبت ونحو 15 دورة لعجلة الموازنة لكل درجة، ووحدتا التحكم بالقدرة للروافع على النظامين A وB ونظام الإحساس بالروافع ومجسّا بيتو على الزعنفة، ووظيفة الشرائح التلقائية، وجهازا قياس الزاوية في كل مجس لزاوية الهجوم، والسرعة القصوى 340 عقدة ورقم ماخ الأقصى 0.82."
+      }
+    },
+    {
+      "title": "FAA airworthiness directive 2023-05-06, nitrogen generation system oxygen sensor (737-8, -9, -8200)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2023-04-05/html/2023-07034.htm",
+      "note": {
+        "en": "Nitrogen generation system: air separation module, nitrogen-enriched air for the centre tank, and the oxygen sensor replacement intervals.",
+        "ar": "نظام توليد النيتروجين: وحدة فصل الهواء، والهواء الغني بالنيتروجين للخزان المركزي، وفترات استبدال مجسّ الأكسجين."
+      }
+    },
+    {
+      "title": "FAA, Flight Standardization Board Report, Boeing 737, Revision 22 (draft, 2026), 737-800 to 737-8 differences tables",
+      "url": "https://www.faa.gov/aircraft/draft_docs/fsb/FSBR_B737_Rev_22_Draft.pdf",
+      "note": {
+        "en": "MAX design differences pilots are trained on: fly-by-wire spoilers, Landing Attitude Modifier, elevator jam landing assist, emergency descent speedbrakes, electronic pack flow control, equipment smoke detection, the APU's retractable inlet door, icing idle and the new thrust reverser and anti-ice alerts.",
+        "ar": "فروق التصميم في 737 ماكس التي يتدرب عليها الطيارون: مُفسدات الرفع بالتحكم الكهربائي، ومعدِّل وضع الهبوط، ومساعد الهبوط عند انحشار الرافعة، والمكابح الهوائية للهبوط الطارئ، والتحكم الإلكتروني بتدفق وحدات التكييف، وكشف الدخان في حجرة المعدات، والباب القابل للسحب لمدخل وحدة APU، وخمول التجمد، وتنبيهات عاكسات الدفع ومنع التجمد الجديدة."
+      }
+    },
+    {
+      "title": "FAA Airworthiness Directive 2026-04-05, Boeing 737-8, -9 and -8200, standby power control unit",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-02-24/html/2026-03615.htm",
+      "note": {
+        "en": "The standby power control unit, the battery and standby buses, and the air-conditioning functions powered from the battery bus.",
+        "ar": "وحدة التحكم بالطاقة الاحتياطية وناقل البطارية والنواقل الاحتياطية، ووظائف التكييف التي تتغذى من ناقل البطارية."
+      }
+    },
+    {
+      "title": "FAA Airworthiness Directive 2024-19-06, Boeing 737-8 and -9, standby power control unit single failure",
+      "url": "https://www.federalregister.gov/d/2024-24369",
+      "note": {
+        "en": "Single failure in the SPCU affecting the battery bus and both engines' anti-ice control and indication.",
+        "ar": "عطل منفرد في وحدة SPCU يؤثر في ناقل البطارية وفي التحكم بمنع التجمد في المحركين وبيانه."
+      }
+    },
+    {
+      "title": "FAA Airworthiness Directive 2004-18-02, Boeing 737-600/-700/-800/-900, engine fire extinguisher bottle bracket",
+      "url": "https://ad.easa.europa.eu/blob/20041802.pdf/AD_US-2004-18-02_1",
+      "note": {
+        "en": "Location of the engine fire extinguisher bottle in the left main wheel well (737NG).",
+        "ar": "موقع أسطوانة إطفاء حريق المحرك في تجويف العجلات الرئيسية الأيسر (737NG)."
+      }
+    },
+    {
+      "title": "Boeing, 737 MAX Airplane Rescue and Fire Fighting Information",
+      "url": "https://www.boeing.com/resources/boeingdotcom/commercial/airports/arff/arff737max.pdf",
+      "note": {
+        "en": "APU emergency control panel in the right main wheel well; flammable material locations.",
+        "ar": "لوحة التحكم الطارئ لوحدة APU في تجويف العجلات الرئيسي الأيمن، ومواقع المواد القابلة للاشتعال."
+      }
+    },
+    {
+      "title": "14 CFR 25.851, Fire extinguishers",
+      "url": "https://www.law.cornell.edu/cfr/text/14/25.851",
+      "note": {
+        "en": "Minimum number of hand fire extinguishers by passenger seats, and one in the flight deck.",
+        "ar": "الحد الأدنى لعدد طفايات الحريق اليدوية حسب مقاعد الركاب، وواحدة في قمرة القيادة."
+      }
+    },
+    {
+      "title": "14 CFR 25.854, Lavatory fire protection",
+      "url": "https://www.law.cornell.edu/cfr/text/14/25.854",
+      "note": {
+        "en": "Smoke detector in each lavatory and a built-in extinguisher for each waste receptacle.",
+        "ar": "كاشف دخان في كل دورة مياه ومطفأة مدمجة لكل سلة نفايات."
+      }
+    },
+    {
+      "title": "14 CFR 25.857 and 25.858, Cargo compartment classification and fire detection",
+      "url": "https://www.law.cornell.edu/cfr/text/14/25.857",
+      "note": {
+        "en": "Class C holds: smoke or fire detection and a built-in extinguishing system.",
+        "ar": "عنابر الفئة C: كشف الدخان أو الحريق ونظام إطفاء مدمج."
+      }
+    },
+    {
+      "title": "Aerospace Global News, What are the metal sticks on aircraft wings for? (static dischargers; secondary)",
+      "url": "https://aerospaceglobalnews.com/?p=35835",
+      "note": {
+        "en": "About 33 static dischargers on an A320neo and where they are.",
+        "ar": "نحو 33 مفرّغاً للشحنات الساكنة في A320neo ومواضعها."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1033 @@
+{
+  "fallback": "fuselage",
+  "entries": [
+    {
+      "partId": "antennas",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            9.4,
+            8.35,
+            0.0
+          ],
+          "size": [
+            0.7,
+            0.66,
+            0.5
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            39.37,
+            8.54,
+            0.0
+          ],
+          "size": [
+            0.6,
+            0.66,
+            0.5
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            46.2,
+            8.55,
+            0.0
+          ],
+          "size": [
+            0.5,
+            0.66,
+            0.5
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            50.9,
+            8.57,
+            0.0
+          ],
+          "size": [
+            0.8,
+            0.66,
+            0.5
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        }
+      ],
+      "anchor": [
+        9.4,
+        8.4,
+        0.0
+      ]
+    },
+    {
+      "partId": "slats",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            24.216,
+            4.156,
+            5.497
+          ],
+          "size": [
+            1.4,
+            3.04,
+            4.923
+          ],
+          "rotation": [
+            -0.0,
+            37.61,
+            0
+          ],
+          "mirror": true,
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        }
+      ],
+      "anchor": [
+        30.18,
+        5.59,
+        14.0
+      ]
+    },
+    {
+      "partId": "engine-1",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            26.25,
+            2.51,
+            9.95
+          ],
+          "size": [
+            8.7,
+            3.22,
+            4.2
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            25.025,
+            4.42,
+            9.925
+          ],
+          "size": [
+            6.25,
+            0.6,
+            2.95
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            27.0,
+            4.725,
+            9.94
+          ],
+          "size": [
+            8.4,
+            0.65,
+            0.84
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        }
+      ],
+      "anchor": [
+        23.4,
+        3.6,
+        11.75
+      ]
+    },
+    {
+      "partId": "engine-2",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            26.25,
+            2.51,
+            -9.95
+          ],
+          "size": [
+            8.7,
+            3.22,
+            4.2
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            25.025,
+            4.42,
+            -9.925
+          ],
+          "size": [
+            6.25,
+            0.6,
+            2.95
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            27.0,
+            4.725,
+            -9.94
+          ],
+          "size": [
+            8.4,
+            0.65,
+            0.84
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        }
+      ],
+      "anchor": [
+        23.4,
+        3.6,
+        -11.75
+      ]
+    },
+    {
+      "partId": "nose-gear",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            6.5,
+            1.05,
+            0.0
+          ],
+          "size": [
+            2.6,
+            2.3,
+            1.8
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        }
+      ],
+      "anchor": [
+        6.85,
+        1.2,
+        0.45
+      ]
+    },
+    {
+      "partId": "main-gear",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            31.75,
+            3.35,
+            5.325
+          ],
+          "size": [
+            0.9,
+            0.7,
+            0.95
+          ],
+          "mirror": true,
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            31.85,
+            1.475,
+            5.375
+          ],
+          "size": [
+            4.9,
+            3.15,
+            2.85
+          ],
+          "mirror": true
+        },
+        {
+          "shape": "box",
+          "center": [
+            32.1,
+            2.675,
+            3.515
+          ],
+          "size": [
+            3.0,
+            0.75,
+            0.87
+          ],
+          "mirror": true
+        }
+      ],
+      "anchor": [
+        32.05,
+        1.6,
+        6.3
+      ]
+    },
+    {
+      "partId": "radome",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            0.423,
+            4.526,
+            0
+          ],
+          "size": [
+            2.4,
+            5.6,
+            4.6
+          ],
+          "rotation": [
+            0,
+            0,
+            8.32
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        }
+      ],
+      "anchor": [
+        0.6,
+        4.95,
+        0.75
+      ]
+    },
+    {
+      "partId": "cockpit",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            2.8,
+            6.825,
+            0.0
+          ],
+          "size": [
+            3.2,
+            3.15,
+            5.4
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        }
+      ],
+      "anchor": [
+        2.6,
+        6.55,
+        1.0
+      ]
+    },
+    {
+      "partId": "emergency-exits",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            36.075,
+            6.02,
+            0.0
+          ],
+          "size": [
+            1.09,
+            2.26,
+            6.4
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        }
+      ],
+      "anchor": [
+        36.075,
+        6.05,
+        2.95
+      ]
+    },
+    {
+      "partId": "passenger-doors",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            5.96,
+            5.865,
+            0.0
+          ],
+          "size": [
+            1.32,
+            2.27,
+            6.4
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            17.63,
+            5.925,
+            0.0
+          ],
+          "size": [
+            1.32,
+            2.27,
+            6.4
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            50.89,
+            6.335,
+            0.0
+          ],
+          "size": [
+            1.32,
+            2.27,
+            6.4
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        }
+      ],
+      "anchor": [
+        5.96,
+        5.9,
+        2.95
+      ]
+    },
+    {
+      "partId": "cargo-doors",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            9.53,
+            3.705,
+            -2.2
+          ],
+          "size": [
+            2.7,
+            1.75,
+            2.0
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            44.36,
+            4.075,
+            -2.2
+          ],
+          "size": [
+            2.72,
+            1.73,
+            2.0
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            47.345,
+            3.805,
+            -2.2
+          ],
+          "size": [
+            0.95,
+            1.07,
+            2.0
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        }
+      ],
+      "anchor": [
+        9.53,
+        3.7,
+        -2.95
+      ]
+    },
+    {
+      "partId": "apu",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            61.85,
+            7.1,
+            0.0
+          ],
+          "size": [
+            3.1,
+            2.4,
+            1.86
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        }
+      ],
+      "anchor": [
+        62.2,
+        7.6,
+        0.6
+      ]
+    },
+    {
+      "partId": "fuselage",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            56.9,
+            7.6,
+            0.0
+          ],
+          "size": [
+            6.8,
+            1.2,
+            1.24
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        }
+      ],
+      "anchor": [
+        30.0,
+        8.2,
+        1.2
+      ]
+    },
+    {
+      "partId": "vertical-stabilizer",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            59.25,
+            8.49,
+            0.0
+          ],
+          "size": [
+            10.5,
+            0.58,
+            1.2
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        }
+      ],
+      "anchor": [
+        56.5,
+        12.0,
+        0.35
+      ]
+    },
+    {
+      "partId": "rudder",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            61.932,
+            11.881,
+            0
+          ],
+          "size": [
+            4.0,
+            9.88,
+            1.2
+          ],
+          "rotation": [
+            0,
+            0,
+            -29.96
+          ],
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        }
+      ],
+      "anchor": [
+        62.0,
+        13.2,
+        0.3
+      ]
+    },
+    {
+      "partId": "vertical-stabilizer",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            55.05,
+            12.95,
+            0.0
+          ],
+          "size": [
+            19.1,
+            9.5,
+            1.2
+          ]
+        }
+      ],
+      "anchor": [
+        56.5,
+        12.0,
+        0.35
+      ]
+    },
+    {
+      "partId": "elevators",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            62.453,
+            7.6,
+            5.002
+          ],
+          "size": [
+            2.6,
+            2.4,
+            8.336
+          ],
+          "rotation": [
+            -0.0,
+            22.52,
+            0
+          ],
+          "mirror": true,
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        }
+      ],
+      "anchor": [
+        62.4,
+        7.95,
+        4.6
+      ]
+    },
+    {
+      "partId": "horizontal-stabilizer",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            60.6,
+            7.35,
+            5.71
+          ],
+          "size": [
+            8.0,
+            2.7,
+            9.38
+          ],
+          "mirror": true,
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            56.25,
+            7.35,
+            6.06
+          ],
+          "size": [
+            0.7,
+            2.7,
+            8.68
+          ],
+          "mirror": true,
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        }
+      ],
+      "anchor": [
+        59.3,
+        7.75,
+        4.6
+      ]
+    },
+    {
+      "partId": "wingtips",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            42.25,
+            7.7,
+            29.975
+          ],
+          "size": [
+            8.5,
+            3.8,
+            2.05
+          ],
+          "mirror": true,
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        }
+      ],
+      "anchor": [
+        43.6,
+        8.2,
+        30.0
+      ]
+    },
+    {
+      "partId": "slats",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            30.421,
+            5.364,
+            14.281
+          ],
+          "size": [
+            1.23,
+            3.299,
+            9.442
+          ],
+          "rotation": [
+            -0.0,
+            34.84,
+            0
+          ],
+          "mirror": true,
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            36.626,
+            6.288,
+            23.422
+          ],
+          "size": [
+            1.0,
+            3.283,
+            11.801
+          ],
+          "rotation": [
+            -0.0,
+            34.72,
+            0
+          ],
+          "mirror": true,
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        }
+      ],
+      "anchor": [
+        30.18,
+        5.59,
+        14.0
+      ]
+    },
+    {
+      "partId": "fc-spoilers",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            30.943,
+            4.653,
+            5.399
+          ],
+          "size": [
+            1.524,
+            0.9,
+            4.297
+          ],
+          "rotation": [
+            -9.32,
+            17.42,
+            0
+          ],
+          "mirror": true,
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            34.135,
+            5.863,
+            13.774
+          ],
+          "size": [
+            0.99,
+            0.9,
+            11.422
+          ],
+          "rotation": [
+            -6.8,
+            26.74,
+            0
+          ],
+          "mirror": true,
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        }
+      ],
+      "anchor": [
+        34.049,
+        5.67,
+        14.0
+      ]
+    },
+    {
+      "partId": "flaps",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            34.175,
+            4.6,
+            5.5
+          ],
+          "size": [
+            4.85,
+            2.8,
+            4.8
+          ],
+          "mirror": true,
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            36.607,
+            5.05,
+            14.7
+          ],
+          "size": [
+            3.257,
+            5.5,
+            8.416
+          ],
+          "rotation": [
+            -0.0,
+            25.45,
+            0
+          ],
+          "mirror": true,
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        }
+      ],
+      "anchor": [
+        37.2,
+        5.55,
+        15.5
+      ]
+    },
+    {
+      "partId": "ailerons",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            40.136,
+            5.05,
+            23.521
+          ],
+          "size": [
+            1.784,
+            5.5,
+            9.976
+          ],
+          "rotation": [
+            -0.0,
+            25.82,
+            0
+          ],
+          "mirror": true,
+          "meshes": [
+            "Material2",
+            "Material3"
+          ]
+        }
+      ],
+      "anchor": [
+        40.9,
+        6.62,
+        25.2
+      ]
+    },
+    {
+      "partId": "wings",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            32.75,
+            5.575,
+            15.985
+          ],
+          "size": [
+            26.5,
+            5.25,
+            25.93
+          ],
+          "mirror": true
+        }
+      ],
+      "anchor": [
+        31.0,
+        5.6,
+        16.5
+      ]
+    },
+    {
+      "partId": "fuselage",
+      "anchor": [
+        30.0,
+        8.2,
+        1.2
+      ]
+    },
+    {
+      "partId": "static-dischargers",
+      "meshes": [
+        "static-dischargers"
+      ],
+      "anchor": [
+        43.68,
+        7.81,
+        29.81
+      ]
+    },
+    {
+      "partId": "exterior-lights",
+      "meshes": [
+        "exterior-lights"
+      ],
+      "anchor": [
+        40.14,
+        6.85,
+        28.52
+      ]
+    },
+    {
+      "partId": "air-data-probes",
+      "meshes": [
+        "air-data-probes"
+      ],
+      "anchor": [
+        2.38,
+        5.54,
+        1.55
+      ]
+    }
+  ]
+}

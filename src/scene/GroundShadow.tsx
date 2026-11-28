@@ -3,7 +3,7 @@ import * as THREE from 'three'
 import { useFrame } from '@react-three/fiber'
 import { useStore } from '../store'
 import { liveMood } from './moods'
-import { sceneRegistry } from './registry'
+import { skinBox } from './registry'
 
 /**
  * The shadow under the aircraft. It is the aircraft's real underside, seen
@@ -14,17 +14,12 @@ import { sceneRegistry } from './registry'
  *
  * Its strength follows the mood (see moods.ts): none in the Systems view.
  */
-export function GroundShadow() {
+export function GroundShadow({ bounds }: { bounds?: THREE.Box3 } = {}) {
   const version = useStore((s) => s.sceneVersion)
   const box = useMemo(() => {
     void version
-    const b = new THREE.Box3()
-    for (const id of sceneRegistry.skin.keys()) {
-      const pb = sceneRegistry.bounds.get(id)
-      if (pb) b.union(pb)
-    }
-    return b
-  }, [version])
+    return bounds ?? skinBox()
+  }, [version, bounds])
   if (box.isEmpty()) return null
   const len = box.max.x - box.min.x
   const span = box.max.z - box.min.z
@@ -32,10 +27,11 @@ export function GroundShadow() {
   const cz = (box.max.z + box.min.z) / 2
   // Re-draw only if the outline itself changes (another model), not on every scene update.
   const key = [cx, cz, len, span, box.max.y].map((n) => n.toFixed(1)).join('|')
-  return <Baked key={key} cx={cx} cz={cz} width={len * 1.3} depth={span * 1.3} height={box.max.y + 1} />
+  // About 10 cm per texel whatever the size: 512 px up to an A320, 1024 for the wide-bodies.
+  const size = Math.max(len, span) > 45 ? 1024 : 512
+  return <Baked key={key} cx={cx} cz={cz} width={len * 1.3} depth={span * 1.3} height={box.max.y + 1} size={size} />
 }
 
-const SIZE = 512
 const FLOOR = 0.02
 
 /** What the floor "sees": each surface writes how close it is, and the closest one wins. */
@@ -79,7 +75,7 @@ function blurMaterial() {
   })
 }
 
-const Baked = memo(function Baked({ cx, cz, width, depth, height }: { cx: number; cz: number; width: number; depth: number; height: number }) {
+const Baked = memo(function Baked({ cx, cz, width, depth, height, size: SIZE }: { cx: number; cz: number; width: number; depth: number; height: number; size: number }) {
   const baked = useRef(false)
   const res = useMemo(() => {
     const target = new THREE.WebGLRenderTarget(SIZE, SIZE)
@@ -99,7 +95,7 @@ const Baked = memo(function Baked({ cx, cz, width, depth, height }: { cx: number
     const screen = new THREE.Mesh(new THREE.PlaneGeometry(2, 2))
     screen.frustumCulled = false
     return { target, temp, camera, quad, material, depth: depthMaterial(), blur: blurMaterial(), screen }
-  }, [cx, cz, width, depth, height])
+  }, [cx, cz, width, depth, height, SIZE])
   useEffect(
     () => () => {
       res.target.dispose()

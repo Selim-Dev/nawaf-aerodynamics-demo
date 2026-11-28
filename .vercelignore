@@ -6,3 +6,4 @@ assets-src
 .vercel
 *.local
 .screenshots
+.work

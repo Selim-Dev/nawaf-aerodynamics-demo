@@ -1,0 +1,790 @@
+{
+  "id": "g650",
+  "category": "bizjet",
+  "order": 7,
+  "name": {
+    "en": "Gulfstream G650ER",
+    "ar": "غلف ستريم G650ER"
+  },
+  "manufacturer": {
+    "en": "Gulfstream Aerospace",
+    "ar": "غلف ستريم إيروسبيس"
+  },
+  "designation": "G650",
+  "tagline": {
+    "en": "Ultra-long-range, large-cabin business jet",
+    "ar": "طائرة رجال أعمال فائقة المدى بمقصورة واسعة"
+  },
+  "family": {
+    "en": "G650 family · G650 / G650ER",
+    "ar": "عائلة G650 · G650 / G650ER"
+  },
+  "dimensions": {
+    "length": 30.4,
+    "span": 30.35,
+    "height": 7.82
+  },
+  "preview": "aircraft/g650/preview.glb",
+  "highlights": [
+    {
+      "label": {
+        "en": "Length",
+        "ar": "الطول"
+      },
+      "value": {
+        "en": "30.40 m",
+        "ar": "30.40 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Wingspan",
+        "ar": "امتداد الجناحين"
+      },
+      "value": {
+        "en": "30.35 m",
+        "ar": "30.35 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Height",
+        "ar": "الارتفاع"
+      },
+      "value": {
+        "en": "7.82 m",
+        "ar": "7.82 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Range",
+        "ar": "المدى"
+      },
+      "value": {
+        "en": "13,890 km",
+        "ar": "13,890 كم"
+      }
+    },
+    {
+      "label": {
+        "en": "Passengers",
+        "ar": "الركاب"
+      },
+      "value": {
+        "en": "19",
+        "ar": "19"
+      }
+    },
+    {
+      "label": {
+        "en": "Max Mach",
+        "ar": "أقصى رقم ماخ"
+      },
+      "value": {
+        "en": "0.925",
+        "ar": "0.925"
+      }
+    }
+  ],
+  "model": "aircraft/g650/model.glb",
+  "frame": {
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "camera": {
+    "position": [
+      -15.35,
+      13.18,
+      37.22
+    ],
+    "target": [
+      14.59,
+      2.5,
+      0
+    ],
+    "fov": 38
+  },
+  "surfaces": {
+    "wing": {
+      "rootLE": [
+        10.05,
+        1.38,
+        1
+      ],
+      "rootChord": 6.4,
+      "tipLE": [
+        19.85,
+        2.076,
+        14.28
+      ],
+      "tipChord": 1.32,
+      "thickness": [
+        0.125,
+        0.09
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "mirror": true
+    },
+    "hstab": {
+      "rootLE": [
+        27.35,
+        7.55,
+        0
+      ],
+      "rootChord": 2.75,
+      "tipLE": [
+        29.25,
+        7.45,
+        5.3
+      ],
+      "tipChord": 1.12,
+      "thickness": [
+        0.1,
+        0.085
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "mirror": true
+    },
+    "fin": {
+      "rootLE": [
+        22.4,
+        3.3,
+        0
+      ],
+      "rootChord": 5.8,
+      "tipLE": [
+        27.25,
+        7.42,
+        0
+      ],
+      "tipChord": 2.75,
+      "thickness": [
+        0.11,
+        0.1
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "fuselage": {
+    "yc": 2.36,
+    "r": 1.4,
+    "ky": 1.007,
+    "from": 6,
+    "to": 18,
+    "floor": 1.25,
+    "beams": [
+      5.4,
+      21.4
+    ],
+    "framePitch": 0.508
+  },
+  "cutaway": {
+    "top": 2.6
+  },
+  "credits": [
+    {
+      "title": "Gulfstream G650ER (3D model built in code for this app from Gulfstream published dimensions)",
+      "author": "Aircraft Explorer",
+      "license": "Project code",
+      "url": "https://www.gulfstream.com/"
+    }
+  ],
+  "disclaimer": {
+    "en": "Training illustration. The 3D model was built in code for this app from Gulfstream's published dimensions; its shape between those figures, including the exact wing position, is approximate. Figures follow Gulfstream's published specifications and the EASA type-certificate data sheet. Every G650 cabin is custom-built, and the interior shown is one typical layout. Component positions and system routing are simplified and approximate, and are not for maintenance or operational use.",
+    "ar": "رسم توضيحي لأغراض التدريب. بُني النموذج ثلاثي الأبعاد برمجياً لهذا التطبيق اعتماداً على الأبعاد التي نشرتها غلف ستريم، وشكله بين هذه الأبعاد تقريبي، بما في ذلك الموضع الدقيق للجناح. الأرقام مأخوذة من المواصفات المنشورة لغلف ستريم ومن صحيفة بيانات شهادة الطراز الصادرة عن وكالة سلامة الطيران الأوروبية (EASA). تُجهَّز مقصورة كل طائرة G650 حسب الطلب، والتخطيط الداخلي المعروض أحد التخطيطات النموذجية. مواقع المكوّنات ومسارات الأنظمة مبسّطة وتقريبية، ولا تُستخدم لأعمال الصيانة أو التشغيل."
+  },
+  "specs": [
+    {
+      "title": {
+        "en": "Dimensions",
+        "ar": "الأبعاد"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Overall length",
+            "ar": "الطول الكلي"
+          },
+          "value": {
+            "en": "30.40 m (99 ft 9 in)",
+            "ar": "30.40 م (99 قدماً و9 بوصات)"
+          }
+        },
+        {
+          "label": {
+            "en": "Wingspan",
+            "ar": "امتداد الجناحين"
+          },
+          "value": {
+            "en": "30.35 m (99 ft 7 in)",
+            "ar": "30.35 م (99 قدماً و7 بوصات)"
+          }
+        },
+        {
+          "label": {
+            "en": "Height",
+            "ar": "الارتفاع"
+          },
+          "value": {
+            "en": "7.82 m (25 ft 8 in)",
+            "ar": "7.82 م (25 قدماً و8 بوصات)"
+          }
+        },
+        {
+          "label": {
+            "en": "Fuselage width",
+            "ar": "عرض جسم الطائرة"
+          },
+          "value": {
+            "en": "2.74 m",
+            "ar": "2.74 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Mean aerodynamic chord",
+            "ar": "الوتر الديناميكي الهوائي المتوسط"
+          },
+          "value": {
+            "en": "4.756 m",
+            "ar": "4.756 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Main wheel tyres",
+            "ar": "إطارات العجلات الرئيسية"
+          },
+          "value": {
+            "en": "H37.5 × 12.0 R19",
+            "ar": "H37.5 × 12.0 R19"
+          }
+        },
+        {
+          "label": {
+            "en": "Nose wheel tyres",
+            "ar": "إطارات العجلات الأمامية"
+          },
+          "value": {
+            "en": "21 × 7.25-10",
+            "ar": "‎21 × 7.25‑10‎"
+          }
+        },
+        {
+          "label": {
+            "en": "Tyre pressure",
+            "ar": "ضغط الإطارات"
+          },
+          "value": {
+            "en": "216 psi",
+            "ar": "216 رطلاً/بوصة²"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Cabin and baggage",
+        "ar": "المقصورة والأمتعة"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Cabin length (without baggage)",
+            "ar": "طول المقصورة (دون حجرة الأمتعة)"
+          },
+          "value": {
+            "en": "14.27 m (46 ft 10 in)",
+            "ar": "14.27 م (46 قدماً و10 بوصات)"
+          }
+        },
+        {
+          "label": {
+            "en": "Total interior length",
+            "ar": "الطول الداخلي الكلي"
+          },
+          "value": {
+            "en": "16.33 m (53 ft 7 in)",
+            "ar": "16.33 م (53 قدماً و7 بوصات)"
+          }
+        },
+        {
+          "label": {
+            "en": "Cabin height (finished)",
+            "ar": "ارتفاع المقصورة (بعد التجهيز)"
+          },
+          "value": {
+            "en": "1.91 m (6 ft 3 in)",
+            "ar": "1.91 م (6 أقدام و3 بوصات)"
+          }
+        },
+        {
+          "label": {
+            "en": "Cabin width (finished)",
+            "ar": "عرض المقصورة (بعد التجهيز)"
+          },
+          "value": {
+            "en": "2.49 m (8 ft 2 in)",
+            "ar": "2.49 م (8 أقدام وبوصتان)"
+          }
+        },
+        {
+          "label": {
+            "en": "Cabin volume",
+            "ar": "حجم المقصورة"
+          },
+          "value": {
+            "en": "60.5 m³ (2,138 cu ft)",
+            "ar": "60.5 م³ (2,138 قدماً مكعبة)"
+          }
+        },
+        {
+          "label": {
+            "en": "Baggage compartment (accessible in flight below FL400)",
+            "ar": "حجرة الأمتعة (يمكن بلوغها أثناء الطيران دون 40,000 قدم)"
+          },
+          "value": {
+            "en": "5.52 m³ (195 cu ft)",
+            "ar": "5.52 م³ (195 قدماً مكعبة)"
+          }
+        },
+        {
+          "label": {
+            "en": "Passengers",
+            "ar": "الركاب"
+          },
+          "value": {
+            "en": "up to 19, sleeps up to 10",
+            "ar": "حتى 19، وينام حتى 10"
+          }
+        },
+        {
+          "label": {
+            "en": "Living areas",
+            "ar": "مناطق المعيشة"
+          },
+          "value": {
+            "en": "up to 4",
+            "ar": "حتى 4"
+          }
+        },
+        {
+          "label": {
+            "en": "Cabin windows",
+            "ar": "نوافذ المقصورة"
+          },
+          "value": {
+            "en": "16 (8 per side)",
+            "ar": "16 (8 في كل جانب)"
+          }
+        },
+        {
+          "label": {
+            "en": "Cabin altitude at 51,000 ft",
+            "ar": "ارتفاع المقصورة عند 51,000 قدم"
+          },
+          "value": {
+            "en": "4,850 ft",
+            "ar": "4,850 قدماً"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Weights and fuel (G650ER)",
+        "ar": "الأوزان والوقود (G650ER)"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Max taxi (ramp) weight",
+            "ar": "أقصى وزن للتحرك على الأرض"
+          },
+          "value": {
+            "en": "47,173 kg (104,000 lb)",
+            "ar": "47,173 كغ (104,000 رطل)"
+          }
+        },
+        {
+          "label": {
+            "en": "Max take-off weight",
+            "ar": "أقصى وزن للإقلاع"
+          },
+          "value": {
+            "en": "46,992 kg (103,600 lb)",
+            "ar": "46,992 كغ (103,600 رطل)"
+          }
+        },
+        {
+          "label": {
+            "en": "Max landing weight",
+            "ar": "أقصى وزن للهبوط"
+          },
+          "value": {
+            "en": "37,874 kg (83,500 lb)",
+            "ar": "37,874 كغ (83,500 رطل)"
+          }
+        },
+        {
+          "label": {
+            "en": "Max zero-fuel weight",
+            "ar": "أقصى وزن بلا وقود"
+          },
+          "value": {
+            "en": "27,442 kg (60,500 lb)",
+            "ar": "27,442 كغ (60,500 رطل)"
+          }
+        },
+        {
+          "label": {
+            "en": "Basic operating weight (4 crew)",
+            "ar": "وزن التشغيل الأساسي (4 أفراد طاقم)"
+          },
+          "value": {
+            "en": "24,494 kg (54,000 lb)",
+            "ar": "24,494 كغ (54,000 رطل)"
+          }
+        },
+        {
+          "label": {
+            "en": "Max payload",
+            "ar": "أقصى حمولة"
+          },
+          "value": {
+            "en": "2,948 kg (6,500 lb)",
+            "ar": "2,948 كغ (6,500 رطل)"
+          }
+        },
+        {
+          "label": {
+            "en": "Payload with full fuel",
+            "ar": "الحمولة مع امتلاء الوقود"
+          },
+          "value": {
+            "en": "816 kg (1,800 lb)",
+            "ar": "816 كغ (1,800 رطل)"
+          }
+        },
+        {
+          "label": {
+            "en": "Fuel capacity",
+            "ar": "سعة الوقود"
+          },
+          "value": {
+            "en": "21,863 kg (48,200 lb)",
+            "ar": "21,863 كغ (48,200 رطل)"
+          }
+        },
+        {
+          "label": {
+            "en": "Fuel volume",
+            "ar": "حجم الوقود"
+          },
+          "value": {
+            "en": "27,233 L (7,194 US gal)",
+            "ar": "27,233 لتراً (7,194 غالوناً أمريكياً)"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Performance",
+        "ar": "الأداء"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Range at Mach 0.85",
+            "ar": "المدى عند 0.85 ماخ"
+          },
+          "value": {
+            "en": "7,500 nm (13,890 km)",
+            "ar": "7,500 ميل بحري (13,890 كم)"
+          }
+        },
+        {
+          "label": {
+            "en": "Range at Mach 0.90",
+            "ar": "المدى عند 0.90 ماخ"
+          },
+          "value": {
+            "en": "6,400 nm (11,853 km)",
+            "ar": "6,400 ميل بحري (11,853 كم)"
+          }
+        },
+        {
+          "label": {
+            "en": "High-speed cruise",
+            "ar": "سرعة الطيران العالية"
+          },
+          "value": {
+            "en": "M 0.90",
+            "ar": "0.90 ماخ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max operating Mach (MMO)",
+            "ar": "أقصى رقم ماخ تشغيلي (MMO)"
+          },
+          "value": {
+            "en": "M 0.925",
+            "ar": "0.925 ماخ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max operating speed (VMO)",
+            "ar": "أقصى سرعة تشغيلية (VMO)"
+          },
+          "value": {
+            "en": "340 kt CAS",
+            "ar": "340 عقدة (سرعة معايرة)"
+          }
+        },
+        {
+          "label": {
+            "en": "Take-off distance (SL, ISA, MTOW)",
+            "ar": "مسافة الإقلاع (سطح البحر، ISA، أقصى وزن)"
+          },
+          "value": {
+            "en": "1,920 m (6,299 ft)",
+            "ar": "1,920 م (6,299 قدماً)"
+          }
+        },
+        {
+          "label": {
+            "en": "Initial cruise altitude",
+            "ar": "ارتفاع الطيران الأولي"
+          },
+          "value": {
+            "en": "41,000 ft (12,497 m)",
+            "ar": "41,000 قدم (12,497 م)"
+          }
+        },
+        {
+          "label": {
+            "en": "Max operating altitude",
+            "ar": "أقصى ارتفاع تشغيلي"
+          },
+          "value": {
+            "en": "51,000 ft (15,545 m)",
+            "ar": "51,000 قدم (15,545 م)"
+          }
+        },
+        {
+          "label": {
+            "en": "Engines",
+            "ar": "المحركات"
+          },
+          "value": {
+            "en": "2 × Rolls-Royce BR725 A1-12",
+            "ar": "محركان Rolls-Royce BR725 A1-12"
+          }
+        },
+        {
+          "label": {
+            "en": "Thrust, each engine",
+            "ar": "الدفع لكل محرك"
+          },
+          "value": {
+            "en": "75.2 kN (16,900 lb)",
+            "ar": "75.2 كيلو نيوتن (16,900 رطل)"
+          }
+        },
+        {
+          "label": {
+            "en": "APU",
+            "ar": "وحدة الطاقة المساعدة"
+          },
+          "value": {
+            "en": "Honeywell RE220 (GVI)",
+            "ar": "Honeywell RE220 (GVI)"
+          }
+        },
+        {
+          "label": {
+            "en": "Max demonstrated crosswind",
+            "ar": "أقصى رياح جانبية جرى إثباتها"
+          },
+          "value": {
+            "en": "28 kt",
+            "ar": "28 عقدة"
+          }
+        },
+        {
+          "label": {
+            "en": "Minimum flight crew",
+            "ar": "الحد الأدنى لطاقم القيادة"
+          },
+          "value": {
+            "en": "2 pilots",
+            "ar": "طياران"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gulfstream Aerospace, G650ER technical specifications (product sheet GS1500, February 2022)",
+      "url": "https://assets.gulfstream.aero/downloads/22_464552_G650ER_Product_Sheet_PROD_DAM.pdf",
+      "note": {
+        "en": "Overall length, span and height; finished cabin height, width and length, total interior length, cabin and baggage volumes; 16 windows; BR725 rated take-off thrust; 7,500 nm range at Mach 0.85; take-off distance (SL, ISA, MTOW), initial cruise altitude, basic operating weight with 4 crew, maximum payload and payload with full fuel (weights for Gulfstream's theoretical standard outfitting; real aircraft vary with their interiors); seats, sleeping places and living areas.",
+        "ar": "الطول والامتداد والارتفاع الكلي، وارتفاع المقصورة وعرضها وطولها بعد التجهيز، والطول الداخلي الكلي، وحجما المقصورة وحجرة الأمتعة، والنوافذ الست عشرة، وقوة دفع الإقلاع الاسمية لمحرك BR725، والمدى البالغ 7,500 ميل بحري عند 0.85 ماخ، ومسافة الإقلاع (سطح البحر، ISA، أقصى وزن)، وارتفاع الطيران الأولي، ووزن التشغيل الأساسي مع 4 أفراد طاقم، وأقصى حمولة والحمولة مع امتلاء الوقود (أوزان لتجهيز غلف ستريم القياسي النظري، وتختلف الطائرات الفعلية باختلاف تجهيزاتها الداخلية)، وعدد المقاعد وأماكن النوم ومناطق المعيشة."
+      }
+    },
+    {
+      "title": "EASA, Type-Certificate Data Sheet EASA.IM.A.169, Gulfstream GVI (G650/G650ER), Issue 17, 14 July 2026",
+      "url": "https://www.easa.europa.eu/en/downloads/7278/en",
+      "note": {
+        "en": "Certified span 30.36 m and fuselage length 30.41 m (the app shows Gulfstream's published 30.35 m and 30.40 m); Certified span, fuselage length and width; G650ER weights and fuel capacities (ASC 014); VMO/MMO; maximum altitude; engines and APU; tyres; seating limit; crosswind limits and flight control modes; MAC; certification dates; PlaneView II software levels. It is EASA's validation of FAA type certificate T00015AT.",
+        "ar": "الامتداد المعتمد 30.36 م وطول جسم الطائرة 30.41 م (يعرض التطبيق القيمتين المنشورتين من غلف ستريم 30.35 م و30.40 م)؛ الامتداد وطول جسم الطائرة وعرضه المعتمدة، وأوزان G650ER وسعات الوقود (التعديل ASC 014)، وحدود VMO/MMO، وأقصى ارتفاع، والمحركات ووحدة APU، والإطارات، والحد الأقصى للمقاعد، وحدود الرياح الجانبية وأوضاع التحكم في الطيران، والوتر الديناميكي الهوائي المتوسط، وتواريخ الاعتماد، وإصدارات برمجيات PlaneView II. وهي اعتماد EASA لشهادة الطراز الأمريكية T00015AT."
+      }
+    },
+    {
+      "title": "FAA, Flight Standardization Board Report, Gulfstream GVI (G650/G650ER), Revision 11 (draft)",
+      "url": "https://www.faa.gov/aircraft/draft_docs/fsb/FSBR_GVI_Rev_11_Draft.pdf",
+      "note": {
+        "en": "Fly-by-wire training points, flight control computer behaviour, the two rudder actuators, steer-by-wire nosewheel steering, fan-blade-out handling, forward and aft emergency batteries, auxiliary hydraulic pump, HUD/EFVS and steep approaches.",
+        "ar": "نقاط التدريب الخاصة بالتحكم الرقمي، وسلوك حواسيب التحكم في الطيران، ومشغّلا الدفة، والتوجيه الكهربائي للعجلة الأمامية، والتعامل مع فقدان شفرة المروحة، وبطاريتا الطوارئ الأمامية والخلفية، والمضخة الهيدروليكية المساعدة، وشاشة HUD والرؤية المعززة، والاقتراب الحاد."
+      }
+    },
+    {
+      "title": "Civil Aviation Authority of New Zealand, Type Acceptance Report TAR 13/21B/19, Gulfstream GVI (G650), 2013",
+      "url": "https://avsec.govt.nz/assets/aircraft/type-acceptance-reports/Gulfstream_GVI650.pdf",
+      "note": {
+        "en": "Certification basis: special conditions and findings on fly-by-wire protections, emergency electrical power, lithium-ion batteries, side-facing seats, overwing exits, the electric main door, the Class B baggage compartment, smart air-data probes and oxygen deployment; standard avionics fit.",
+        "ar": "أساس الاعتماد: الشروط الخاصة والنتائج المتعلقة بحمايات التحكم الرقمي، والطاقة الكهربائية للطوارئ، وبطاريات الليثيوم أيون، والمقاعد الجانبية، ومخارج الطوارئ فوق الجناح، والباب الرئيسي الكهربائي، وحجرة الأمتعة من الفئة B، ومجسات بيانات الهواء الذكية، وتشغيل أقنعة الأكسجين، إضافة إلى الإلكترونيات القياسية."
+      }
+    },
+    {
+      "title": "Rolls-Royce, BR725 engine",
+      "url": "https://www.rolls-royce.com/products-and-services/civil-aerospace/business-aviation/br725.aspx",
+      "note": {
+        "en": "Engine architecture (fan, compressor and turbine stages), thrust, the noise, fuel-burn and NOx improvements over the BR710, and the thrust reverser.",
+        "ar": "بنية المحرك (المروحة ومراحل الضاغط والتوربين)، وقوة الدفع، وتحسينات الضجيج واستهلاك الوقود وانبعاثات أكاسيد النيتروجين مقارنة بالمحرك BR710، وعاكس الدفع."
+      }
+    },
+    {
+      "title": "Gulfstream, press release 'Gulfstream G650 receives type certificate' (7 September 2012), as republished by Airframer",
+      "url": "https://www.airframer.com/news/release/18779",
+      "note": {
+        "en": "Cabin altitude at 41,000 and 51,000 ft, unfinished cabin size, the 16 windows, the four 14-inch PlaneView II displays and the dedicated backup flight control computer.",
+        "ar": "ارتفاع المقصورة عند 41,000 و51,000 قدم، وأبعاد المقصورة قبل التجهيز، والنوافذ الست عشرة، وشاشات PlaneView II الأربع مقاس 14 بوصة، والحاسوب الاحتياطي المخصص للتحكم في الطيران."
+      }
+    },
+    {
+      "title": "Gulfstream, press release 'Gulfstream receives FAA production certificate' (December 2012), as republished by Airframer",
+      "url": "https://www.airframer.com/news/release/20119",
+      "note": {
+        "en": "Long-range (Mach 0.85) and high-speed (Mach 0.90) cruise speeds and the maximum cruise speed of Mach 0.925.",
+        "ar": "سرعتا الطيران للمدى البعيد (0.85 ماخ) والسرعة العالية (0.90 ماخ)، وأقصى سرعة طيران البالغة 0.925 ماخ."
+      }
+    },
+    {
+      "title": "Guardian Jet, specification of Gulfstream G650ER S/N 6230 (2017)",
+      "url": "https://www.guardianjet.com/userfiles/files/2017_G650_sn6230(3).pdf",
+      "note": {
+        "en": "A completed interior: the three-zone, 13-seat layout with forward galley, crew rest and lavatories used in the Systems view; avionics fit (HGS-6250 HUD, EVS II, four smart probes).",
+        "ar": "مثال على تجهيز داخلي مكتمل: التخطيط ذو المناطق الثلاث والمقاعد الثلاثة عشر مع المطبخ الأمامي واستراحة الطاقم ودورات المياه، المستخدم في عرض الأنظمة، إضافة إلى الإلكترونيات (شاشة HUD من طراز HGS-6250 ونظام EVS II والمجسات الذكية الأربعة)."
+      }
+    },
+    {
+      "title": "Guardian Jet, specification of Gulfstream G650ER S/N 6437 (2020)",
+      "url": "https://www.guardianjet.com/userfiles/files/2026%2009%2030%20G650ER%206437%20Spec.pdf",
+      "note": {
+        "en": "A second completed interior with four living areas and 19 seats, used for the range of possible layouts.",
+        "ar": "تجهيز داخلي مكتمل آخر بأربع مناطق معيشة و19 مقعداً، استُخدم لبيان تنوّع التخطيطات الممكنة."
+      }
+    },
+    {
+      "title": "Solairus Aviation, Gulfstream G650ER fact sheet (secondary, operator sheet)",
+      "url": "https://www.solairus.aero/wp-content/uploads/2023/03/Gulfstream-G650ER-ISM-Based.pdf",
+      "note": {
+        "en": "Baggage compartment volume (195 cu ft).",
+        "ar": "حجم حجرة الأمتعة (195 قدماً مكعبة)."
+      }
+    },
+    {
+      "title": "Gulfstream, press release 'Gulfstream introduces the new G650ER' (19 May 2014), as republished by Airframer",
+      "url": "https://www.airframer.com/news/release/gulfstream-introduces-the-new-g650er",
+      "note": {
+        "en": "G650ER range of 7,500 nm (13,890 km) at Mach 0.85 and 6,400 nm (11,853 km) at Mach 0.90.",
+        "ar": "مدى G650ER البالغ 7,500 ميل بحري (13,890 كم) عند 0.85 ماخ و6,400 ميل بحري (11,853 كم) عند 0.90 ماخ."
+      }
+    },
+    {
+      "title": "FAA, Master Minimum Equipment List GVI, Revision 6 (draft, 2026)",
+      "url": "https://www.faa.gov/aircraft/draft_docs/mmel/MMEL_GVI_Rev_6a_Draft.pdf",
+      "note": {
+        "en": "Main and emergency batteries, the ram air turbine and their dispatch relief (ATA 24).",
+        "ar": "البطاريات الرئيسية وبطاريات الطوارئ وتوربين الهواء الاحتياطي وإعفاءات التشغيل الخاصة بها (ATA 24)."
+      }
+    },
+    {
+      "title": "Aircraft Maintenance Technology, exterior lighting article (G650 LED navigation and taxi lights)",
+      "url": "https://amt.epubxp.com/i/122613/26",
+      "note": {
+        "en": "G650 LED navigation lights and multi-element LED taxi lights in the nose-gear wheel well.",
+        "ar": "أضواء الملاحة LED في G650 وأضواء السير LED متعددة العناصر في حجرة العجلة الأمامية."
+      }
+    },
+    {
+      "title": "Precise Flight, pulsing HID landing light chosen for the Gulfstream G650 (2009, via Airframer)",
+      "url": "https://www.airframer.com/news/release/precise-flight-pulsing-hid-technology-chosen-for-the-gulfstream-g650",
+      "note": {
+        "en": "Landing light type and power compared with the Q4559 halogen lamp.",
+        "ar": "نوع ضوء الهبوط وقدرته مقارنة بمصباح الهالوجين Q4559."
+      }
+    },
+    {
+      "title": "FAA, Master Minimum Equipment List, Gulfstream GVI (G650/G650ER), Revision 5 draft",
+      "url": "https://www.faa.gov/sites/faa.gov/files/MMEL_GVI_Rev_5_Draft.pdf",
+      "note": {
+        "en": "Fire protection equipment (engine and APU fire detection, smoke detectors, lavatory and galley extinguishers, wing and rack overheat warning) and its dispatch conditions.",
+        "ar": "معدات الحماية من الحريق (كشف حريق المحركين ووحدة الطاقة المساعدة، وكواشف الدخان، وطفايات دورات المياه والمطبخ، وتحذير ارتفاع حرارة الجناحين والرفوف) وشروط التشغيل مع تعطلها."
+      }
+    },
+    {
+      "title": "Code450, Gulfstream large-cabin user's resource: Fire protection system (quoting the G450 AOM and AMM; secondary)",
+      "url": "https://www.code450.com/fire-protection-system",
+      "note": {
+        "en": "Dual-loop engine fire detection, the APU helium-tube detector, two Halon 1301 bottles in the tail compartment with colour-coded outlets.",
+        "ar": "كشف حريق المحركين بحلقتين، وكاشف وحدة الطاقة المساعدة بأنبوب الهيليوم، وأسطوانتا الهالون 1301 في حجرة الذيل بمخارج مميزة بالألوان."
+      }
+    },
+    {
+      "title": "Aerospace Global News, What are the metal sticks on aircraft wings for? (static dischargers; secondary)",
+      "url": "https://aerospaceglobalnews.com/?p=35835",
+      "note": {
+        "en": "About 33 static dischargers on an A320neo and where they are.",
+        "ar": "نحو 33 مفرّغاً للشحنات الساكنة في A320neo ومواضعها."
+      }
+    }
+  ]
+}

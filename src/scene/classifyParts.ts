@@ -32,6 +32,9 @@ interface PreparedVolume {
   mirror: boolean
   /** If set, the volume only applies to these objects of the model. */
   only?: Set<string>
+  /** World-space bounds of the volume (and of its mirror image): a cheap first test before the exact one. */
+  box: THREE.Box3
+  mirrorBox: THREE.Box3 | null
 }
 
 const DEG = Math.PI / 180
@@ -45,16 +48,39 @@ export function volumeMatrix(v: Volume) {
   )
 }
 
+/** World bounds of a unit box (or the ellipsoid inside it) placed by a volume's matrix, slightly padded. */
+function volumeBox(m: THREE.Matrix4, mirrored: boolean) {
+  const box = new THREE.Box3()
+  const p = new THREE.Vector3()
+  for (let i = 0; i < 8; i++) {
+    p.set(i & 1 ? 0.5 : -0.5, i & 2 ? 0.5 : -0.5, i & 4 ? 0.5 : -0.5).applyMatrix4(m)
+    if (mirrored) p.z = -p.z
+    box.expandByPoint(p)
+  }
+  return box.expandByScalar(1e-4)
+}
+
 function prepareVolumes(mapping: Mapping): PreparedVolume[] {
   const out: PreparedVolume[] = []
   for (const e of mapping.entries)
-    for (const v of e.volumes ?? [])
-      out.push({ partId: e.partId, inverse: volumeMatrix(v).invert(), shape: v.shape, mirror: !!v.mirror, only: v.meshes ? new Set(v.meshes) : undefined })
+    for (const v of e.volumes ?? []) {
+      const m = volumeMatrix(v)
+      out.push({
+        partId: e.partId,
+        inverse: m.clone().invert(),
+        shape: v.shape,
+        mirror: !!v.mirror,
+        only: v.meshes ? new Set(v.meshes) : undefined,
+        box: volumeBox(m, false),
+        mirrorBox: v.mirror ? volumeBox(m, true) : null,
+      })
+    }
   return out
 }
 
 const _local = new THREE.Vector3()
 function inside(v: PreparedVolume, p: THREE.Vector3) {
+  if (!v.box.containsPoint(p)) return false
   // Volumes are unit shapes scaled by `size`, so in local space a box is |x|<=0.5.
   _local.copy(p).applyMatrix4(v.inverse)
   if (v.shape === 'box') return Math.abs(_local.x) <= 0.5 && Math.abs(_local.y) <= 0.5 && Math.abs(_local.z) <= 0.5
@@ -65,7 +91,8 @@ const _mirror = new THREE.Vector3()
 export function classifyPoint<T extends string | undefined>(volumes: PreparedVolume[], p: THREE.Vector3, fallback: T): string | T {
   for (const v of volumes) {
     if (inside(v, p)) return v.partId
-    if (v.mirror && inside(v, _mirror.set(p.x, p.y, -p.z))) return v.partId
+    // inside() tests the mirrored point against the volume's own bounds.
+    if (v.mirror && v.mirrorBox!.containsPoint(p) && inside(v, _mirror.set(p.x, p.y, -p.z))) return v.partId
   }
   return fallback
 }
@@ -171,13 +198,17 @@ function cutObject(
   }
   const pos = geo.getAttribute('position')
   const posOffset = slots.find((s) => s.name === 'position')!.offset
+  // Vertices are never modified while cutting (splits make new ones), so triangles can share them.
+  const cache: (CutVertex | undefined)[] = new Array(pos.count)
   const vertexAt = (i: number): CutVertex => {
+    const hit = cache[i]
+    if (hit) return hit
     const d = new Float32Array(stride)
     for (const s of slots) {
       const attr = geo.attributes[s.name]
       for (let c = 0; c < s.size; c++) d[s.offset + c] = attr.getComponent(i, c)
     }
-    return { w: new THREE.Vector3(d[posOffset], d[posOffset + 1], d[posOffset + 2]).applyMatrix4(world), d }
+    return (cache[i] = { w: new THREE.Vector3(d[posOffset], d[posOffset + 1], d[posOffset + 2]).applyMatrix4(world), d })
   }
 
   let remaining: Polygon[] = []
@@ -201,18 +232,36 @@ function cutObject(
   for (const v of targeted)
     for (const mirrored of v.mirror ? [false, true] : [false]) {
       const toLocal = (w: THREE.Vector3, o: THREE.Vector3) => o.set(w.x, w.y, mirrored ? -w.z : w.z).applyMatrix4(v.inverse)
+      // Only polygons whose bounds touch the volume's can be cut or claimed by it; the rest pass straight on.
+      const vb = mirrored ? v.mirrorBox! : v.box
+      const near: Polygon[] = []
+      const far: Polygon[] = []
+      for (const poly of remaining) {
+        let x0 = Infinity, y0 = Infinity, z0 = Infinity, x1 = -Infinity, y1 = -Infinity, z1 = -Infinity
+        for (const p of poly) {
+          const w = p.w
+          if (w.x < x0) x0 = w.x
+          if (w.x > x1) x1 = w.x
+          if (w.y < y0) y0 = w.y
+          if (w.y > y1) y1 = w.y
+          if (w.z < z0) z0 = w.z
+          if (w.z > z1) z1 = w.z
+        }
+        const touches = x1 >= vb.min.x && x0 <= vb.max.x && y1 >= vb.min.y && y0 <= vb.max.y && z1 >= vb.min.z && z0 <= vb.max.z
+        ;(touches ? near : far).push(poly)
+      }
+      if (!near.length) continue
       if (v.shape === 'box') {
-        const r = cutByBox(remaining, toLocal)
+        const r = cutByBox(near, toLocal)
         emit(v.partId, r.inner)
-        remaining = r.outer
+        remaining = far.concat(r.outer)
       } else {
         // Ellipsoids are not cut: whole triangles go by their centre.
-        const keep: Polygon[] = []
-        for (const poly of remaining) {
+        for (const poly of near) {
           if (toLocal(polygonCentre(poly, centre), _local).lengthSq() <= 0.25) emit(v.partId, [poly])
-          else keep.push(poly)
+          else far.push(poly)
         }
-        remaining = keep
+        remaining = far
       }
     }
   for (const poly of remaining) emit(rest(polygonCentre(poly, centre)), [poly])

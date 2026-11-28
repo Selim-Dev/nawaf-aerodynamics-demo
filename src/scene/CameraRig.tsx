@@ -10,6 +10,38 @@ import { boundsFor, sceneRegistry } from './registry'
 const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
 
 /**
+ * Distance along `dir` (target to camera) at which every given point fits the
+ * view: each point must lie inside the frustum, so its sideways and vertical
+ * offsets limit how close the camera may come.
+ */
+export function fitDistance(points: THREE.Vector3[], center: THREE.Vector3, dir: THREE.Vector3, fov: number, aspect: number) {
+  const forward = dir.clone().negate()
+  const right = new THREE.Vector3().crossVectors(forward, new THREE.Vector3(0, 1, 0)).normalize()
+  const up = new THREE.Vector3().crossVectors(right, forward).normalize()
+  const tanV = Math.tan(THREE.MathUtils.degToRad(fov) / 2)
+  const tanH = tanV * aspect
+  const p = new THREE.Vector3()
+  let d = 0
+  for (const q of points) {
+    p.copy(q).sub(center)
+    const z = p.dot(dir)
+    d = Math.max(d, z + Math.abs(p.dot(right)) / tanH, z + Math.abs(p.dot(up)) / tanV)
+  }
+  return d
+}
+
+/** Corners of every exterior part's box: a much tighter outline of an aircraft than one overall box or sphere. */
+function partCorners() {
+  const pts: THREE.Vector3[] = []
+  for (const id of sceneRegistry.skin.keys()) {
+    const b = sceneRegistry.bounds.get(id)
+    if (!b || b.isEmpty()) continue
+    for (let i = 0; i < 8; i++) pts.push(new THREE.Vector3(i & 1 ? b.max.x : b.min.x, i & 2 ? b.max.y : b.min.y, i & 4 ? b.max.z : b.min.z))
+  }
+  return pts
+}
+
+/**
  * Orbit / zoom / pan, plus "fly to part" and "reset view" driven by the store.
  * The default view keeps the direction from aircraft.json but sets the
  * distance so the whole aircraft fits the canvas, whatever its shape.
@@ -20,6 +52,8 @@ const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').ma
 export function CameraRig({ aircraft }: { aircraft: Aircraft }) {
   const ref = useRef<CameraControls>(null)
   const focus = useStore((s) => s.focus)
+  const overModel = useStore((s) => !!s.hovered)
+  const inspecting = useStore((s) => s.debugColors || s.debugMeshes || s.authorMode !== 'off')
   const version = useStore((s) => s.sceneVersion)
   const phase = useUi((s) => s.phase)
   const rtl = useStore((s) => s.lang === 'ar')
@@ -30,22 +64,20 @@ export function CameraRig({ aircraft }: { aircraft: Aircraft }) {
   const intro = useRef({ time: 0, azimuth: 0, polar: 0 })
   const settle = useRef(0)
 
+  // Zoom limits and the closest focus follow the aircraft's size (16.7 m AW139 to 73.9 m 777).
+  const extent = Math.max(aircraft.dimensions.length, aircraft.dimensions.span)
+
   const homeView = useCallback(() => {
     const cam = ref.current?.camera as THREE.PerspectiveCamera | undefined
-    const box = new THREE.Box3()
-    for (const meshes of sceneRegistry.skin.values()) for (const m of meshes) {
-      const b = sceneRegistry.bounds.get(m.userData.partId)
-      if (b) box.union(b)
-    }
+    const corners = partCorners()
     const { position, target } = aircraft.camera
-    if (!cam || box.isEmpty()) return { pos: new THREE.Vector3(...position), target: new THREE.Vector3(...target) }
-    const sphere = box.getBoundingSphere(new THREE.Sphere())
+    if (!cam || !corners.length) return { pos: new THREE.Vector3(...position), target: new THREE.Vector3(...target) }
+    const box = new THREE.Box3().setFromPoints(corners)
+    const center = box.getCenter(new THREE.Vector3())
     const dir = new THREE.Vector3(...position).sub(new THREE.Vector3(...target)).normalize()
-    const vFov = THREE.MathUtils.degToRad(cam.fov) / 2
-    const hFov = Math.atan(Math.tan(vFov) * cam.aspect)
-    // The bounding sphere is generous for a long, flat shape like an airliner, so fit to ~70% of it.
-    const dist = (sphere.radius * 0.7) / Math.sin(Math.min(vFov, hFov))
-    return { pos: sphere.center.clone().addScaledVector(dir, dist), target: sphere.center.clone() }
+    // A little breathing room around the outline.
+    const dist = fitDistance(corners, center, dir, cam.fov, cam.aspect) * 1.05
+    return { pos: center.clone().addScaledVector(dir, dist), target: center }
   }, [aircraft])
 
   /**
@@ -130,10 +162,15 @@ export function CameraRig({ aircraft }: { aircraft: Aircraft }) {
     const box = boundsFor(focus.partId, useStore.getState().level === 'systems')
     if (!box || box.isEmpty()) return
     const sphere = box.getBoundingSphere(new THREE.Sphere())
-    sphere.radius = Math.max(sphere.radius * 1.7, 3.6)
+    sphere.radius = Math.max(sphere.radius * 1.7, 1.6 + extent * 0.05)
     atHome.current = false
+    // A part clearly on one side (a starboard exit, the right engine) is looked at from its own side;
+    // otherwise the fuselage would stand between it and the camera.
+    const side = Math.abs(sphere.center.z) > 0.35 ? Math.sign(sphere.center.z) : 0
+    const target = c.getTarget(new THREE.Vector3())
+    if (side && Math.sign(c.camera.position.z - target.z) !== side) void c.rotateAzimuthTo(Math.PI - c.azimuthAngle, true)
     void c.fitToSphere(sphere, true)
-  }, [focus, goHome])
+  }, [focus, goHome, extent])
 
   // The slow sway on the opening screen.
   useFrame((_, dt) => {
@@ -152,11 +189,14 @@ export function CameraRig({ aircraft }: { aircraft: Aircraft }) {
     <CameraControls
       ref={ref}
       makeDefault
-      minDistance={2.5}
-      maxDistance={110}
-      maxPolarAngle={Math.PI * 0.54}
+      minDistance={Math.max(1.2, extent * 0.05)}
+      maxDistance={Math.max(110, extent * 3.2)}
+      // Learners stay above the floor; the debug and authoring views may look at the belly from below.
+      maxPolarAngle={inspecting ? Math.PI : Math.PI * 0.54}
       smoothTime={0.35}
-      dollyToCursor
+      // Zoom towards the cursor only when it is on the aircraft; over empty sky or floor it would
+      // drag the view away from the aircraft, so the wheel then zooms on the current target.
+      dollyToCursor={overModel}
       onControlStart={moved}
       onControl={moved}
     />

@@ -6,7 +6,7 @@
  * component needs to know that sound exists.
  */
 import { create } from 'zustand'
-import { getAircraft, internalSystems } from '../data/aircraft'
+import { internalSystems, peekAircraftData } from '../data/aircraft'
 import { useStore } from '../store'
 import { useUi } from '../ui/uiStore'
 import { engine, renderPreview, type Sfx } from './engine'
@@ -62,8 +62,8 @@ export const useSound = create<SoundState>((set, get) => ({
     const enabled = !get().enabled
     set({ enabled })
     engine.setEnabled(enabled)
-    // On the opening screen the switch only records the choice; the music begins when Start is pressed.
-    if (enabled && useUi.getState().phase === 'explore') get().unlock()
+    // On an opening screen the switch only records the choice; the music begins when Start is pressed.
+    if (enabled && !useUi.getState().awaitingStart) get().unlock()
     save(get())
   },
   setMusic: (music) => {
@@ -96,9 +96,9 @@ export function initSoundscape() {
   if (wired) return
   wired = true
 
-  // Without the opening screen there is no Start button, so the first click or key press starts audio.
+  // Without an opening screen there is no Start button, so the first click or key press starts audio.
   const firstGesture = () => {
-    if (useUi.getState().phase !== 'explore') return
+    if (useUi.getState().awaitingStart) return
     useSound.getState().unlock()
     if (engine.ready || !useSound.getState().enabled) {
       window.removeEventListener('pointerdown', firstGesture, true)
@@ -118,7 +118,8 @@ export function initSoundscape() {
     if (s.activeSystem !== p.activeSystem) {
       // Entering the Systems view picks the first system automatically; the scan sound covers that.
       if (s.activeSystem && performance.now() - levelChangedAt > 400) {
-        const index = internalSystems(getAircraft(s.aircraftId)).findIndex((x) => x.id === s.activeSystem)
+        const data = peekAircraftData(s.aircraftId)
+        const index = data ? internalSystems(data).findIndex((x) => x.id === s.activeSystem) : 0
         playSound('system', Math.max(0, index))
       }
       return
@@ -131,7 +132,8 @@ export function initSoundscape() {
   })
 
   useUi.subscribe((s, p) => {
-    if (s.phase !== p.phase && s.phase === 'explore') playSound('start')
+    if (s.phase !== p.phase && s.phase === 'explore' && s.introMode === 'gate') playSound('start')
+    else if (s.phase !== p.phase && s.phase === 'explore') playSound('whoosh')
     else if (s.backdrop !== p.backdrop) playSound('whoosh')
     else if (s.sideOpen !== p.sideOpen || s.panelOpen !== p.panelOpen) playSound('toggle')
   })

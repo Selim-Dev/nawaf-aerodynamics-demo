@@ -1,0 +1,2859 @@
+{
+  "parts": [
+    {
+      "id": "nose",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Nose compartment",
+        "ar": "حجرة المقدمة (Nose)"
+      },
+      "short": {
+        "en": "'The equipment bay at the front of the fuselage, ahead of the windshield.' | nose.location.en → 'Front of the fuselage, below and ahead of the windshield' | cockpit.short.en → 'The flight deck, with large windshields plus roof and chin windows for a clear view when hovering and landing.' | horizontal-stabilizer.details.en[0]: 'Its airfoil is cambered' → 'Its aerofoil is cambered'.",
+        "ar": "حجرة المعدات في مقدمة جسم المروحية، أمام الزجاج الأمامي."
+      },
+      "details": {
+        "en": [
+          "The AW139 has been built with two nose lengths. Early aircraft, like this model, have the short nose; production then moved to a long nose, which makes the fuselage 13.73 m long instead of 13.53 m (EASA type-certificate data sheet).",
+          "On long-nose aircraft the two modular avionics units (MAU) of the Honeywell Primus Epic system are installed in this compartment. On short-nose aircraft they sit either side of the baggage compartment behind the cabin, which is where the Systems view shows them."
+        ],
+        "ar": [
+          "صُنعت AW139 بطولين مختلفين للمقدمة؛ فالمروحيات الأولى، ومنها هذا النموذج، ذات مقدمة قصيرة، ثم انتقل الإنتاج إلى مقدمة طويلة يصبح معها طول جسم المروحية 13.73 متر بدلاً من 13.53 متر (وفق صحيفة بيانات شهادة الطراز الصادرة عن EASA).",
+          "في المروحيات ذات المقدمة الطويلة تُركَّب في هذه الحجرة وحدتا إلكترونيات الطيران المعياريتان (MAU) لنظام Honeywell Primus Epic، أما في المروحيات ذات المقدمة القصيرة فتُركَّبان على جانبي حجرة الأمتعة خلف المقصورة، وهناك يظهرهما عرض الأنظمة."
+        ]
+      },
+      "location": {
+        "en": "Front of the fuselage, below and ahead of the windshield",
+        "ar": "مقدمة جسم المروحية، أسفل الزجاج الأمامي وأمامه"
+      }
+    },
+    {
+      "id": "air-data-probes",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Pitot probes",
+        "ar": "أنبوبا بيتو (Pitot Probes)"
+      },
+      "short": {
+        "en": "Two heated pitot probes on the upper nose, one on each side.",
+        "ar": "أنبوبا بيتو مسخّنان أعلى المقدمة، واحد في كل جانب."
+      },
+      "details": {
+        "en": [
+          "The AW139 has two pitot probes on the nose, one on each side, so each pilot's airspeed has its own source; ground-test adapters for the type are sold in pairs to fit both probe locations. Each probe faces into the airflow and measures its total pressure; together with the static pressure ports this gives airspeed and altitude for the displays and the four-axis autopilot.",
+          "The probes are electrically heated so that ice cannot block them, which matters for the ice protection kits that clear the AW139 for flight in icing. The FlightGear model this view is built from has no probes, so they were added from photographs; their exact position is approximate."
+        ],
+        "ar": [
+          "تحمل AW139 أنبوبي بيتو على المقدمة، واحداً في كل جانب، فيكون لمؤشر السرعة الجوية لكل طيار مصدره الخاص، وتُباع مهايئات الاختبار الأرضي لهذا الطراز أزواجاً لتناسب موضعي الأنبوبين. ويواجه كل أنبوب تيار الهواء ويقيس ضغطه الكلي، ومع فتحات الضغط الساكن يعطي السرعة الجوية والارتفاع لشاشات العرض وللطيار الآلي رباعي المحاور.",
+          "وتُسخَّن الأنابيب كهربائياً حتى لا يسدّها الجليد، وهو أمر أساسي لمجموعات الحماية من الجليد التي تجيز لـAW139 الطيران في ظروف التجمد. ولا يحتوي نموذج FlightGear الذي بُني منه هذا العرض على هذين الأنبوبين، فأضيفا استناداً إلى الصور، وموضعهما الدقيق تقريبي."
+        ]
+      },
+      "location": {
+        "en": "Upper nose, either side, ahead of the windshield",
+        "ar": "أعلى المقدمة على الجانبين، أمام الزجاج الأمامي"
+      }
+    },
+    {
+      "id": "cockpit",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Cockpit",
+        "ar": "قمرة القيادة (Cockpit)"
+      },
+      "short": {
+        "en": "The flight deck, with large windshields plus roof and chin windows for a clear view when hovering and landing.",
+        "ar": "مقصورة القيادة، بزجاج أمامي واسع ونوافذ في السقف وأسفل المقدمة تمنح رؤية واضحة أثناء التحويم والهبوط."
+      },
+      "details": {
+        "en": [
+          "The AW139 was designed for two pilots but is certified for one pilot in day VFR. One pilot may also fly at night under VFR when a traffic advisory system (TCAS), the quick-reference handbook and its holder are fitted, and under IFR when a flight director, the quick-reference handbook and its holder are fitted; otherwise two pilots are needed, and IFR flight in icing conditions always needs two (EASA).",
+          "The Honeywell Primus Epic integrated avionics show flight, navigation and system data on four large displays, a primary flight display and a multifunction display for each pilot; a fifth centre display is optional. The Phase 8 standard adds synthetic vision and keeps the RNP 0.3 approach capability introduced with Phase 7."
+        ],
+        "ar": [
+          "صُممت AW139 لطيارَين، لكنها معتمدة للطيران بطيار واحد نهاراً وفق قواعد الطيران المرئي (VFR)، ويُسمح بطيار واحد ليلاً وفق VFR عند تركيب نظام التنبيه المروري (TCAS) ودليل المرجع السريع وحامله، ووفق قواعد الطيران الآلي (IFR) عند تركيب موجّه الطيران (Flight Director) ودليل المرجع السريع وحامله، وإلا فيلزم طياران، كما يلزم طياران دائماً للطيران وفق IFR في ظروف التجمد (وفق EASA).",
+          "تعرض إلكترونيات الطيران المتكاملة Honeywell Primus Epic بيانات الطيران والملاحة والأنظمة على أربع شاشات كبيرة، شاشة طيران رئيسية (PFD) وشاشة متعددة الوظائف (MFD) لكل طيار، مع شاشة خامسة وسطى اختيارية، ويضيف معيار Phase 8 الرؤية الاصطناعية (Synthetic Vision) مع الإبقاء على قدرة الاقتراب بدقة RNP 0.3 التي قُدّمت مع Phase 7."
+        ]
+      },
+      "location": {
+        "en": "Front of the fuselage, behind the nose compartment",
+        "ar": "مقدمة جسم المروحية، خلف حجرة المقدمة"
+      }
+    },
+    {
+      "id": "fuselage",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Fuselage",
+        "ar": "جسم المروحية (Fuselage)"
+      },
+      "short": {
+        "en": "The main body: cockpit, passenger cabin and baggage compartment, with the upper deck on its roof.",
+        "ar": "الجسم الرئيسي الذي يضم قمرة القيادة ومقصورة الركاب وحجرة الأمتعة، ويحمل على سقفه السطح العلوي."
+      },
+      "details": {
+        "en": [
+          "The fuselage is 13.53 m long with the short nose and 2.26 m wide (EASA). Its structure, landing gear and seats are designed to absorb energy in a crash, to the JAR/FAR 29 standards for transport-category helicopters.",
+          "Behind the 8 m³ cabin is a 3.4 m³ baggage compartment. The roof is the upper deck: it carries the main gearbox and the two engines side by side under their cowlings."
+        ],
+        "ar": [
+          "يبلغ طول جسم المروحية 13.53 متر بالمقدمة القصيرة وعرضه 2.26 متر (وفق EASA)، وقد صُمم هيكله وعجلات الهبوط والمقاعد لامتصاص الطاقة عند الاصطدام وفق معايير JAR/FAR 29 لمروحيات فئة النقل.",
+          "تقع خلف المقصورة البالغ حجمها 8 أمتار مكعبة حجرةٌ للأمتعة حجمها 3.4 متر مكعب، أما السقف فهو السطح العلوي الذي يحمل علبة التروس الرئيسية والمحركين متجاورين تحت أغطيتهما."
+        ]
+      }
+    },
+    {
+      "id": "exterior-lights",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Exterior lights",
+        "ar": "الأضواء الخارجية (Exterior Lights)"
+      },
+      "short": {
+        "en": "Landing, position, anti-collision and emergency lights, with searchlights as options.",
+        "ar": "أضواء الهبوط والموقع ومنع التصادم والطوارئ، مع كشافات بحث اختيارية."
+      },
+      "details": {
+        "en": [
+          "Leonardo's standard specification lists two retractable, rotating landing and taxi lights, two external emergency landing lights on the front of the sponsons, three navigation lights and an anti-collision light. Strobe lights on the stabiliser winglets, one or two secondary landing lights (searchlights), a separate search light and a hoist light are options listed in the FAA MMEL.",
+          "For night-vision-goggle operations EASA requires the NVIS-compatible lighting kit. Offshore aircraft also carry the Helicopter Emergency Egress Lighting System (HEELS), which marks the exits for an evacuation after a ditching or capsize."
+        ],
+        "ar": [
+          "تذكر المواصفات القياسية لليوناردو ضوأين قابلين للسحب والدوران للهبوط والسير على الأرض، وضوأي هبوط طارئ خارجيين في مقدمة الحاضنتين الجانبيتين، وثلاثة أضواء ملاحة وضوءاً لمنع التصادم. أما الأضواء الوامضة على الجنيحات الطرفية للمثبت الأفقي، وضوء الهبوط الثانوي الواحد أو الاثنان (الكشافات)، وكشاف البحث المنفصل، ومصباح الرافعة، فهي خيارات تذكرها قائمة الحد الأدنى من المعدات الصادرة عن FAA.",
+          "ولعمليات نظارات الرؤية الليلية تشترط EASA تركيب مجموعة الإضاءة المتوافقة مع أنظمة الرؤية الليلية (NVIS). كما تحمل طائرات العمليات البحرية نظام إضاءة مخارج الطوارئ (HEELS) الذي يحدد المخارج للإخلاء بعد الهبوط على الماء أو الانقلاب."
+        ]
+      },
+      "location": {
+        "en": "Sponson fronts, stabiliser tips and top of the fin",
+        "ar": "مقدمة الحاضنتين الجانبيتين وطرفا المثبت الأفقي وأعلى الزعنفة"
+      }
+    },
+    {
+      "id": "gearbox-fairing",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Main gearbox fairing",
+        "ar": "غطاء علبة التروس الرئيسية (MGB Fairing)"
+      },
+      "short": {
+        "en": "The cowling over the main gearbox at the front of the upper deck, around the rotor mast.",
+        "ar": "الغطاء الذي يكسو علبة التروس الرئيسية في مقدمة السطح العلوي، حول عمود الدوّار."
+      },
+      "details": {
+        "en": [
+          "It covers the main gearbox and its oil cooler. The fairing is open at the top around the mast, and the gearbox oil cooler draws its cooling air from there.",
+          "Underneath, the gearbox is attached to the airframe by strut rods and an anti-torque beam, which carry the rotor's lift and torque into the fuselage. Leonardo's standard specification lists a forward cowling that slides forward for access."
+        ],
+        "ar": [
+          "يغطي علبة التروس الرئيسية ومبرّد زيتها، والغطاء مفتوح من الأعلى حول عمود الدوّار، ومن هذه الفتحة يسحب مبرّد زيت علبة التروس هواء التبريد.",
+          "وتحته تُثبَّت علبة التروس بالهيكل بقضبان دعم وعارضة مضادة للعزم (Anti-torque Beam)، تنقل قوة رفع الدوّار وعزمه إلى جسم المروحية، وتذكر مواصفات ليوناردو القياسية غطاءً أمامياً ينزلق إلى الأمام لإتاحة الوصول."
+        ]
+      },
+      "location": {
+        "en": "Front of the upper deck, around the rotor mast",
+        "ar": "مقدمة السطح العلوي، حول عمود الدوّار"
+      }
+    },
+    {
+      "id": "main-rotor",
+      "kind": "exterior",
+      "system": "rotors",
+      "name": {
+        "en": "Main rotor",
+        "ar": "الدوّار الرئيسي (Main Rotor)"
+      },
+      "short": {
+        "en": "Five composite blades on a fully articulated hub; the 13.80 m rotor lifts, propels and steers the helicopter.",
+        "ar": "خمس شفرات من المواد المركّبة على صُرّة مفصلية بالكامل، ويولّد الدوّار البالغ قطره 13.80 متر الرفعَ والدفع ويوجّه المروحية."
+      },
+      "details": {
+        "en": [
+          "Each blade is held by an elastomeric bearing that lets it change pitch, flap and lead-lag, with a damper between the hub and the pitch horn and limiters that stop excessive flapping. The head is bolted to the mast with 12 bolts, and the blade tips have nickel-cobalt erosion shields.",
+          "Seen from above the rotor turns anticlockwise, at about 296 rpm at 100% rotor speed (NR), a figure worked out from the 24.7 Hz blade-passing frequency that the NTSB gives for the five blades. NR is kept between 98 and 101% in powered flight; for Category A take-offs and landings below 90 kt and for hoist or cargo-hook work the crew selects 102%, and NR may then run up to 103% (EASA's cautionary range of 101 to 103%). The blade tips clear the ground by 3.01 m."
+        ],
+        "ar": [
+          "تُثبَّت كل شفرة بمحمل مطاطي مرن (Elastomeric Bearing) يسمح لها بتغيير الخطوة والخفقان (Flapping) والتقدم والتأخر (Lead-lag)، مع مخمّد بين الصُّرة وذراع الخطوة ومحددات تمنع الخفقان الزائد، ويُربط رأس الدوّار بالعمود بـ 12 برغياً، وتحمي أطرافَ الشفرات دروعٌ من سبيكة النيكل والكوبالت ضد التآكل.",
+          "يدور الدوّار عكس اتجاه عقارب الساعة عند النظر إليه من الأعلى، بنحو 296 دورة في الدقيقة عند سرعة الدوّار 100% (NR)، وهو رقم محسوب من تردد مرور الشفرات الخمس البالغ 24.7 هرتز الذي يذكره المجلس الوطني الأمريكي لسلامة النقل (NTSB). وتُحفظ هذه السرعة بين 98 و101% أثناء الطيران بالقدرة، أما في الإقلاع والهبوط من الفئة A تحت سرعة 90 عقدة وفي أعمال الرافعة والخطاف فيختار الطاقم 102%، ويُسمح عندئذٍ بأن تصل السرعة إلى 103% (نطاق التنبيه الذي تعتمده EASA بين 101 و103%). ويرتفع طرف الشفرة عن الأرض 3.01 متر."
+        ]
+      },
+      "location": {
+        "en": "Above the upper deck, on the main gearbox mast",
+        "ar": "فوق السطح العلوي، على عمود علبة التروس الرئيسية"
+      }
+    },
+    {
+      "id": "swashplate",
+      "kind": "exterior",
+      "system": "rotors",
+      "name": {
+        "en": "Swashplate and control rods",
+        "ar": "الصفيحة المتأرجحة (Swashplate) وقضبان التحكم"
+      },
+      "short": {
+        "en": "Turns the pilots' cyclic and collective inputs into pitch changes on the spinning blades.",
+        "ar": "تحوّل حركات الطيارين بعصا التحكم الدوري (Cyclic) وذراع الخطوة الجماعية (Collective) إلى تغييرات في خطوة الشفرات الدوّارة."
+      },
+      "details": {
+        "en": [
+          "Three dual hydraulic servo actuators push on the stationary swashplate. A duplex bearing joins it to the rotating swashplate, which turns with the rotor and moves a pitch link to each blade's pitch horn; scissor links keep the two plates in step with the airframe and with the rotor.",
+          "Raising or lowering the whole plate (collective) changes the pitch of all five blades together. Tilting it (cyclic) changes each blade's pitch as it goes round, so the rotor disc tilts and the helicopter moves that way. The certified blade travel is 16° forward and 10° aft in longitudinal cyclic, and 9° either way laterally."
+        ],
+        "ar": [
+          "تدفع ثلاثة مشغّلات هيدروليكية مؤازرة مزدوجة (Servo Actuators) الصفيحةَ الثابتة، ويربطها محمل مزدوج (Duplex Bearing) بالصفيحة الدوّارة التي تدور مع الدوّار وتحرّك قضيب خطوة (Pitch Link) متصلاً بذراع خطوة كل شفرة، بينما تُبقي وصلات مقصّية (Scissors) الصفيحتين متوافقتين مع الهيكل ومع الدوّار.",
+          "رفع الصفيحة كلها أو خفضها (التحكم الجماعي) يغيّر خطوة الشفرات الخمس معاً، أما إمالتها (التحكم الدوري) فتغيّر خطوة كل شفرة أثناء دورانها، فيميل قرص الدوّار وتتحرك المروحية في ذلك الاتجاه. ويبلغ مدى حركة الشفرات المعتمد 16 درجة للأمام و10 درجات للخلف في التحكم الدوري الطولي، و9 درجات لكل جانب في التحكم الجانبي."
+        ]
+      },
+      "location": {
+        "en": "Around the rotor mast, below the rotor head",
+        "ar": "حول عمود الدوّار، أسفل رأس الدوّار"
+      }
+    },
+    {
+      "id": "tail-rotor",
+      "kind": "exterior",
+      "system": "rotors",
+      "name": {
+        "en": "Tail rotor",
+        "ar": "الدوّار الذيلي (Tail Rotor)"
+      },
+      "short": {
+        "en": "Four-blade anti-torque rotor, 2.70 m in diameter, on the right side of the fin.",
+        "ar": "دوّار مضاد للعزم بأربع شفرات وقطر 2.70 متر، على الجانب الأيمن من الزعنفة."
+      },
+      "details": {
+        "en": [
+          "Because the main rotor turns anticlockwise, its torque swings the nose to the right; the tail rotor's thrust holds the tail against it, and the pedals change its blade pitch to turn the helicopter. The rotor is fully articulated: each glass-fibre blade sits on a spherical elastomeric bearing with an elastomeric damper and has a nickel erosion strip on its leading edge.",
+          "The disc is tilted by about 15°, so part of its thrust lifts the tail. Blade pitch is set by a hydraulic actuator on the tail gearbox, whose control shaft runs through the hollow rotor drive shaft to a spider and pitch links. Seen from the right, the blades turn anticlockwise; the tips clear the ground by 2.34 m."
+        ],
+        "ar": [
+          "لأن الدوّار الرئيسي يدور عكس عقارب الساعة فإن عزمه يدير مقدمة المروحية نحو اليمين، فيقاومه دفع الدوّار الذيلي، وتغيّر الدواسات خطوة شفراته لتوجيه المروحية. والدوّار مفصلي بالكامل، إذ تُركَّب كل شفرة من الألياف الزجاجية على محمل مطاطي كروي مع مخمّد مطاطي، ويحمي حافتها الأمامية شريط من النيكل ضد التآكل.",
+          "يميل قرص الدوّار بنحو 15 درجة، فيرفع جزءٌ من دفعه الذيلَ إلى الأعلى. ويضبط خطوة الشفرات مشغّل هيدروليكي مثبت على علبة تروس الذيل، يمر عمود تحكمه داخل عمود الإدارة المجوّف ليصل إلى العنكبوت (Spider) وقضبان الخطوة. وتدور الشفرات عكس عقارب الساعة عند النظر إليها من اليمين، ويرتفع طرفها عن الأرض 2.34 متر."
+        ]
+      },
+      "location": {
+        "en": "Right side of the top of the fin",
+        "ar": "الجانب الأيمن من أعلى الزعنفة"
+      }
+    },
+    {
+      "id": "engine-1",
+      "kind": "exterior",
+      "system": "powerplant",
+      "name": {
+        "en": "Engine 1 (left)",
+        "ar": "المحرك رقم 1 (الأيسر)"
+      },
+      "short": {
+        "en": "Pratt & Whitney Canada PT6C-67C turboshaft, the left of two engines side by side on the upper deck.",
+        "ar": "محرك عمود توربيني (Turboshaft) من طراز Pratt & Whitney Canada PT6C-67C، وهو الأيسر من محركين متجاورين على السطح العلوي."
+      },
+      "details": {
+        "en": [
+          "The PT6C-67C is a free-turbine turboshaft: four axial compressor stages and a centrifugal stage, a reverse-flow annular combustor, a single-stage gas-generator turbine and a two-stage power turbine whose shaft drives forward into the main gearbox. It is 1.50 m long and 0.57 m in diameter, and weighs 205 kg dry.",
+          "An electronic engine control (EEC, which Leonardo calls FADEC) meters the fuel, with a manual back-up mode the crew controls with switches on the collective lever. EASA rates the PT6C-67C at 861 kW for take-off and 1,217 kW for 2½ minutes with one engine inoperative; the PT6C-67C1, which the AW139 type certificate also allows, has the same one-engine rating but 920 kW for take-off. On the AW139 the main gearbox accepts up to 820 kW from each engine for take-off.",
+          "The installed limits come from the AW139 type certificate: at take-off power (5 minutes) 373 N·m torque, 775 °C ITT and 39,100 rpm gas-generator speed (NG); for 2½ minutes with one engine inoperative 542 N·m, 835 °C and 40,500 rpm; at maximum continuous power 339 N·m, 735 °C and 38,200 rpm. The power turbine runs at 21,000 rpm, or up to 21,420 rpm for Category A operations below 90 kt and for hoist and cargo-hook work."
+        ],
+        "ar": [
+          "المحرك PT6C-67C محرك عمود توربيني ذو توربين حر: ضاغط بأربع مراحل محورية ومرحلة طاردة مركزية، وغرفة احتراق حلقية عكسية التدفق، وتوربين مولّد غاز بمرحلة واحدة، وتوربين قدرة بمرحلتين يمتد عموده إلى الأمام ليدير علبة التروس الرئيسية. يبلغ طوله 1.50 متر وقطره 0.57 متر ووزنه الجاف 205 كيلوغرامات.",
+          "يتحكم حاسوب إلكتروني للمحرك (EEC، تسميه ليوناردو FADEC) في كمية الوقود، مع وضع احتياطي يدوي يتحكم فيه الطاقم بمفاتيح على ذراع الخطوة الجماعية. وتعتمد EASA للمحرك PT6C-67C قدرة 861 كيلوواط للإقلاع و1,217 كيلوواط لمدة دقيقتين ونصف عند تعطل المحرك الآخر، أما المحرك PT6C-67C1 الذي تجيزه شهادة طراز AW139 أيضاً فله القدرة نفسها عند تعطل المحرك الآخر و920 كيلوواط للإقلاع. وتقبل علبة التروس الرئيسية في AW139 حتى 820 كيلوواط من كل محرك عند الإقلاع.",
+          "أما الحدود التشغيلية للمحرك المركّب فمصدرها شهادة طراز AW139: عند قدرة الإقلاع (5 دقائق) عزم 373 نيوتن·متر ودرجة حرارة بين التوربينين (ITT) تبلغ 775 درجة مئوية وسرعة مولد الغاز (NG) تبلغ 39,100 دورة في الدقيقة؛ ولمدة دقيقتين ونصف عند تعطل محرك 542 نيوتن·متر و835 درجة مئوية و40,500 دورة في الدقيقة؛ وعند القدرة القصوى المستمرة 339 نيوتن·متر و735 درجة مئوية و38,200 دورة في الدقيقة. ويدور التوربين الحر بسرعة 21,000 دورة في الدقيقة، أو حتى 21,420 دورة في الدقيقة في عمليات الفئة A دون 90 عقدة وفي أعمال الرافعة وخطاف الحمولة."
+        ]
+      },
+      "location": {
+        "en": "Upper deck, left side, behind the main gearbox",
+        "ar": "السطح العلوي، الجانب الأيسر، خلف علبة التروس الرئيسية"
+      }
+    },
+    {
+      "id": "engine-2",
+      "kind": "exterior",
+      "system": "powerplant",
+      "name": {
+        "en": "Engine 2 (right)",
+        "ar": "المحرك رقم 2 (الأيمن)"
+      },
+      "short": {
+        "en": "The right-hand PT6C-67C, identical to engine 1.",
+        "ar": "المحرك الأيمن من طراز PT6C-67C، وهو مطابق للمحرك رقم 1."
+      },
+      "details": {
+        "en": [
+          "The two engines are independent: each has its own fuel supply, its own electronic control and its own input into the main gearbox through a freewheel unit, so a failed engine cannot hold back the rotor or the other engine.",
+          "Each engine bay is a designated fire zone with fire detection, and two extinguisher bottles can each be discharged into either engine. With one engine out, the other delivers its one-engine-inoperative (OEI) power, which gives the AW139 its Category A performance: after an engine failure it can either land back or safely continue the take-off.",
+          "If an engine's electronic control fails, the engine reverts to the manual back-up mode: fuel flow is held constant, the pilot adjusts it with the engine trim switches at the tip of the collective, and an overspeed function limits fuel when the power turbine exceeds 111% (JTSB). The crew selects 100% or 102% rotor speed with an RPM select switch; the FAA MMEL gives dispatch conditions for that switch failed in either position."
+        ],
+        "ar": [
+          "المحركان مستقلان؛ فلكل منهما إمداد وقود خاص وحاسوب تحكم إلكتروني خاص ومدخل خاص إلى علبة التروس الرئيسية عبر وحدة دوران حر (Freewheel Unit)، فلا يعيق المحرك المتعطل الدوّارَ ولا المحرك الآخر.",
+          "حجرة كل محرك منطقة حريق محددة مزودة بنظام لكشف الحريق، ويمكن تفريغ كل من أسطوانتي الإطفاء في أيٍّ من المحركين. وعند تعطل أحد المحركين يقدّم الآخر قدرة تشغيل المحرك الواحد (OEI)، وهذا ما يمنح AW139 أداء الفئة A، إذ يمكنها بعد تعطل محرك أن تعود للهبوط أو تواصل الإقلاع بأمان.",
+          "وإذا تعطل نظام التحكم الإلكتروني لأحد المحركين انتقل إلى نمط الاحتياط اليدوي، فيبقى تدفق الوقود ثابتاً ويضبطه الطيار بمفاتيح موازنة المحرك (Engine Trim) في طرف ذراع الخطوة الجماعية، بينما تحدّ وظيفة منع تجاوز السرعة من الوقود إذا تجاوزت سرعة التوربين الحر 111% (وفق JTSB). ويختار الطاقم سرعة دوّار 100% أو 102% بمفتاح اختيار السرعة (RPM Select)، وتحدد قائمة الحد الأدنى من المعدات الصادرة عن FAA شروط التشغيل إذا تعطل هذا المفتاح في أيٍّ من الوضعين."
+        ]
+      },
+      "location": {
+        "en": "Upper deck, right side, behind the main gearbox",
+        "ar": "السطح العلوي، الجانب الأيمن، خلف علبة التروس الرئيسية"
+      }
+    },
+    {
+      "id": "nose-gear",
+      "kind": "exterior",
+      "system": "landing-gear",
+      "name": {
+        "en": "Nose landing gear",
+        "ar": "عجلات الهبوط الأمامية"
+      },
+      "short": {
+        "en": "A twin-wheel nose leg that retracts into a bay under the cockpit.",
+        "ar": "ساق أمامية بعجلتين تنطوي داخل تجويف أسفل قمرة القيادة."
+      },
+      "details": {
+        "en": [
+          "The nose leg carries two wheels with 5.00-5 tyres, 4.34 m ahead of the main wheels. Like the main legs it is designed to absorb energy in a hard landing, part of the AW139's crashworthy design.",
+          "All three legs retract hydraulically, normally from the utility circuit of the No. 2 hydraulic system, with an emergency extension circuit from the No. 1 system. A gear-up warning linked to the radio altimeter alerts the crew if they descend with the gear still retracted.",
+          "The warning, an aural message and a LANDING GEAR indication, comes on at about 150 ft radio altitude with the gear up. The aural part can be silenced with the LOW HT AWG switch, but the indication stays until the gear is down. A Japan Coast Guard AW139 landed gear-up on a beach after the crew silenced the warning during a hoist rescue and then missed the before-landing checklist (JTSB AA2018-3)."
+        ],
+        "ar": [
+          "تحمل الساق الأمامية عجلتين بإطارات مقاس 5.00-5، على بعد 4.34 متر أمام العجلات الرئيسية، وهي مثل الساقين الرئيسيتين مصممة لامتصاص الطاقة عند الهبوط العنيف ضمن تصميم المروحية المقاوم للاصطدام.",
+          "تنطوي السيقان الثلاث هيدروليكياً، عادةً من دائرة الخدمات (Utility) في النظام الهيدروليكي رقم 2، مع دائرة إنزال طارئ من النظام رقم 1، وينبّه تحذيرٌ مرتبط بمقياس الارتفاع الراديوي الطاقمَ إذا نزلت المروحية إلى ارتفاع منخفض والعجلات ما زالت مطوية.",
+          "ويعمل التحذير، وهو رسالة صوتية ومؤشر LANDING GEAR، عند ارتفاع راديوي يقارب 150 قدماً إذا لم تُمدّ العجلات. ويمكن إسكات الجزء الصوتي بمفتاح LOW HT AWG، لكن المؤشر يبقى ظاهراً حتى تُمدّ العجلات. وقد هبطت مروحية AW139 تابعة لخفر السواحل الياباني على شاطئ دون إنزال العجلات بعد أن أسكت الطاقم التحذير أثناء عملية إنقاذ بالرافعة ثم أغفل قائمة الفحص قبل الهبوط (تقرير JTSB AA2018-3)."
+        ]
+      },
+      "location": {
+        "en": "Under the cockpit",
+        "ar": "أسفل قمرة القيادة"
+      }
+    },
+    {
+      "id": "main-gear",
+      "kind": "exterior",
+      "system": "landing-gear",
+      "name": {
+        "en": "Main landing gear",
+        "ar": "عجلات الهبوط الرئيسية"
+      },
+      "short": {
+        "en": "Two single-wheel legs with brakes that retract into the sponsons.",
+        "ar": "ساقان رئيسيتان بعجلة واحدة لكل منهما مزودتان بمكابح، تنطويان داخل الحاضنتين الجانبيتين."
+      },
+      "details": {
+        "en": [
+          "Each main leg has one wheel with an 18 × 5.5 tyre and a brake; the two wheels are 3.04 m apart. A powered parking brake holds the helicopter still on sloping ground and during Category A procedures that require it.",
+          "The legs retract into the external sponsons. If the retraction system is inoperative, the aircraft may still be dispatched with the gear locked down, flying within the extended-gear limitations of the flight manual."
+        ],
+        "ar": [
+          "لكل ساق رئيسية عجلة واحدة بإطار مقاس 18 × 5.5 ومكبح، وتبلغ المسافة بين العجلتين 3.04 متر، ويثبّت مكبح وقوف مُشغَّل آلياً المروحيةَ على الأرض المائلة وفي إجراءات الفئة A التي تتطلب ذلك.",
+          "تنطوي الساقان داخل الحاضنتين الخارجيتين (Sponsons)، وإذا تعطل نظام الطي يمكن تشغيل المروحية والعجلات مقفلة في وضع الإنزال، مع الالتزام بقيود الطيران بالعجلات المنزلة الواردة في دليل الطيران."
+        ]
+      },
+      "location": {
+        "en": "Under the sponsons, either side of the rear cabin",
+        "ar": "أسفل الحاضنتين الجانبيتين، على جانبي الجزء الخلفي من المقصورة"
+      }
+    },
+    {
+      "id": "sponsons",
+      "kind": "exterior",
+      "system": "landing-gear",
+      "name": {
+        "en": "Sponsons",
+        "ar": "الحاضنتان الجانبيتان (Sponsons)"
+      },
+      "short": {
+        "en": "Fairings on each side of the lower fuselage that house the retracted main wheels.",
+        "ar": "هيكلان انسيابيان على جانبي أسفل جسم المروحية يستوعبان العجلات الرئيسية عند طيّها."
+      },
+      "details": {
+        "en": [
+          "With the gear up, the main wheels are stowed in these external sponsons, outside the cabin.",
+          "On offshore aircraft each sponson also stows an emergency life raft below the cabin door; the crew releases the rafts with handles on each side of the flight deck. Lights on the front of the sponsons serve as emergency landing lights."
+        ],
+        "ar": [
+          "عند طي العجلات تُخزَّن العجلات الرئيسية داخل هاتين الحاضنتين الخارجيتين، خارج المقصورة.",
+          "في مروحيات العمليات البحرية تضم كل حاضنة أيضاً طوف نجاة (Life Raft) أسفل باب المقصورة، يطلقه الطاقم بمقابض على جانبي قمرة القيادة، وتعمل الأضواء في مقدمة الحاضنتين أضواءَ هبوط للطوارئ."
+        ]
+      },
+      "location": {
+        "en": "Lower fuselage sides, below the cabin doors",
+        "ar": "جانبا أسفل جسم المروحية، أسفل أبواب المقصورة"
+      }
+    },
+    {
+      "id": "crew-doors",
+      "kind": "exterior",
+      "system": "doors",
+      "name": {
+        "en": "Crew doors",
+        "ar": "أبواب الطاقم"
+      },
+      "short": {
+        "en": "A forward-hinged door on each side of the cockpit for the pilots.",
+        "ar": "باب على كل جانب من قمرة القيادة للطيارين، يُفتح على مفصّلات في حافته الأمامية."
+      },
+      "details": {
+        "en": [
+          "Each door has a large window and a lower window for a view downwards. The large window is also the pilot's emergency exit: it is pulled inwards with a strap handle at its lower rear corner, or pushed in from outside.",
+          "After a ditching the doors are not used as exits, because opening them could damage the inflated flotation bags mounted below them; the crew leaves through the door windows instead."
+        ],
+        "ar": [
+          "لكل باب نافذة كبيرة ونافذة سفلية للرؤية نحو الأسفل، والنافذة الكبيرة هي أيضاً مخرج طوارئ للطيار، إذ يسحبها إلى الداخل بمقبض شريطي عند زاويتها الخلفية السفلية، أو تُدفع إلى الداخل من الخارج.",
+          "بعد الهبوط الاضطراري على الماء لا تُستخدم الأبواب مخارجَ، لأن فتحها قد يتلف أكياس الطفو المنتفخة المثبتة أسفلها، فيخرج الطاقم عبر نوافذ الأبواب بدلاً منها."
+        ]
+      },
+      "location": {
+        "en": "Both sides of the cockpit",
+        "ar": "جانبا قمرة القيادة"
+      }
+    },
+    {
+      "id": "cabin-doors",
+      "kind": "exterior",
+      "system": "doors",
+      "name": {
+        "en": "Cabin sliding doors",
+        "ar": "أبواب المقصورة المنزلقة"
+      },
+      "short": {
+        "en": "A large sliding door on each side, 1.60 m wide, for passengers, stretchers and hoist work.",
+        "ar": "باب منزلق كبير على كل جانب بعرض 1.60 متر، للركاب والنقالات وأعمال الرافعة."
+      },
+      "details": {
+        "en": [
+          "Each door slides aft on its rails to give a 1.60 m wide opening. Leonardo designed the doors for easy stretcher loading both on the ground and in flight, and for quick boarding and exit on a helideck.",
+          "Each door carries two of the cabin's six push-out emergency windows. A caution on the displays warns the crew if a door is not closed and latched."
+        ],
+        "ar": [
+          "ينزلق كل باب إلى الخلف على قضبانه ليكشف فتحة بعرض 1.60 متر، وقد صممت ليوناردو الأبواب لتسهيل تحميل النقالات على الأرض وأثناء الطيران، ولسرعة الصعود والنزول على منصات الهبوط البحرية.",
+          "يحمل كل باب نافذتين من نوافذ الطوارئ الست القابلة للدفع في المقصورة، وتظهر رسالة تنبيه على الشاشات إذا لم يكن الباب مغلقاً ومقفلاً."
+        ]
+      },
+      "location": {
+        "en": "Both sides of the cabin",
+        "ar": "جانبا المقصورة"
+      }
+    },
+    {
+      "id": "emergency-exits",
+      "kind": "exterior",
+      "system": "doors",
+      "name": {
+        "en": "Cabin windows and emergency exits",
+        "ar": "نوافذ المقصورة ومخارج الطوارئ"
+      },
+      "short": {
+        "en": "Six push-out cabin windows, three on each side, are the passengers' emergency exits.",
+        "ar": "ست نوافذ قابلة للدفع في المقصورة، ثلاث على كل جانب، هي مخارج الطوارئ للركاب."
+      },
+      "details": {
+        "en": [
+          "EASA certifies six passenger emergency exits, the three windows on each side of the cabin; with the optional bubble windows fitted, four count as exits. A passenger removes a seal filler and pushes the panel out, and rescuers can push it in from outside.",
+          "In the 12-seat offshore layout every seat lines up with a window, no window serves more than two passengers, and the windows are larger than a Type IV exit, so the cabin can be evacuated quickly even after a capsize."
+        ],
+        "ar": [
+          "تعتمد EASA ستة مخارج طوارئ للركاب هي النوافذ الثلاث على كل جانب من المقصورة، وعند تركيب النوافذ المحدّبة الاختيارية (Bubble Windows) يُحتسب منها أربعة مخارج. ويخرج الراكب بنزع حشوة الإحكام ودفع اللوح إلى الخارج، ويمكن لفرق الإنقاذ دفعه إلى الداخل من الخارج.",
+          "في تخطيط العمليات البحرية ذي المقاعد الاثني عشر يحاذي كل مقعد نافذة، ولا تخدم النافذة الواحدة أكثر من راكبين، وتفوق النوافذ مقاس مخرج الطوارئ من النوع الرابع (Type IV)، مما يتيح إخلاء المقصورة بسرعة حتى بعد انقلاب المروحية في الماء."
+        ]
+      },
+      "location": {
+        "en": "Cabin sides and sliding doors",
+        "ar": "جانبا المقصورة والأبواب المنزلقة"
+      }
+    },
+    {
+      "id": "tail-boom",
+      "kind": "exterior",
+      "system": "empennage",
+      "name": {
+        "en": "Tail boom",
+        "ar": "ذراع الذيل (Tail Boom)"
+      },
+      "short": {
+        "en": "Carries the tail-rotor drive shaft and controls aft to the fin.",
+        "ar": "يحمل عمود إدارة الدوّار الذيلي وأدوات التحكم إلى الزعنفة في الخلف."
+      },
+      "details": {
+        "en": [
+          "The tail-rotor drive shaft runs along the top of the boom under a fairing to the intermediate gearbox at the base of the fin, while control rods and the hydraulic lines for the tail-rotor actuator run inside it.",
+          "The health and usage monitoring system (HUMS) watches this drive with accelerometers on the tail-rotor drive shaft and on the intermediate and tail gearboxes, to detect developing faults early."
+        ],
+        "ar": [
+          "يمتد عمود إدارة الدوّار الذيلي على ظهر ذراع الذيل تحت غطاء انسيابي حتى علبة التروس الوسيطة عند قاعدة الزعنفة، بينما تمر داخله قضبان التحكم والأنابيب الهيدروليكية الخاصة بمشغّل الدوّار الذيلي.",
+          "يراقب نظام مراقبة الحالة والاستخدام (HUMS) خطَّ الإدارة هذا بمقاييس تسارع على عمود إدارة الدوّار الذيلي وعلى علبتي التروس الوسيطة والذيلية، لاكتشاف الأعطال الناشئة مبكراً."
+        ]
+      },
+      "location": {
+        "en": "Between the rear fuselage and the fin",
+        "ar": "بين مؤخرة جسم المروحية والزعنفة"
+      }
+    },
+    {
+      "id": "horizontal-stabilizer",
+      "kind": "exterior",
+      "system": "empennage",
+      "name": {
+        "en": "Horizontal stabiliser",
+        "ar": "المثبت الأفقي (Horizontal Stabiliser)"
+      },
+      "short": {
+        "en": "Fixed tailplane at the base of the fin that keeps the fuselage level in forward flight.",
+        "ar": "سطح ذيلي أفقي ثابت عند قاعدة الزعنفة يحافظ على استواء جسم المروحية أثناء الطيران الأمامي."
+      },
+      "details": {
+        "en": [
+          "Its aerofoil is cambered so that, as speed rises, it pushes the tail down and holds the fuselage level in cruise. The left and right halves are set at slightly different angles.",
+          "The tips turn up into small composite winglets. Unlike an aeroplane's tailplane it has no elevator: pitch control comes entirely from the main rotor's cyclic."
+        ],
+        "ar": [
+          "مقطعه الهوائي محدّب بحيث يدفع الذيل إلى الأسفل مع ازدياد السرعة فيحافظ على استواء الجسم أثناء الطيران المستقيم، ويُركَّب نصفاه الأيسر والأيمن بزاويتين مختلفتين قليلاً.",
+          "ينحني طرفاه إلى الأعلى على شكل زعانف طرفية صغيرة (Winglets) من المواد المركّبة، وخلافاً لذيل الطائرة ذات الأجنحة لا يحمل رافعاً (Elevator)، إذ يأتي التحكم في الميل الطولي بالكامل من التحكم الدوري للدوّار الرئيسي."
+        ]
+      },
+      "location": {
+        "en": "Base of the fin, either side of the tail boom",
+        "ar": "قاعدة الزعنفة، على جانبي ذراع الذيل"
+      }
+    },
+    {
+      "id": "vertical-stabilizer",
+      "kind": "exterior",
+      "system": "empennage",
+      "name": {
+        "en": "Vertical fin",
+        "ar": "الزعنفة العمودية (Vertical Fin)"
+      },
+      "short": {
+        "en": "The swept fin that carries the tail rotor and its gearbox and steadies the helicopter in yaw.",
+        "ar": "الزعنفة المائلة إلى الخلف التي تحمل الدوّار الذيلي وعلبة تروسه وتثبّت المروحية في الانعراج."
+      },
+      "details": {
+        "en": [
+          "The fin is cambered, so in forward flight it produces a sideways force that takes over part of the anti-torque work from the tail rotor.",
+          "A drive shaft runs up inside it from the intermediate gearbox at its base to the tail gearbox at the top, alongside control rods from a bellcrank at the base to the tail-rotor actuator. Its main structure is a torque box."
+        ],
+        "ar": [
+          "الزعنفة ذات مقطع محدّب، فتولّد أثناء الطيران الأمامي قوة جانبية تتحمل جزءاً من عمل مقاومة العزم بدلاً من الدوّار الذيلي.",
+          "يصعد داخلها عمود إدارة من علبة التروس الوسيطة عند قاعدتها إلى علبة تروس الذيل في أعلاها، وبجانبه قضبان تحكم تمتد من ذراع زاوية (Bellcrank) عند القاعدة إلى مشغّل الدوّار الذيلي، وهيكلها الأساسي صندوق مقاوم للالتواء (Torque Box)."
+        ]
+      },
+      "location": {
+        "en": "End of the tail boom",
+        "ar": "نهاية ذراع الذيل"
+      }
+    },
+    {
+      "id": "int-cabin-floor",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Cabin floor",
+        "ar": "أرضية المقصورة"
+      },
+      "short": {
+        "en": "A flat, unobstructed floor across the whole cabin.",
+        "ar": "أرضية مستوية خالية من العوائق على امتداد المقصورة."
+      },
+      "details": {
+        "en": [
+          "The cabin is 2.70 m long, 2.10 m wide and 1.42 m high, a volume of 8 m³, which Leonardo describes as the largest in its class. The flat floor lets operators change quickly between seats, stretchers and mission equipment.",
+          "The floor carries the seats, stretchers or mission equipment and is designed together with the energy-absorbing seats to protect the occupants in a crash."
+        ],
+        "ar": [
+          "يبلغ طول المقصورة 2.70 متر وعرضها 2.10 متر وارتفاعها 1.42 متر بحجم 8 أمتار مكعبة، وتصفها ليوناردو بأنها الأكبر في فئتها، وتتيح الأرضية المستوية للمشغّلين التبديل بسرعة بين المقاعد والنقالات ومعدات المهام.",
+          "تحمل الأرضية المقاعد أو النقالات أو معدات المهمة، وقد صُممت مع المقاعد الماصة للطاقة لحماية الركاب عند الاصطدام."
+        ]
+      },
+      "location": {
+        "en": "Passenger cabin",
+        "ar": "مقصورة الركاب"
+      }
+    },
+    {
+      "id": "int-upper-deck",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Upper deck",
+        "ar": "السطح العلوي (Upper Deck)"
+      },
+      "short": {
+        "en": "The roof structure above the cabin that carries the main gearbox and both engines.",
+        "ar": "هيكل السقف فوق المقصورة الذي يحمل علبة التروس الرئيسية والمحركين."
+      },
+      "details": {
+        "en": [
+          "The main gearbox sits at the front of the deck under the rotor mast, with the two engines side by side behind it, each in its own fire zone, and the tail-rotor drive shaft running aft between them.",
+          "Placing the heavy dynamic components on top keeps the cabin below them clear. Leonardo's standard specification lists a forward cowling that slides forward over the gearbox and two side-opening cowlings for engine access."
+        ],
+        "ar": [
+          "تستقر علبة التروس الرئيسية في مقدمة السطح أسفل عمود الدوّار، ويليها المحركان متجاورين خلفها، كلٌّ في منطقة حريق خاصة به، ويمتد عمود إدارة الدوّار الذيلي إلى الخلف بينهما.",
+          "وضعُ المكونات الديناميكية الثقيلة في الأعلى يُبقي المقصورة أسفلها خالية، وتذكر مواصفات ليوناردو القياسية غطاءً أمامياً ينزلق إلى الأمام فوق علبة التروس وغطاءين جانبيين ينفتحان للوصول إلى المحركين."
+        ]
+      },
+      "location": {
+        "en": "Roof of the cabin",
+        "ar": "سقف المقصورة"
+      }
+    },
+    {
+      "id": "int-crew-seats",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Pilot seats",
+        "ar": "مقعدا الطيارين"
+      },
+      "short": {
+        "en": "Two adjustable, energy-absorbing crew seats side by side.",
+        "ar": "مقعدان متجاوران للطاقم، قابلان للضبط وماصان للطاقة."
+      },
+      "details": {
+        "en": [
+          "Each seat is adjustable and has an inertia-reel harness. Like the cabin seats, they are built to absorb energy in a crash under the JAR/FAR 29 crashworthiness rules.",
+          "The two collective levers are joined by a torque tube that runs under the seats, so both levers always move together."
+        ],
+        "ar": [
+          "كل مقعد قابل للضبط ومزود بحزام أمان ذي بكرة قصور ذاتي (Inertia Reel)، وهما مثل مقاعد المقصورة مصممان لامتصاص الطاقة عند الاصطدام وفق قواعد JAR/FAR 29.",
+          "يربط أنبوبُ عزم (Torque Tube) يمر أسفل المقعدين ذراعَي الخطوة الجماعية، فيتحرك الذراعان دائماً معاً."
+        ]
+      },
+      "location": {
+        "en": "Cockpit",
+        "ar": "قمرة القيادة"
+      }
+    },
+    {
+      "id": "int-instrument-panel",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Instrument panel and displays",
+        "ar": "لوحة العدادات والشاشات"
+      },
+      "short": {
+        "en": "Four large Primus Epic displays and a standby instrument in front of the pilots.",
+        "ar": "أربع شاشات كبيرة من نظام Primus Epic وجهاز احتياطي أمام الطيارين."
+      },
+      "details": {
+        "en": [
+          "Each pilot has a primary flight display and a multifunction display; an electronic standby instrument shows attitude, airspeed and altitude if the main displays fail. A fifth centre display can be added.",
+          "The displays are driven by the two modular avionics units, which compare duplicate sensors and present warnings and cautions on the crew alerting system (CAS).",
+          "Safety avionics complete the system: Leonardo's offshore fit includes EGPWS with offshore modes to UK CAA CAP 1519, TCAS II, ADS-B Out and a weather radar, and EASA makes a traffic advisory system (TCAS) mandatory for single-pilot night VFR."
+        ],
+        "ar": [
+          "لكل طيار شاشة طيران رئيسية (PFD) وشاشة متعددة الوظائف (MFD)، ويعرض جهاز احتياطي إلكتروني الوضعَ والسرعة الجوية والارتفاع إذا تعطلت الشاشات الرئيسية، ويمكن إضافة شاشة خامسة في الوسط.",
+          "تُشغّل هذه الشاشاتِ وحدتا إلكترونيات الطيران المعياريتان (MAU) اللتان تقارنان بين الحساسات المزدوجة وتعرضان التحذيرات والتنبيهات عبر نظام تنبيه الطاقم (CAS).",
+          "وتكتمل المنظومة بإلكترونيات السلامة: إذ يتضمن تجهيز ليوناردو للعمليات البحرية نظام الإنذار المعزز بالقرب من الأرض (EGPWS) بأنماط بحرية وفق المنشور CAP 1519 الصادر عن هيئة الطيران المدني البريطانية، ونظام تجنب الاصطدام TCAS II، وبث ADS-B Out، ورادار طقس، كما تشترط EASA تركيب نظام تنبيه الحركة الجوية (TCAS) للطيران الليلي المرئي بطيار واحد."
+        ]
+      },
+      "location": {
+        "en": "Front of the cockpit",
+        "ar": "مقدمة قمرة القيادة"
+      }
+    },
+    {
+      "id": "int-interseat-console",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Inter-seat console",
+        "ar": "الوحدة الوسطى بين المقعدين (Inter-seat Console)"
+      },
+      "short": {
+        "en": "The console between the pilots with flight-management, radio and HUMS units.",
+        "ar": "اللوحة الواقعة بين الطيارين وتضم وحدات إدارة الطيران والاتصالات ونظام HUMS."
+      },
+      "details": {
+        "en": [
+          "It carries the two multifunction control display units used to program the flight management system and the radios, and the cursor control devices for the displays.",
+          "The HUMS cockpit display unit is here too: its memory card records vibration and usage data, which maintainers upload to Leonardo's Heliwise service after flight."
+        ],
+        "ar": [
+          "تضم وحدتي التحكم والعرض متعددتي الوظائف (MCDU) المستخدمتين لبرمجة نظام إدارة الطيران وأجهزة الاتصال، وأداتي التحكم بالمؤشر (CCD) للشاشات.",
+          "وفيها أيضاً وحدة عرض نظام HUMS في قمرة القيادة، إذ تسجّل بطاقة ذاكرتها بيانات الاهتزاز والاستخدام، ويرفعها فنيو الصيانة بعد الرحلة إلى خدمة Heliwise من ليوناردو."
+        ]
+      },
+      "location": {
+        "en": "Between the pilot seats",
+        "ar": "بين مقعدي الطيارين"
+      }
+    },
+    {
+      "id": "int-overhead-panel",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Overhead panel",
+        "ar": "اللوحة العلوية (Overhead Panel)"
+      },
+      "short": {
+        "en": "Roof panel with the engine control levers, electrical controls and circuit breakers.",
+        "ar": "لوحة في السقف تضم أذرع التحكم في المحركين ومفاتيح الكهرباء وقواطع الدوائر."
+      },
+      "details": {
+        "en": [
+          "The engine control levers are in the cockpit overhead, together with the circuit-breaker panels of the electrical system; the wiring to the panels is routed along the roof.",
+          "The No. 1 essential bus distribution bar is also in the cockpit overhead, fed from the No. 1 generator through a diode module in the cabin roof."
+        ],
+        "ar": [
+          "تقع أذرع التحكم في المحركين في سقف قمرة القيادة إلى جانب لوحات قواطع الدوائر للنظام الكهربائي، وتمتد الأسلاك إليها على طول السقف.",
+          "وفي سقف قمرة القيادة أيضاً قضيب التوزيع للناقل الأساسي رقم 1، الذي يتغذى من المولد رقم 1 عبر وحدة صمامات ثنائية (Diode Module) في سقف المقصورة."
+        ]
+      },
+      "location": {
+        "en": "Cockpit roof",
+        "ar": "سقف قمرة القيادة"
+      }
+    },
+    {
+      "id": "int-seats",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Passenger seats",
+        "ar": "مقاعد الركاب"
+      },
+      "short": {
+        "en": "Up to 15 passengers in three rows of five across the cabin.",
+        "ar": "حتى 15 راكباً في ثلاثة صفوف من خمسة مقاعد على عرض المقصورة."
+      },
+      "details": {
+        "en": [
+          "EASA certifies a maximum of 15 passengers. Offshore operators usually fit 12 individual crashworthy seats instead, so that every seat lines up with a push-out window and no exit serves more than two people.",
+          "The same cabin can take up to four stretchers for search and rescue, or two stretchers with up to five medical attendants for emergency medical work, with room to reach the patient from all sides."
+        ],
+        "ar": [
+          "تعتمد EASA حداً أقصى قدره 15 راكباً، وغالباً ما يركّب مشغّلو العمليات البحرية بدلاً من ذلك 12 مقعداً فردياً مقاوماً للاصطدام، بحيث يحاذي كل مقعد نافذة قابلة للدفع ولا يخدم أي مخرج أكثر من شخصين.",
+          "ويمكن للمقصورة نفسها أن تستوعب حتى أربع نقالات في مهام البحث والإنقاذ، أو نقالتين مع ما يصل إلى خمسة مرافقين طبيين في مهام الإسعاف الطبي، مع إمكانية الوصول إلى المريض من جميع الجهات."
+        ]
+      },
+      "location": {
+        "en": "Passenger cabin",
+        "ar": "مقصورة الركاب"
+      }
+    },
+    {
+      "id": "int-baggage",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Baggage compartment",
+        "ar": "حجرة الأمتعة"
+      },
+      "short": {
+        "en": "A 3.4 m³ compartment behind the cabin, loaded through doors on both sides.",
+        "ar": "حجرة بحجم 3.4 متر مكعب خلف المقصورة، تُحمَّل عبر بابين على الجانبين."
+      },
+      "details": {
+        "en": [
+          "It holds up to 200 kg, or 300 kg with the optional restraint net, and can also be reached from the cabin on some configurations. Both external doors are lockable, and a caution shows if one is not closed and latched.",
+          "A smoke detector watches the compartment. On short-nose aircraft the two modular avionics units are installed either side of it."
+        ],
+        "ar": [
+          "تتسع لحمولة حتى 200 كيلوغرام، أو 300 كيلوغرام مع شبكة التثبيت الاختيارية، ويمكن في بعض التهيئات الوصول إليها من داخل المقصورة، ولكل من بابيها الخارجيين قفل، ويظهر تنبيه إذا لم يكن أحدهما مغلقاً ومقفلاً.",
+          "يراقب الحجرةَ كاشفُ دخان، وفي المروحيات ذات المقدمة القصيرة تُركَّب وحدتا إلكترونيات الطيران المعياريتان على جانبيها."
+        ]
+      },
+      "location": {
+        "en": "Rear fuselage, behind the cabin",
+        "ar": "مؤخرة جسم المروحية، خلف المقصورة"
+      }
+    },
+    {
+      "id": "int-nlg-bay",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Nose gear bay",
+        "ar": "تجويف العجلات الأمامية"
+      },
+      "short": {
+        "en": "The bay under the cockpit floor that takes the retracted nose leg.",
+        "ar": "التجويف أسفل أرضية قمرة القيادة الذي تنطوي فيه الساق الأمامية."
+      },
+      "details": {
+        "en": [
+          "The twin-wheel nose leg folds into this bay; Leonardo's standard specification includes structural provisions for doors to close it.",
+          "Its retraction actuator is supplied by the hydraulic utility circuit, like the main legs."
+        ],
+        "ar": [
+          "تنطوي الساق الأمامية ذات العجلتين داخل هذا التجويف، وتشمل مواصفات ليوناردو القياسية تجهيزات إنشائية لتركيب أبواب تغلقه.",
+          "ويتغذى مشغّل طيّها من دائرة الخدمات الهيدروليكية مثل الساقين الرئيسيتين."
+        ]
+      },
+      "location": {
+        "en": "Under the cockpit floor",
+        "ar": "أسفل أرضية قمرة القيادة"
+      }
+    },
+    {
+      "id": "elec-mau",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Modular avionics units (MAU)",
+        "ar": "وحدتا إلكترونيات الطيران المعياريتان (MAU)"
+      },
+      "short": {
+        "en": "The two avionics cabinets at the heart of the Primus Epic system.",
+        "ar": "خزانتا إلكترونيات الطيران اللتان تشكلان قلب نظام Primus Epic."
+      },
+      "details": {
+        "en": [
+          "Each MAU is a cabinet of plug-in modules with a main and an auxiliary power supply. Together they handle navigation, communication, autopilot, indication, recording and maintenance functions, and exchange data with the rest of the aircraft over ASCB data buses.",
+          "Engine data from both electronic engine controls is sent to both MAUs, so the readings of both engines stay available if one MAU fails, although a MAU failure still triggers several cautions and reduces the system's capability. On short-nose aircraft, like this one, they are installed either side of the baggage compartment; on long-nose aircraft they moved into the nose.",
+          "The units read duplicated sensors: two attitude and heading reference systems (AHRS), two air data modules fed by heated pitot tubes and static ports, two flux valves and two radio altimeters, with an electronic standby instrument as a back-up. The radios are grouped in two modular radio cabinets, each with a VHF radio and VOR/ILS receivers, the right one adding ADF and DME, and are tuned from the two multifunction control display units on the inter-seat console (Leonardo standard specification)."
+        ],
+        "ar": [
+          "كل وحدة MAU خزانة من الوحدات القابلة للتبديل بمصدري تغذية رئيسي ومساعد، وتتوليان معاً وظائف الملاحة والاتصالات والطيار الآلي والعرض والتسجيل والصيانة، وتتبادلان البيانات مع بقية المروحية عبر نواقل البيانات ASCB.",
+          "تُرسَل بيانات المحركين من حاسوبي التحكم الإلكتروني إلى الوحدتين معاً، فتبقى قراءات المحركين متاحة إذا تعطلت إحدى الوحدتين، وإن كان تعطل وحدة MAU يُظهر عدة تنبيهات ويقلّص قدرات النظام. وفي المروحيات ذات المقدمة القصيرة، مثل هذه، تُركَّبان على جانبي حجرة الأمتعة، أما في المروحيات ذات المقدمة الطويلة فقد نُقلتا إلى المقدمة.",
+          "تقرأ الوحدتان حساسات مزدوجة: نظامين مرجعيين للاتجاه والوضع (AHRS)، ووحدتين لبيانات الهواء (Air Data Modules) تغذيهما أنابيب بيتوت ومنافذ ضغط ساكن مسخّنة، وصمامي تدفق مغناطيسي (Flux Valves)، ومقياسي ارتفاع راديويين، مع جهاز احتياطي إلكتروني للطوارئ. أما أجهزة الراديو فمجمّعة في خزانتين معياريتين (Modular Radio Cabinets) تضم كل منهما جهاز VHF ومستقبلات VOR/ILS، وتضيف اليمنى جهازي ADF وDME، وتُضبط تردداتها من وحدتي التحكم والعرض متعددتي الوظائف في الوحدة الوسطى بين المقعدين (وفق مواصفات ليوناردو القياسية)."
+        ]
+      },
+      "location": {
+        "en": "Either side of the baggage compartment",
+        "ar": "على جانبي حجرة الأمتعة"
+      }
+    },
+    {
+      "id": "int-floats",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Emergency flotation (option)",
+        "ar": "نظام الطفو الطارئ (اختياري)"
+      },
+      "short": {
+        "en": "Inflatable floats that keep the helicopter afloat after a ditching.",
+        "ar": "'عوامات قابلة للنفخ تُبقي المروحية طافية بعد الهبوط الاضطراري على الماء.' | int-floats.details.ar[1]: 'ولحالات الهبوط على الماء حتى حالة البحر 6' → 'ولحالات الهبوط الاضطراري على الماء حتى حالة البحر 6' | systems.json circuits.safety.name.ar → 'معدات الهبوط الاضطراري على الماء'."
+      },
+      "details": {
+        "en": [
+          "Four flotation bags are packed on the fuselage sides, two below the flight-deck doors and two below the rear cargo doors. Once the crew has armed the system on its panel in the centre console, the bags inflate automatically when the helicopter touches the water; either pilot can also fire them with a switch on the collective grip.",
+          "Each bag is divided into several independent chambers so that it stays buoyant if one is damaged. The system is certified for deployment after water contact, not in flight, and for ditching in seas up to sea state 6.",
+          "The system is armed from a panel on the centre console and can be fired manually with a switch on each pilot's collective grip. Deploying the floats in flight can break up their covers and damage the bags: on A6-AWN the crew fired them at 120 ft, the cover shear bolts did not release and the left rear float was torn and slowly deflated (GCAA)."
+        ],
+        "ar": [
+          "تُطوى أربعة أكياس طفو على جانبي جسم المروحية، اثنان أسفل بابي سطح القيادة واثنان أسفل بابي الشحن الخلفيين، وبعد أن يسلّح الطاقم النظام من لوحته في الوحدة الوسطى تنتفخ الأكياس تلقائياً عند ملامسة المروحية للماء، ويستطيع أيٌّ من الطيارين أيضاً نفخها بمفتاح على مقبض ذراع الخطوة الجماعية.",
+          "يُقسَّم كل كيس إلى عدة حجرات مستقلة حتى يبقى طافياً إذا تضررت إحداها، والنظام معتمد للنفخ بعد ملامسة الماء لا أثناء الطيران، ولحالات الهبوط الاضطراري على الماء حتى حالة البحر 6.",
+          "يُسلَّح النظام من لوحة في الكونسول الأوسط، ويمكن تشغيله يدوياً بمفتاح على مقبض ذراع الخطوة الجماعية لكل طيار. ونشر العوامات أثناء الطيران قد يؤدي إلى تفتت أغطيتها وإتلاف الأكياس؛ ففي الطائرة A6-AWN أطلقها الطاقم على ارتفاع 120 قدماً فلم تنكسر مسامير القص في الأغطية وتمزقت العوامة الخلفية اليسرى وأخذت تفرغ ببطء (وفق هيئة الطيران المدني الإماراتية)."
+        ]
+      },
+      "location": {
+        "en": "Lower fuselage sides",
+        "ar": "جانبا أسفل جسم المروحية"
+      }
+    },
+    {
+      "id": "int-life-rafts",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Life rafts (option)",
+        "ar": "أطواف النجاة (اختيارية)"
+      },
+      "short": {
+        "en": "Two externally stowed life rafts, one in each sponson.",
+        "ar": "طوفا نجاة مخزّنان خارجياً، واحد في كل حاضنة جانبية."
+      },
+      "details": {
+        "en": [
+          "On offshore configurations a raft is stowed in each sponson below the cabin door. Pulling a handle beside the flight deck inflates the raft on that side; the rafts can be reached from the cabin or from outside.",
+          "Leonardo's offshore fit uses two 18-person rafts with an emergency beacon, so either raft alone can take everyone on board."
+        ],
+        "ar": [
+          "في تهيئات العمليات البحرية يُخزَّن طوف في كل حاضنة جانبية أسفل باب المقصورة، ويؤدي سحب مقبض على جانب قمرة القيادة إلى نفخ الطوف في ذلك الجانب، ويمكن الوصول إلى الطوفين من المقصورة أو من الخارج.",
+          "تستخدم تهيئة ليوناردو للعمليات البحرية طوفين يتسع كل منهما لـ 18 شخصاً مع منارة طوارئ، فيكفي أيٌّ منهما وحده لجميع من على متن المروحية."
+        ]
+      },
+      "location": {
+        "en": "Inside the sponsons",
+        "ar": "داخل الحاضنتين الجانبيتين"
+      }
+    },
+    {
+      "id": "hyd-pcm-1",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "No. 1 power control module",
+        "ar": "وحدة التحكم في القدرة الهيدروليكية رقم 1 (PCM 1)"
+      },
+      "short": {
+        "en": "Reservoir, pressure switch and shut-off valve of the No. 1 hydraulic system in one unit.",
+        "ar": "خزان النظام الهيدروليكي رقم 1 ومفتاح ضغطه وصمام إغلاقه في وحدة واحدة."
+      },
+      "details": {
+        "en": [
+          "The AW139 has two independent hydraulic systems. Each power control module (PCM) holds its system's reservoir with a fluid-level indication, a pressure switch and a flight-control shut-off valve that the crew can close from the hydraulic control panel. Both systems work at a nominal 3,000 psi (207 bar) (EASA).",
+          "The No. 1 system powers one half of each dual servo actuator and the emergency extension of the landing gear. The fluid is MIL-PRF-83282, with MIL-PRF-5606 approved for low temperatures."
+        ],
+        "ar": [
+          "تملك AW139 نظامين هيدروليكيين مستقلين، وتضم كل وحدة تحكم في القدرة (PCM) خزان نظامها مع مؤشر لمستوى السائل، ومفتاح ضغط، وصمام إغلاق لدائرة أدوات التحكم يستطيع الطاقم إغلاقه من لوحة التحكم الهيدروليكي. ويعمل النظامان بضغط تشغيل اسمي قدره 3,000 رطل لكل بوصة مربعة (207 بار) وفق EASA.",
+          "يغذّي النظام رقم 1 أحد نصفي كل مشغّل مؤازر مزدوج، إضافة إلى الإنزال الطارئ لعجلات الهبوط، والسائل المستخدم من نوع MIL-PRF-83282، مع اعتماد MIL-PRF-5606 بديلاً في درجات الحرارة المنخفضة."
+        ]
+      },
+      "location": {
+        "en": "Upper deck, left of the main gearbox",
+        "ar": "السطح العلوي، على يسار علبة التروس الرئيسية"
+      }
+    },
+    {
+      "id": "hyd-pcm-2",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "No. 2 power control module",
+        "ar": "وحدة التحكم في القدرة الهيدروليكية رقم 2 (PCM 2)"
+      },
+      "short": {
+        "en": "The module of the right-hand No. 2 system, which also supplies the landing gear and the tail shut-off valve.",
+        "ar": "وحدة النظام رقم 2 في الجانب الأيمن، ويغذّي هذا النظام أيضاً عجلات الهبوط وصمام إغلاق خط الذيل."
+      },
+      "details": {
+        "en": [
+          "Like PCM 1, it combines its system's reservoir, pressure switch and flight-control shut-off valve. The No. 2 system normally retracts and extends the landing gear through its utility circuit.",
+          "A tail shut-off valve, worked through PCM 2, can isolate the line to the tail-rotor actuator. After an accident in which the tail rotor and part of the fin broke away and the hydraulic lines drained, EASA required operational checks of the modules and shut-off valves across the fleet."
+        ],
+        "ar": [
+          "تجمع هذه الوحدة، مثل الوحدة رقم 1، خزانَ نظامها ومفتاح ضغطه وصمام إغلاق أدوات التحكم، ويتولى النظام رقم 2 عادةً طي عجلات الهبوط وإنزالها عبر دائرة الخدمات.",
+          "يستطيع صمام إغلاق خط الذيل، الذي يُشغَّل عبر الوحدة رقم 2، عزل الخط المتجه إلى مشغّل الدوّار الذيلي. وبعد حادث انفصل فيه الدوّار الذيلي وجزء من الزعنفة وتسرب السائل من الأنابيب، فرضت EASA على الأسطول فحوصاً تشغيلية لهذه الوحدات والصمامات."
+        ]
+      },
+      "location": {
+        "en": "Upper deck, right of the main gearbox",
+        "ar": "السطح العلوي، على يمين علبة التروس الرئيسية"
+      }
+    },
+    {
+      "id": "hyd-mgb-pumps",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Gearbox-driven hydraulic pumps",
+        "ar": "المضخات الهيدروليكية المُدارة بعلبة التروس"
+      },
+      "short": {
+        "en": "Pumps driven by the main transmission, so hydraulic power is there whenever the rotor turns.",
+        "ar": "مضخات يديرها ناقل الحركة الرئيسي، فتتوفر القدرة الهيدروليكية ما دام الدوّار يدور."
+      },
+      "details": {
+        "en": [
+          "Because the pumps are driven by the main transmission rather than by the engines, the flight controls keep their hydraulic power in an autorotation with both engines stopped. There are three: pump 1 pressurises the No. 1 system, while pumps 2 and 4 both feed the No. 2 system, which also works the landing gear, so either of those two can fail without the No. 2 system losing pressure.",
+          "Pump 1 is on the left input module, pump 2 on the right input module and pump 4 on the gearbox front housing (NTSB). Pump 3 is the electric pump of the No. 1 system, on the upper deck in front of the gearbox."
+        ],
+        "ar": [
+          "لأن المضخات تُدار بناقل الحركة الرئيسي لا بالمحركات، تحتفظ أدوات التحكم بقدرتها الهيدروليكية أثناء الهبوط بالدوران الذاتي (Autorotation) حتى لو توقف المحركان. وهي ثلاث مضخات: توفّر المضخة رقم 1 الضغطَ للنظام رقم 1، بينما تغذّي المضختان رقم 2 ورقم 4 معاً النظامَ رقم 2 الذي يشغّل عجلات الهبوط أيضاً، لذا يمكن أن تتعطل إحداهما دون أن يفقد النظام رقم 2 ضغطه.",
+          "تُركَّب المضخة 1 على وحدة الإدخال اليسرى، والمضخة 2 على وحدة الإدخال اليمنى، والمضخة 4 على الغلاف الأمامي لعلبة التروس (وفق NTSB)، أما المضخة 3 فهي المضخة الكهربائية للنظام رقم 1، وتقع على السطح العلوي أمام علبة التروس."
+        ]
+      },
+      "location": {
+        "en": "Main gearbox: both input modules and the front housing",
+        "ar": "علبة التروس الرئيسية: وحدتا الإدخال والغلاف الأمامي"
+      }
+    },
+    {
+      "id": "hyd-electric-pump",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Electric hydraulic pump (pump 3)",
+        "ar": "المضخة الهيدروليكية الكهربائية (المضخة 3)"
+      },
+      "short": {
+        "en": "Pressurises the No. 1 hydraulic system on the ground, engines off, for pre-flight control checks.",
+        "ar": "تضغط النظام الهيدروليكي رقم 1 على الأرض والمحركان متوقفان لفحص أدوات التحكم قبل الطيران."
+      },
+      "details": {
+        "en": [
+          "Leonardo's standard specification includes an electrically driven pump for pre-flight checks on the ground with the engines off. Since the transmission-driven pumps only turn with the rotor, it is the only way to move the controls through the servo actuators before start.",
+          "It is pump 3 of the No. 1 circuit and sits on the upper deck in front of the main gearbox (NTSB). It is a ground-check pump, not a flight back-up."
+        ],
+        "ar": [
+          "تتضمن مواصفات ليوناردو القياسية مضخة تعمل بالكهرباء لإجراء الفحوص قبل الطيران على الأرض والمحركان متوقفان. ولأن المضخات التي تديرها علبة التروس لا تدور إلا مع الدوّار، فهي الوسيلة الوحيدة لتحريك أدوات التحكم عبر المشغّلات المؤازرة قبل التشغيل.",
+          "وهي المضخة 3 في الدائرة رقم 1، وتقع على السطح العلوي أمام علبة التروس الرئيسية (وفق NTSB)، وهي مضخة للفحص الأرضي وليست مصدراً احتياطياً أثناء الطيران."
+        ]
+      },
+      "location": {
+        "en": "Upper deck, in front of the main gearbox",
+        "ar": "السطح العلوي، أمام علبة التروس الرئيسية"
+      }
+    },
+    {
+      "id": "fc-mr-actuators",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Main rotor servo actuators",
+        "ar": "المشغّلات المؤازرة للدوّار الرئيسي"
+      },
+      "short": {
+        "en": "Three dual hydraulic actuators that move the swashplate.",
+        "ar": "ثلاثة مشغّلات هيدروليكية مزدوجة تحرّك الصفيحة المتأرجحة."
+      },
+      "details": {
+        "en": [
+          "The pilots' controls move the actuator input valves through mechanical linkages, and the actuators provide the force, which on a helicopter of this size is far more than a direct linkage could carry. Each actuator is attached to the stationary swashplate.",
+          "Each actuator is dual: one half is powered by each hydraulic system, so it keeps working if either system fails. The actuators sit on top of the main gearbox around the rotor mast."
+        ],
+        "ar": [
+          "تحرّك أدوات تحكم الطيارين صماماتِ الإدخال في المشغّلات عبر وصلات ميكانيكية، بينما توفّر المشغّلات القوة اللازمة التي تفوق في مروحية بهذا الحجم ما تحتمله الوصلة المباشرة بكثير، ويتصل كل مشغّل بالصفيحة المتأرجحة الثابتة.",
+          "كل مشغّل مزدوج يتغذى كل نصف منه من أحد النظامين الهيدروليكيين، فيستمر في العمل إذا تعطل أي من النظامين، وتُركَّب المشغّلات أعلى علبة التروس الرئيسية حول عمود الدوّار."
+        ]
+      },
+      "location": {
+        "en": "Top of the main gearbox, around the mast",
+        "ar": "أعلى علبة التروس الرئيسية حول عمود الدوّار"
+      }
+    },
+    {
+      "id": "fc-tr-actuator",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Tail rotor actuator",
+        "ar": "مشغّل الدوّار الذيلي"
+      },
+      "short": {
+        "en": "The hydraulic actuator on the tail gearbox that sets tail-rotor blade pitch.",
+        "ar": "المشغّل الهيدروليكي المثبت على علبة تروس الذيل الذي يضبط خطوة شفرات الدوّار الذيلي."
+      },
+      "details": {
+        "en": [
+          "Pedal movements reach the actuator's input lever through control rods. Its control shaft passes through the hollow output shaft of the tail gearbox and, through a duplex bearing, moves the spider that changes the pitch of all four blades together.",
+          "The input lever is held on the shaft by a castellated nut with a left-hand thread, so that if the shaft ever turned the nut would tighten rather than come off. Leonardo's standard specification describes this actuator as dual."
+        ],
+        "ar": [
+          "تصل حركة الدواسات إلى ذراع الإدخال في المشغّل عبر قضبان التحكم، ويمر عمود تحكمه داخل عمود الخرج المجوّف لعلبة تروس الذيل، ويحرّك عبر محمل مزدوج العنكبوتَ الذي يغيّر خطوة الشفرات الأربع معاً.",
+          "يُثبَّت ذراع الإدخال على العمود بصامولة مشقوقة (Castellated Nut) ذات سن يساري، حتى إذا دار العمود شُدّت الصامولة بدلاً من أن تنفك، وتصف مواصفات ليوناردو القياسية هذا المشغّل بأنه مزدوج."
+        ]
+      },
+      "location": {
+        "en": "On the tail gearbox, top of the fin",
+        "ar": "على علبة تروس الذيل، أعلى الزعنفة"
+      }
+    },
+    {
+      "id": "hyd-gear-actuators",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Landing gear actuators",
+        "ar": "مشغّلات عجلات الهبوط"
+      },
+      "short": {
+        "en": "Hydraulic actuators that retract and extend the three landing-gear legs.",
+        "ar": "مشغّلات هيدروليكية تطوي سيقان الهبوط الثلاث وتنزلها."
+      },
+      "details": {
+        "en": [
+          "They are supplied by the hydraulic utility circuit: normally from the No. 2 system, and from the No. 1 system for emergency extension, through the emergency landing-gear shut-off valve.",
+          "The aircraft may be dispatched with one utility circuit inoperative only if the landing-gear lever is secured in the down position."
+        ],
+        "ar": [
+          "تتغذى من دائرة الخدمات الهيدروليكية: عادةً من النظام رقم 2، ومن النظام رقم 1 عند الإنزال الطارئ عبر صمام الإغلاق الخاص بالإنزال الطارئ.",
+          "لا يُسمح بتشغيل المروحية مع تعطل إحدى دائرتي الخدمات إلا إذا ثُبِّت ذراع عجلات الهبوط في وضع الإنزال."
+        ]
+      },
+      "location": {
+        "en": "Nose gear bay and sponsons",
+        "ar": "تجويف العجلات الأمامية والحاضنتان الجانبيتان"
+      }
+    },
+    {
+      "id": "hyd-wheel-brakes",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Wheel brakes and parking brake",
+        "ar": "مكابح العجلات ومكبح الوقوف"
+      },
+      "short": {
+        "en": "Brakes on the two main wheels, with a powered parking-brake module.",
+        "ar": "مكابح على العجلتين الرئيسيتين مع وحدة مكبح وقوف مُشغَّلة آلياً."
+      },
+      "details": {
+        "en": [
+          "Only the main wheels have brakes. They are worked by a separate hydraulic circuit with its own small reservoir, operated from the tops of the pilot's and co-pilot's pedals, independent of the No. 1 and No. 2 systems. The powered parking brake keeps the helicopter still on slopes and during the Category A procedures that need it.",
+          "If the parking-brake module is inoperative, Category A and sloping-ground operations that need it are not allowed, and the PARK BRK ON caution must not be showing at dispatch."
+        ],
+        "ar": [
+          "المكابح على العجلات الرئيسية فقط، وتعمل بدائرة هيدروليكية مستقلة لها خزان صغير خاص بها، تُشغَّل من أعلى دواسات الطيار ومساعده، وهي منفصلة عن النظامين رقم 1 ورقم 2. ويُبقي مكبح الوقوف الكهربائي المروحية ثابتة على المنحدرات وخلال إجراءات الفئة A التي تتطلبه.",
+          "إذا تعطلت وحدة مكبح الوقوف لا يُسمح بعمليات الفئة A ولا بالعمليات على الأرض المائلة التي تتطلبه، ولا يجوز أن يظهر تنبيه PARK BRK ON عند بدء الرحلة."
+        ]
+      },
+      "location": {
+        "en": "Main wheels",
+        "ar": "العجلتان الرئيسيتان"
+      }
+    },
+    {
+      "id": "hyd-tail-sov",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Tail shut-off valve",
+        "ar": "صمام إغلاق خط الذيل (TR SOV)"
+      },
+      "short": {
+        "en": "Valve on the No. 2 system that can isolate the hydraulic line to the tail rotor.",
+        "ar": "صمام في النظام رقم 2 يستطيع عزل الخط الهيدروليكي المتجه إلى الدوّار الذيلي."
+      },
+      "details": {
+        "en": [
+          "Its position (TR SOV) is shown to the crew on the hydraulic page of the displays, and it is controlled through PCM 2.",
+          "An airworthiness directive required operational checks of this valve and of the flight-control shut-off valves across the fleet, after a tail-rotor separation drained the hydraulic lines."
+        ],
+        "ar": [
+          "يُعرض وضعه (TR SOV) للطاقم على صفحة النظام الهيدروليكي في الشاشات، ويُتحكَّم فيه عبر وحدة التحكم في القدرة رقم 2.",
+          "فرض توجيهٌ لصلاحية الطيران (Airworthiness Directive) على الأسطول فحوصاً تشغيلية لهذا الصمام ولصمامات إغلاق دوائر أدوات التحكم، بعد أن أدى انفصال الدوّار الذيلي إلى تسرب السائل من الأنابيب."
+        ]
+      },
+      "location": {
+        "en": "Upper deck, right side, in the No. 2 line to the tail rotor",
+        "ar": "السطح العلوي، الجانب الأيمن، في خط النظام رقم 2 المتجه إلى الدوّار الذيلي"
+      }
+    },
+    {
+      "id": "hyd-sys1-lines",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "No. 1 system lines",
+        "ar": "خطوط النظام رقم 1"
+      },
+      "short": {
+        "en": "Pipes carrying No. 1 system pressure to the servo actuators and the emergency gear circuit.",
+        "ar": "أنابيب تنقل ضغط النظام رقم 1 إلى المشغّلات المؤازرة ودائرة الإنزال الطارئ."
+      },
+      "details": {
+        "en": [
+          "Pressure lines run from PCM 1 to one half of each main-rotor actuator and aft along the tail boom to the tail-rotor actuator; return lines bring the fluid back to the reservoir.",
+          "The 1 HYD PRESS caution and the HYD 1 PRESS warning light on the hydraulic control panel tell the crew if pressure is lost."
+        ],
+        "ar": [
+          "تمتد خطوط الضغط من الوحدة PCM 1 إلى أحد نصفي كل مشغّل للدوّار الرئيسي، وإلى الخلف على طول ذراع الذيل حتى مشغّل الدوّار الذيلي، بينما تعيد خطوط الرجوع السائل إلى الخزان.",
+          "ويُبلغ تنبيه 1 HYD PRESS وضوء التحذير HYD 1 PRESS على لوحة التحكم الهيدروليكي الطاقمَ بفقدان الضغط."
+        ]
+      }
+    },
+    {
+      "id": "hyd-sys2-lines",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "No. 2 system lines",
+        "ar": "خطوط النظام رقم 2"
+      },
+      "short": {
+        "en": "Pipes carrying No. 2 system pressure to the actuators, the tail rotor and the landing gear.",
+        "ar": "أنابيب تنقل ضغط النظام رقم 2 إلى المشغّلات والدوّار الذيلي وعجلات الهبوط."
+      },
+      "details": {
+        "en": [
+          "They mirror the No. 1 lines on the right-hand side, feeding the second half of each dual actuator, and run through the tail shut-off valve to the tail-rotor actuator.",
+          "If one system fails, the other alone keeps all the flight controls powered; a 1 SERVO or 2 SERVO caution shows which side has been lost."
+        ],
+        "ar": [
+          "تماثل خطوطَ النظام رقم 1 في الجانب الأيمن، فتغذّي النصف الثاني من كل مشغّل مزدوج، وتمر عبر صمام إغلاق خط الذيل إلى مشغّل الدوّار الذيلي.",
+          "إذا تعطل أحد النظامين حافظ الآخر وحده على تغذية جميع أدوات التحكم، ويبيّن تنبيه 1 SERVO أو 2 SERVO الجانبَ المفقود."
+        ]
+      }
+    },
+    {
+      "id": "hyd-utility-lines",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Utility circuit lines",
+        "ar": "خطوط دائرة الخدمات"
+      },
+      "short": {
+        "en": "Lines from the No. 2 system (normal) and the No. 1 system (emergency) to the landing gear.",
+        "ar": "خطوط من النظام رقم 2 (التشغيل العادي) والنظام رقم 1 (الطوارئ) إلى عجلات الهبوط."
+      },
+      "details": {
+        "en": [
+          "The utility circuit retracts and extends the gear. In normal use its pressure comes from the No. 2 system; for an emergency extension it comes from the No. 1 system through the emergency landing-gear shut-off valve.",
+          "An EMERG L/G PRESS caution monitors the emergency side of the circuit."
+        ],
+        "ar": [
+          "تتولى دائرة الخدمات طي العجلات وإنزالها، ويأتي ضغطها في التشغيل العادي من النظام رقم 2، أما في الإنزال الطارئ فيأتي من النظام رقم 1 عبر صمام الإغلاق الخاص بالإنزال الطارئ.",
+          "ويراقب تنبيه EMERG L/G PRESS جانبَ الطوارئ من الدائرة."
+        ]
+      }
+    },
+    {
+      "id": "fuel-cells",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Fuel cells",
+        "ar": "خزانا الوقود (Fuel Cells)"
+      },
+      "short": {
+        "en": "Leonardo's standard specification lists two independent, crashworthy fuel cells, one for each engine.",
+        "ar": "تذكر مواصفات ليوناردو القياسية خزاني وقود مستقلين مقاومين للاصطدام، واحداً لكل محرك."
+      },
+      "details": {
+        "en": [
+          "The basic fuel system holds 1,588 litres, of which 20 litres are unusable (EASA). The cells are crashworthy, designed to resist rupture in a crash. Approved fuels include Jet A-1, Jet A, JP-5 and JP-8.",
+          "Each cell feeds its own engine through a submerged booster pump, and a crossfeed valve can connect the two sides. Fuel vented from the engine injector line at shutdown is returned to the main fuel cells.",
+          "EASA's operational evaluation describes them as flexible bladder tanks behind the passenger cabin, inside a sealed supporting structure, both demonstrated to be crash resistant. The cells are interconnected, but each keeps some fuel below the interconnection, so a ruptured cell cannot drain all the fuel from the helicopter. They are filled by gravity; a pressure refuelling port is a customer option. Each cell vents to atmosphere through its own line, with a flame arrestor and lightning protection."
+        ],
+        "ar": [
+          "يتسع نظام الوقود الأساسي لـ 1,588 لتراً، منها 20 لتراً غير قابلة للاستخدام (وفق EASA)، والخزانان مقاومان للاصطدام ومصممان لمقاومة التمزق عند الحوادث، ومن أنواع الوقود المعتمدة Jet A-1 وJet A وJP-5 وJP-8.",
+          "يغذّي كل خزان محركه عبر مضخة تعزيز مغمورة، ويمكن لصمام التغذية المتقاطعة (Crossfeed) وصل الجانبين، ويعود الوقود المُصرَّف من خط الحاقنات عند إيقاف المحرك إلى خزاني الوقود الرئيسيين.",
+          "ويصفها تقرير التقييم التشغيلي الصادر عن EASA بأنها خزانات مرنة من نوع المثانة (Bladder Tanks) خلف مقصورة الركاب داخل هيكل داعم محكم، وقد ثبتت مقاومتهما معاً للتحطم. والخلايا متصلة ببعضها، لكن كلاً منها يحتفظ بكمية من الوقود أسفل نقطة الاتصال، فلا يؤدي تمزق خلية واحدة إلى تفريغ وقود المروحية كله. وتُملأ بالجاذبية، ومنفذ التزود بالوقود تحت الضغط خيار حسب طلب العميل. وتُنفَّس كل خلية إلى الجو عبر خط مستقل مزوّد بمانع لهب وحماية من الصواعق."
+        ]
+      },
+      "location": {
+        "en": "Rear fuselage, behind the cabin, below the baggage compartment",
+        "ar": "الجزء الخلفي من جسم المروحية، خلف المقصورة وأسفل حجرة الأمتعة"
+      }
+    },
+    {
+      "id": "fuel-booster-pumps",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Booster pumps",
+        "ar": "مضخات التعزيز (Booster Pumps)"
+      },
+      "short": {
+        "en": "One electric booster pump submerged in each fuel cell.",
+        "ar": "مضخة تعزيز كهربائية مغمورة في كل خزان وقود."
+      },
+      "details": {
+        "en": [
+          "The booster pumps push the fuel up to the engines, where engine-driven pumps take over. A pressure transducer on each side lets the crew check that its pump is working.",
+          "If one booster pump fails, the aircraft may still fly with the crossfeed valve open, below 10,000 ft density altitude and counting 240 kg of fuel as unusable."
+        ],
+        "ar": [
+          "تدفع مضخات التعزيز الوقودَ صعوداً إلى المحركين حيث تتولى المضخات المُدارة بالمحرك الأمر، ويتيح محوّل ضغط على كل جانب للطاقم التأكد من عمل مضخته.",
+          "إذا تعطلت إحدى مضختي التعزيز يمكن مواصلة الطيران وصمام التغذية المتقاطعة مفتوح، تحت ارتفاع كثافة 10,000 قدم، مع احتساب 240 كيلوغراماً من الوقود غير قابلة للاستخدام."
+        ]
+      },
+      "location": {
+        "en": "Inside each fuel cell",
+        "ar": "داخل كل خزان وقود"
+      }
+    },
+    {
+      "id": "fuel-crossfeed-valve",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Crossfeed valve",
+        "ar": "صمام التغذية المتقاطعة (Crossfeed Valve)"
+      },
+      "short": {
+        "en": "Connects the left and right fuel systems so that either side can feed both engines.",
+        "ar": "يصل نظامي الوقود الأيسر والأيمن، فيستطيع أي جانب تغذية المحركين."
+      },
+      "details": {
+        "en": [
+          "It is normally closed, so each engine draws from its own cell. Opened, it lets one booster pump supply both engines, or both engines draw from one side.",
+          "If it fails open, the aircraft may be dispatched for two days with Category A operations not permitted; if it fails closed, both booster pumps must be working."
+        ],
+        "ar": [
+          "يكون مغلقاً في الوضع العادي فيسحب كل محرك من خزانه، وعند فتحه تستطيع مضخة تعزيز واحدة تغذية المحركين، أو يسحب المحركان من جانب واحد.",
+          "إذا تعطل في الوضع المفتوح يُسمح بتشغيل المروحية لمدة يومين دون عمليات الفئة A، وإذا تعطل مغلقاً فيجب أن تعمل مضختا التعزيز كلتاهما."
+        ]
+      },
+      "location": {
+        "en": "Rear fuselage, behind the left baggage-compartment wall panel",
+        "ar": "الجزء الخلفي من جسم المروحية، خلف اللوح الجداري الأيسر لحجرة الأمتعة"
+      }
+    },
+    {
+      "id": "fuel-shutoff-valves",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Fuel shut-off valves",
+        "ar": "صمامات إغلاق الوقود"
+      },
+      "short": {
+        "en": "One valve per engine that cuts the fuel supply, for example in an engine fire.",
+        "ar": "صمام لكل محرك يقطع إمداد الوقود، كما في حالة حريق المحرك."
+      },
+      "details": {
+        "en": [
+          "The two shut-off valves sit in the feed lines to the engines; closing one isolates its engine from the fuel system, part of the engine fire drill.",
+          "Both valves must be working before the aircraft can be dispatched with the crossfeed valve failed open."
+        ],
+        "ar": [
+          "يقع صماما الإغلاق في خطَّي التغذية إلى المحركين، وإغلاق أحدهما يعزل محركه عن نظام الوقود، وهو جزء من إجراءات مكافحة حريق المحرك.",
+          "يجب أن يعمل الصمامان كلاهما قبل تشغيل المروحية إذا كان صمام التغذية المتقاطعة معطلاً في الوضع المفتوح."
+        ]
+      },
+      "location": {
+        "en": "Rear fuselage, behind the left baggage-compartment wall panel",
+        "ar": "الجزء الخلفي من جسم المروحية، خلف اللوح الجداري الأيسر لحجرة الأمتعة"
+      }
+    },
+    {
+      "id": "fuel-pressure-transducers",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Fuel pressure transducers",
+        "ar": "محوّلات ضغط الوقود (Pressure Transducers)"
+      },
+      "short": {
+        "en": "Sensors that measure the pressure delivered by each booster pump.",
+        "ar": "حساسات تقيس الضغط الذي تولّده كل مضخة تعزيز."
+      },
+      "details": {
+        "en": [
+          "There is one on each side. Their readings appear on the displays, so the crew can check the booster pumps during the pre-flight checks with the engines running and stopped.",
+          "With one transducer inoperative, each booster pump is checked using the working side's transducer, and the crossfeed valve is set open."
+        ],
+        "ar": [
+          "يوجد محوّل على كل جانب، وتظهر قراءاته على الشاشات، فيتحقق الطاقم من مضختي التعزيز خلال فحوص ما قبل الطيران، سواء أكان المحركان يعملان أم متوقفين.",
+          "إذا تعطل أحد المحوّلين يُفحص ضغط كل مضخة بالمحوّل السليم، ويُضبط صمام التغذية المتقاطعة في الوضع المفتوح."
+        ]
+      },
+      "location": {
+        "en": "In each engine feed line",
+        "ar": "في خط تغذية كل محرك"
+      }
+    },
+    {
+      "id": "fuel-engine-pumps",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Engine fuel pumps and filters",
+        "ar": "مضخات الوقود والمرشحات في المحركين"
+      },
+      "short": {
+        "en": "Engine-driven pumps and filters that deliver fuel to each engine's fuel control.",
+        "ar": "مضخات يديرها المحرك ومرشحات توصل الوقود إلى وحدة التحكم في وقود كل محرك."
+      },
+      "details": {
+        "en": [
+          "Each engine has its own engine-driven supply pump and fuel filter. The pump feeds the hydro-mechanical unit that the electronic engine control commands; in the manual back-up mode the hydro-mechanical unit keeps the engine running.",
+          "The approved fuels for all temperatures are Jet A-1, Jet A, JP-5, JP-8 and JP-8+100, and the Russian TS-1 and RT grades.",
+          "On the engine, the fuel passes through a pump on the accessory gearbox, the fuel management unit and a fuel heater to the nozzle manifold. These engine-driven pumps can keep the engines fed by suction alone if the booster pumps stop (EASA)."
+        ],
+        "ar": [
+          "لكل محرك مضخة تغذية خاصة يديرها المحرك ومرشح وقود، وتغذّي المضخة الوحدةَ الهيدروميكانيكية التي يتحكم فيها حاسوب المحرك الإلكتروني، وفي الوضع اليدوي الاحتياطي تحافظ هذه الوحدة على تشغيل المحرك.",
+          "أنواع الوقود المعتمدة لجميع درجات الحرارة هي Jet A-1 وJet A وJP-5 وJP-8 وJP-8+100، إضافة إلى الدرجتين الروسيتين TS-1 وRT.",
+          "وعلى المحرك يمر الوقود عبر مضخة على صندوق تروس الملحقات ثم وحدة إدارة الوقود ومسخّن الوقود إلى مجمّع الفوهات، وتستطيع هذه المضخات التي يديرها المحرك إبقاء المحركين مغذَّيين بالشفط وحده إذا توقفت مضخات التعزيز (وفق EASA)."
+        ]
+      },
+      "location": {
+        "en": "On each engine",
+        "ar": "على كل محرك"
+      }
+    },
+    {
+      "id": "fuel-aux-tank",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Auxiliary fuel tank (option)",
+        "ar": "خزان الوقود الإضافي (اختياري)"
+      },
+      "short": {
+        "en": "Internal tank between the cabin and the baggage compartment for longer missions.",
+        "ar": "خزان داخلي بين المقصورة وحجرة الأمتعة للمهام الأطول."
+      },
+      "details": {
+        "en": [
+          "With the auxiliary tank, or the alternative longitudinal tank, total fuel rises to 2,088 litres, 500 litres more than the basic system, while the unusable quantity stays the same. It takes no space from the cabin.",
+          "Leonardo's range and endurance figures, up to 1,187 km and 5 h 38 min at 5,000 ft with no reserve, are quoted with this tank fitted."
+        ],
+        "ar": [
+          "مع الخزان الإضافي، أو الخزان الطولي البديل، يرتفع إجمالي الوقود إلى 2,088 لتراً، أي بزيادة 500 لتر على النظام الأساسي، بينما تبقى الكمية غير القابلة للاستخدام كما هي، ولا يقتطع الخزان شيئاً من حجم المقصورة.",
+          "تُحسب أرقام ليوناردو للمدى والتحمل، حتى 1,187 كيلومتراً و5 ساعات و38 دقيقة على ارتفاع 5,000 قدم دون احتياطي، مع تركيب هذا الخزان."
+        ]
+      },
+      "location": {
+        "en": "Between the cabin and the baggage compartment",
+        "ar": "بين المقصورة وحجرة الأمتعة"
+      }
+    },
+    {
+      "id": "fuel-feed-lines",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Engine feed lines",
+        "ar": "خطوط تغذية المحركين"
+      },
+      "short": {
+        "en": "Pipes carrying fuel from each cell up to its engine on the upper deck.",
+        "ar": "أنابيب تنقل الوقود من كل خزان صعوداً إلى محركه على السطح العلوي."
+      },
+      "details": {
+        "en": [
+          "Each line runs from its booster pump up through the fuselage to the shut-off valve and the engine, and the crossfeed line joins the two sides.",
+          "A 1 FUEL LOW or 2 FUEL LOW caution warns the crew when a cell runs low."
+        ],
+        "ar": [
+          "يمتد كل خط من مضخة التعزيز صعوداً عبر جسم المروحية إلى صمام الإغلاق ثم المحرك، ويربط خطُّ التغذية المتقاطعة بين الجانبين.",
+          "وينبّه تنبيه 1 FUEL LOW أو 2 FUEL LOW الطاقمَ عندما ينخفض الوقود في أحد الخزانين."
+        ]
+      }
+    },
+    {
+      "id": "elec-starter-generators",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Starter-generators",
+        "ar": "المولدان البادئان (Starter-Generators)"
+      },
+      "short": {
+        "en": "One 28 V DC starter-generator on each engine, rated at 300 A.",
+        "ar": "مولد بادئ للتيار المستمر بجهد 28 فولت على كل محرك، بتيار مقنَّن 300 أمبير."
+      },
+      "details": {
+        "en": [
+          "Each unit spins its engine for starting and then works as a generator. The two are independent, each with its own control unit, and regulate the DC network to 28 V; the NTSB describes them as 30 V, 300 A generators.",
+          "With one generator inoperative, the aircraft may only be dispatched for day VFR flight, with no rain or snow in the current or forecast conditions."
+        ],
+        "ar": [
+          "تدير كل وحدة محركها عند التشغيل ثم تعمل مولداً، والوحدتان مستقلتان لكل منهما وحدة تحكم خاصة، وتنظّمان شبكة التيار المستمر على 28 فولت، ويصفهما المجلس الوطني الأمريكي لسلامة النقل (NTSB) بأنهما مولدان بجهد 30 فولت وتيار 300 أمبير.",
+          "عند تعطل أحد المولدين لا يُسمح بتشغيل المروحية إلا للطيران النهاري وفق قواعد الطيران المرئي، مع خلو الأحوال الحالية والمتوقعة من الأمطار والثلوج."
+        ]
+      },
+      "location": {
+        "en": "On each engine",
+        "ar": "على كل محرك"
+      }
+    },
+    {
+      "id": "elec-dc-power",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "DC power distribution",
+        "ar": "توزيع التيار المستمر"
+      },
+      "short": {
+        "en": "Diode modules, buses and circuit breakers that make up the 28 V DC network.",
+        "ar": "وحدات الصمامات الثنائية والنواقل وقواطع الدوائر التي تشكّل شبكة التيار المستمر بجهد 28 فولت."
+      },
+      "details": {
+        "en": [
+          "The 28 V DC network has a No. 1 and a No. 2 side, each with its own generator and power distribution panel (PDP), and essential buses carry the flight-critical loads. The No. 1 generator, for example, feeds the No. 1 essential bus in the cockpit overhead through the No. 1 diode module in the cabin roof (NTSB).",
+          "On the ground a ground power unit plugs into the DC external power receptacle, and a caution light warns the crew if the receptacle's access door is open (FAA MMEL). Inverters supply AC for items such as windshield heating when the ice protection kit is not fitted; the batteries and the ice-protection generators have their own entries."
+        ],
+        "ar": [
+          "تتألف شبكة التيار المستمر بجهد 28 فولت من جانبين رقم 1 ورقم 2، لكل منهما مولده ولوحة توزيع القدرة (PDP) الخاصة به، وتغذّي النواقلُ الأساسية (Essential Buses) الأحمالَ الحرجة للطيران؛ فالمولد رقم 1 مثلاً يغذّي الناقل الأساسي رقم 1 في سقف قمرة القيادة عبر وحدة الصمامات الثنائية رقم 1 في سقف المقصورة (وفق NTSB).",
+          "على الأرض تُوصَل وحدة طاقة أرضية بمقبس الطاقة الخارجية للتيار المستمر، وينبّه مصباح تحذيري الطاقمَ إذا بقي باب الوصول إلى المقبس مفتوحاً (وفق قائمة الحد الأدنى من المعدات الصادرة عن FAA). وتزوّد عواكس التيار (Inverters) أجهزةً مثل تسخين الزجاج الأمامي بالتيار المتردد حين لا تكون مجموعة الحماية من الجليد مركّبة، أما البطاريتان ومولدات الحماية من الجليد فلكلٍّ منها بند مستقل."
+        ]
+      },
+      "location": {
+        "en": "Diode modules in the forward cabin roof, essential bus distribution in the cockpit overhead",
+        "ar": "وحدات الصمامات الثنائية في الجزء الأمامي من سقف المقصورة، وتوزيع النواقل الأساسية في سقف قمرة القيادة"
+      }
+    },
+    {
+      "id": "elec-batteries",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Main and auxiliary batteries",
+        "ar": "البطاريتان الرئيسية والمساعدة (Batteries)"
+      },
+      "short": {
+        "en": "A 44 Ah nickel-cadmium main battery and a smaller auxiliary battery.",
+        "ar": "بطارية رئيسية من النيكل والكادميوم بسعة 44 أمبير ساعة وبطارية مساعدة أصغر."
+      },
+      "details": {
+        "en": [
+          "The main battery is a 20-cell, 44 Ah nickel-cadmium unit; Leonardo's standard auxiliary battery is 13 Ah, with a 27 Ah heavy-duty battery offered instead. They power the aircraft before the generators come on line and back them up in flight. Both sit in the nose compartment: the main battery on the left side and the auxiliary battery on the right.",
+          "The dispatch rules show their roles: with the main battery inoperative, both generators and the auxiliary battery must work and flight is limited to VFR; with the auxiliary battery inoperative, the first engine start must be made on a ground power unit, both generators and the main battery must work and flight is limited to VFR (FAA MMEL)."
+        ],
+        "ar": [
+          "البطارية الرئيسية من النيكل والكادميوم، مؤلفة من 20 خلية بسعة 44 أمبير ساعة، أما البطارية المساعدة القياسية لدى ليوناردو فسعتها 13 أمبير ساعة، وتُعرض بديلاً عنها بطارية للخدمة الشاقة بسعة 27 أمبير ساعة. وتغذّيان المروحية قبل أن يتصل المولدان بالشبكة وتدعمانهما أثناء الطيران، وتقع البطاريتان كلتاهما في حجرة المقدمة: الرئيسية في الجانب الأيسر والمساعدة في الجانب الأيمن.",
+          "وتوضح قواعد التشغيل مع الأعطال دورهما: إذا تعطلت البطارية الرئيسية وجب أن يعمل المولدان والبطارية المساعدة واقتصرت الرحلة على قواعد الطيران المرئي (VFR)، وإذا تعطلت البطارية المساعدة وجب تشغيل المحرك الأول بوحدة طاقة أرضية وأن يعمل المولدان والبطارية الرئيسية، مع قصر الرحلة على قواعد الطيران المرئي (وفق قائمة الحد الأدنى من المعدات الصادرة عن FAA)."
+        ]
+      },
+      "location": {
+        "en": "Nose compartment: main battery left, auxiliary battery right",
+        "ar": "حجرة المقدمة: البطارية الرئيسية يساراً والمساعدة يميناً"
+      }
+    },
+    {
+      "id": "elec-fips-generators",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Ice protection AC generators (FIPS option)",
+        "ar": "مولدات التيار المتردد للحماية من الجليد (ضمن FIPS الاختياري)"
+      },
+      "short": {
+        "en": "Dedicated AC generators that power the rotor-blade heaters.",
+        "ar": "مولدات تيار متردد مخصّصة لتغذية سخانات شفرات الدوّارين."
+      },
+      "details": {
+        "en": [
+          "The full ice protection system does not draw its heavy loads from the 28 V DC network: it has its own AC generators, managed by an AC generator control unit, and auto-transformer rectifier units (ATRU) that turn part of their output into DC.",
+          "With AC GEN 2 inoperative the aircraft may be dispatched only with that generator switched off and the main and tail rotor heaters deactivated; windshield heating for demisting stays available (FAA MMEL). EASA required an improved AC generator control unit and improved ATRUs after short-circuit events in the system (AD 2014-0172)."
+        ],
+        "ar": [
+          "لا يعتمد نظام الحماية الكاملة من الجليد على شبكة التيار المستمر 28 فولت لأحماله الكبيرة، بل له مولدات تيار متردد خاصة به تديرها وحدة تحكم في مولد التيار المتردد (AC GCU)، ووحدات محوّل ذاتي ومقوّم (ATRU) تحوّل جزءاً من خرجها إلى تيار مستمر.",
+          "وإذا تعطل المولد AC GEN 2 لا يجوز تشغيل الطائرة إلا بعد إطفائه وتعطيل سخانات الدوّارين الرئيسي والذيلي، مع بقاء تسخين الزجاج الأمامي لإزالة الضباب متاحاً (وفق قائمة الحد الأدنى من المعدات الصادرة عن FAA). وقد فرضت EASA استبدال وحدة التحكم في مولد التيار المتردد ووحدات ATRU بأخرى محسّنة بعد حوادث قصر كهربائي في النظام (التوجيه 2014-0172)."
+        ]
+      }
+    },
+    {
+      "id": "elec-fips-atru",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Ice protection power unit (ATRU)",
+        "ar": "وحدة تغذية الحماية من الجليد (ATRU)"
+      },
+      "short": {
+        "en": "Auto-transformer rectifier unit of the optional full ice protection system.",
+        "ar": "وحدة المحوّل الذاتي والمقوّم في نظام الحماية الكاملة من الجليد الاختياري."
+      },
+      "details": {
+        "en": [
+          "The full ice protection system (FIPS) has its own electrical generators to power the heaters in the rotor blades and windshields; the auto-transformer rectifier unit (ATRU) turns part of that power into DC.",
+          "It is installed in the aft avionics bay next to the baggage compartment. After a fire caused by an internal overload in one of these units, the FAA required the FIPS to be deactivated as an interim measure."
+        ],
+        "ar": [
+          "لنظام الحماية الكاملة من الجليد (FIPS) مولدات كهربائية خاصة تغذّي سخانات شفرات الدوّارين والزجاج الأمامي، وتحوّل وحدة المحوّل الذاتي والمقوّم (ATRU) جزءاً من هذه القدرة إلى تيار مستمر.",
+          "تُركَّب في حجرة إلكترونيات الطيران الخلفية بجوار حجرة الأمتعة، وبعد حريق سببه حمل زائد داخل إحدى هذه الوحدات أوجبت إدارة الطيران الفيدرالية الأمريكية (FAA) إيقاف تشغيل النظام إجراءً مؤقتاً."
+        ]
+      },
+      "location": {
+        "en": "Aft avionics bay, by the baggage compartment",
+        "ar": "حجرة إلكترونيات الطيران الخلفية، بجوار حجرة الأمتعة"
+      }
+    },
+    {
+      "id": "elec-feeders",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Generator feeder cables",
+        "ar": "كابلات تغذية المولدات"
+      },
+      "short": {
+        "en": "Heavy cables from the starter-generators to the distribution in the cabin and cockpit roof.",
+        "ar": "كابلات غليظة من المولدين البادئين إلى نقاط التوزيع في سقف المقصورة وقمرة القيادة."
+      },
+      "details": {
+        "en": [
+          "The feeders run from each engine down to the cabin roof, through the diode modules, and on to the cockpit overhead, where the essential bus distribution bars and circuit-breaker panels are.",
+          "Their routing matters: in one AW139 accident a feeder chafed against a collective control torque tube in the overhead, heated it and led to a loss of collective control."
+        ],
+        "ar": [
+          "تمتد الكابلات من كل محرك نزولاً إلى سقف المقصورة، مروراً بوحدات الصمامات الثنائية، ثم إلى سقف قمرة القيادة حيث قضبان توزيع النواقل الأساسية ولوحات قواطع الدوائر.",
+          "ولمسارها أهمية كبيرة، ففي أحد حوادث AW139 احتكّ كابل تغذية بأنبوب عزم للتحكم الجماعي في سقف القمرة، فسخّنه حتى أدى إلى فقدان التحكم الجماعي."
+        ]
+      }
+    },
+    {
+      "id": "elec-data-buses",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Avionics data buses",
+        "ar": "نواقل بيانات إلكترونيات الطيران"
+      },
+      "short": {
+        "en": "ASCB buses and networks linking the MAUs, the displays and the sensors.",
+        "ar": "نواقل ASCB والشبكات التي تربط وحدات MAU بالشاشات والحساسات."
+      },
+      "details": {
+        "en": [
+          "Sensors are wired separately to the two MAUs; each MAU digitises its data and shares it on the Aircraft Standard Communication Bus (ASCB), so both can compare duplicate sensors.",
+          "A software function in each MAU's network processor monitors the aircraft systems and generates the warnings, cautions and advisories on the crew alerting display."
+        ],
+        "ar": [
+          "تُوصَّل الحساسات بوحدتي MAU بأسلاك منفصلة، وتحوّل كل وحدة بياناتها إلى صيغة رقمية وتتشاركها عبر ناقل الاتصالات القياسي للطائرة (ASCB)، فتستطيع الوحدتان المقارنة بين الحساسات المزدوجة.",
+          "وتراقب وظيفة برمجية في معالج الشبكة لكل وحدة أنظمة المروحية، وتولّد التحذيرات والتنبيهات والإرشادات على شاشة تنبيه الطاقم."
+        ]
+      }
+    },
+    {
+      "id": "air-heater-sovs",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Heater bleed-air shut-off valves",
+        "ar": "صمامات إغلاق الهواء المسحوب للتدفئة"
+      },
+      "short": {
+        "en": "Two valves that let hot bleed air from the engines into the heating system.",
+        "ar": "صمامان يسمحان بدخول الهواء الساخن المسحوب من المحركين إلى نظام التدفئة."
+      },
+      "details": {
+        "en": [
+          "The AW139 heats the cockpit and cabin with hot air bled from the engines; each of the two shut-off valves controls the bleed from one side.",
+          "An engine can give up only a small share of its air: EASA limits bleed extraction on the PT6C-67C to 5.25% of the engine airflow."
+        ],
+        "ar": [
+          "تُدفّأ قمرة القيادة والمقصورة في AW139 بهواء ساخن مسحوب من المحركين، ويتحكم كل من صمامي الإغلاق في الهواء المسحوب من أحد الجانبين.",
+          "لا يستطيع المحرك التخلي إلا عن جزء صغير من هوائه، إذ تحدد EASA الهواء المسحوب من المحرك PT6C-67C بما لا يتجاوز 5.25% من تدفق هوائه."
+        ]
+      },
+      "location": {
+        "en": "On each engine",
+        "ar": "على كل محرك"
+      }
+    },
+    {
+      "id": "air-heater-unit",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Heater control unit",
+        "ar": "وحدة التحكم في التدفئة"
+      },
+      "short": {
+        "en": "The temperature control valve and overheat protection of the bleed-air heater.",
+        "ar": "صمام التحكم في درجة الحرارة وحماية سخان الهواء المسحوب من الحرارة الزائدة."
+      },
+      "details": {
+        "en": [
+          "A temperature control valve sets how much hot air goes into the heating ducts, and an overheat thermal switch protects the system. If the heater is not needed, the aircraft can be dispatched with it inoperative and the bleed valves closed.",
+          "Heated air is also used to demist the windshield, so the heating system must work whenever demisting is required."
+        ],
+        "ar": [
+          "يحدد صمام التحكم في درجة الحرارة كمية الهواء الساخن الداخلة إلى قنوات التدفئة، ويحمي مفتاحٌ حراري النظامَ من الحرارة الزائدة، وإذا لم تكن هناك حاجة إلى السخان يمكن تشغيل المروحية وهو معطل مع إغلاق صمامات الهواء المسحوب.",
+          "يُستخدم الهواء الساخن أيضاً لإزالة الضباب عن الزجاج الأمامي، لذا يجب أن يعمل نظام التدفئة كلما كانت إزالة الضباب مطلوبة."
+        ]
+      },
+      "location": {
+        "en": "Above the rear of the cabin ceiling, under the upper deck",
+        "ar": "فوق مؤخرة سقف المقصورة، أسفل السطح العلوي"
+      }
+    },
+    {
+      "id": "air-bleed-ducts",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Bleed-air ducts",
+        "ar": "قنوات الهواء المسحوب"
+      },
+      "short": {
+        "en": "Ducts carrying hot air from the engines to the heater control unit.",
+        "ar": "قنوات تنقل الهواء الساخن من المحركين إلى وحدة التحكم في التدفئة."
+      },
+      "details": {
+        "en": [
+          "Each duct leaves its engine through a heater shut-off valve and joins the other at the heater control unit.",
+          "With the heater valves closed, no air is taken from the engines for heating."
+        ],
+        "ar": [
+          "تخرج كل قناة من محركها عبر صمام إغلاق التدفئة وتلتقي بالأخرى عند وحدة التحكم في التدفئة.",
+          "وعند إغلاق صمامات التدفئة لا يُسحب أي هواء من المحركين لهذا الغرض."
+        ]
+      }
+    },
+    {
+      "id": "air-distribution",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Heating and demisting ducts",
+        "ar": "قنوات التدفئة وإزالة الضباب"
+      },
+      "short": {
+        "en": "Ducts that carry warm air to the windshield, the cockpit and the cabin.",
+        "ar": "قنوات تنقل الهواء الدافئ إلى الزجاج الأمامي وقمرة القيادة والمقصورة."
+      },
+      "details": {
+        "en": [
+          "Warm air is blown onto the windshields to keep them clear of mist and delivered to the cockpit and the cabin.",
+          "In the Liebherr heating and ventilation system, ventilation flapper valves and fans bring outside air into the cockpit and cabin when heating is not needed."
+        ],
+        "ar": [
+          "يُنفخ الهواء الدافئ على الزجاج الأمامي لإبقائه خالياً من الضباب، ويُوزَّع على قمرة القيادة والمقصورة.",
+          "وفي منظومة التدفئة والتهوية من Liebherr تُدخل صمامات التهوية القلّابة ومراوح التهوية الهواءَ الخارجي إلى قمرة القيادة والمقصورة حين لا تكون التدفئة مطلوبة."
+        ]
+      }
+    },
+    {
+      "id": "air-cockpit-vent",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Cockpit ventilation",
+        "ar": "تهوية قمرة القيادة"
+      },
+      "short": {
+        "en": "Two fans and two flapper valves that bring fresh air into the cockpit.",
+        "ar": "مروحتان وصمامان قلّابان يُدخلان الهواء النقي إلى قمرة القيادة."
+      },
+      "details": {
+        "en": [
+          "The cockpit has two ventilation fans and two flapper valves, plus adjustable ram-air outlets for the pilots.",
+          "A flapper valve may be inoperative only if the heating system works, and a fan may be inoperative if its flapper valve still works."
+        ],
+        "ar": [
+          "في قمرة القيادة مروحتا تهوية وصمامان قلّابان، إضافة إلى فتحات هواء خارجي قابلة للتوجيه أمام الطيارين.",
+          "لا يُسمح بتعطل صمام قلّاب إلا إذا كان نظام التدفئة يعمل، ويُسمح بتعطل المروحة إذا كان صمامها القلّاب سليماً."
+        ]
+      },
+      "location": {
+        "en": "Cockpit",
+        "ar": "قمرة القيادة"
+      }
+    },
+    {
+      "id": "air-cabin-vent",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Cabin ventilation",
+        "ar": "تهوية المقصورة"
+      },
+      "short": {
+        "en": "A flapper valve that admits fresh air to the passenger cabin.",
+        "ar": "صمام قلّاب يُدخل الهواء النقي إلى مقصورة الركاب."
+      },
+      "details": {
+        "en": [
+          "The cabin has its own ventilation flapper valve; with the optional air conditioning, cabin fresh-air valves and an evaporator fan serve the aft zone.",
+          "If the cabin evaporator fan fails, the aircraft can still be dispatched with the separation wall opened and the cabin ventilation switched off."
+        ],
+        "ar": [
+          "للمقصورة صمام تهوية قلّاب خاص بها، ومع التكييف الاختياري تخدم المنطقةَ الخلفية صماماتُ هواء نقي ومروحة مبخّر خاصة بالمقصورة.",
+          "إذا تعطلت مروحة مبخّر المقصورة يمكن تشغيل المروحية مع فتح الجدار الفاصل وإيقاف تهوية المقصورة."
+        ]
+      },
+      "location": {
+        "en": "Passenger cabin",
+        "ar": "مقصورة الركاب"
+      }
+    },
+    {
+      "id": "air-ac-units",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Air conditioning (option)",
+        "ar": "نظام التكييف (اختياري)"
+      },
+      "short": {
+        "en": "Vapour-cycle air conditioning with separate cockpit and cabin zones.",
+        "ar": "نظام تكييف بدورة التبخير والتكثيف، بمنطقتين منفصلتين لقمرة القيادة والمقصورة."
+      },
+      "details": {
+        "en": [
+          "Two installations are approved, from Liebherr and from Enviro. The Enviro system has a forward zone for the cockpit and an aft zone for the cabin, with two dual compressor packs, two condenser fans and evaporator fans for each zone.",
+          "Air conditioning is part of Leonardo's typical offshore fit. If it fails, the crew can still use ventilation, ram air or manual heating."
+        ],
+        "ar": [
+          "اعتُمدت منظومتان للتكييف من Liebherr وEnviro، وفي منظومة Enviro منطقة أمامية لقمرة القيادة ومنطقة خلفية للمقصورة، مع وحدتي ضاغط مزدوجتين ومروحتي مكثّف ومراوح مبخّر لكل منطقة.",
+          "يُعد التكييف جزءاً من تهيئة ليوناردو النموذجية للعمليات البحرية، وإذا تعطل يستطيع الطاقم استخدام التهوية أو الهواء الخارجي أو التدفئة اليدوية."
+        ]
+      },
+      "location": {
+        "en": "Cockpit zone: nose compartment; cabin zone: rear of the cabin roof",
+        "ar": "منطقة القمرة: حجرة المقدمة؛ منطقة المقصورة: مؤخرة سقف المقصورة"
+      }
+    },
+    {
+      "id": "air-windshield-heat",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Heated windshields",
+        "ar": "الزجاج الأمامي المُسخَّن"
+      },
+      "short": {
+        "en": "Electrically heated windshields that stay clear of ice.",
+        "ar": "زجاج أمامي يُسخَّن كهربائياً ليبقى خالياً من الجليد."
+      },
+      "details": {
+        "en": [
+          "Both windshields are heated, and they can be fitted even without the full ice protection kit; 1 and 2 WSHLD HTR cautions report a degraded or failed heater.",
+          "Together with the two heated pitot tubes and the windshield wipers they let the crew keep a clear view and correct air data in rain and icing."
+        ],
+        "ar": [
+          "يُسخَّن الزجاجان الأماميان كلاهما، ويمكن تركيبهما حتى دون مجموعة الحماية الكاملة من الجليد، وتبلّغ تنبيهات 1 WSHLD HTR و2 WSHLD HTR عن تراجع أداء السخان أو تعطله.",
+          "ومع أنبوبَي بيتو (Pitot) المُسخَّنين وماسحات الزجاج يحافظ الطاقم على رؤية واضحة وبيانات هوائية صحيحة في المطر والجليد."
+        ]
+      },
+      "location": {
+        "en": "Cockpit windshields",
+        "ar": "الزجاج الأمامي لقمرة القيادة"
+      }
+    },
+    {
+      "id": "air-intake-protection",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Engine intake protection",
+        "ar": "حماية مداخل هواء المحركين"
+      },
+      "short": {
+        "en": "Grids, filters or particle separators that protect the engine air intakes.",
+        "ar": "شبكات أو مرشحات أو فواصل جسيمات تحمي مداخل هواء المحركين."
+      },
+      "details": {
+        "en": [
+          "With the full ice protection system, protective grids cover the engine intakes. For sandy and dusty sites, operators can fit an engine air particle separator (EAPS), or inlet barrier filters on the engine doors with a bypass in case the filters clog.",
+          "EASA certified the full ice protection system in 2010: ice detectors switch it on automatically, with a manual back-up, and it heats the main and tail rotor blades and the windshield. A lighter limited ice protection kit is also available."
+        ],
+        "ar": [
+          "مع نظام الحماية الكاملة من الجليد تغطي شبكاتٌ واقية مداخلَ هواء المحركين، وللمواقع الرملية والمغبرة يمكن للمشغّلين تركيب فاصل جسيمات هواء المحرك (EAPS)، أو مرشحات حاجزة (IBF) على أبواب المحركين مع ممر جانبي إذا انسدت المرشحات.",
+          "اعتمدت EASA نظام الحماية الكاملة من الجليد عام 2010، وتشغّله كواشف الجليد تلقائياً مع إمكانية التشغيل اليدوي، ويسخّن شفرات الدوّارين الرئيسي والذيلي والزجاج الأمامي، كما تتوفر مجموعة أخف للحماية المحدودة من الجليد."
+        ]
+      },
+      "location": {
+        "en": "Engine air intakes",
+        "ar": "مداخل هواء المحركين"
+      }
+    },
+    {
+      "id": "fc-cyclic",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Cyclic sticks",
+        "ar": "عصا التحكم الدوري (Cyclic)"
+      },
+      "short": {
+        "en": "Tilt the rotor disc to move the helicopter forward, back or sideways.",
+        "ar": "'تُميل قرص الدوّار لتحريك المروحية إلى الأمام أو الخلف أو الجانبين.'; details.ar[0]: 'وتحريكها يميل الصفيحة المتأرجحة' → 'وتحريكها يُميل الصفيحة المتأرجحة' | fc-tr-bellcrank.name.ar → 'ذراع الزاوية للتحكم في الدوّار الذيلي (Bellcrank)' | fc-collective.details.ar[1]: 'تنفيذ الصعود والهبوط المقترنين به.' → 'تنفيذ الصعود والهبوط في وضع الاقتران (Coupled).' | air-windshield-heat.details.ar[1]: 'ومع أنبوبَي البيتوت المُسخَّنين' → 'ومع أنبوبَي بيتو (Pitot) المُسخَّنين' | horizontal-stabilizer.details.ar[1]: 'على شكل جنيحات صغيرة (Winglets)' → 'على شكل زعانف طرفية صغيرة (Winglets)' | fc-tail-controls.details.ar[1] → 'وتؤثر قناة الانعراج في الطيار الآلي في هذا المسار عبر مشغّلاتها الخطية ومشغّل الموازنة الخاص بها، فيستطيع نظام AFCS تثبيت الاتجاه أثناء التحويم والطيران الأفقي.' (the same text as in the cruise finding)."
+      },
+      "details": {
+        "en": [
+          "Each pilot has a cyclic stick. Moving it tilts the swashplate through the mixing unit and the main-rotor actuators, so the rotor thrust tilts the same way.",
+          "A force trim system holds the stick where it is set, the autopilot's trim actuators move it to follow the flight path, and a force trim release on the grip lets the pilot reposition it."
+        ],
+        "ar": [
+          "لكل طيار عصا تحكم دوري، وتحريكها يميل الصفيحة المتأرجحة عبر وحدة المزج ومشغّلات الدوّار الرئيسي، فيميل دفع الدوّار في الاتجاه نفسه.",
+          "يثبّت نظام موازنة القوة (Force Trim) العصا حيث ضُبطت، وتحرّكها مشغّلات الموازنة في الطيار الآلي لمتابعة مسار الطيران، بينما يتيح زر تحرير الموازنة (Force Trim Release) على المقبض للطيار إعادة ضبطها."
+        ]
+      },
+      "location": {
+        "en": "In front of each pilot seat",
+        "ar": "أمام كل مقعد طيار"
+      }
+    },
+    {
+      "id": "fc-collective",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Collective levers",
+        "ar": "ذراعا الخطوة الجماعية (Collective)"
+      },
+      "short": {
+        "en": "Change the pitch of all main-rotor blades together to climb or descend.",
+        "ar": "يغيّران خطوة جميع شفرات الدوّار الرئيسي معاً للصعود أو الهبوط."
+      },
+      "details": {
+        "en": [
+          "Each pilot has a lever on the left of the seat. They are linked by a torque tube under the seats, a vertical rod behind the left seat and a second torque tube above and behind the right seat, which leads to the mixing unit.",
+          "The engine trim and manual back-up switches are on the collective, and with a flight director fitted a collective actuator lets the autopilot fly coupled climbs and descents."
+        ],
+        "ar": [
+          "لكل طيار ذراع على يسار مقعده، ويربط بينهما أنبوبُ عزم أسفل المقعدين وقضيبٌ رأسي خلف المقعد الأيسر وأنبوبُ عزم ثانٍ أعلى المقعد الأيمن وخلفه يمتد إلى وحدة المزج.",
+          "تقع على ذراع الخطوة الجماعية مفاتيح موازنة المحركين والتحكم اليدوي الاحتياطي فيهما، ومع تركيب موجّه الطيران يتيح مشغّلٌ للخطوة الجماعية للطيار الآلي تنفيذ الصعود والهبوط في وضع الاقتران (Coupled)."
+        ]
+      },
+      "location": {
+        "en": "Left of each pilot seat",
+        "ar": "على يسار كل مقعد طيار"
+      }
+    },
+    {
+      "id": "fc-pedals",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Anti-torque pedals",
+        "ar": "دواسات مقاومة العزم (Anti-torque Pedals)"
+      },
+      "short": {
+        "en": "Change tail-rotor pitch to point the nose left or right.",
+        "ar": "تغيّر خطوة الدوّار الذيلي لتوجيه المقدمة يميناً أو يساراً."
+      },
+      "details": {
+        "en": [
+          "Pushing a pedal changes the pitch of the tail-rotor blades, increasing or reducing the tail-rotor thrust that balances the main rotor's torque, so the nose turns.",
+          "Control rods take the pedal movement aft through the fuselage and the tail boom to a bellcrank at the base of the fin, then up the fin to the tail-rotor actuator."
+        ],
+        "ar": [
+          "الضغط على إحدى الدواستين يغيّر خطوة شفرات الدوّار الذيلي، فيزيد دفعه الموازن لعزم الدوّار الرئيسي أو يقلله، فتنعطف المقدمة.",
+          "تنقل قضبان التحكم حركة الدواسات إلى الخلف عبر جسم المروحية وذراع الذيل حتى ذراع زاوية عند قاعدة الزعنفة، ثم صعوداً داخل الزعنفة إلى مشغّل الدوّار الذيلي."
+        ]
+      },
+      "location": {
+        "en": "Cockpit floor, in front of each pilot",
+        "ar": "أرضية قمرة القيادة أمام كل طيار"
+      }
+    },
+    {
+      "id": "fc-mixing-unit",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Mixing unit",
+        "ar": "وحدة المزج (Mixing Unit)"
+      },
+      "short": {
+        "en": "Combines the cyclic and collective inputs into the movements of the three main-rotor actuators.",
+        "ar": "تجمع حركات التحكم الدوري والجماعي وتحولها إلى حركات المشغّلات الثلاثة للدوّار الرئيسي."
+      },
+      "details": {
+        "en": [
+          "Collective and cyclic inputs meet in the mixing unit, which combines them for the three main-rotor actuators: collective moves all three together, while cyclic moves them by different amounts so the swashplate tilts.",
+          "The flight controls and the mixing unit are inspected for condition and damage in scheduled maintenance tasks."
+        ],
+        "ar": [
+          "تلتقي حركات التحكم الجماعي والدوري في وحدة المزج التي تحولها إلى حركات للمشغّلات الثلاثة للدوّار الرئيسي، فالتحكم الجماعي يحرّكها معاً، والتحكم الدوري يحرّكها بمقادير مختلفة فتميل الصفيحة.",
+          "وتُفحص أدوات التحكم في الطيران ووحدة المزج للتأكد من حالتها وسلامتها ضمن مهام الصيانة المجدولة."
+        ]
+      },
+      "location": {
+        "en": "Cabin roof, behind the cockpit",
+        "ar": "سقف المقصورة، خلف قمرة القيادة"
+      }
+    },
+    {
+      "id": "fc-afcs-actuators",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Autopilot linear actuators",
+        "ar": "المشغّلات الخطية للطيار الآلي"
+      },
+      "short": {
+        "en": "Fast actuators in the control runs through which the autopilot steers.",
+        "ar": "مشغّلات سريعة في خطوط التحكم يقود عبرها الطيار الآلي المروحية."
+      },
+      "details": {
+        "en": [
+          "The AW139 has a four-axis digital automatic flight control system (AFCS) with two autopilot channels that run in the two MAUs. Each channel drives its own set of three fast, limited-authority linear actuators, one each in the pitch, roll and yaw control runs; they give stability augmentation and quick attitude corrections without moving the pilots' controls. The fourth, collective, axis has no linear actuator: the autopilot moves it only through the collective actuator, one of the trim actuators, which is fitted with the flight director.",
+          "Modes include attitude hold and hover hold and, on search-and-rescue aircraft, autopilot-flown search patterns. With one autopilot channel inoperative, the aircraft may only be flown for one flight-day, under VFR and manually, to a place where it can be repaired."
+        ],
+        "ar": [
+          "تملك AW139 نظام تحكم آلي رقمي في الطيران (AFCS) رباعي المحاور بقناتين للطيار الآلي تعملان داخل وحدتي MAU، وتقود كل قناة مجموعتها الخاصة من ثلاثة مشغّلات خطية سريعة محدودة الصلاحية، بواقع مشغّل في كل من خطوط التحكم في الميل الطولي والميلان والانعراج، وهي توفر زيادة الاستقرار وتصحيحات الوضع السريعة دون أن تحرّك أدوات تحكم الطيارين. أما المحور الرابع، محور الخطوة الجماعية، فليس فيه مشغّل خطي، ولا يتحكم فيه الطيار الآلي إلا عبر مشغّل الخطوة الجماعية، وهو من مشغّلات الموازنة ويُركَّب مع موجّه الطيران.",
+          "ومن أوضاعه تثبيت الوضع (Attitude Hold) وتثبيت التحويم، وفي مروحيات البحث والإنقاذ أنماط البحث التي ينفذها الطيار الآلي، وعند تعطل إحدى قناتي الطيار الآلي لا يُسمح إلا بالطيران ليوم طيران واحد وفق قواعد الطيران المرئي وبقيادة يدوية إلى مكان يمكن فيه إصلاح المروحية."
+        ]
+      },
+      "location": {
+        "en": "Cockpit roof by the right door frame (pitch and roll); tail boom (yaw)",
+        "ar": "سقف قمرة القيادة بجوار إطار الباب الأيمن (محورا Pitch وRoll)، وذراع الذيل (محور Yaw)"
+      }
+    },
+    {
+      "id": "fc-trim-actuators",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Trim actuators",
+        "ar": "مشغّلات الموازنة (Trim Actuators)"
+      },
+      "short": {
+        "en": "Slower actuators that move the cockpit controls for the autopilot and force trim.",
+        "ar": "مشغّلات أبطأ تحرّك أدوات التحكم في القمرة لصالح الطيار الآلي ونظام موازنة القوة."
+      },
+      "details": {
+        "en": [
+          "There are three trim actuators, and a collective actuator when a flight director is fitted. They move the pilots' controls so that the stick and lever positions always match what the autopilot is flying.",
+          "If one or more trim actuators fail, the aircraft may be flown for one flight-day, under VFR and manually, to a place where it can be repaired. Without the collective actuator, the flight director's collective modes can be used only as cues, not coupled.",
+          "EASA's description: two electrical trim actuators connected to the cyclic linkage give pitch and roll commands, electrical actuators on the pedal linkage trim the yaw axis, and a further electrical actuator connected to the crew controls gives the autopilot a collective input."
+        ],
+        "ar": [
+          "توجد ثلاثة مشغّلات موازنة، إضافة إلى مشغّل للخطوة الجماعية عند تركيب موجّه الطيران، وهي تحرّك أدوات تحكم الطيارين بحيث تطابق مواضع العصا والذراع دائماً ما ينفذه الطيار الآلي.",
+          "إذا تعطل مشغّل موازنة أو أكثر يُسمح بالطيران ليوم طيران واحد وفق قواعد الطيران المرئي وبقيادة يدوية إلى مكان يمكن فيه إصلاح المروحية، ودون مشغّل الخطوة الجماعية لا تُستخدم أوضاع الخطوة الجماعية في موجّه الطيران إلا مؤشراتٍ إرشادية دون اقتران.",
+          "وبحسب وصف EASA: يتصل مشغّلا موازنة كهربائيان بوصلات عصا التحكم الدوري فيعطيان أوامر الميل الطولي والعرضي، وتوازن مشغّلات كهربائية على وصلات الدواسات محور الانعراج، ويعطي مشغّل كهربائي آخر متصل بأدوات تحكم الطاقم الطيارَ الآلي مدخلاً على أداة التحكم الجماعي."
+        ]
+      },
+      "location": {
+        "en": "Forward left side of the cockpit, under the floor",
+        "ar": "الجانب الأيسر الأمامي من قمرة القيادة، أسفل الأرضية"
+      }
+    },
+    {
+      "id": "fc-tr-bellcrank",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Tail rotor control bellcrank",
+        "ar": "ذراع الزاوية للتحكم في الدوّار الذيلي (Bellcrank)"
+      },
+      "short": {
+        "en": "Turns the tail-rotor control run from the boom up into the fin.",
+        "ar": "يحوّل مسار تحكم الدوّار الذيلي من ذراع الذيل صعوداً إلى الزعنفة."
+      },
+      "details": {
+        "en": [
+          "At the base of the fin a bellcrank turns the tail-rotor control run upwards, and control rods carry it up inside the fin to the actuator on the tail gearbox.",
+          "Because it is mechanical, the run needs no electrical power: the pedals act on the tail rotor directly through rods and the hydraulic actuator."
+        ],
+        "ar": [
+          "عند قاعدة الزعنفة يحوّل ذراع زاوية مسارَ تحكم الدوّار الذيلي إلى الأعلى، وتنقل قضبان التحكم الحركة صعوداً داخل الزعنفة إلى المشغّل المثبت على علبة تروس الذيل.",
+          "ولأن المسار ميكانيكي فإنه لا يحتاج إلى طاقة كهربائية، إذ تؤثر الدواسات في الدوّار الذيلي مباشرة عبر القضبان والمشغّل الهيدروليكي."
+        ]
+      },
+      "location": {
+        "en": "Base of the fin",
+        "ar": "قاعدة الزعنفة"
+      }
+    },
+    {
+      "id": "fc-control-rods",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Main rotor control linkages",
+        "ar": "وصلات التحكم في الدوّار الرئيسي"
+      },
+      "short": {
+        "en": "Torque tubes and rods carrying the cyclic and collective inputs up to the actuators.",
+        "ar": "أنابيب العزم والقضبان التي تنقل حركات التحكم الدوري والجماعي صعوداً إلى المشغّلات."
+      },
+      "details": {
+        "en": [
+          "From the cockpit, the collective inputs run through torque tubes and a vertical rod behind the left seat to the mixing unit, and rods continue up to the inputs of the three main-rotor actuators.",
+          "The controls are hydraulically assisted through the dual hydraulic system: without hydraulic pressure the actuators do not move, which is why each actuator has two halves fed by independent systems.",
+          "The cyclic rods rise in the right (pilot-side) door post."
+        ],
+        "ar": [
+          "تمر حركات التحكم الجماعي من قمرة القيادة عبر أنابيب عزم وقضيب رأسي خلف المقعد الأيسر إلى وحدة المزج، ثم تواصل القضبان صعوداً إلى مداخل المشغّلات الثلاثة للدوّار الرئيسي.",
+          "أدوات التحكم مدعومة هيدروليكياً عبر النظام الهيدروليكي المزدوج، ودون ضغط هيدروليكي لا تتحرك المشغّلات، ولهذا يتألف كل مشغّل من نصفين يتغذيان من نظامين مستقلين.",
+          "وترتفع قضبان التحكم الدوري (Cyclic) داخل قائم الباب الأيمن من جهة الطيار."
+        ]
+      }
+    },
+    {
+      "id": "fc-tail-controls",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Tail rotor control run",
+        "ar": "مسار التحكم في الدوّار الذيلي"
+      },
+      "short": {
+        "en": "Rods from the pedals aft through the boom and up the fin to the tail-rotor actuator.",
+        "ar": "قضبان تمتد من الدواسات إلى الخلف عبر ذراع الذيل ثم صعوداً في الزعنفة إلى مشغّل الدوّار الذيلي."
+      },
+      "details": {
+        "en": [
+          "The run leaves the pedals under the cockpit floor, passes aft through the fuselage and the tail boom, turns up at the bellcrank at the base of the fin and ends at the input lever of the tail-rotor actuator.",
+          "The yaw channel of the autopilot acts on this run through its linear actuators and trim actuator, so the AFCS can hold the heading in the hover and in cruise."
+        ],
+        "ar": [
+          "يبدأ المسار من الدواسات أسفل أرضية قمرة القيادة، ويمر إلى الخلف عبر جسم المروحية وذراع الذيل، ثم يتجه صعوداً عند ذراع الزاوية في قاعدة الزعنفة، وينتهي عند ذراع الإدخال في مشغّل الدوّار الذيلي.",
+          "وتؤثر قناة الانعراج في الطيار الآلي في هذا المسار عبر مشغّلاتها الخطية ومشغّل الموازنة الخاص بها، فيستطيع نظام AFCS تثبيت الاتجاه أثناء التحويم والطيران الأفقي."
+        ]
+      }
+    },
+    {
+      "id": "fc-afcs-wiring",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Autopilot signal wiring",
+        "ar": "أسلاك إشارات الطيار الآلي"
+      },
+      "short": {
+        "en": "Wiring that carries autopilot commands from the MAUs to the actuators.",
+        "ar": "أسلاك تنقل أوامر الطيار الآلي من وحدات MAU إلى المشغّلات."
+      },
+      "details": {
+        "en": [
+          "The autopilot runs inside the two MAUs, whose actuator input/output modules drive the linear and trim actuators.",
+          "Quick-release controls let the pilots disconnect the autopilot instantly; with one of them inoperative, the autopilot may not be used below 1,500 ft above ground."
+        ],
+        "ar": [
+          "يعمل الطيار الآلي داخل وحدتي MAU، وتقود وحدات الإدخال والإخراج الخاصة بالمشغّلات فيهما المشغّلاتِ الخطيةَ ومشغّلات الموازنة.",
+          "وتتيح أزرار الفصل السريع للطيارين فصل الطيار الآلي فوراً، وإذا تعطل أحدها لا يُستخدم الطيار الآلي تحت ارتفاع 1,500 قدم عن الأرض."
+        ]
+      }
+    },
+    {
+      "id": "drive-mgb",
+      "kind": "component",
+      "system": "drive",
+      "name": {
+        "en": "Main gearbox (MGB)",
+        "ar": "علبة التروس الرئيسية (MGB)"
+      },
+      "short": {
+        "en": "Combines the power of both engines and reduces the speed to drive the main and tail rotors.",
+        "ar": "تجمع قدرة المحركين وتخفض سرعة الدوران لتدير الدوّار الرئيسي والدوّار الذيلي."
+      },
+      "details": {
+        "en": [
+          "The engines' power turbines turn at 21,000 rpm at 100%; the gearbox reduces this to about 296 rpm (100% NR; a derived figure) at the main-rotor mast and drives the tail-rotor shaft and the accessories. With both engines it is rated for 2 × 746 kW continuous and 2 × 820 kW for take-off; with one engine, 1,193 kW for 2½ minutes.",
+          "Leonardo offers a gearbox that runs for more than 60 minutes after a total loss of oil, twice the 30 minutes the rules require; it was tested for 63 minutes. Three chip detectors (left, right and top) and the HUMS watch for wear."
+        ],
+        "ar": [
+          "تدور توربينات القدرة في المحركين بسرعة 21,000 دورة في الدقيقة عند 100%، وتخفضها علبة التروس إلى نحو 296 دورة في الدقيقة (سرعة الدوّار 100%، وهي قيمة محسوبة) عند عمود الدوّار الرئيسي، كما تدير عمود الدوّار الذيلي والملحقات، وتبلغ قدرتها المعتمدة مع المحركين 2 × 746 كيلوواط للتشغيل المستمر و2 × 820 كيلوواط للإقلاع، ومع محرك واحد 1,193 كيلوواط لمدة دقيقتين ونصف.",
+          "توفّر ليوناردو علبة تروس تواصل العمل أكثر من 60 دقيقة بعد فقدان الزيت كلياً، أي ضعف مدة الـ 30 دقيقة التي تشترطها القواعد، وقد اختُبرت لمدة 63 دقيقة، وتراقب ثلاثةُ كواشف للرقائق المعدنية (يسار ويمين وأعلى) ونظامُ HUMS أيَّ تآكل."
+        ]
+      },
+      "location": {
+        "en": "Front of the upper deck, under the rotor mast",
+        "ar": "مقدمة السطح العلوي، أسفل عمود الدوّار"
+      }
+    },
+    {
+      "id": "drive-mast",
+      "kind": "component",
+      "system": "drive",
+      "name": {
+        "en": "Main rotor mast",
+        "ar": "عمود الدوّار الرئيسي (Mast)"
+      },
+      "short": {
+        "en": "The vertical shaft from the main gearbox that turns the rotor head and carries its lift.",
+        "ar": "العمود الرأسي الخارج من علبة التروس الرئيسية الذي يدير رأس الدوّار وينقل قوة رفعه."
+      },
+      "details": {
+        "en": [
+          "The mast comes out of the top of the main gearbox and turns at about 296 rpm at 100% NR. The rotor head is held to it by 12 bolts; after any rotor event, investigators check their torque.",
+          "All of the rotor's lift passes down the mast into the gearbox casing, and from there through the mounting struts into the airframe."
+        ],
+        "ar": [
+          "يخرج العمود من أعلى علبة التروس الرئيسية ويدور بنحو 296 دورة في الدقيقة عند سرعة الدوّار 100%، ويُثبَّت عليه رأس الدوّار بـ 12 برغياً يتحقق المحققون من عزم شدّها بعد أي حدث يتعلق بالدوّار.",
+          "تنتقل قوة رفع الدوّار كلها عبر العمود إلى جسم علبة التروس، ومنه عبر دعامات التثبيت إلى هيكل المروحية."
+        ]
+      },
+      "location": {
+        "en": "Top of the main gearbox, under the rotor head",
+        "ar": "أعلى علبة التروس الرئيسية، أسفل رأس الدوّار"
+      }
+    },
+    {
+      "id": "drive-input-modules",
+      "kind": "component",
+      "system": "drive",
+      "name": {
+        "en": "Input modules and freewheel units",
+        "ar": "وحدات الإدخال ووحدات الدوران الحر"
+      },
+      "short": {
+        "en": "Where each engine's drive enters the main gearbox, through a freewheel unit.",
+        "ar": "حيث تدخل إدارة كل محرك إلى علبة التروس الرئيسية عبر وحدة دوران حر."
+      },
+      "details": {
+        "en": [
+          "Each engine drives its own input module on the gearbox. A freewheel (overrunning) unit in each input lets the rotor keep turning if that engine slows or stops, which makes single-engine flight and autorotation possible.",
+          "The input modules run on duplex ball bearings, and each has its own oil-pressure and bearing-temperature indication for the crew."
+        ],
+        "ar": [
+          "يدير كل محرك وحدة إدخال خاصة به في علبة التروس، وتسمح وحدة دوران حر في كل مدخل للدوّار بمواصلة الدوران إذا تباطأ ذلك المحرك أو توقف، مما يتيح الطيران بمحرك واحد والهبوط بالدوران الذاتي.",
+          "تدور وحدات الإدخال على محامل كروية مزدوجة، ولكل منها مؤشر خاص لضغط الزيت ودرجة حرارة المحمل يعرض للطاقم."
+        ]
+      },
+      "location": {
+        "en": "Rear of the main gearbox",
+        "ar": "مؤخرة علبة التروس الرئيسية"
+      }
+    },
+    {
+      "id": "drive-engine-shafts",
+      "kind": "component",
+      "system": "drive",
+      "name": {
+        "en": "Engine drive shafts",
+        "ar": "أعمدة إدارة المحركين"
+      },
+      "short": {
+        "en": "Short shafts from each engine's output forward to the gearbox input.",
+        "ar": "أعمدة قصيرة تمتد من خرج كل محرك إلى الأمام حتى مدخل علبة التروس."
+      },
+      "details": {
+        "en": [
+          "The PT6C-67C has a forward-facing output, so each engine sits behind the gearbox with its drive shaft pointing straight at its input module.",
+          "The power turbine runs at 21,000 rpm at 100%; for Category A take-offs and landings below 90 kt and for hoist and cargo-hook work, up to 21,420 rpm (102%) is allowed."
+        ],
+        "ar": [
+          "للمحرك PT6C-67C خرج متجه إلى الأمام، لذا يقع كل محرك خلف علبة التروس ويتجه عمود إدارته مباشرة نحو وحدة الإدخال الخاصة به.",
+          "يدور توربين القدرة بسرعة 21,000 دورة في الدقيقة عند 100%، ويُسمح بما يصل إلى 21,420 دورة في الدقيقة (102%) في الإقلاع والهبوط من الفئة A تحت سرعة 90 عقدة وفي أعمال الرافعة والخطاف."
+        ]
+      },
+      "location": {
+        "en": "Upper deck, between each engine and the main gearbox",
+        "ar": "السطح العلوي، بين كل محرك وعلبة التروس الرئيسية"
+      }
+    },
+    {
+      "id": "drive-accessory-gearbox",
+      "kind": "component",
+      "system": "drive",
+      "name": {
+        "en": "Accessory gearbox",
+        "ar": "علبة تروس الملحقات (Accessory Gearbox)"
+      },
+      "short": {
+        "en": "Gearbox attached to the MGB that drives the oil cooler fan and other accessories.",
+        "ar": "علبة تروس متصلة بعلبة التروس الرئيسية تدير مروحة مبرّد الزيت وملحقات أخرى."
+      },
+      "details": {
+        "en": [
+          "A drive shaft from the accessory gearbox turns the oil cooler fan at about 16,000 rpm. Leonardo's standard specification also lists transmission-driven hydraulic pumps and a quill for the optional air-conditioning compressor.",
+          "Because it is driven by the rotor transmission, it keeps working whenever the rotor turns, even with both engines stopped."
+        ],
+        "ar": [
+          "يدير عمودٌ من علبة تروس الملحقات مروحةَ مبرّد الزيت بسرعة نحو 16,000 دورة في الدقيقة، وتذكر مواصفات ليوناردو القياسية أيضاً مضخات هيدروليكية يديرها ناقل الحركة ومخرجاً لإدارة ضاغط التكييف الاختياري.",
+          "ولأنها تُدار بناقل حركة الدوّار فإنها تبقى عاملة ما دام الدوّار يدور، حتى لو توقف المحركان."
+        ]
+      },
+      "location": {
+        "en": "Main gearbox",
+        "ar": "علبة التروس الرئيسية"
+      }
+    },
+    {
+      "id": "drive-rotor-brake",
+      "kind": "component",
+      "system": "drive",
+      "name": {
+        "en": "Rotor brake",
+        "ar": "مكبح الدوّار (Rotor Brake)"
+      },
+      "short": {
+        "en": "A calliper brake in the transmission that stops the rotors after engine shutdown.",
+        "ar": "مكبح بفكّين في ناقل الحركة يوقف الدوّارين بعد إيقاف المحركين."
+      },
+      "details": {
+        "en": [
+          "It brings the rotors to a stop quickly after shutdown and holds them parked, which matters on a windy helideck.",
+          "If it is inoperative, the aircraft may still be dispatched once an inspection confirms the calliper is in the down position and the system is deactivated.",
+          "An actuator moves a calliper that grips a disc fixed to the tail-rotor drive pinion of the main gearbox, so the brake works on the whole rotor drive and is used only with the engines' power off (EASA)."
+        ],
+        "ar": [
+          "يوقف الدوّارين بسرعة بعد إيقاف المحركين ويثبّتهما في وضع الوقوف، وهذا مهم على منصة هبوط بحرية تعصف بها الرياح.",
+          "وإذا تعطل يُسمح بتشغيل المروحية بعد أن يؤكد الفحص أن الفكّين في الوضع السفلي وأن النظام معطّل.",
+          "ويحرّك مشغّل ملقطاً يضغط على قرص مثبّت على ترس إدارة الدوار الخلفي في صندوق التروس الرئيسي، فيعمل المكبح على منظومة إدارة الدوارين كلها، ولا يُستخدم إلا بعد فصل قدرة المحركين (وفق EASA)."
+        ]
+      },
+      "location": {
+        "en": "Rear of the main gearbox, on the tail-rotor drive output",
+        "ar": "مؤخرة علبة التروس الرئيسية، على مخرج إدارة الدوّار الذيلي"
+      }
+    },
+    {
+      "id": "drive-oil-cooler",
+      "kind": "component",
+      "system": "drive",
+      "name": {
+        "en": "Gearbox oil cooler and fan",
+        "ar": "مبرّد زيت علبة التروس ومروحته"
+      },
+      "short": {
+        "en": "Cools the main gearbox oil with air drawn from the top of the open gearbox fairing.",
+        "ar": "يبرّد زيت علبة التروس الرئيسية بهواء يُسحب من أعلى غطاء علبة التروس المفتوح."
+      },
+      "details": {
+        "en": [
+          "Ambient air is drawn from the top of the open gearbox fairing and forced through the oil cooler by a fan turning at about 16,000 rpm, driven from the accessory gearbox.",
+          "An MGB OIL TEMP warning appears if the oil leaving the cooler is hotter than 109 °C. An MGB OIL PRESS warning appears if the oil pressure at both engine inputs falls below 3.1 bar, or at one input while the gearbox pressure after the cooler is also below 3.1 bar. After a fan bearing failure led to a ditching, extra maintenance tasks were introduced to catch fan failures early."
+        ],
+        "ar": [
+          "يُسحب الهواء الخارجي من أعلى غطاء علبة التروس المفتوح ويُدفع عبر مبرّد الزيت بمروحة تدور بنحو 16,000 دورة في الدقيقة، تُدار من علبة تروس الملحقات.",
+          "يظهر تحذير MGB OIL TEMP إذا تجاوزت حرارة الزيت الخارج من المبرّد 109 درجات مئوية، ويظهر تحذير MGB OIL PRESS إذا انخفض ضغط الزيت عند وحدتي الإدخال من المحركين كليهما عن 3.1 بار، أو عند أحدهما مع انخفاض ضغط علبة التروس بعد المبرّد عن 3.1 بار أيضاً، وبعد أن أدى عطل في محمل المروحة إلى هبوط اضطراري على الماء أُضيفت مهام صيانة لاكتشاف أعطال المروحة مبكراً."
+        ]
+      },
+      "location": {
+        "en": "Main gearbox fairing",
+        "ar": "غطاء علبة التروس الرئيسية"
+      }
+    },
+    {
+      "id": "drive-mgb-mounts",
+      "kind": "component",
+      "system": "drive",
+      "name": {
+        "en": "Gearbox mounting struts",
+        "ar": "دعامات تثبيت علبة التروس"
+      },
+      "short": {
+        "en": "Struts and an anti-torque beam that hold the gearbox to the airframe.",
+        "ar": "دعامات وعارضة مضادة للعزم تثبّت علبة التروس بهيكل المروحية."
+      },
+      "details": {
+        "en": [
+          "The rotor's lift is carried into the upper deck through inclined strut rods, while an anti-torque beam takes the torque that the gearbox applies to the airframe.",
+          "The attachment points and the anti-torque beam are among the items investigators check after any rotor or vibration event. The AW139 also has an active anti-vibration control system with rotating damping masses. The FAA MMEL lists two versions of this active vibration control system (AVCS), linear and circular; either may be inoperative for dispatch, the circular one once deactivated and secured."
+        ],
+        "ar": [
+          "تنتقل قوة رفع الدوّار إلى السطح العلوي عبر قضبان دعم مائلة، بينما تتحمل عارضة مضادة للعزم العزمَ الذي تؤثر به علبة التروس في الهيكل.",
+          "ونقاط التثبيت والعارضة المضادة للعزم من العناصر التي يفحصها المحققون بعد أي حدث يتعلق بالدوّار أو الاهتزاز، كما تملك AW139 نظاماً نشطاً للتحكم في الاهتزاز بكتل تخميد دوّارة. وتذكر قائمة الحد الأدنى من المعدات الصادرة عن FAA نسختين من نظام التحكم النشط في الاهتزاز (AVCS)، خطية ودائرية، ويجوز تشغيل الطائرة مع تعطل أيٍّ منهما، على أن تُعطَّل الدائرية وتُؤمَّن."
+        ]
+      },
+      "location": {
+        "en": "Upper deck, under the main gearbox",
+        "ar": "السطح العلوي، أسفل علبة التروس الرئيسية"
+      }
+    },
+    {
+      "id": "drive-tr-shafts",
+      "kind": "component",
+      "system": "drive",
+      "name": {
+        "en": "Tail rotor drive shafts",
+        "ar": "أعمدة إدارة الدوّار الذيلي"
+      },
+      "short": {
+        "en": "Three shafts that carry power from the gearbox to the tail rotor.",
+        "ar": "ثلاثة أعمدة تنقل القدرة من علبة التروس إلى الدوّار الذيلي."
+      },
+      "details": {
+        "en": [
+          "Shaft No. 1 runs aft between the engine exhausts, shaft No. 2 along the top of the tail boom to the intermediate gearbox, and shaft No. 3 from a flexible coupling on the intermediate gearbox up the fin to the tail gearbox.",
+          "On some aircraft, shaft No. 1 was found scratched by the rear exhaust module and tunnel; an EASA directive required inspections and more clearance. HUMS accelerometers watch the shafts."
+        ],
+        "ar": [
+          "يمتد العمود رقم 1 إلى الخلف بين عادمي المحركين، والعمود رقم 2 على ظهر ذراع الذيل حتى علبة التروس الوسيطة، والعمود رقم 3 من وصلة مرنة على علبة التروس الوسيطة صعوداً في الزعنفة حتى علبة تروس الذيل.",
+          "وفي بعض المروحيات وُجدت خدوش على العمود رقم 1 بسبب احتكاكه بوحدة العادم الخلفية والنفق المحيط به، ففرضت EASA فحوصاً وزيادة الخلوص، وتراقب مقاييس التسارع في نظام HUMS هذه الأعمدة."
+        ]
+      },
+      "location": {
+        "en": "Upper deck, along the tail boom and up the fin",
+        "ar": "السطح العلوي، على امتداد ذراع الذيل وصعوداً في الزعنفة"
+      }
+    },
+    {
+      "id": "drive-igb",
+      "kind": "component",
+      "system": "drive",
+      "name": {
+        "en": "Intermediate gearbox (IGB)",
+        "ar": "علبة التروس الوسيطة (IGB)"
+      },
+      "short": {
+        "en": "Turns the tail-rotor drive from the boom up into the fin.",
+        "ar": "تغيّر اتجاه إدارة الدوّار الذيلي من ذراع الذيل صعوداً إلى الزعنفة."
+      },
+      "details": {
+        "en": [
+          "At the base of the fin the drive changes direction to follow the fin up to the tail gearbox; the IGB connects to shaft No. 3 through a flexible coupling.",
+          "It has a sight gauge for the oil level and a magnetic drain plug with chip detector, and HUMS monitors four of its components."
+        ],
+        "ar": [
+          "عند قاعدة الزعنفة يتغير اتجاه الإدارة لتتبع الزعنفة صعوداً إلى علبة تروس الذيل، وتتصل علبة التروس الوسيطة بالعمود رقم 3 عبر وصلة مرنة.",
+          "ولها زجاجة بيان لمستوى الزيت وسدادة تصريف مغناطيسية مع كاشف للرقائق، ويراقب نظام HUMS أربعة من مكوناتها."
+        ]
+      },
+      "location": {
+        "en": "Base of the fin",
+        "ar": "قاعدة الزعنفة"
+      }
+    },
+    {
+      "id": "drive-tgb",
+      "kind": "component",
+      "system": "drive",
+      "name": {
+        "en": "Tail gearbox (TGB)",
+        "ar": "علبة تروس الذيل (TGB)"
+      },
+      "short": {
+        "en": "Turns the drive through to the tail-rotor hub at the top of the fin.",
+        "ar": "تحوّل الإدارة إلى صُرّة الدوّار الذيلي في أعلى الزعنفة."
+      },
+      "details": {
+        "en": [
+          "Its output shaft, which drives the tail-rotor hub, is hollow so that the control shaft of the tail-rotor actuator can pass through it.",
+          "Like the IGB, it has an oil sight gauge and a magnetic drain plug with chip detector, and HUMS monitors four of its components."
+        ],
+        "ar": [
+          "عمود خرجها الذي يدير صُرّة الدوّار الذيلي مجوّف، ليمر داخله عمود التحكم في مشغّل الدوّار الذيلي.",
+          "ولها مثل علبة التروس الوسيطة زجاجة بيان لمستوى الزيت وسدادة تصريف مغناطيسية مع كاشف للرقائق، ويراقب نظام HUMS أربعة من مكوناتها."
+        ]
+      },
+      "location": {
+        "en": "Top of the fin",
+        "ar": "أعلى الزعنفة"
+      }
+    },
+    {
+      "id": "drive-hums",
+      "kind": "component",
+      "system": "drive",
+      "name": {
+        "en": "Health and usage monitoring (HUMS)",
+        "ar": "نظام مراقبة الحالة والاستخدام (HUMS)"
+      },
+      "short": {
+        "en": "Accelerometers that watch the transmission for early signs of wear.",
+        "ar": "مقاييس تسارع تراقب ناقل الحركة لاكتشاف علامات التآكل مبكراً."
+      },
+      "details": {
+        "en": [
+          "The AW139 HUMS uses 17 accelerometers to monitor 60 components: 50 on the main gearbox, four each on the intermediate and tail gearboxes and two on the tail-rotor drive shaft. It also does rotor track and balance and records usage.",
+          "The data are stored on a card in the cockpit display unit and uploaded to Leonardo's Heliwise service for analysis.",
+          "The system comprises a data acquisition unit, the cockpit display and transfer unit, a data transfer device and a rotor blade tracking device, with tachometers on the main rotor, drive train and tail rotor. The main gearbox oil-cooling fan is not one of the parameters it records, which is why extra maintenance checks were introduced after the A6-AWN ditching (GCAA)."
+        ],
+        "ar": [
+          "يستخدم نظام HUMS في AW139 17 مقياسَ تسارع لمراقبة 60 مكوناً: 50 في علبة التروس الرئيسية، وأربعة في كل من علبتي التروس الوسيطة والذيلية، واثنان على عمود إدارة الدوّار الذيلي، كما يتولى ضبط مسار الدوّار وتوازنه وتسجيل الاستخدام.",
+          "تُخزَّن البيانات على بطاقة في وحدة العرض بقمرة القيادة، ثم تُرفع إلى خدمة Heliwise من ليوناردو لتحليلها.",
+          "ويتكون النظام من وحدة تجميع البيانات، ووحدة العرض والنقل في قمرة القيادة، وجهاز لنقل البيانات، وجهاز لتتبع مسار الشفرات، مع مقاييس دوران على الدوّار الرئيسي ومنظومة نقل الحركة والدوّار الذيلي. ولا تُعدّ مروحة تبريد زيت علبة التروس الرئيسية من المعاملات التي يسجلها، ولهذا أُضيفت فحوص صيانة إضافية بعد هبوط الطائرة A6-AWN اضطرارياً على الماء (وفق هيئة الطيران المدني الإماراتية)."
+        ]
+      },
+      "location": {
+        "en": "Gearboxes and tail drive shaft; display unit in the cockpit",
+        "ar": "علب التروس وعمود إدارة الذيل، ووحدة العرض في قمرة القيادة"
+      }
+    },
+    {
+      "id": "gs-mgb-oil",
+      "kind": "component",
+      "system": "ground",
+      "name": {
+        "en": "Main gearbox oil check",
+        "ar": "فحص زيت علبة التروس الرئيسية"
+      },
+      "short": {
+        "en": "Where the main gearbox oil level is checked during the daily inspection.",
+        "ar": "حيث يُفحص مستوى زيت علبة التروس الرئيسية أثناء الفحص اليومي."
+      },
+      "details": {
+        "en": [
+          "The gearbox oil level is checked on the upper deck, together with the chip detectors and the oil filter indication.",
+          "The gearbox uses oil to the MIL-PRF-23699F or DOD-PRF-85734 specifications."
+        ],
+        "ar": [
+          "يُفحص مستوى زيت علبة التروس على السطح العلوي، إلى جانب كواشف الرقائق ومؤشر مرشح الزيت.",
+          "وتستخدم علبة التروس زيتاً مطابقاً للمواصفة MIL-PRF-23699F أو DOD-PRF-85734."
+        ]
+      },
+      "location": {
+        "en": "Upper deck, main gearbox",
+        "ar": "السطح العلوي، علبة التروس الرئيسية"
+      }
+    },
+    {
+      "id": "gs-engine-oil",
+      "kind": "component",
+      "system": "ground",
+      "name": {
+        "en": "Engine oil check",
+        "ar": "فحص زيت المحركين"
+      },
+      "short": {
+        "en": "Oil level check on each engine.",
+        "ar": "فحص مستوى الزيت في كل محرك."
+      },
+      "details": {
+        "en": [
+          "Each engine has its own oil system with an integrated oil cooler, checked through the engine cowlings on the upper deck.",
+          "Each engine has a magnetic chip detector and an integrated oil cooler (Leonardo standard specification). Oil pressure and temperature for both engines are shown on the power-plant page; on G-CHCV the failure of MAU 2 removed the No. 2 engine's oil, ITT and power-turbine indications while the engine itself kept running normally (AAIB)."
+        ],
+        "ar": [
+          "لكل محرك نظام زيت خاص به مع مبرّد زيت مدمج، ويُفحص عبر أغطية المحركين على السطح العلوي.",
+          "لكل محرك كاشف رقائق مغناطيسي ومبرّد زيت مدمج (وفق مواصفات ليوناردو القياسية)، ويُعرض ضغط زيت المحركين وحرارته في صفحة المحركات على الشاشات؛ وفي الطائرة G-CHCV أدى تعطل الوحدة MAU 2 إلى فقدان مؤشرات الزيت ودرجة الحرارة بين التوربينين وسرعة التوربين الحر للمحرك رقم 2 بينما ظل المحرك نفسه يعمل طبيعياً (وفق AAIB)."
+        ]
+      },
+      "location": {
+        "en": "Upper deck, each engine",
+        "ar": "السطح العلوي، كل محرك"
+      }
+    },
+    {
+      "id": "gs-gearbox-sight-gauges",
+      "kind": "component",
+      "system": "ground",
+      "name": {
+        "en": "Intermediate and tail gearbox sight gauges",
+        "ar": "زجاجات بيان علبتي التروس الوسيطة والذيلية"
+      },
+      "short": {
+        "en": "Oil sight gauges on the intermediate and tail gearboxes.",
+        "ar": "زجاجات بيان مستوى الزيت على علبتي التروس الوسيطة والذيلية."
+      },
+      "details": {
+        "en": [
+          "The intermediate and tail gearboxes each have an oil sight gauge and a magnetic drain plug with chip detector, checked at the base and the top of the fin.",
+          "Their oil levels are part of the routine transmission checks, alongside the main gearbox."
+        ],
+        "ar": [
+          "لكل من علبتي التروس الوسيطة والذيلية زجاجة بيان لمستوى الزيت وسدادة تصريف مغناطيسية مع كاشف للرقائق، وتُفحصان عند قاعدة الزعنفة وأعلاها.",
+          "ومستوى الزيت فيهما جزء من الفحوص الروتينية لناقل الحركة إلى جانب علبة التروس الرئيسية."
+        ]
+      },
+      "location": {
+        "en": "Base and top of the fin",
+        "ar": "قاعدة الزعنفة وأعلاها"
+      }
+    },
+    {
+      "id": "baggage-doors",
+      "kind": "exterior",
+      "system": "doors",
+      "name": {
+        "en": "Baggage doors",
+        "ar": "أبواب حجرة الأمتعة"
+      },
+      "short": {
+        "en": "Lockable doors on both sides of the rear fuselage for loading baggage.",
+        "ar": "بابان قابلان للقفل على جانبي مؤخرة جسم المروحية لتحميل الأمتعة."
+      },
+      "details": {
+        "en": [
+          "The baggage compartment can be loaded from either side, with up to 200 kg (300 kg with the restraint net).",
+          "A baggage door caution tells the crew if a door is not closed and latched; if that caution system is inoperative, the doors must be checked visually before flight."
+        ],
+        "ar": [
+          "يمكن تحميل حجرة الأمتعة من أي جانب، بحمولة حتى 200 كيلوغرام (300 كيلوغرام مع شبكة التثبيت).",
+          "ويُبلغ تنبيه أبواب الأمتعة الطاقمَ إذا لم يكن أحد البابين مغلقاً ومقفلاً، وإذا تعطل نظام التنبيه هذا وجب فحص البابين بالنظر قبل الطيران."
+        ]
+      },
+      "location": {
+        "en": "Rear fuselage, both sides",
+        "ar": "مؤخرة جسم المروحية، على الجانبين"
+      }
+    },
+    {
+      "id": "gs-mooring",
+      "kind": "component",
+      "system": "ground",
+      "name": {
+        "en": "Mooring points",
+        "ar": "نقاط الربط (Mooring Points)"
+      },
+      "short": {
+        "en": "Tie-down points on the landing gear for securing the helicopter on the ground.",
+        "ar": "نقاط ربط على عجلات الهبوط لتثبيت المروحية على الأرض."
+      },
+      "details": {
+        "en": [
+          "Leonardo's standard specification includes landing-gear mooring points, provisions for upper-deck mooring and hoisting and jacking fittings.",
+          "Ground equipment includes tie-downs for the five main-rotor blades and a flapping block for the tail-rotor blades, used when the helicopter is parked in wind."
+        ],
+        "ar": [
+          "تشمل مواصفات ليوناردو القياسية نقاط ربط على عجلات الهبوط، وتجهيزات للربط على السطح العلوي، ونقاط للرفع بالرافعة والرفع بالمرافع (Jacking).",
+          "وتشمل المعدات الأرضية أربطةً لشفرات الدوّار الرئيسي الخمس وكتلةً لمنع خفقان شفرات الدوّار الذيلي، تُستخدم عند وقوف المروحية في الرياح."
+        ]
+      },
+      "location": {
+        "en": "Landing gear legs",
+        "ar": "سيقان عجلات الهبوط"
+      }
+    },
+    {
+      "kind": "component",
+      "system": "fire",
+      "id": "fire-engine-detectors",
+      "name": {
+        "en": "Engine fire detection",
+        "ar": "كشف حريق المحركين (Fire Detection)"
+      },
+      "short": {
+        "en": "Detectors in each engine bay that tell the crew which engine is on fire.",
+        "ar": "كواشف في حجرة كل محرك تُعلم الطاقم بالمحرك الذي اشتعلت فيه النار."
+      },
+      "details": {
+        "en": [
+          "Each engine sits in its own designated fire zone behind a firewall, and each bay has its own fire-detection system. A fire lights the red fire light for that engine on the cockpit fire panel, so the crew knows which engine to shut down and where to direct the extinguishing agent.",
+          "The type certificate records an equivalent-safety finding for the designated fire zones (JAR 29.1181), and Leonardo's standard specification lists a firewall for each engine, the fire-detection system and a two-bottle extinguishing system."
+        ],
+        "ar": [
+          "يُركَّب كل محرك في منطقة حريق مخصّصة (Designated Fire Zone) خاصة به خلف جدار ناري (Firewall)، ولكل حجرة نظام كشف حريق مستقل. وعند نشوب حريق يضيء مصباح الحريق الأحمر الخاص بذلك المحرك في لوحة الحريق بقمرة القيادة، فيعرف الطاقم أيّ المحركين يجب إيقافه وإلى أيّهما يوجّه مادة الإطفاء.",
+          "وتسجّل شهادة الطراز نتيجة سلامة مكافئة (Equivalent Safety Finding) تخص مناطق الحريق المخصّصة (JAR 29.1181)، وتذكر مواصفات ليوناردو القياسية جداراً نارياً لكل محرك ونظام كشف الحريق ونظام إطفاء بأسطوانتين."
+        ]
+      },
+      "location": {
+        "en": "Inside each engine bay, upper deck",
+        "ar": "داخل حجرة كل محرك على السطح العلوي"
+      }
+    },
+    {
+      "kind": "component",
+      "system": "fire",
+      "id": "fire-bottles",
+      "name": {
+        "en": "Engine fire extinguisher bottles",
+        "ar": "أسطوانتا إطفاء حريق المحركين (Fire Bottles)"
+      },
+      "short": {
+        "en": "Two bottles, each of which can be discharged into either engine.",
+        "ar": "أسطوانتان يمكن تفريغ كل منهما في أيٍّ من المحركين."
+      },
+      "details": {
+        "en": [
+          "The extinguishing system has two bottles. Each bottle has a firing cartridge and an outlet for each engine, so either bottle can be fired into either engine bay: the crew can discharge one bottle into the burning engine and keep the second as a back-up shot for the same engine.",
+          "The cartridge wiring decides where the agent goes. After a bottle was found with its engine 1 and engine 2 firing connectors swapped, which would have sent the agent to the wrong engine, an airworthiness directive required every bottle to be checked. Closing the engine's fuel shut-off valve is part of the same fire drill. The bottle position in this view is schematic."
+        ],
+        "ar": [
+          "يضم نظام الإطفاء أسطوانتين، في كل منهما خرطوشة إطلاق ومخرج لكل محرك، فيمكن تفريغ أيٍّ منهما في حجرة أيٍّ من المحركين: يفرّغ الطاقم إحدى الأسطوانتين في المحرك المشتعل ويحتفظ بالثانية دفعةً احتياطية للمحرك نفسه.",
+          "ويحدد توصيل الخراطيش وجهة مادة الإطفاء؛ فبعد العثور على أسطوانة تبادلت فيها موصلات إطلاق المحركين 1 و2، مما كان سيوجّه المادة إلى المحرك الخطأ، فرض توجيه صلاحية فحص جميع الأسطوانات. ويُعدّ إغلاق صمام إغلاق الوقود الخاص بالمحرك جزءاً من إجراء مكافحة الحريق نفسه. وموضع الأسطوانتين في هذا العرض تخطيطي."
+        ]
+      }
+    },
+    {
+      "kind": "component",
+      "system": "fire",
+      "id": "fire-discharge-lines",
+      "name": {
+        "en": "Extinguisher discharge lines",
+        "ar": "خطوط تفريغ مادة الإطفاء"
+      },
+      "short": {
+        "en": "Pipes from each bottle to both engine bays.",
+        "ar": "أنابيب تصل كل أسطوانة بحجرتي المحركين."
+      },
+      "details": {
+        "en": [
+          "Each bottle is piped to both engine bays, which is what lets either bottle be discharged into either engine.",
+          "The line that carries the agent is chosen by the cartridge the crew fires, so the cartridges must be wired to the correct engine."
+        ],
+        "ar": [
+          "تتصل كل أسطوانة بأنابيب إلى حجرتي المحركين كلتيهما، وهذا ما يتيح تفريغ أيٍّ منهما في أيٍّ من المحركين.",
+          "ويتحدد الخط الذي تسري فيه المادة بالخرطوشة التي يطلقها الطاقم، ولذلك يجب أن تكون الخراطيش موصولة بالمحرك الصحيح."
+        ]
+      }
+    },
+    {
+      "kind": "component",
+      "system": "fire",
+      "id": "fire-baggage-smoke-detector",
+      "name": {
+        "en": "Baggage compartment smoke detector",
+        "ar": "كاشف الدخان في حجرة الأمتعة (Smoke Detector)"
+      },
+      "short": {
+        "en": "Gives the BAG FIRE warning if smoke is detected in the baggage compartment.",
+        "ar": "يطلق التحذير BAG FIRE إذا اكتشف دخاناً في حجرة الأمتعة."
+      },
+      "details": {
+        "en": [
+          "A smoke sensor in the baggage compartment generates the red BAG FIRE warning on the crew alerting system, with an aural warning. Its signal is processed by both modular avionics units, so it is not lost if one of them fails.",
+          "With the detector inoperative the aircraft may be dispatched only if the compartment is empty or holds items such as empty cargo-handling equipment or ballast (FAA MMEL). On G-CHCV a false BAG FIRE warning, caused by corrosion in an avionics module, led the crew to declare a Mayday over the sea."
+        ],
+        "ar": [
+          "يولّد مستشعر دخان في حجرة الأمتعة التحذير الأحمر BAG FIRE على نظام تنبيه الطاقم مصحوباً بتحذير صوتي، وتعالج إشارته وحدتا إلكترونيات الطيران المعياريتان كلتاهما، فلا تضيع إذا تعطلت إحداهما.",
+          "وإذا تعطّل الكاشف لا يجوز تشغيل الطائرة إلا إذا كانت الحجرة فارغة أو اقتصر محتواها على أشياء مثل معدات مناولة فارغة أو أثقال موازنة (وفق قائمة الحد الأدنى من المعدات الصادرة عن FAA). وفي الطائرة G-CHCV أدى تحذير BAG FIRE كاذب، سببه تآكل في وحدة إلكترونيات، إلى إعلان الطاقم حالة استغاثة فوق البحر."
+        ]
+      },
+      "location": {
+        "en": "Baggage compartment ceiling",
+        "ar": "سقف حجرة الأمتعة"
+      }
+    },
+    {
+      "kind": "component",
+      "system": "fire",
+      "id": "fire-portable-extinguishers",
+      "name": {
+        "en": "Portable fire extinguishers",
+        "ar": "طفايات الحريق المحمولة"
+      },
+      "short": {
+        "en": "Hand extinguishers in the cockpit and the cabin.",
+        "ar": "طفايات يدوية في قمرة القيادة والمقصورة."
+      },
+      "details": {
+        "en": [
+          "Leonardo's standard specification includes one portable extinguisher in the cockpit and one in the cabin, for fires that the fixed engine system cannot reach.",
+          "Extinguishers beyond those required by regulation may be carried inoperative, provided the required number and distribution are kept; tamper seals or tags are checked at each pre-flight inspection (FAA MMEL)."
+        ],
+        "ar": [
+          "تتضمن مواصفات ليوناردو القياسية طفاية محمولة في قمرة القيادة وأخرى في المقصورة، لمكافحة الحرائق التي لا يبلغها نظام إطفاء المحركين الثابت.",
+          "ويجوز أن تكون الطفايات الزائدة على العدد المطلوب نظاماً معطلة، بشرط الحفاظ على العدد والتوزيع المطلوبين، وتُفحص أختام منع العبث أو بطاقاتها عند كل فحص قبل الطيران (وفق قائمة الحد الأدنى من المعدات الصادرة عن FAA)."
+        ]
+      },
+      "location": {
+        "en": "Cockpit and passenger cabin",
+        "ar": "قمرة القيادة ومقصورة الركاب"
+      }
+    },
+    {
+      "id": "fuel-quantity-probes",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Fuel quantity sensing",
+        "ar": "قياس كمية الوقود (Fuel Quantity)"
+      },
+      "short": {
+        "en": "Measures the fuel in each cell and gives the low-fuel cautions.",
+        "ar": "يقيس الوقود في كل خزان ويطلق تنبيهات انخفاض الوقود."
+      },
+      "details": {
+        "en": [
+          "Each fuel cell has its own quantity measurement, shown separately for the No. 1 and No. 2 sides. The readings are acquired by the modular avionics units: when MAU 2 failed on G-CHCV, the crew lost the No. 2 fuel quantity together with other No. 2 indications.",
+          "Each cell also gives a low-level signal, the 1 FUEL LOW or 2 FUEL LOW caution. When one booster pump has failed and the crossfeed is used, 240 kg must be counted as unusable (FAA MMEL).",
+          "The gauging uses four capacitance probes, two main and two secondary, read by the fuel control unit, which reports the quantity to the pilot's primary display. The same unit runs the booster pumps, the shut-off valves and the crossfeed valve (EASA)."
+        ],
+        "ar": [
+          "لكل خزان وقود قياس مستقل للكمية يُعرض منفصلاً لجانبي النظام رقم 1 ورقم 2، وتجمع وحدتا إلكترونيات الطيران المعياريتان هذه القراءات؛ فعندما تعطلت الوحدة MAU 2 في الطائرة G-CHCV فقد الطاقم قراءة كمية الوقود رقم 2 مع مؤشرات أخرى للجانب رقم 2.",
+          "ويعطي كل خزان كذلك إشارة المستوى المنخفض، أي التنبيه 1 FUEL LOW أو 2 FUEL LOW. وعند تعطل إحدى مضختي التعزيز واستخدام التغذية المتقاطعة يجب احتساب 240 كغ وقوداً غير قابل للاستخدام (وفق قائمة الحد الأدنى من المعدات الصادرة عن FAA).",
+          "ويعتمد القياس على أربعة مجسات سعوية (Capacitance Probes)، اثنان رئيسيان واثنان ثانويان، تقرؤها وحدة التحكم بالوقود التي ترسل الكمية إلى شاشة العرض الرئيسية للطيار، وتتحكم الوحدة نفسها في مضخات التعزيز وصمامات الإغلاق وصمام التغذية المتقاطعة (وفق EASA)."
+        ]
+      },
+      "location": {
+        "en": "Inside each fuel cell",
+        "ar": "داخل كل خزان وقود"
+      }
+    },
+    {
+      "id": "elec-cvfdr",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Flight recorder (CVFDR)",
+        "ar": "مسجّل الرحلة (CVFDR)"
+      },
+      "short": {
+        "en": "A combined cockpit voice and flight data recorder with an underwater locator beacon.",
+        "ar": "مسجّل مدمج لأصوات قمرة القيادة وبيانات الرحلة مزوّد بمنارة لتحديد الموقع تحت الماء."
+      },
+      "details": {
+        "en": [
+          "The AW139 carries one crash-protected recorder that combines the cockpit voice recorder and the flight data recorder, with an underwater locator beacon attached to its side. The unit fitted to A6-AWN stored 25 hours of flight data at 256 words per second and up to two hours of crew and cockpit-area audio.",
+          "It is installed on the left side of the rear fuselage. Its crash-survivable memory is built to withstand the water pressure at 6,000 m for 24 hours and 30 days in shallow sea water; even so, on A6-AWN the cockpit-area microphone channel could not be recovered."
+        ],
+        "ar": [
+          "تحمل AW139 مسجّلاً واحداً محمياً من الاصطدام يجمع بين مسجّل أصوات قمرة القيادة ومسجّل بيانات الرحلة، وتُثبَّت على جانبه منارة لتحديد الموقع تحت الماء. وكان المسجّل المركّب في الطائرة A6-AWN يحفظ 25 ساعة من بيانات الرحلة بمعدل 256 كلمة في الثانية وما يصل إلى ساعتين من أصوات الطاقم وميكروفون القمرة.",
+          "يُركَّب المسجّل على الجانب الأيسر من الجزء الخلفي لجسم المروحية، وصُممت ذاكرته المقاومة للاصطدام لتتحمل ضغط الماء على عمق 6,000 متر مدة 24 ساعة، والبقاء 30 يوماً في مياه بحر ضحلة؛ ومع ذلك تعذّر في الطائرة A6-AWN استرجاع قناة ميكروفون القمرة."
+        ]
+      },
+      "location": {
+        "en": "Left side of the rear fuselage",
+        "ar": "الجانب الأيسر من الجزء الخلفي لجسم المروحية"
+      }
+    },
+    {
+      "id": "elec-adelt",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Deployable emergency locator transmitter (ADELT)",
+        "ar": "جهاز إرسال تحديد موقع الطوارئ القابل للانفصال (ADELT)"
+      },
+      "short": {
+        "en": "A beacon on the rear fuselage that releases itself in a crash or ditching and transmits the helicopter's position.",
+        "ar": "منارة على الجزء الخلفي لجسم المروحية تنفصل تلقائياً عند الاصطدام أو الهبوط على الماء وتبث موقع المروحية."
+      },
+      "details": {
+        "en": [
+          "The beacon is carried on the outside of the left rear fuselage by a release unit. It is released and starts transmitting when a g-switch senses a crash, when a water-activated switch at the rear of the left float compartment is immersed, or when the crew selects DEPLOY on the controller in the centre console. It transmits on 121.5 MHz for 48 hours and on 406 MHz for 24 hours.",
+          "A system interface unit and an aircraft identification unit are installed in the rear of the helicopter. In the A6-AWN ditching the beacon did not deploy: the soft touchdown did not trip the g-switch, the water switch was not immersed deeply enough and it was not selected manually, so the investigators recommended a review of the activation design."
+        ],
+        "ar": [
+          "تُثبَّت المنارة على السطح الخارجي للجانب الأيسر من الجزء الخلفي لجسم المروحية بواسطة وحدة إطلاق، وتنفصل وتبدأ البث عندما يستشعر مفتاح التسارع (G-switch) اصطداماً، أو عندما يُغمر مفتاح يعمل بالماء مثبّت في مؤخرة حجرة العوامة اليسرى، أو عندما يختار الطاقم DEPLOY من وحدة التحكم في الكونسول الأوسط. وتبث على التردد 121.5 ميغاهرتز مدة 48 ساعة وعلى التردد 406 ميغاهرتز مدة 24 ساعة.",
+          "وتقع وحدة واجهة النظام ووحدة تعريف الطائرة في الجزء الخلفي من المروحية. وفي حادث الهبوط الاضطراري على الماء للطائرة A6-AWN لم تنفصل المنارة، إذ لم يكن ملامس الماء عنيفاً بما يكفي لتفعيل مفتاح التسارع، ولم يُغمر المفتاح المائي بالقدر الكافي، ولم يُفعَّل الجهاز يدوياً، فأوصى المحققون بمراجعة تصميم آلية التفعيل."
+        ]
+      },
+      "location": {
+        "en": "Outside of the left rear fuselage",
+        "ar": "السطح الخارجي للجانب الأيسر من الجزء الخلفي لجسم المروحية"
+      }
+    },
+    {
+      "id": "air-fips-rotor-heating",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Rotor blade heating (FIPS option)",
+        "ar": "تسخين شفرات الدوّارين (ضمن FIPS الاختياري)"
+      },
+      "short": {
+        "en": "Electric heater mats in the main and tail rotor blades, fed through a slip ring and distributors.",
+        "ar": "حصائر تسخين كهربائية في شفرات الدوّارين الرئيسي والذيلي، تُغذّى عبر حلقة انزلاق وموزّعات."
+      },
+      "details": {
+        "en": [
+          "With the full ice protection system, the main and tail rotor blades are electrically heated. Power reaches the turning blades through a slip ring and electrical cables on the main rotor and a tail-rotor distributor; two ice detectors switch the system on automatically, with a manual back-up through the FIPS controller in the cockpit.",
+          "The FIPS has its own AC generators: with AC GEN 2 inoperative the main and tail rotor heaters must be deactivated, although windshield heating for demisting remains available (FAA MMEL). After arcing in a main-rotor cable, EASA required insulation tests of the rotor cables, an improved tail-rotor distributor, improved ATRUs and a new AC generator control unit (AD 2014-0172)."
+        ],
+        "ar": [
+          "مع نظام الحماية الكاملة من الجليد تُسخَّن شفرات الدوّارين الرئيسي والذيلي كهربائياً، وتصل الطاقة إلى الشفرات الدوّارة عبر حلقة انزلاق (Slip Ring) وكابلات كهربائية في الدوّار الرئيسي وموزّع في الدوّار الذيلي. ويشغّل كاشفا جليد النظامَ تلقائياً، مع إمكانية التشغيل اليدوي احتياطياً من وحدة التحكم في FIPS بقمرة القيادة.",
+          "ولنظام FIPS مولدات تيار متردد خاصة به؛ فإذا تعطل المولد AC GEN 2 وجب تعطيل سخانات الدوّارين الرئيسي والذيلي، مع بقاء تسخين الزجاج الأمامي لإزالة الضباب متاحاً (وفق قائمة الحد الأدنى من المعدات الصادرة عن FAA). وبعد حدوث تقوّس كهربائي في أحد كابلات الدوّار الرئيسي فرضت EASA اختبارات عزل لكابلات الدوّارين، واستبدال موزّع الدوّار الذيلي بآخر محسّن، واستبدال وحدات ATRU ووحدة التحكم في مولد التيار المتردد (التوجيه 2014-0172)."
+        ]
+      },
+      "location": {
+        "en": "Main rotor head and tail rotor hub",
+        "ar": "رأس الدوّار الرئيسي ومحور الدوّار الذيلي"
+      }
+    },
+    {
+      "id": "mission-hoist",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Rescue hoist (option)",
+        "ar": "رافعة الإنقاذ (Rescue Hoist) (اختيارية)"
+      },
+      "short": {
+        "en": "A hoist on a boom above the right-hand cabin door for lifting people from land or sea.",
+        "ar": "رافعة على ذراع فوق باب المقصورة الأيمن لرفع الأشخاص من البر أو البحر."
+      },
+      "details": {
+        "en": [
+          "Leonardo offers a single or a dual rescue hoist, rated at 272 kg (600 lb) in its AW139M data, with an HD hoist camera and a hoist light. The FAA MMEL lists one or two hoists; with two installed, one may be inoperative.",
+          "For hoist and cargo-hook work the rotor may be run at 101–103% NR and the power turbine up to 21,420 rpm (EASA type certificate). Leonardo links its MITHOS hoist-operator simulator to full-flight simulators so that the pilot and the hoist operator can train together."
+        ],
+        "ar": [
+          "تعرض ليوناردو رافعة إنقاذ مفردة أو مزدوجة، قدرتها 272 كغ (600 رطل) وفق بيانات النسخة AW139M، مع كاميرا عالية الدقة ومصباح للرافعة. وتذكر قائمة الحد الأدنى من المعدات الصادرة عن FAA تركيب رافعة أو رافعتين، ويجوز عند تركيب اثنتين أن تكون إحداهما معطلة.",
+          "وفي أعمال الرافعة وخطاف الحمولة يجوز تشغيل الدوّار بسرعة 101–103% والتوربين الحر حتى 21,420 دورة في الدقيقة (وفق شهادة الطراز الصادرة عن EASA). وتربط ليوناردو جهاز MITHOS لمحاكاة عمل مشغّل الرافعة بأجهزة محاكاة الطيران الكاملة ليتدرب الطيار ومشغّل الرافعة معاً."
+        ]
+      },
+      "location": {
+        "en": "Right side, above the cabin door",
+        "ar": "الجانب الأيمن، فوق باب المقصورة"
+      }
+    },
+    {
+      "id": "mission-cargo-hook",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Cargo hook (option)",
+        "ar": "خطاف الحمولة الخارجية (Cargo Hook) (اختياري)"
+      },
+      "short": {
+        "en": "A belly hook for loads slung beneath the helicopter.",
+        "ar": "خطاف في بطن المروحية للأحمال المعلّقة أسفلها."
+      },
+      "details": {
+        "en": [
+          "Leonardo quotes 2,200 kg (4,850 lb) for the AW139 cargo hook (AW139M data), and AgustaWestland gives 6,800 kg as the maximum weight with an external load. A dual cargo hook kit was certified to CS-29 Amendment 4, including the external-load requirements of CS 29.865.",
+          "The FAA MMEL also lists a cargo-hook monitoring camera and a secondary cargo hook for human external cargo (HEC). Hook work uses the same 101–103% rotor speed range as hoisting."
+        ],
+        "ar": [
+          "تذكر ليوناردو أن قدرة خطاف الحمولة في AW139 تبلغ 2,200 كغ (4,850 رطلاً) وفق بيانات النسخة AW139M، وتحدد AgustaWestland الوزن الأقصى مع حمولة خارجية بـ 6,800 كغ. وقد اعتُمدت مجموعة خطاف حمولة مزدوج وفق التعديل 4 من CS-29، بما في ذلك متطلبات الأحمال الخارجية في CS 29.865.",
+          "وتذكر قائمة الحد الأدنى من المعدات الصادرة عن FAA كذلك كاميرا لمراقبة الخطاف وخطافاً ثانوياً لنقل الأشخاص معلّقين خارج المروحية (HEC). وتُستخدم في أعمال الخطاف سرعة الدوّار الأعلى نفسها المستخدمة في أعمال الرافعة (101–103%)."
+        ]
+      },
+      "location": {
+        "en": "Under the fuselage, below the rotor mast",
+        "ar": "أسفل جسم المروحية، تحت عمود الدوّار"
+      }
+    },
+    {
+      "id": "int-rear-avionics-bays",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Rear avionics bays",
+        "ar": "حجرتا إلكترونيات الطيران الخلفيتان"
+      },
+      "short": {
+        "en": "Equipment bays either side of the baggage compartment on short-nose aircraft.",
+        "ar": "حجرتا معدات على جانبي حجرة الأمتعة في المروحيات ذات المقدمة القصيرة."
+      },
+      "details": {
+        "en": [
+          "On short-nose aircraft the two modular avionics units are installed in bays either side of the baggage compartment. The manufacturer added ducts that bring cooling air from two scoops under the rear fuselage, and two rear avionics bay fans ventilate the bays (FAA MMEL).",
+          "Their position next to the baggage compartment and the outside-air cooling left them exposed to water: on G-CHCV, corrosion in an avionics module led to a cascade of failures, including a spurious baggage fire warning. On long-nose aircraft the MAUs moved into the nose, cooled without outside air."
+        ],
+        "ar": [
+          "في المروحيات ذات المقدمة القصيرة تُركَّب وحدتا إلكترونيات الطيران المعياريتان في حجرتين على جانبي حجرة الأمتعة، وقد أضافت الشركة المصنّعة مجاري تجلب هواء التبريد من فتحتين أسفل الجزء الخلفي لجسم المروحية، وتتولى مروحتان تهوية الحجرتين الخلفيتين (وفق قائمة الحد الأدنى من المعدات الصادرة عن FAA).",
+          "وقد جعل موقعهما بجوار حجرة الأمتعة وتبريدهما بالهواء الخارجي عرضةً للماء؛ ففي الطائرة G-CHCV أدى تآكل في وحدة إلكترونيات إلى سلسلة أعطال، منها تحذير كاذب بنشوب حريق في حجرة الأمتعة. أما في المروحيات ذات المقدمة الطويلة فنُقلت الوحدتان إلى المقدمة وتُبرَّدان دون هواء خارجي."
+        ]
+      },
+      "location": {
+        "en": "Either side of the baggage compartment",
+        "ar": "على جانبي حجرة الأمتعة"
+      }
+    }
+  ]
+}

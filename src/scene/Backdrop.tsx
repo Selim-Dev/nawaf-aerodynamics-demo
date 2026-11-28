@@ -12,17 +12,26 @@ import { useEffect, useMemo, useRef } from 'react'
 import * as THREE from 'three'
 import { useFrame, useThree } from '@react-three/fiber'
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'
-import type { AircraftData } from '../data/aircraft'
+import type { Aircraft } from '../data/schema'
 import { strings } from '../i18n/strings'
 import { useStore } from '../store'
 import { useUi } from '../ui/uiStore'
 import { at, flatten, liveMood, MOODS, type ColorKey, type MoodName } from './moods'
-import { sceneRegistry } from './registry'
+import { skinBox } from './registry'
 
 const noRaycast = () => null
 
-/** The horizon glow sits behind the aircraft as seen from the opening camera position (x, z). */
-const GLOW_DIR = new THREE.Vector2(0.63, -0.78).normalize()
+/** The horizon glow sits behind the aircraft as seen from its default camera position (x, z). */
+export function glowDirection(aircraft: Aircraft) {
+  const [px, , pz] = aircraft.camera.position
+  const [tx, , tz] = aircraft.camera.target
+  return new THREE.Vector2(tx - px, tz - pz).normalize()
+}
+/** The overall box from the published dimensions, for before the model is in: nose at 0, span centred. */
+export function nominalBox(aircraft: Aircraft) {
+  const { length, span, height } = aircraft.dimensions
+  return new THREE.Box3(new THREE.Vector3(0, 0, -span / 2), new THREE.Vector3(length, height, span / 2))
+}
 
 const HASH = /* glsl */ `
   float hash(vec2 p) { return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }
@@ -37,7 +46,7 @@ function skyMaterial() {
       uNadir: { value: new THREE.Vector3() },
       uGlow: { value: new THREE.Vector3() },
       uGlowK: { value: 0 },
-      uGlowDir: { value: GLOW_DIR },
+      uGlowDir: { value: new THREE.Vector2(0.63, -0.78).normalize() },
     },
     vertexShader: /* glsl */ `
       varying vec3 vDir;
@@ -89,9 +98,13 @@ function floorMaterial() {
       uCenter: { value: new THREE.Vector2() },
       uPoolSize: { value: new THREE.Vector2(24.5, 19.5) },
       uRing: { value: 23 },
+      // Size-dependent: halo radius², grid fade distances and ring tick length, for an A320-sized aircraft (k = 1).
+      uHalo: { value: 5200 },
+      uGridFade: { value: new THREE.Vector2(30, 150) },
+      uTick: { value: 1 },
       uGlow: { value: new THREE.Vector3() },
       uGlowK: { value: 0 },
-      uGlowDir: { value: GLOW_DIR },
+      uGlowDir: { value: new THREE.Vector2(0.63, -0.78).normalize() },
     },
     vertexShader: /* glsl */ `
       varying vec3 vWorld;
@@ -112,6 +125,9 @@ function floorMaterial() {
       uniform vec2 uCenter;
       uniform vec2 uPoolSize;
       uniform float uRing;
+      uniform float uHalo;
+      uniform vec2 uGridFade;
+      uniform float uTick;
       uniform vec3 uGlow;
       uniform float uGlowK;
       uniform vec2 uGlowDir;
@@ -132,20 +148,20 @@ function floorMaterial() {
 
         // Pool of light under the aircraft (longer along the fuselage), with a wide soft halo.
         vec2 q = p / uPoolSize;
-        float pool = exp(-dot(q, q)) + 0.22 * exp(-r * r / 5200.0);
+        float pool = exp(-dot(q, q)) + 0.22 * exp(-r * r / uHalo);
         vec3 col = mix(uFloor, uPool, clamp(pool * uPoolK, 0.0, 1.0));
 
         // Measuring grid: 2 m squares, heavier lines every 10 m.
-        float grid = max(lines(p, 2.0) * 0.4, lines(p, 10.0)) * (1.0 - smoothstep(30.0, 150.0, r));
+        float grid = max(lines(p, 2.0) * 0.4, lines(p, 10.0)) * (1.0 - smoothstep(uGridFade.x, uGridFade.y, r));
 
         // Turntable ring with a tick every 5 degrees and a longer one every 30.
         float fr = max(fwidth(r), 1e-6);
         float ring = 1.0 - smoothstep(0.0, 1.6, abs(r - uRing) / fr);
-        ring = max(ring, 0.55 * (1.0 - smoothstep(0.0, 1.4, abs(r - uRing - 2.4) / fr)));
+        ring = max(ring, 0.55 * (1.0 - smoothstep(0.0, 1.4, abs(r - uRing - 2.4 * uTick) / fr)));
         float u = atan(p.y, p.x) / 6.2831853 * 72.0;
         float tick = 1.0 - min(abs(fract(u - 0.5) - 0.5) / max(fwidth(u), 1e-6), 1.0);
         float major = step(mod(floor(u + 0.5), 6.0), 0.5);
-        tick *= step(uRing, r) * step(r, uRing + mix(0.7, 1.5, major));
+        tick *= step(uRing, r) * step(r, uRing + mix(0.7, 1.5, major) * uTick);
 
         col = mix(col, uGrid, clamp(grid * uGridK + max(ring, tick) * uRingK, 0.0, 1.0));
 
@@ -220,7 +236,19 @@ const disposeLettering = (m: THREE.MeshBasicMaterial) => {
   m.dispose()
 }
 
-export function Backdrop({ data }: { data: AircraftData }) {
+interface BackdropProps {
+  aircraft: Aircraft
+  /** The area to light and ring. Default: the explorer's loaded model (or the published size until it is in). */
+  bounds?: THREE.Box3
+  /** Fixed look (the landing page). Default: from the explorer's view and backdrop choice. */
+  mood?: MoodName
+  /** Floor lettering and FWD/AFT labels. Default: hidden during the title card, shown after. */
+  lettering?: boolean
+  /** Turntable ring and grid (the landing page hides them in the fleet line-up). */
+  ring?: boolean
+}
+
+export function Backdrop({ aircraft, bounds, mood: moodProp, lettering: letteringProp, ring: ringProp = true }: BackdropProps) {
   const gl = useThree((s) => s.gl)
   const scene = useThree((s) => s.scene)
   const level = useStore((s) => s.level)
@@ -228,7 +256,8 @@ export function Backdrop({ data }: { data: AircraftData }) {
   const version = useStore((s) => s.sceneVersion)
   const backdrop = useUi((s) => s.backdrop)
   const intro = useUi((s) => s.phase === 'intro')
-  const mood: MoodName = level === 'systems' ? 'xray' : backdrop
+  const mood: MoodName = moodProp ?? (level === 'systems' ? 'xray' : backdrop)
+  const showLettering = letteringProp ?? !intro
 
   // Reflections and soft fill light from three.js's built-in room: no HDR file to download.
   useEffect(() => {
@@ -254,25 +283,32 @@ export function Backdrop({ data }: { data: AircraftData }) {
   // The floor markings are sized from the aircraft as loaded, so another aircraft type fits without edits.
   const layout = useMemo(() => {
     void version
-    const box = new THREE.Box3()
-    for (const id of sceneRegistry.skin.keys()) {
-      const b = sceneRegistry.bounds.get(id)
-      if (b) box.union(b)
-    }
-    // Until the model is in: a typical single-aisle airliner.
-    if (box.isEmpty()) box.set(new THREE.Vector3(0, 0, -17.1), new THREE.Vector3(37.6, 12, 17.1))
+    const box = bounds?.clone() ?? skinBox()
+    // Until the model is in: its published size.
+    if (box.isEmpty()) box.copy(nominalBox(aircraft))
     const len = box.max.x - box.min.x
     const span = box.max.z - box.min.z
-    return { cx: (box.min.x + box.max.x) / 2, nose: box.min.x, len, span, ring: Math.max(len, span) / 2 + 4.2 }
-  }, [version])
+    // Everything around the aircraft scales with it: 1 for the A320, ~2 for a 777, ~0.45 for the AW139.
+    const k = Math.max(len, span) / 37.6
+    return { cx: (box.min.x + box.max.x) / 2, cz: (box.min.z + box.max.z) / 2, nose: box.min.x, len, span, k, ring: Math.max(len, span) / 2 + 4.2 * Math.max(0.6, k) }
+  }, [version, bounds, aircraft])
   useEffect(() => {
-    floor.uniforms.uCenter.value.set(layout.cx, 0)
-    floor.uniforms.uPoolSize.value.set(layout.len * 0.65, layout.span * 0.57)
-    floor.uniforms.uRing.value = layout.ring
-  }, [floor, layout])
+    const { k } = layout
+    floor.uniforms.uCenter.value.set(layout.cx, layout.cz)
+    floor.uniforms.uPoolSize.value.set(Math.max(layout.len * 0.65, 6), Math.max(layout.span * 0.57, 6))
+    floor.uniforms.uRing.value = ringProp ? layout.ring : 1e5
+    floor.uniforms.uHalo.value = 5200 * Math.max(0.5, k) ** 2
+    floor.uniforms.uGridFade.value.set(30 * Math.max(0.6, k), 150 * Math.max(0.6, k))
+    floor.uniforms.uTick.value = Math.max(0.6, Math.sqrt(k))
+  }, [floor, layout, ringProp])
+  useEffect(() => {
+    const dir = glowDirection(aircraft)
+    sky.uniforms.uGlowDir.value.copy(dir)
+    floor.uniforms.uGlowDir.value.copy(dir)
+  }, [aircraft, sky, floor])
 
-  const designation = data.aircraft.designation ?? data.aircraft.name.en
-  const maker = data.aircraft.manufacturer?.en ?? ''
+  const designation = aircraft.designation ?? aircraft.name.en
+  const maker = aircraft.manufacturer?.en ?? ''
   const name = useMemo(() => lettering(nameTexture(designation, maker)), [designation, maker])
   const labels = useMemo(() => {
     const t = strings[lang]
@@ -292,10 +328,11 @@ export function Backdrop({ data }: { data: AircraftData }) {
     const b = blend.current
     b.from = [...b.now]
     b.to = flatten(MOODS[mood])
-    // The opening screen shows the name itself, so the floor stays clear until Start is pressed.
-    if (intro) b.to[at('nameStrength')] = b.to[at('labelStrength')] = 0
+    // The title card shows the name itself, so the floor stays clear until it is gone.
+    if (!showLettering) b.to[at('nameStrength')] = b.to[at('labelStrength')] = 0
+    if (!ringProp) b.to[at('ringStrength')] = b.to[at('gridStrength')] = 0
     b.t = 0
-  }, [mood, intro])
+  }, [mood, showLettering, ringProp])
   // Freshly made lettering starts from the current look rather than from invisible.
   useEffect(() => {
     blend.current.dirty = true
@@ -352,15 +389,16 @@ export function Backdrop({ data }: { data: AircraftData }) {
     liveMood.shadow = num('shadow')
   })
 
-  const { cx, nose, len, span, ring } = layout
+  const { cx, cz, nose, len, span, ring } = layout
   const k = len / 37.6
-  const out = ring + 3.6
+  const kl = Math.max(0.55, Math.sqrt(layout.k))
+  const out = ring + 3.6 * kl
   // Each label reads the right way up for someone standing outside the ring, looking in.
   const marks: [number, number, number][] = [
-    [cx - out, 0, -Math.PI / 2],
-    [cx + out, 0, Math.PI / 2],
-    [cx, out, 0],
-    [cx, -out, Math.PI],
+    [cx - out, cz, -Math.PI / 2],
+    [cx + out, cz, Math.PI / 2],
+    [cx, cz + out, 0],
+    [cx, cz - out, Math.PI],
   ]
 
   return (
@@ -371,20 +409,20 @@ export function Backdrop({ data }: { data: AircraftData }) {
       <directionalLight ref={rim} position={[34, 14, -26]} />
 
       <mesh ref={domeRef} geometry={dome} material={sky} scale={1800} renderOrder={-20} frustumCulled={false} raycast={noRaycast} />
-      <mesh geometry={disc} material={floor} position={[cx, -0.004, 0]} renderOrder={-19} raycast={noRaycast} />
+      <mesh geometry={disc} material={floor} position={[cx, -0.004, cz]} renderOrder={-19} raycast={noRaycast} />
 
       {/* Stand marking on the port side, aft of the wing: reads left to right from the opening view. */}
       <mesh
         geometry={quad}
         material={name}
-        position={[nose + len * 0.81, 0.008, span * 0.31]}
+        position={[nose + len * 0.81, 0.008, cz + span * 0.31]}
         rotation={[-Math.PI / 2, 0, 0]}
         scale={[10.5 * k, 4.5 * k, 1]}
         renderOrder={1}
         raycast={noRaycast}
       />
       {marks.map(([x, z, turn], i) => (
-        <mesh key={i} geometry={quad} material={labels[i]} position={[x, 0.008, z]} rotation={[-Math.PI / 2, 0, turn]} scale={[8.4, 1.4, 1]} renderOrder={1} raycast={noRaycast} />
+        <mesh key={i} geometry={quad} material={labels[i]} position={[x, 0.008, z]} rotation={[-Math.PI / 2, 0, turn]} scale={[8.4 * kl, 1.4 * kl, 1]} renderOrder={1} raycast={noRaycast} />
       ))}
     </group>
   )

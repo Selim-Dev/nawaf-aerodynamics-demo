@@ -1,0 +1,826 @@
+{
+  "fallback": "fuselage",
+  "entries": [
+    {
+      "partId": "radome",
+      "meshes": [
+        "Cylinder.058_107",
+        "Cylinder.059_108",
+        "Cylinder.060_109",
+        "Cylinder.061_110",
+        "Cylinder.062_111",
+        "Cylinder.063_112",
+        "Cylinder.056_105",
+        "Cylinder.057_106"
+      ],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            0.74,
+            3.4,
+            0
+          ],
+          "size": [
+            1.5,
+            4,
+            4
+          ],
+          "meshes": [
+            "Cylinder_25"
+          ]
+        }
+      ],
+      "anchor": [
+        0.8,
+        2.95,
+        0.67
+      ]
+    },
+    {
+      "partId": "cockpit",
+      "meshes": [
+        "Cylinder.005_31",
+        "Cylinder.006_32"
+      ],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            2.925,
+            4.85,
+            0
+          ],
+          "size": [
+            2.85,
+            2.8,
+            5
+          ],
+          "meshes": [
+            "Cylinder_25"
+          ]
+        }
+      ],
+      "anchor": [
+        2.75,
+        4.2,
+        0.99
+      ]
+    },
+    {
+      "partId": "apu",
+      "meshes": [
+        "Cylinder.001_27",
+        "Cylinder.003_29",
+        "Cylinder.004_30"
+      ],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            38.15,
+            4.5,
+            0
+          ],
+          "size": [
+            2.3,
+            3,
+            3
+          ],
+          "meshes": [
+            "Cylinder_25"
+          ]
+        }
+      ],
+      "anchor": [
+        38.3,
+        4.7,
+        0.45
+      ]
+    },
+    {
+      "partId": "fuselage",
+      "meshes": [
+        "Cylinder_25",
+        "Cylinder.011_38",
+        "Sphere_59",
+        "Cylinder.023_55",
+        "Cylinder.024_56",
+        "Cylinder.025_57",
+        "Cylinder.026_58",
+        "Cylinder.013_37"
+      ],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            17.6,
+            2.4,
+            0
+          ],
+          "size": [
+            12,
+            3,
+            3.74
+          ],
+          "meshes": [
+            "Cylinder.008_34"
+          ]
+        }
+      ],
+      "anchor": [
+        22,
+        4.6,
+        1.5
+      ]
+    },
+    {
+      "partId": "passenger-doors",
+      "meshes": [
+        "Cylinder.010_35",
+        "Cylinder.012_36"
+      ],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            5.02,
+            3.845,
+            1.4
+          ],
+          "size": [
+            0.84,
+            1.8,
+            1
+          ],
+          "mirror": true,
+          "meshes": [
+            "Cylinder_25"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            31.82,
+            3.845,
+            1.4
+          ],
+          "size": [
+            0.74,
+            1.8,
+            1
+          ],
+          "mirror": true,
+          "meshes": [
+            "Cylinder_25"
+          ]
+        }
+      ],
+      "anchor": [
+        5.02,
+        3.85,
+        1.66
+      ]
+    },
+    {
+      "partId": "emergency-exits",
+      "meshes": [
+        "Cylinder.015_39"
+      ],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            16.67,
+            3.71,
+            1.5
+          ],
+          "size": [
+            0.49,
+            0.94,
+            0.9
+          ],
+          "mirror": true,
+          "meshes": [
+            "Cylinder_25"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            17.635,
+            3.71,
+            1.5
+          ],
+          "size": [
+            0.49,
+            0.94,
+            0.9
+          ],
+          "mirror": true,
+          "meshes": [
+            "Cylinder_25"
+          ]
+        }
+      ],
+      "anchor": [
+        17.15,
+        3.7,
+        1.91
+      ]
+    },
+    {
+      "partId": "cargo-doors",
+      "meshes": [
+        "Cylinder.016_40"
+      ],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            8.525,
+            2.025,
+            -1.3
+          ],
+          "size": [
+            1.19,
+            0.93,
+            1.2
+          ],
+          "meshes": [
+            "Cylinder_25"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            27.91,
+            2.08,
+            -1.3
+          ],
+          "size": [
+            1.2,
+            0.97,
+            1.2
+          ],
+          "meshes": [
+            "Cylinder_25"
+          ]
+        }
+      ],
+      "anchor": [
+        8.53,
+        2,
+        -1.41
+      ]
+    },
+    {
+      "partId": "wingtips",
+      "meshes": [
+        "NACA2411_26"
+      ],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            24.2,
+            5,
+            17.29
+          ],
+          "size": [
+            3.6,
+            2.6,
+            1.42
+          ],
+          "mirror": true,
+          "meshes": [
+            "Cylinder.008_34"
+          ]
+        }
+      ],
+      "anchor": [
+        24.55,
+        5.15,
+        17.42
+      ]
+    },
+    {
+      "partId": "slats",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            15.923,
+            2.547,
+            3.602
+          ],
+          "size": [
+            1,
+            1.6,
+            2.429
+          ],
+          "rotation": [
+            -5.81,
+            27.16,
+            0
+          ],
+          "mirror": true,
+          "meshes": [
+            "Cylinder.008_34"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            19.825,
+            3.305,
+            11.05
+          ],
+          "size": [
+            1,
+            1.6,
+            12.46
+          ],
+          "rotation": [
+            -5.81,
+            26.95,
+            0
+          ],
+          "mirror": true,
+          "meshes": [
+            "Cylinder.008_34"
+          ]
+        }
+      ],
+      "anchor": [
+        19.92,
+        3.33,
+        11
+      ]
+    },
+    {
+      "partId": "flaps",
+      "meshes": [
+        "Cube_42",
+        "Cube.001_43",
+        "Cube.002_44"
+      ],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            20.55,
+            2.45,
+            3.535
+          ],
+          "size": [
+            1.6,
+            1.4,
+            3.27
+          ],
+          "mirror": true,
+          "meshes": [
+            "Cylinder.008_34"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            21.63,
+            2.948,
+            7.546
+          ],
+          "size": [
+            1.6,
+            1.6,
+            5.634
+          ],
+          "rotation": [
+            -5.81,
+            20.49,
+            0
+          ],
+          "mirror": true,
+          "meshes": [
+            "Cylinder.008_34"
+          ]
+        }
+      ],
+      "anchor": [
+        21.3,
+        3.1,
+        7.6
+      ]
+    },
+    {
+      "partId": "fc-spoilers",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            19.325,
+            2.73,
+            2.68
+          ],
+          "size": [
+            0.85,
+            0.6,
+            1.163
+          ],
+          "rotation": [
+            -8.53,
+            0,
+            0
+          ],
+          "mirror": true,
+          "meshes": [
+            "Cylinder.008_34"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            19.325,
+            2.91,
+            3.88
+          ],
+          "size": [
+            0.85,
+            0.6,
+            1.163
+          ],
+          "rotation": [
+            -8.53,
+            0,
+            0
+          ],
+          "mirror": true,
+          "meshes": [
+            "Cylinder.008_34"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            19.851,
+            3.168,
+            6.07
+          ],
+          "size": [
+            0.714,
+            0.6,
+            1.341
+          ],
+          "rotation": [
+            -5.65,
+            20.5,
+            0
+          ],
+          "mirror": true,
+          "meshes": [
+            "Cylinder.008_34"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            20.364,
+            3.296,
+            7.361
+          ],
+          "size": [
+            0.661,
+            0.6,
+            1.341
+          ],
+          "rotation": [
+            -5.65,
+            20.5,
+            0
+          ],
+          "mirror": true,
+          "meshes": [
+            "Cylinder.008_34"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            20.877,
+            3.423,
+            8.651
+          ],
+          "size": [
+            0.609,
+            0.6,
+            1.341
+          ],
+          "rotation": [
+            -5.65,
+            20.5,
+            0
+          ],
+          "mirror": true,
+          "meshes": [
+            "Cylinder.008_34"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [
+            21.38,
+            3.549,
+            9.918
+          ],
+          "size": [
+            0.557,
+            0.6,
+            1.287
+          ],
+          "rotation": [
+            -5.65,
+            20.5,
+            0
+          ],
+          "mirror": true,
+          "meshes": [
+            "Cylinder.008_34"
+          ]
+        }
+      ],
+      "anchor": [
+        20.6,
+        3.27,
+        8
+      ]
+    },
+    {
+      "partId": "ailerons",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            23.577,
+            3.448,
+            12.453
+          ],
+          "size": [
+            1.6,
+            1.6,
+            4.761
+          ],
+          "rotation": [
+            -5.81,
+            20.02,
+            0
+          ],
+          "mirror": true,
+          "meshes": [
+            "Cylinder.008_34"
+          ]
+        }
+      ],
+      "anchor": [
+        23.05,
+        3.62,
+        12.7
+      ]
+    },
+    {
+      "partId": "wings",
+      "meshes": [
+        "Cylinder.008_34"
+      ],
+      "anchor": [
+        19.6,
+        3.42,
+        9
+      ]
+    },
+    {
+      "partId": "rudder",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            38.06,
+            8.286,
+            0
+          ],
+          "size": [
+            2.2,
+            8.016,
+            1.2
+          ],
+          "rotation": [
+            0,
+            0,
+            -23.52
+          ],
+          "meshes": [
+            "Cylinder.007_33"
+          ]
+        }
+      ],
+      "anchor": [
+        37.5,
+        8.5,
+        0.13
+      ]
+    },
+    {
+      "partId": "vertical-stabilizer",
+      "meshes": [
+        "Cylinder.007_33"
+      ],
+      "anchor": [
+        35.6,
+        9,
+        0.23
+      ]
+    },
+    {
+      "partId": "elevators",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            38.702,
+            4.91,
+            3.711
+          ],
+          "size": [
+            1.4,
+            1.4,
+            7.22
+          ],
+          "rotation": [
+            -7.56,
+            21.03,
+            0
+          ],
+          "mirror": true,
+          "meshes": [
+            "Cylinder.017_41"
+          ]
+        }
+      ],
+      "anchor": [
+        38.35,
+        5,
+        3.9
+      ]
+    },
+    {
+      "partId": "horizontal-stabilizer",
+      "meshes": [
+        "Cylinder.017_41"
+      ],
+      "anchor": [
+        36.8,
+        5,
+        3
+      ]
+    },
+    {
+      "partId": "nose-gear",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            3.2,
+            0.93,
+            0
+          ],
+          "size": [
+            2.6,
+            1.9,
+            1.2
+          ]
+        }
+      ],
+      "anchor": [
+        4.08,
+        0.8,
+        0.38
+      ]
+    },
+    {
+      "partId": "main-gear",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            19.65,
+            1.23,
+            0
+          ],
+          "size": [
+            1.7,
+            2.5,
+            7.6
+          ]
+        }
+      ],
+      "anchor": [
+        19.65,
+        1,
+        3.6
+      ]
+    },
+    {
+      "partId": "engine-1",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            16.55,
+            1.675,
+            4.8
+          ],
+          "size": [
+            7.4,
+            2.75,
+            2.8
+          ]
+        }
+      ],
+      "anchor": [
+        14.6,
+        2.32,
+        5.97
+      ]
+    },
+    {
+      "partId": "engine-2",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [
+            16.55,
+            1.675,
+            -4.8
+          ],
+          "size": [
+            7.4,
+            2.75,
+            2.8
+          ]
+        }
+      ],
+      "anchor": [
+        14.6,
+        2.32,
+        -5.97
+      ]
+    },
+    {
+      "partId": "static-dischargers",
+      "meshes": [
+        "static-dischargers"
+      ],
+      "anchor": [
+        25.15,
+        3.24,
+        17.86
+      ]
+    },
+    {
+      "partId": "exterior-lights",
+      "meshes": [
+        "exterior-lights",
+        "Object_99"
+      ],
+      "anchor": [
+        22.91,
+        3.84,
+        16.39
+      ]
+    },
+    {
+      "partId": "antennas",
+      "meshes": [
+        "Object_91",
+        "Object_93",
+        "Object_95",
+        "Object_97"
+      ],
+      "anchor": [
+        16.0,
+        5.69,
+        0.0
+      ]
+    },
+    {
+      "partId": "air-data-probes",
+      "meshes": [
+        "air-data-probes"
+      ],
+      "anchor": [
+        1.79,
+        3.75,
+        1
+      ]
+    }
+  ]
+}

@@ -118,6 +118,14 @@ export const Component = z
     rows: z.number().int().positive().optional(),
     pitch: z.number().positive().optional(),
     abreast: z.tuple([z.number().int().min(1).max(4), z.number().int().min(1).max(4)]).optional(),
+    /**
+     * 'seats' only, instead of `abreast`: seats per block from the port side across, with an
+     * aisle between blocks. [3, 4, 3] is a twin-aisle 3-4-3 cabin; [1, 1] two club seats.
+     */
+    blocks: z.array(z.number().int().min(1).max(6)).min(1).max(5).optional(),
+    /** 'seats' only: seat width and aisle width in metres (defaults 0.46 and 0.5). */
+    seatWidth: z.number().positive().max(1.2).optional(),
+    aisle: z.number().positive().max(2).optional(),
   })
   .strict()
   .superRefine((c, ctx) => {
@@ -179,15 +187,43 @@ export const Surface = z
   })
   .strict()
 
+/** A part that turns about an axis when the rotors are switched on (helicopter rotors). */
+export const Spin = z
+  .object({
+    type: z.literal('spin'),
+    partId: id,
+    /** A point on the axis, and the axis direction, in the aircraft frame. */
+    pivot: Vec3,
+    axis: Vec3,
+    /** Display speed in turns per minute: slower than the real rotor, so it reads as turning, not strobing. */
+    rpm: z.number().positive(),
+    /** Regex on node names, to find the same pieces in the light preview model (landing page). */
+    match: z.string().optional(),
+  })
+  .strict()
+
 export const AircraftFile = z
   .object({
     id,
+    /** Draft aircraft show only on the dev server and are skipped by the build check, so work in progress never ships. */
+    draft: z.boolean().optional(),
+    /** Fleet grouping on the landing page. */
+    category: z.enum(['narrowbody', 'widebody', 'bizjet', 'helicopter']),
+    /** Position in the fleet (ascending). */
+    order: z.number(),
     name: LocalText,
     manufacturer: LocalText.optional(),
     /** Short type name shown large on the nameplate, the intro and the hangar floor, e.g. "A320". Defaults to the name. */
     designation: nonEmpty.optional(),
     /** One line under the name: what kind of aircraft this is. */
     tagline: LocalText.optional(),
+    /** The family the model stands for, when it covers more than one type (e.g. "GVII family · G400 / G500"). */
+    family: LocalText.optional(),
+    /** Published overall dimensions in metres (helicopters: rotors turning; span = main rotor diameter). */
+    dimensions: z.object({ length: z.number().positive(), span: z.number().positive(), height: z.number().positive() }).strict(),
+    /** Studio render for the fleet (path under public/), and a light model for the landing page's 3D views. */
+    poster: z.string().optional(),
+    preview: z.string().optional(),
     /** Headline figures for the intro screen and the top of the data sheet. Write the unit after a space ("37.57 m"). */
     highlights: z.array(z.object({ label: LocalText, value: LocalText }).strict()).max(6).optional(),
     /** Path under public/, or "placeholder" for the built-in procedural airliner. */
@@ -196,16 +232,33 @@ export const AircraftFile = z
       .object({ scale: z.number().positive(), rotation: Vec3, offset: Vec3 })
       .strict(),
     camera: z.object({ position: Vec3, target: Vec3, fov: z.number().min(10).max(90) }).strict(),
-    surfaces: z.object({ wing: Surface, hstab: Surface, fin: Surface }).strict(),
+    /** Lifting surfaces for fuel tanks and control-surface panels. A helicopter has no wing. */
+    surfaces: z.object({ wing: Surface.optional(), hstab: Surface.optional(), fin: Surface.optional() }).strict(),
     /**
      * The constant fuselage section, for the frames drawn in the Systems view:
      * centreline height, half width, vertical stretch, the stations where the
      * section starts and ends, and the cabin floor height.
      */
     fuselage: z
-      .object({ yc: z.number(), r: z.number().positive(), ky: z.number().positive(), from: z.number(), to: z.number(), floor: z.number() })
+      .object({
+        yc: z.number(),
+        r: z.number().positive(),
+        ky: z.number().positive(),
+        from: z.number(),
+        to: z.number(),
+        floor: z.number(),
+        /** Stations between which floor beams are drawn (default: the whole section). */
+        beams: z.tuple([z.number(), z.number()]).optional(),
+        /** Frame spacing in metres (default 0.533, 21 in). */
+        framePitch: z.number().positive().optional(),
+        /** Section shape: 2 (default) is an ellipse; higher values square it off (a helicopter cabin: about 3.5). */
+        squareness: z.number().min(2).max(10).optional(),
+      })
       .strict()
       .optional(),
+    /** Height of the "Cutaway: Top" cut (default: cabin floor + 1.2 m). */
+    cutaway: z.object({ top: z.number().positive() }).strict().optional(),
+    animations: z.array(Spin).optional(),
     credits: z
       .array(
         z
@@ -248,3 +301,4 @@ export type Route = z.infer<typeof Route>
 export type System = z.infer<typeof System>
 export type Surface = z.infer<typeof Surface>
 export type Aircraft = z.infer<typeof AircraftFile>
+export type Category = Aircraft['category']

@@ -1,0 +1,964 @@
+{
+  "id": "a330",
+  "category": "widebody",
+  "order": 4,
+  "name": {
+    "en": "Airbus A330-900",
+    "ar": "إيرباص A330-900"
+  },
+  "manufacturer": {
+    "en": "Airbus",
+    "ar": "إيرباص"
+  },
+  "designation": "A330",
+  "tagline": {
+    "en": "Twin-aisle, twin-engine long-haul airliner (A330neo)",
+    "ar": "طائرة ركاب عريضة بممرين ومحركين للرحلات الطويلة (A330neo)"
+  },
+  "dimensions": {
+    "length": 63.66,
+    "span": 64.0,
+    "height": 16.79
+  },
+  "preview": "aircraft/a330/preview.glb",
+  "highlights": [
+    {
+      "label": {
+        "en": "Length",
+        "ar": "الطول"
+      },
+      "value": {
+        "en": "63.66 m",
+        "ar": "63.66 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Wingspan",
+        "ar": "امتداد الجناحين"
+      },
+      "value": {
+        "en": "64.00 m",
+        "ar": "64.00 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Height",
+        "ar": "الارتفاع"
+      },
+      "value": {
+        "en": "16.79 m",
+        "ar": "16.79 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Seats (3 classes)",
+        "ar": "المقاعد (3 درجات)"
+      },
+      "value": {
+        "en": "287–303",
+        "ar": "287–303"
+      }
+    },
+    {
+      "label": {
+        "en": "Max take-off",
+        "ar": "أقصى وزن للإقلاع"
+      },
+      "value": {
+        "en": "251 t",
+        "ar": "251 طناً"
+      }
+    },
+    {
+      "label": {
+        "en": "Range",
+        "ar": "المدى"
+      },
+      "value": {
+        "en": "13,250 km",
+        "ar": "13,250 كم"
+      }
+    }
+  ],
+  "model": "aircraft/a330/model.glb",
+  "frame": {
+    "scale": 0.025467,
+    "rotation": [
+      0,
+      -90,
+      0
+    ],
+    "offset": [
+      -0.8067,
+      0.1259,
+      -31.9323
+    ]
+  },
+  "camera": {
+    "position": [
+      -32.13,
+      27.74,
+      77.94
+    ],
+    "target": [
+      30.56,
+      5.37,
+      0
+    ],
+    "fov": 38
+  },
+  "surfaces": {
+    "wing": {
+      "rootLE": [
+        22.2,
+        4.18,
+        3.0
+      ],
+      "rootChord": 10.4,
+      "tipLE": [
+        40.09,
+        6.91,
+        28.5
+      ],
+      "tipChord": 1.94,
+      "thickness": [
+        0.12,
+        0.1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "mirror": true
+    },
+    "hstab": {
+      "rootLE": [
+        56.12,
+        7.12,
+        1.3
+      ],
+      "rootChord": 4.84,
+      "tipLE": [
+        61.3,
+        7.96,
+        9.3
+      ],
+      "tipChord": 2.18,
+      "thickness": [
+        0.1,
+        0.09
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "mirror": true
+    },
+    "fin": {
+      "rootLE": [
+        52.15,
+        8.6,
+        0
+      ],
+      "rootChord": 8.21,
+      "tipLE": [
+        60.32,
+        16.9,
+        0
+      ],
+      "tipChord": 3.23,
+      "thickness": [
+        0.085,
+        0.085
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "fuselage": {
+    "yc": 5.14,
+    "r": 2.9,
+    "ky": 1.0,
+    "from": 9.0,
+    "to": 44.0,
+    "floor": 4.88,
+    "beams": [
+      3.2,
+      53.6
+    ],
+    "framePitch": 0.533
+  },
+  "cutaway": {
+    "top": 6.2
+  },
+  "credits": [
+    {
+      "title": "A330-941neo",
+      "author": "GeoAE",
+      "license": "CC BY 4.0",
+      "url": "https://sketchfab.com/3d-models/a330-941neo-87d5b4104c50481a86fdfbb08241c408"
+    }
+  ],
+  "disclaimer": {
+    "en": "Training illustration. The exterior is a third-party 3D model (see credits); its wingspan is about 6% shorter than the real 64 m, so the figures quoted come from Airbus and EASA, not from the model. Door, service-point, tank and landing-gear positions follow Airbus's public airport-planning data. Internal layouts and system routing are simplified and are not for maintenance use.",
+    "ar": "رسم توضيحي لأغراض التدريب. الشكل الخارجي نموذج ثلاثي الأبعاد من طرف ثالث (انظر المصادر)، وامتداد جناحيه أقصر بنحو 6% من الامتداد الحقيقي البالغ 64 متراً، لذلك فالأرقام المذكورة مأخوذة من إيرباص والوكالة الأوروبية لسلامة الطيران (EASA) لا من النموذج. مواقع الأبواب ونقاط الخدمة والخزانات وعجلات الهبوط مأخوذة من بيانات إيرباص المنشورة لتخطيط المطارات، أما التخطيط الداخلي ومسارات الأنظمة فمبسطة ولا تُستخدم لأعمال الصيانة."
+  },
+  "specs": [
+    {
+      "title": {
+        "en": "Dimensions",
+        "ar": "الأبعاد"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Overall length",
+            "ar": "الطول الكلي"
+          },
+          "value": {
+            "en": "63.66 m",
+            "ar": "63.66 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Wingspan (sharklets)",
+            "ar": "امتداد الجناحين (مع Sharklets)"
+          },
+          "value": {
+            "en": "64.00 m",
+            "ar": "64.00 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Height",
+            "ar": "الارتفاع"
+          },
+          "value": {
+            "en": "16.79 m",
+            "ar": "16.79 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Fuselage diameter",
+            "ar": "قطر جسم الطائرة"
+          },
+          "value": {
+            "en": "5.64 m",
+            "ar": "5.64 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Tailplane span",
+            "ar": "امتداد المثبت الأفقي"
+          },
+          "value": {
+            "en": "19.40 m",
+            "ar": "19.40 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Wheelbase",
+            "ar": "قاعدة العجلات"
+          },
+          "value": {
+            "en": "25.38 m",
+            "ar": "25.38 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Main gear track",
+            "ar": "المسافة بين العجلات الرئيسية"
+          },
+          "value": {
+            "en": "10.68 m",
+            "ar": "10.68 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Engine to centreline",
+            "ar": "بُعد المحرك عن محور الطائرة"
+          },
+          "value": {
+            "en": "9.37 m",
+            "ar": "9.37 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Mean aerodynamic chord",
+            "ar": "متوسط الوتر الديناميكي الهوائي (MAC)"
+          },
+          "value": {
+            "en": "7.27 m",
+            "ar": "7.27 م"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Cabin and cargo",
+        "ar": "المقصورة والشحن"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Cabin length",
+            "ar": "طول المقصورة"
+          },
+          "value": {
+            "en": "50.36 m",
+            "ar": "50.36 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Max cabin width",
+            "ar": "أقصى عرض للمقصورة"
+          },
+          "value": {
+            "en": "5.26 m",
+            "ar": "5.26 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Seats, typical three-class",
+            "ar": "المقاعد، تخطيط نموذجي بثلاث درجات"
+          },
+          "value": {
+            "en": "287–303",
+            "ar": "287–303"
+          }
+        },
+        {
+          "label": {
+            "en": "Seats, two-class (Airbus standard)",
+            "ar": "المقاعد، درجتان (التخطيط القياسي لإيرباص)"
+          },
+          "value": {
+            "en": "310",
+            "ar": "310"
+          }
+        },
+        {
+          "label": {
+            "en": "Maximum seating (Airbus, Type A+ exits)",
+            "ar": "أقصى عدد للمقاعد (إيرباص، مخارج A+)"
+          },
+          "value": {
+            "en": "465 (480 certified with four pairs of Type A+ exits and slide rafts)",
+            "ar": "465 (و480 معتمدة مع أربعة أزواج من مخارج النوع A+ ومنزلقات إخلاء عائمة)"
+          }
+        },
+        {
+          "label": {
+            "en": "Forward hold",
+            "ar": "عنبر الشحن الأمامي"
+          },
+          "value": {
+            "en": "18 LD3 or 6 pallets, 78 m³",
+            "ar": "18 حاوية LD3 أو 6 منصات، 78 م³"
+          }
+        },
+        {
+          "label": {
+            "en": "Aft hold",
+            "ar": "عنبر الشحن الخلفي"
+          },
+          "value": {
+            "en": "14 LD3 or 4 pallets, 60.7 m³",
+            "ar": "14 حاوية LD3 أو 4 منصات، 60.7 م³"
+          }
+        },
+        {
+          "label": {
+            "en": "Bulk hold",
+            "ar": "عنبر البضائع السائبة"
+          },
+          "value": {
+            "en": "19.7 m³",
+            "ar": "19.7 م³"
+          }
+        },
+        {
+          "label": {
+            "en": "Certified passengers, basic exits (A-A-I-A)",
+            "ar": "عدد الركاب المعتمد، المخارج الأساسية (A-A-I-A)"
+          },
+          "value": {
+            "en": "375",
+            "ar": "375"
+          }
+        },
+        {
+          "label": {
+            "en": "Certified passengers, four Type A pairs",
+            "ar": "عدد الركاب المعتمد، أربعة أزواج من المخارج A"
+          },
+          "value": {
+            "en": "440",
+            "ar": "440"
+          }
+        },
+        {
+          "label": {
+            "en": "Certified passengers, Type A+ exits",
+            "ar": "عدد الركاب المعتمد، مخارج النوع A+"
+          },
+          "value": {
+            "en": "up to 480",
+            "ar": "حتى 480"
+          }
+        },
+        {
+          "label": {
+            "en": "Minimum crew",
+            "ar": "الحد الأدنى للطاقم"
+          },
+          "value": {
+            "en": "2 pilots + 8 cabin crew",
+            "ar": "طياران و8 من طاقم الضيافة"
+          }
+        },
+        {
+          "label": {
+            "en": "Pressurised volume",
+            "ar": "الحجم المضغوط"
+          },
+          "value": {
+            "en": "1,056 m³",
+            "ar": "1,056 م³"
+          }
+        },
+        {
+          "label": {
+            "en": "Passenger compartment volume",
+            "ar": "حجم مقصورة الركاب"
+          },
+          "value": {
+            "en": "372 m³",
+            "ar": "372 م³"
+          }
+        },
+        {
+          "label": {
+            "en": "Hold load limits (fwd / aft / bulk)",
+            "ar": "حدود حمولة العنابر (أمامي / خلفي / سائب)"
+          },
+          "value": {
+            "en": "22,861 / 18,507 / 3,468 kg",
+            "ar": "22,861 / 18,507 / 3,468 كغ"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Weights and fuel",
+        "ar": "الأوزان والوقود"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Max take-off weight",
+            "ar": "أقصى وزن للإقلاع"
+          },
+          "value": {
+            "en": "up to 251 t (253 t planned for 2027)",
+            "ar": "حتى 251 طناً (و253 طناً في خيار مستهدف لعام 2027)"
+          }
+        },
+        {
+          "label": {
+            "en": "Max landing weight",
+            "ar": "أقصى وزن للهبوط"
+          },
+          "value": {
+            "en": "191 t",
+            "ar": "191 طناً"
+          }
+        },
+        {
+          "label": {
+            "en": "Max zero-fuel weight",
+            "ar": "أقصى وزن بلا وقود"
+          },
+          "value": {
+            "en": "up to 181 t (183 t on the 253 t option)",
+            "ar": "حتى 181 طناً (و183 طناً في خيار 253 طناً)"
+          }
+        },
+        {
+          "label": {
+            "en": "Wing tanks",
+            "ar": "خزانات الأجنحة"
+          },
+          "value": {
+            "en": "91,300 L",
+            "ar": "91,300 لتر"
+          }
+        },
+        {
+          "label": {
+            "en": "Centre tank",
+            "ar": "الخزان المركزي"
+          },
+          "value": {
+            "en": "41,560 L",
+            "ar": "41,560 لتراً"
+          }
+        },
+        {
+          "label": {
+            "en": "Trim tank (tailplane)",
+            "ar": "خزان الموازنة (في المثبت الأفقي)"
+          },
+          "value": {
+            "en": "6,230 L",
+            "ar": "6,230 لتراً"
+          }
+        },
+        {
+          "label": {
+            "en": "Total usable fuel",
+            "ar": "إجمالي الوقود القابل للاستخدام"
+          },
+          "value": {
+            "en": "139,090 L",
+            "ar": "139,090 لتراً"
+          }
+        },
+        {
+          "label": {
+            "en": "Max ramp weight",
+            "ar": "أقصى وزن على ساحة الوقوف"
+          },
+          "value": {
+            "en": "up to 251.9 t",
+            "ar": "حتى 251.9 طناً"
+          }
+        },
+        {
+          "label": {
+            "en": "Unusable fuel",
+            "ar": "الوقود غير القابل للاستخدام"
+          },
+          "value": {
+            "en": "279 L",
+            "ar": "279 لتراً"
+          }
+        },
+        {
+          "label": {
+            "en": "Usable fuel mass (0.785 kg/L)",
+            "ar": "كتلة الوقود القابل للاستخدام (0.785 كغ/لتر)"
+          },
+          "value": {
+            "en": "109,185 kg",
+            "ar": "109,185 كغ"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Performance",
+        "ar": "الأداء"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Range (251 t)",
+            "ar": "المدى (بوزن 251 طناً)"
+          },
+          "value": {
+            "en": "13,250 km (7,150 nm)",
+            "ar": "13,250 كم (7,150 ميلاً بحرياً)"
+          }
+        },
+        {
+          "label": {
+            "en": "Range (253 t option, target 2027)",
+            "ar": "المدى (خيار 253 طناً المستهدف لعام 2027)"
+          },
+          "value": {
+            "en": "13,600 km (7,350 nm)",
+            "ar": "13,600 كم (7,350 ميلاً بحرياً)"
+          }
+        },
+        {
+          "label": {
+            "en": "Cruise Mach",
+            "ar": "رقم ماخ في التحليق"
+          },
+          "value": {
+            "en": "M 0.82",
+            "ar": "0.82 ماخ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max operating altitude",
+            "ar": "أقصى ارتفاع تشغيلي"
+          },
+          "value": {
+            "en": "41,450 ft (12,634 m)",
+            "ar": "41,450 قدماً (12,634 م)"
+          }
+        },
+        {
+          "label": {
+            "en": "Engines",
+            "ar": "المحركات"
+          },
+          "value": {
+            "en": "2 × Rolls-Royce Trent 7000-72",
+            "ar": "محركان Rolls-Royce Trent 7000-72"
+          }
+        },
+        {
+          "label": {
+            "en": "Take-off thrust (each)",
+            "ar": "قوة الدفع عند الإقلاع (لكل محرك)"
+          },
+          "value": {
+            "en": "72,834 lbf",
+            "ar": "72,834 رطل قوة"
+          }
+        },
+        {
+          "label": {
+            "en": "APU",
+            "ar": "وحدة الطاقة المساعدة"
+          },
+          "value": {
+            "en": "Honeywell 331-350C",
+            "ar": "Honeywell 331-350C"
+          }
+        },
+        {
+          "label": {
+            "en": "Max continuous thrust (each)",
+            "ar": "أقصى دفع مستمر (لكل محرك)"
+          },
+          "value": {
+            "en": "65,005 lbf",
+            "ar": "65,005 رطل قوة"
+          }
+        },
+        {
+          "label": {
+            "en": "Final approach speed (MLW)",
+            "ar": "سرعة الاقتراب النهائي (عند أقصى وزن للهبوط)"
+          },
+          "value": {
+            "en": "141.9 kt, approach category D",
+            "ar": "141.9 عقدة، فئة الاقتراب D"
+          }
+        },
+        {
+          "label": {
+            "en": "ICAO aerodrome reference code",
+            "ar": "رمز المطار المرجعي وفق ICAO"
+          },
+          "value": {
+            "en": "4E",
+            "ar": "4E"
+          }
+        },
+        {
+          "label": {
+            "en": "Max airfield altitude",
+            "ar": "أقصى ارتفاع للمطار"
+          },
+          "value": {
+            "en": "12,500 ft (3,810 m)",
+            "ar": "12,500 قدم (3,810 م)"
+          }
+        },
+        {
+          "label": {
+            "en": "Take-off and landing temperature",
+            "ar": "درجة الحرارة للإقلاع والهبوط"
+          },
+          "value": {
+            "en": "-54 °C to +55 °C",
+            "ar": "من -54 إلى +55 درجة مئوية"
+          }
+        },
+        {
+          "label": {
+            "en": "ETOPS capability",
+            "ar": "قدرة ETOPS"
+          },
+          "value": {
+            "en": "180 min and beyond",
+            "ar": "180 دقيقة وما بعدها"
+          }
+        },
+        {
+          "label": {
+            "en": "Pilot type rating",
+            "ar": "تأهيل الطيارين على النوع"
+          },
+          "value": {
+            "en": "Common A330/A350 rating",
+            "ar": "تأهيل مشترك لطرازَي A330 وA350"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Landing gear and ground handling",
+        "ar": "عجلات الهبوط والمناورة الأرضية"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Main gear tyres",
+            "ar": "إطارات العجلات الرئيسية"
+          },
+          "value": {
+            "en": "8 × 1400x530R23, 14.9–15.6 bar",
+            "ar": "8 × 1400x530R23، 14.9–15.6 بار"
+          }
+        },
+        {
+          "label": {
+            "en": "Nose gear tyres",
+            "ar": "إطارات العجلات الأمامية"
+          },
+          "value": {
+            "en": "2 × 1050x395R16, 11.6 bar",
+            "ar": "2 × 1050x395R16، 11.6 بار"
+          }
+        },
+        {
+          "label": {
+            "en": "Max nose-wheel steering angle",
+            "ar": "أقصى زاوية لتوجيه العجلة الأمامية"
+          },
+          "value": {
+            "en": "72°",
+            "ar": "72 درجة"
+          }
+        },
+        {
+          "label": {
+            "en": "Min. width for a 180° turn",
+            "ar": "أدنى عرض لازم للاستدارة 180 درجة"
+          },
+          "value": {
+            "en": "44.6 m",
+            "ar": "44.6 م"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Systems",
+        "ar": "الأنظمة"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Hydraulic",
+            "ar": "النظام الهيدروليكي"
+          },
+          "value": {
+            "en": "3 independent systems, 3,000 psi, no PTU",
+            "ar": "3 أنظمة مستقلة، 3,000 رطل/بوصة²، دون وحدة PTU"
+          }
+        },
+        {
+          "label": {
+            "en": "Flight control computers",
+            "ar": "حواسيب التحكم بالطيران"
+          },
+          "value": {
+            "en": "3 PRIM, 2 SEC, 2 FCDC",
+            "ar": "3 PRIM و2 SEC و2 FCDC"
+          }
+        },
+        {
+          "label": {
+            "en": "Electrical sources",
+            "ar": "مصادر الكهرباء"
+          },
+          "value": {
+            "en": "2 IDGs, APU generator, CSM/G, 3 batteries",
+            "ar": "مولدان IDG ومولد APU ومولد طوارئ CSM/G و3 بطاريات"
+          }
+        },
+        {
+          "label": {
+            "en": "Ground power",
+            "ar": "الطاقة الأرضية"
+          },
+          "value": {
+            "en": "2 × 90 kVA, 115 V, 400 Hz",
+            "ar": "2 × 90 كيلو فولت أمبير، 115 فولت، 400 هرتز"
+          }
+        },
+        {
+          "label": {
+            "en": "Fuel tanks",
+            "ar": "خزانات الوقود"
+          },
+          "value": {
+            "en": "Inner and outer wing, centre and trim",
+            "ar": "خزانات الجناح الداخلية والخارجية والمركزي والموازنة"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Airbus, A330 Aircraft Characteristics - Airport and Maintenance Planning (Rev. 34, Dec 01/25)",
+      "url": "https://www.aircraft.airbus.com/sites/default/files/2025-12/AC_A330_20251201.pdf",
+      "note": {
+        "en": "Dimensions, ground clearances and door-sill heights, door and cargo-door positions and sizes, cabin and lower-deck layout, hold volumes and ULD loading, landing gear and tyres, Trent 7000 nacelle, APU, and the position of every ground service connection, tyre sizes and pressures, steering and turning radii, final approach speed and aerodrome reference code, cargo control panels, tow-truck power, fuel vents and accumulator charging points.",
+        "ar": "الأبعاد والارتفاعات عن الأرض وارتفاعات عتبات الأبواب، ومواقع الأبواب وأبواب الشحن ومقاساتها، وتخطيط المقصورة والطابق السفلي، وأحجام العنابر وتحميل الحاويات، وعجلات الهبوط والإطارات، وكنّة محرك Trent 7000، ووحدة الطاقة المساعدة، وموقع كل نقطة خدمة أرضية، ومقاسات الإطارات وضغطها، وزوايا التوجيه وأنصاف أقطار الاستدارة، وسرعة الاقتراب النهائي ورمز المطار المرجعي، ولوحات التحكم في الشحن، ومقبس تغذية شاحنة القطر، وفتحات تهوية الوقود، ونقاط شحن المراكم."
+      }
+    },
+    {
+      "title": "EASA, Type-Certificate Data Sheet EASA.A.004, Airbus A330 (Issue 70, 30 October 2026), section 5: A330-900",
+      "url": "https://www.easa.europa.eu/en/downloads/7518/en",
+      "note": {
+        "en": "Certified dimensions, Trent 7000-72 thrust ratings, fuel capacity of each tank, maximum weights, maximum operating altitude, exit configurations, maximum passenger capacity, cargo-hold load limits and the APU model.",
+        "ar": "الأبعاد المعتمدة، وقوة دفع محرك Trent 7000-72، وسعة كل خزان وقود، والأوزان القصوى، وأقصى ارتفاع تشغيلي، وترتيبات مخارج الطوارئ، وأقصى عدد للركاب، وحدود حمولة العنابر، وطراز وحدة الطاقة المساعدة."
+      }
+    },
+    {
+      "title": "Airbus, A330-900 key figures",
+      "url": "https://aircraft.airbus.com/en/aircraft/a330/a330-900",
+      "note": {
+        "en": "Typical and maximum seating, range, cruise Mach, cabin length and width, pallet and container capacity, Airspace cabin. Its 253 t take-off, 253.9 t taxi and 183 t zero-fuel weights and its 13,600 km (7,350 nm) range are for the 253 t option that Airbus targets for entry into service in 2027; the certified maximum is 251 t.",
+        "ar": "عدد المقاعد النموذجي والأقصى، والمدى، ورقم ماخ في التحليق، وطول المقصورة وعرضها، وسعة المنصات والحاويات، ومقصورة Airspace. وتخص أوزانها البالغة 253 طناً للإقلاع و253.9 طناً للتدرج و183 طناً بلا وقود، ومداها البالغ 13,600 كم (7,350 ميلاً بحرياً)، خيارَ 253 طناً الذي تستهدف إيرباص دخوله الخدمة عام 2027، في حين أن الحد الأقصى المعتمد هو 251 طناً."
+      }
+    },
+    {
+      "title": "Airbus, A330 Family fact sheet (February 2026)",
+      "url": "https://mediaassets.airbus.com/pm_38_788_788340-gyrr8y4m44.pdf",
+      "note": {
+        "en": "A330-900 weight options and the range of each: 13,250 km (7,150 nm) at the certified 251 t, and 13,600 km (7,350 nm) for the 253 t option marked for entry into service in 2027.",
+        "ar": "خيارات أوزان A330-900 ومدى كل منها: 13,250 كم (7,150 ميلاً بحرياً) بالوزن المعتمد البالغ 251 طناً، و13,600 كم (7,350 ميلاً بحرياً) لخيار 253 طناً المستهدف دخوله الخدمة عام 2027."
+      }
+    },
+    {
+      "title": "Rolls-Royce, Trent 7000",
+      "url": "https://www.rolls-royce.com/products-and-services/civil-aerospace/widebody/trent-7000.aspx",
+      "note": {
+        "en": "Three-shaft architecture, Trent XWB technology, bypass ratio and fuel-burn comparison with the Trent 700.",
+        "ar": "البنية ثلاثية الأعمدة، وتقنيات Trent XWB، ونسبة الالتفاف، ومقارنة استهلاك الوقود بمحرك Trent 700."
+      }
+    },
+    {
+      "title": "Airbus, A330 Flight Deck and Systems Briefing for Pilots",
+      "url": "https://www.slideshare.net/slideshow/a330flightdeckandsystemsbriefingforpilotspdf/258776956",
+      "note": {
+        "en": "Airbus's pilot briefing on the A330 systems (written for the A330ceo, for information only): hydraulic architecture and users, PRIM, SEC and FCDC, elevator, THS and rudder actuation, control-surface travel, generator, battery and TR ratings, fuel pumps and transfers.",
+        "ar": "عرض إيرباص التعريفي لأنظمة A330 للطيارين (أُعدّ لطراز A330ceo وللاطلاع فقط): بنية النظام الهيدروليكي ومستخدموه، وحواسيب PRIM وSEC وFCDC، وتشغيل الروافع والمثبت الأفقي والدفة، ومدى حركة أسطح التحكم، وقدرات المولدات والبطاريات والمقوّمات، ومضخات الوقود وعمليات نقله."
+      }
+    },
+    {
+      "title": "BEA, Final Report on the accident on 1 June 2009 to the Airbus A330-203 F-GZCP (AF447)",
+      "url": "https://www.faa.gov/sites/faa.gov/files/f-cp090601.en_.pdf",
+      "note": {
+        "en": "Description of the A330 air data system, pitot probes and flight control law reconfiguration after unreliable airspeed.",
+        "ar": "وصف نظام بيانات الهواء في A330 وأنابيب البيتو وتغيّر قانون التحكم بالطيران بعد فقدان موثوقية السرعة الجوية."
+      }
+    },
+    {
+      "title": "EASA AD 2025-0208, A330-941 Flight Control Primary Computer – Modification",
+      "url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0208.pdf/AD_2025-0208_2",
+      "note": {
+        "en": "Three flight control primary computers (PRIM) on the A330-941.",
+        "ar": "ثلاثة حواسيب رئيسية للتحكم بالطيران (PRIM) في A330-941."
+      }
+    },
+    {
+      "title": "DGAC AD 97-386-060(B), A330 transformer rectifiers",
+      "url": "https://ad.easa.europa.eu/blob/F-1997-386-060_en.pdf/AD_F-1997-386-060_1",
+      "note": {
+        "en": "Four transformer-rectifier positions: TR 1, TR 2, ESS TR and APU TR.",
+        "ar": "أربعة مواضع للمقوّمات المحوّلة: TR 1 وTR 2 وESS TR وAPU TR."
+      }
+    },
+    {
+      "title": "EASA ADs 2022-0197 and 2026-0073, A330 fuel pumps",
+      "url": "https://ad.easa.europa.eu/ad/2022-0197",
+      "note": {
+        "en": "Two main pumps per collector cell, a standby pump in each inner tank, two centre-tank pumps.",
+        "ar": "مضختان رئيسيتان في كل خلية تجميع، ومضخة احتياطية في كل خزان داخلي، ومضختان في الخزان المركزي."
+      }
+    },
+    {
+      "title": "Airbus, Red, green and white: Shedding light on aircraft illumination (2017)",
+      "url": "https://airbus.com/en/newsroom/news/2017-05-red-green-and-white-shedding-light-on-aircraft-illumination",
+      "note": {
+        "en": "Navigation, anti-collision, strobe, landing, taxi and logo lights on Airbus aircraft.",
+        "ar": "أضواء الملاحة ومنع الاصطدام والوميض والهبوط والسير على الأرض والشعار في طائرات إيرباص."
+      }
+    },
+    {
+      "title": "HAW Hamburg (Prof. D. Scholz), Aircraft Systems lecture notes: Fire Protection, ATA 26 (A321 examples)",
+      "url": "https://www.fzt.haw-hamburg.de/pers/Scholz/materialFS/FS-Notes-ATA26.pdf",
+      "note": {
+        "en": "Continuous-loop and smoke detectors, cargo compartment classes, extinguisher bottles.",
+        "ar": "كواشف الحلقات المستمرة وكواشف الدخان، وفئات عنابر الشحن، وأسطوانات الإطفاء."
+      }
+    },
+    {
+      "title": "14 CFR 25.851, Fire extinguishers",
+      "url": "https://www.law.cornell.edu/cfr/text/14/25.851",
+      "note": {
+        "en": "Minimum number of hand fire extinguishers by passenger seats, and one in the flight deck.",
+        "ar": "الحد الأدنى لعدد طفايات الحريق اليدوية حسب مقاعد الركاب، وواحدة في قمرة القيادة."
+      }
+    },
+    {
+      "title": "14 CFR 25.854, Lavatory fire protection",
+      "url": "https://www.law.cornell.edu/cfr/text/14/25.854",
+      "note": {
+        "en": "Smoke detector in each lavatory and a built-in extinguisher for each waste receptacle.",
+        "ar": "كاشف دخان في كل دورة مياه ومطفأة مدمجة لكل سلة نفايات."
+      }
+    },
+    {
+      "title": "14 CFR 25.857 and 25.858, Cargo compartment classification and fire detection",
+      "url": "https://www.law.cornell.edu/cfr/text/14/25.857",
+      "note": {
+        "en": "Class C holds: smoke or fire detection and a built-in extinguishing system.",
+        "ar": "عنابر الفئة C: كشف الدخان أو الحريق ونظام إطفاء مدمج."
+      }
+    },
+    {
+      "title": "Aerospace Global News, What are the metal sticks on aircraft wings for? (static dischargers; secondary)",
+      "url": "https://aerospaceglobalnews.com/?p=35835",
+      "note": {
+        "en": "About 33 static dischargers on an A320neo and where they are.",
+        "ar": "نحو 33 مفرّغاً للشحنات الساكنة في A320neo ومواضعها."
+      }
+    }
+  ]
+}

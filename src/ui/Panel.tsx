@@ -1,7 +1,7 @@
 import { useState, type CSSProperties } from 'react'
 import type { AircraftData } from '../data/aircraft'
 import type { Media } from '../data/schema'
-import { useL, useT } from '../i18n/useT'
+import { isolateLatin, useL, useT } from '../i18n/useT'
 import { deviceIsTouch, useStore } from '../store'
 import { Icon } from './icons'
 import { orderedPartIds, stepPart } from './partOrder'
@@ -161,7 +161,7 @@ function PartDetails({ data, partId }: { data: AircraftData; partId: string }) {
                 <dd dir="auto">{L(part.location)}</dd>
               </dl>
             )}
-            {part.details[lang].map((para, i) => (
+            {part.details[lang].map((text, i) => [lang === 'ar' ? isolateLatin(text) : text, i] as const).map(([para, i]) => (
               <p key={i} dir="auto">
                 {para}
               </p>

@@ -1,0 +1,254 @@
+{
+  "fallback": "fuselage",
+  "entries": [
+    {
+      "partId": "radome",
+      "meshes": [
+        "radome"
+      ],
+      "anchor": [
+        0.7,
+        1.97,
+        0.55
+      ]
+    },
+    {
+      "partId": "cockpit",
+      "meshes": [
+        "cockpit"
+      ],
+      "anchor": [
+        3.3,
+        3.27,
+        0.95
+      ]
+    },
+    {
+      "partId": "apu",
+      "meshes": [
+        "apu"
+      ],
+      "anchor": [
+        26.95,
+        3.2,
+        0.25
+      ]
+    },
+    {
+      "partId": "passenger-doors",
+      "meshes": [
+        "passenger-doors"
+      ],
+      "anchor": [
+        5.76,
+        2.3,
+        1.42
+      ]
+    },
+    {
+      "partId": "emergency-exits",
+      "meshes": [
+        "emergency-exits"
+      ],
+      "anchor": [
+        11.83,
+        2.37,
+        1.36
+      ]
+    },
+    {
+      "partId": "cargo-doors",
+      "meshes": [
+        "cargo-doors"
+      ],
+      "anchor": [
+        19.13,
+        2.08,
+        1.3
+      ]
+    },
+    {
+      "partId": "fuselage",
+      "meshes": [
+        "fuselage"
+      ],
+      "anchor": [
+        11.67,
+        3.58,
+        0.6
+      ]
+    },
+    {
+      "partId": "wingtips",
+      "meshes": [
+        "wingtips"
+      ],
+      "anchor": [
+        18.95,
+        2.75,
+        13.12
+      ]
+    },
+    {
+      "partId": "fc-spoilers",
+      "meshes": [
+        "fc-spoilers"
+      ],
+      "anchor": [
+        15.34,
+        1.86,
+        5.54
+      ]
+    },
+    {
+      "partId": "flaps",
+      "meshes": [
+        "flaps"
+      ],
+      "anchor": [
+        15.69,
+        1.71,
+        4.39
+      ]
+    },
+    {
+      "partId": "ailerons",
+      "meshes": [
+        "ailerons"
+      ],
+      "anchor": [
+        17.96,
+        1.95,
+        9.9
+      ]
+    },
+    {
+      "partId": "wings",
+      "meshes": [
+        "wings"
+      ],
+      "anchor": [
+        14.53,
+        1.93,
+        6.12
+      ]
+    },
+    {
+      "partId": "elevators",
+      "meshes": [
+        "elevators"
+      ],
+      "anchor": [
+        27.29,
+        7.55,
+        2.47
+      ]
+    },
+    {
+      "partId": "horizontal-stabilizer",
+      "meshes": [
+        "horizontal-stabilizer"
+      ],
+      "anchor": [
+        26.02,
+        7.52,
+        2.55
+      ]
+    },
+    {
+      "partId": "rudder",
+      "meshes": [
+        "rudder"
+      ],
+      "anchor": [
+        25.88,
+        5.42,
+        0.29
+      ]
+    },
+    {
+      "partId": "vertical-stabilizer",
+      "meshes": [
+        "vertical-stabilizer"
+      ],
+      "anchor": [
+        23.92,
+        5.36,
+        0.42
+      ]
+    },
+    {
+      "partId": "engine-1",
+      "meshes": [
+        "engine-1"
+      ],
+      "anchor": [
+        20.46,
+        3.28,
+        3.33
+      ]
+    },
+    {
+      "partId": "engine-2",
+      "meshes": [
+        "engine-2"
+      ],
+      "anchor": [
+        20.46,
+        3.28,
+        -3.31
+      ]
+    },
+    {
+      "partId": "nose-gear",
+      "meshes": [
+        "nose-gear"
+      ],
+      "anchor": [
+        3.05,
+        0.76,
+        0.46
+      ]
+    },
+    {
+      "partId": "main-gear",
+      "meshes": [
+        "main-gear"
+      ],
+      "anchor": [
+        14.52,
+        1.17,
+        1.42
+      ]
+    },
+    {
+      "partId": "exterior-lights",
+      "meshes": [
+        "exterior-lights"
+      ]
+    },
+    {
+      "partId": "antennas",
+      "meshes": [
+        "antennas"
+      ]
+    },
+    {
+      "partId": "air-data-probes",
+      "meshes": [
+        "air-data-probes"
+      ]
+    },
+    {
+      "partId": "static-dischargers",
+      "meshes": [
+        "static-dischargers"
+      ],
+      "anchor": [
+        19.55,
+        2.99,
+        12.99
+      ]
+    }
+  ]
+}

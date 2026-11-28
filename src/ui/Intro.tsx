@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useProgress } from '@react-three/drei'
 import { useSound } from '../audio/sound'
-import type { AircraftData } from '../data/aircraft'
+import type { Aircraft } from '../data/schema'
 import { useL, useT } from '../i18n/useT'
 import { presentation } from '../presentation'
 import { useStore } from '../store'
@@ -10,18 +10,24 @@ import { Equaliser } from './SoundControl'
 import { LangButton } from './Toolbar'
 import { useUi } from './uiStore'
 
+const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
+
 /**
- * The opening screen: the aircraft's name over the live 3D view, who the demo
- * is for, and one button to begin. Pressing it also starts the sound, because
- * browsers only allow audio after a click.
+ * An aircraft's title card: its name over the live 3D view, and one button to
+ * begin. Two modes (see uiStore):
+ *  - 'gate', the first screen of a visit: shows who the demo is for and waits
+ *    for Start, which also starts the sound (browsers only allow audio after a click);
+ *  - 'arrival', when opened from the fleet: no dedication, and once the model is
+ *    in it continues by itself (the Start button fills like a countdown).
  *
  * It lets vertical swipes through (touch-action: pan-y), so on a phone a page
  * that embeds the viewer can still be scrolled past it.
  */
-export function Intro({ data }: { data: AircraftData }) {
+export function Intro({ aircraft }: { aircraft: Aircraft }) {
   const t = useT()
   const L = useL()
   const phase = useUi((s) => s.phase)
+  const mode = useUi((s) => s.introMode)
   const enter = useUi((s) => s.enter)
   const modelIn = useStore((s) => s.sceneVersion > 0)
   const { active, progress } = useProgress()
@@ -42,17 +48,31 @@ export function Intro({ data }: { data: AircraftData }) {
     return () => window.clearTimeout(id)
   }, [leaving])
 
+  // Arriving from the fleet: carry on by itself shortly after the model is in.
+  const arrival = mode === 'arrival'
+  useEffect(() => {
+    if (!ready || !arrival || leaving) return
+    const id = window.setTimeout(enter, reducedMotion ? 500 : 1700)
+    return () => window.clearTimeout(id)
+  }, [ready, arrival, leaving, enter])
+
   if (gone) return null
 
   const start = () => {
     useSound.getState().unlock()
     enter()
   }
-  const { aircraft } = data
   const figures = (aircraft.highlights ?? []).slice(0, 4)
 
   return (
-    <div className="intro" data-ready={ready} data-leaving={leaving} aria-hidden={leaving}>
+    <div
+      className="intro"
+      data-ready={ready}
+      data-leaving={leaving}
+      data-mode={mode}
+      aria-hidden={leaving}
+      onClick={arrival && ready && !leaving ? (e) => !(e.target as HTMLElement).closest('button') && start() : undefined}
+    >
       <div className="intro-curtain" />
       <div className="intro-shade" />
 
@@ -76,9 +96,9 @@ export function Intro({ data }: { data: AircraftData }) {
       </header>
 
       <div className="intro-body">
-        {presentation.client && (
+        {presentation.client && !arrival && (
           <div className="intro-for">
-            <span className="if-label">{t('introFor')}</span>
+            <span className="if-label">{t('gatePreview')}</span>
             <strong className="if-name">
               <bdi>{L(presentation.client)}</bdi>
             </strong>
@@ -87,6 +107,7 @@ export function Intro({ data }: { data: AircraftData }) {
 
         <div className="intro-main">
           {aircraft.manufacturer && <span className="intro-maker">{L(aircraft.manufacturer)}</span>}
+          {aircraft.family && arrival && <span className="intro-family">{L(aircraft.family)}</span>}
           <h1 className="intro-name" dir="ltr">
             {aircraft.designation ?? L(aircraft.name)}
           </h1>
@@ -120,7 +141,7 @@ export function Intro({ data }: { data: AircraftData }) {
               </div>
             )}
           </div>
-          <p className="intro-hint">{t('introHint')}</p>
+          <p className="intro-hint">{arrival ? t('arrivalSkip') : t('introHint')}</p>
         </div>
       </div>
     </div>

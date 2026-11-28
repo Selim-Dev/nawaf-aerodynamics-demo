@@ -1,0 +1,1608 @@
+{
+  "id": "g500",
+  "category": "bizjet",
+  "order": 8,
+  "name": {
+    "en": "Gulfstream G500",
+    "ar": "غلف ستريم G500"
+  },
+  "manufacturer": {
+    "en": "Gulfstream Aerospace",
+    "ar": "غلف ستريم إيروسبيس"
+  },
+  "designation": "G500",
+  "tagline": {
+    "en": "Large-cabin, high-speed business jet with fly-by-wire controls",
+    "ar": "طائرة رجال أعمال سريعة بمقصورة واسعة وتحكم بالإشارات الكهربائية"
+  },
+  "family": {
+    "en": "GVII family · G400 / G500",
+    "ar": "عائلة GVII · G400 / G500"
+  },
+  "dimensions": {
+    "length": 27.79,
+    "span": 26.31,
+    "height": 7.77
+  },
+  "preview": "aircraft/g500/preview.glb",
+  "highlights": [
+    {
+      "label": {
+        "en": "Length",
+        "ar": "الطول"
+      },
+      "value": {
+        "en": "27.79 m",
+        "ar": "27.79 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Wingspan",
+        "ar": "امتداد الجناحين"
+      },
+      "value": {
+        "en": "26.31 m",
+        "ar": "26.31 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Height",
+        "ar": "الارتفاع"
+      },
+      "value": {
+        "en": "7.77 m",
+        "ar": "7.77 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Seats (max)",
+        "ar": "المقاعد (الحد الأقصى)"
+      },
+      "value": {
+        "en": "19",
+        "ar": "19"
+      }
+    },
+    {
+      "label": {
+        "en": "Range",
+        "ar": "المدى"
+      },
+      "value": {
+        "en": "9,816 km",
+        "ar": "9,816 كم"
+      }
+    },
+    {
+      "label": {
+        "en": "Max Mach",
+        "ar": "أقصى رقم ماخ"
+      },
+      "value": {
+        "en": "0.925",
+        "ar": "0.925"
+      }
+    }
+  ],
+  "model": "aircraft/g500/model.glb",
+  "frame": {
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "camera": {
+    "position": [
+      -14.03,
+      12.25,
+      34.03
+    ],
+    "target": [
+      13.34,
+      2.49,
+      0
+    ],
+    "fov": 38
+  },
+  "surfaces": {
+    "wing": {
+      "rootLE": [
+        9.38,
+        1.33,
+        0.95
+      ],
+      "rootChord": 5.7,
+      "tipLE": [
+        17.98,
+        1.936,
+        12.43
+      ],
+      "tipChord": 1.15,
+      "thickness": [
+        0.125,
+        0.09
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "mirror": true
+    },
+    "hstab": {
+      "rootLE": [
+        25,
+        7.49,
+        0
+      ],
+      "rootChord": 2.6,
+      "tipLE": [
+        26.75,
+        7.41,
+        5
+      ],
+      "tipChord": 1.03,
+      "thickness": [
+        0.1,
+        0.085
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "mirror": true
+    },
+    "fin": {
+      "rootLE": [
+        20.3,
+        3.2,
+        0
+      ],
+      "rootChord": 5.4,
+      "tipLE": [
+        24.95,
+        7.36,
+        0
+      ],
+      "tipChord": 2.6,
+      "thickness": [
+        0.11,
+        0.1
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "fuselage": {
+    "yc": 2.275,
+    "r": 1.3,
+    "ky": 1.042,
+    "from": 5.7,
+    "to": 16.3,
+    "floor": 1.4,
+    "beams": [
+      4.4,
+      17.8
+    ],
+    "framePitch": 0.508
+  },
+  "cutaway": {
+    "top": 2.75
+  },
+  "credits": [
+    {
+      "title": "Gulfstream G500 (3D model built in code for this app from Gulfstream published dimensions)",
+      "author": "Aircraft Explorer",
+      "license": "Project code",
+      "url": "https://www.gulfstream.com/"
+    }
+  ],
+  "disclaimer": {
+    "en": "Training illustration. The 3D model was built in code for this app from Gulfstream's published dimensions; its shape between those figures is an illustration. Figures come from Gulfstream's specifications and the EASA and FAA certification documents listed under Data sources. Cabin layout, component and service-point positions and system routing are simplified and approximate, and are not for maintenance or flight use.",
+    "ar": "رسم توضيحي لأغراض التدريب. بُني النموذج ثلاثي الأبعاد برمجياً لهذا التطبيق اعتماداً على الأبعاد التي نشرتها غلف ستريم، وشكله فيما بين هذه الأبعاد توضيحي. الأرقام مأخوذة من مواصفات غلف ستريم ووثائق الاعتماد الصادرة عن EASA وFAA المذكورة في مصادر البيانات، أما تخطيط المقصورة ومواقع المكونات ونقاط الخدمة ومسارات الأنظمة فمبسطة وتقريبية ولا تُستخدم لأعمال الصيانة أو الطيران."
+  },
+  "specs": [
+    {
+      "title": {
+        "en": "Dimensions",
+        "ar": "الأبعاد"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Exterior length",
+            "ar": "الطول الخارجي"
+          },
+          "value": {
+            "en": "27.79 m (91 ft 2 in)",
+            "ar": "27.79 م (91 قدماً و2 بوصة)"
+          }
+        },
+        {
+          "label": {
+            "en": "Overall wingspan",
+            "ar": "امتداد الجناحين الكلي"
+          },
+          "value": {
+            "en": "26.31 m (86 ft 4 in)",
+            "ar": "26.31 م (86 قدماً و4 بوصات)"
+          }
+        },
+        {
+          "label": {
+            "en": "Exterior height",
+            "ar": "الارتفاع الخارجي"
+          },
+          "value": {
+            "en": "7.77 m (25 ft 6 in)",
+            "ar": "7.77 م (25 قدماً و6 بوصات)"
+          }
+        },
+        {
+          "label": {
+            "en": "Fuselage width (constant section)",
+            "ar": "عرض جسم الطائرة (المقطع الثابت)"
+          },
+          "value": {
+            "en": "2.57 m",
+            "ar": "2.57 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Mean aerodynamic chord",
+            "ar": "الوتر الديناميكي الهوائي المتوسط"
+          },
+          "value": {
+            "en": "4.09 m",
+            "ar": "4.09 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Main wheels (each leg)",
+            "ar": "العجلات الرئيسية (لكل ساق)"
+          },
+          "value": {
+            "en": "2 × H34 × 9.5 R18, 223 psi",
+            "ar": "2 × H34 × 9.5 R18، 223 رطلاً/بوصة²"
+          }
+        },
+        {
+          "label": {
+            "en": "Nose wheels",
+            "ar": "العجلات الأمامية"
+          },
+          "value": {
+            "en": "2 × 12 × 7.5 R10, 182 psi",
+            "ar": "2 × 12 × 7.5 R10، 182 رطلاً/بوصة²"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Cabin and baggage",
+        "ar": "المقصورة والأمتعة"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Cabin length (excl. baggage)",
+            "ar": "طول المقصورة (دون حجرة الأمتعة)"
+          },
+          "value": {
+            "en": "12.65 m",
+            "ar": "12.65 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Total interior length",
+            "ar": "الطول الداخلي الكلي"
+          },
+          "value": {
+            "en": "14.50 m",
+            "ar": "14.50 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Finished cabin height",
+            "ar": "ارتفاع المقصورة المجهزة"
+          },
+          "value": {
+            "en": "1.88 m",
+            "ar": "1.88 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Finished cabin width",
+            "ar": "عرض المقصورة المجهزة"
+          },
+          "value": {
+            "en": "2.31 m",
+            "ar": "2.31 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Cabin volume",
+            "ar": "حجم المقصورة"
+          },
+          "value": {
+            "en": "48.56 m³",
+            "ar": "48.56 م³"
+          }
+        },
+        {
+          "label": {
+            "en": "Baggage compartment (reachable in flight)",
+            "ar": "حجرة الأمتعة (يمكن الوصول إليها في الجو)"
+          },
+          "value": {
+            "en": "4.96 m³",
+            "ar": "4.96 م³"
+          }
+        },
+        {
+          "label": {
+            "en": "Passengers",
+            "ar": "الركاب"
+          },
+          "value": {
+            "en": "up to 19, sleeps up to 8",
+            "ar": "حتى 19 راكباً، وأسرّة لما يصل إلى 8 أشخاص"
+          }
+        },
+        {
+          "label": {
+            "en": "Living areas",
+            "ar": "مناطق المعيشة"
+          },
+          "value": {
+            "en": "up to 3",
+            "ar": "حتى 3"
+          }
+        },
+        {
+          "label": {
+            "en": "Panoramic Oval Windows",
+            "ar": "النوافذ البيضاوية البانورامية"
+          },
+          "value": {
+            "en": "14",
+            "ar": "14"
+          }
+        },
+        {
+          "label": {
+            "en": "Cabin altitude at 41,000 ft",
+            "ar": "ارتفاع ضغط المقصورة عند 41,000 قدم"
+          },
+          "value": {
+            "en": "3,255 ft (992 m)",
+            "ar": "3,255 قدماً (992 م)"
+          }
+        },
+        {
+          "label": {
+            "en": "Galley",
+            "ar": "المطبخ"
+          },
+          "value": {
+            "en": "forward or aft",
+            "ar": "أمامي أو خلفي"
+          }
+        },
+        {
+          "label": {
+            "en": "Lavatories",
+            "ar": "دورات المياه"
+          },
+          "value": {
+            "en": "forward and aft, vacuum",
+            "ar": "أمامية وخلفية، بنظام التفريغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Cabin air",
+            "ar": "هواء المقصورة"
+          },
+          "value": {
+            "en": "100 % fresh, renewed every 2–3 min",
+            "ar": "نقي 100%، يتجدد كل 2–3 دقائق"
+          }
+        },
+        {
+          "label": {
+            "en": "Temperature zones",
+            "ar": "مناطق التحكم في الحرارة"
+          },
+          "value": {
+            "en": "3",
+            "ar": "3"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Weights and fuel",
+        "ar": "الأوزان والوقود"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Max taxi weight",
+            "ar": "أقصى وزن للتحرك على الأرض"
+          },
+          "value": {
+            "en": "36,287 kg",
+            "ar": "36,287 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max take-off weight",
+            "ar": "أقصى وزن للإقلاع"
+          },
+          "value": {
+            "en": "36,106 kg",
+            "ar": "36,106 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max landing weight",
+            "ar": "أقصى وزن للهبوط"
+          },
+          "value": {
+            "en": "29,189 kg",
+            "ar": "29,189 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max zero-fuel weight",
+            "ar": "أقصى وزن بلا وقود"
+          },
+          "value": {
+            "en": "23,632 kg",
+            "ar": "23,632 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Basic operating weight (3 crew)",
+            "ar": "وزن التشغيل الأساسي (3 أفراد طاقم)"
+          },
+          "value": {
+            "en": "21,251 kg",
+            "ar": "21,251 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max payload",
+            "ar": "أقصى حمولة"
+          },
+          "value": {
+            "en": "2,381 kg",
+            "ar": "2,381 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Payload with full fuel",
+            "ar": "الحمولة مع امتلاء الوقود"
+          },
+          "value": {
+            "en": "1,315 kg",
+            "ar": "1,315 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max fuel",
+            "ar": "أقصى كمية وقود"
+          },
+          "value": {
+            "en": "13,721 kg",
+            "ar": "13,721 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Minimum flight weight",
+            "ar": "أدنى وزن للطيران"
+          },
+          "value": {
+            "en": "21,909 kg (48,300 lb)",
+            "ar": "21,909 كغ (48,300 رطل)"
+          }
+        },
+        {
+          "label": {
+            "en": "Zero-fuel centre of gravity",
+            "ar": "مركز الثقل بلا وقود"
+          },
+          "value": {
+            "en": "36.30–48.43 % MAC",
+            "ar": "36.30–48.43% من الوتر الديناميكي الهوائي المتوسط"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Performance",
+        "ar": "الأداء"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Max range (Mach 0.85, NBAA IFR, 8 pax, 3 crew)",
+            "ar": "أقصى مدى (0.85 ماخ، احتياطي NBAA IFR، 8 ركاب و3 أفراد طاقم)"
+          },
+          "value": {
+            "en": "9,816 km (5,300 nm)",
+            "ar": "9,816 كم (5,300 ميل بحري)"
+          }
+        },
+        {
+          "label": {
+            "en": "Range at Mach 0.90 (NBAA IFR, 8 pax, 3 crew)",
+            "ar": "المدى عند 0.90 ماخ (احتياطي NBAA IFR، 8 ركاب و3 أفراد طاقم)"
+          },
+          "value": {
+            "en": "8,334 km (4,500 nm)",
+            "ar": "8,334 كم (4,500 ميل بحري)"
+          }
+        },
+        {
+          "label": {
+            "en": "Max operating Mach (MMO)",
+            "ar": "أقصى رقم ماخ تشغيلي (MMO)"
+          },
+          "value": {
+            "en": "M 0.925",
+            "ar": "0.925 ماخ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max operating speed (VMO)",
+            "ar": "أقصى سرعة تشغيلية (VMO)"
+          },
+          "value": {
+            "en": "340 KCAS",
+            "ar": "340 عقدة (سرعة معايرة)"
+          }
+        },
+        {
+          "label": {
+            "en": "Take-off distance (SL, ISA, MTOW)",
+            "ar": "مسافة الإقلاع (عند سطح البحر، ISA، بأقصى وزن للإقلاع)"
+          },
+          "value": {
+            "en": "1,615 m",
+            "ar": "1,615 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Initial cruise altitude",
+            "ar": "ارتفاع التحليق الأولي"
+          },
+          "value": {
+            "en": "43,000 ft",
+            "ar": "43,000 قدم"
+          }
+        },
+        {
+          "label": {
+            "en": "Max operating altitude",
+            "ar": "أقصى ارتفاع تشغيلي"
+          },
+          "value": {
+            "en": "51,000 ft",
+            "ar": "51,000 قدم"
+          }
+        },
+        {
+          "label": {
+            "en": "Engines",
+            "ar": "المحركات"
+          },
+          "value": {
+            "en": "2 × Pratt & Whitney PW814GA",
+            "ar": "2 × برات آند ويتني PW814GA"
+          }
+        },
+        {
+          "label": {
+            "en": "Rated take-off thrust (each)",
+            "ar": "قوة دفع الإقلاع الاسمية (لكل محرك)"
+          },
+          "value": {
+            "en": "67.36 kN (15,144 lbf)",
+            "ar": "67.36 كيلونيوتن (15,144 رطل قوة)"
+          }
+        },
+        {
+          "label": {
+            "en": "APU",
+            "ar": "وحدة الطاقة المساعدة"
+          },
+          "value": {
+            "en": "Honeywell HGT400[G]",
+            "ar": "هانيويل HGT400[G]"
+          }
+        },
+        {
+          "label": {
+            "en": "Flight deck",
+            "ar": "قمرة القيادة"
+          },
+          "value": {
+            "en": "Symmetry, fly-by-wire",
+            "ar": "قمرة Symmetry مع تحكم بالإشارات الكهربائية"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Powerplant",
+        "ar": "المحركات"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Engines",
+            "ar": "المحركات"
+          },
+          "value": {
+            "en": "2 × PW814GA, two-spool turbofan, dual-channel FADEC",
+            "ar": "2 × PW814GA، محرك مروحي توربيني بعمودين وFADEC ثنائي القناة"
+          }
+        },
+        {
+          "label": {
+            "en": "Rated take-off thrust (Gulfstream)",
+            "ar": "دفع الإقلاع الاسمي (غلف ستريم)"
+          },
+          "value": {
+            "en": "67.36 kN (15,144 lbf) each",
+            "ar": "67.36 كيلونيوتن (15,144 رطل قوة) لكل محرك"
+          }
+        },
+        {
+          "label": {
+            "en": "Certified take-off thrust (5 min)",
+            "ar": "دفع الإقلاع المعتمد (5 دقائق)"
+          },
+          "value": {
+            "en": "68.63 kN (15,429 lbf), flat-rated to 33 °C",
+            "ar": "68.63 كيلونيوتن (15,429 رطل قوة)، ثابت حتى 33 °م"
+          }
+        },
+        {
+          "label": {
+            "en": "Max continuous thrust",
+            "ar": "أقصى دفع مستمر"
+          },
+          "value": {
+            "en": "62.96 kN (14,155 lbf), to 28 °C",
+            "ar": "62.96 كيلونيوتن (14,155 رطل قوة)، حتى 28 °م"
+          }
+        },
+        {
+          "label": {
+            "en": "ITT limits (take-off / continuous / start)",
+            "ar": "حدود حرارة ما بين التوربينين (إقلاع / مستمر / بدء)"
+          },
+          "value": {
+            "en": "965 / 956 / 975 °C",
+            "ar": "965 / 956 / 975 °م"
+          }
+        },
+        {
+          "label": {
+            "en": "Engine dry weight / fan diameter / length",
+            "ar": "الوزن الجاف / قطر المروحة / طول المحرك"
+          },
+          "value": {
+            "en": "1,408 kg / 1.26 m / 3.31 m",
+            "ar": "1,408 كغ / 1.26 م / 3.31 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Oil per engine",
+            "ar": "زيت كل محرك"
+          },
+          "value": {
+            "en": "9.5 L (3.6 L usable)",
+            "ar": "9.5 لتر (3.6 لتر قابلة للاستخدام)"
+          }
+        },
+        {
+          "label": {
+            "en": "Max bleed extraction",
+            "ar": "أقصى سحب للهواء"
+          },
+          "value": {
+            "en": "24 % of core flow",
+            "ar": "24% من هواء القلب"
+          }
+        },
+        {
+          "label": {
+            "en": "Thrust reversers",
+            "ar": "عاكسا الدفع"
+          },
+          "value": {
+            "en": "NORDAM, hydraulic",
+            "ar": "من NORDAM، هيدروليكيان"
+          }
+        },
+        {
+          "label": {
+            "en": "APU",
+            "ar": "وحدة الطاقة المساعدة"
+          },
+          "value": {
+            "en": "Honeywell HGT400[G], 60 kVA",
+            "ar": "هانيويل HGT400[G]، 60 كيلو فولت أمبير"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Operating limits",
+        "ar": "حدود التشغيل"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Flap settings",
+            "ar": "أوضاع القلابات"
+          },
+          "value": {
+            "en": "0°, 10°, 20°, 39° (landing 39°)",
+            "ar": "0° و10° و20° و39° (39° للهبوط)"
+          }
+        },
+        {
+          "label": {
+            "en": "Max speed, flaps 39°",
+            "ar": "أقصى سرعة والقلابات عند 39°"
+          },
+          "value": {
+            "en": "180 KCAS",
+            "ar": "180 عقدة (سرعة معايرة)"
+          }
+        },
+        {
+          "label": {
+            "en": "VMCG / VMCL",
+            "ar": "سرعتا التحكم الدنيا على الأرض وفي الاقتراب (VMCG / VMCL)"
+          },
+          "value": {
+            "en": "111 / 109 KCAS",
+            "ar": "111 / 109 عقدة (سرعة معايرة)"
+          }
+        },
+        {
+          "label": {
+            "en": "VMCA, flaps 10° / 20°",
+            "ar": "سرعة التحكم الدنيا في الجو (VMCA)، القلابات 10° / 20°"
+          },
+          "value": {
+            "en": "120 / 112 KCAS",
+            "ar": "120 / 112 عقدة (سرعة معايرة)"
+          }
+        },
+        {
+          "label": {
+            "en": "Max airport pressure altitude",
+            "ar": "أقصى ارتفاع ضغطي للمطار"
+          },
+          "value": {
+            "en": "15,000 ft (4,572 m)",
+            "ar": "15,000 قدم (4,572 م)"
+          }
+        },
+        {
+          "label": {
+            "en": "Take-off crosswind (normal limit)",
+            "ar": "الرياح الجانبية للإقلاع (الحد العادي)"
+          },
+          "value": {
+            "en": "22 kt",
+            "ar": "22 عقدة"
+          }
+        },
+        {
+          "label": {
+            "en": "Landing crosswind outside Normal mode",
+            "ar": "الرياح الجانبية للهبوط خارج الوضع العادي للتحكم"
+          },
+          "value": {
+            "en": "10 kt",
+            "ar": "10 عقد"
+          }
+        },
+        {
+          "label": {
+            "en": "Tailwind",
+            "ar": "الرياح الخلفية"
+          },
+          "value": {
+            "en": "10 kt; 0 kt for landing with flaps 10° or less",
+            "ar": "10 عقد، وصفر عند الهبوط والقلابات عند 10° أو أقل"
+          }
+        },
+        {
+          "label": {
+            "en": "Runway slope",
+            "ar": "ميل المدرج"
+          },
+          "value": {
+            "en": "±2 %",
+            "ar": "±2%"
+          }
+        },
+        {
+          "label": {
+            "en": "Tyre speed at touchdown",
+            "ar": "حد سرعة الإطارات عند الملامسة"
+          },
+          "value": {
+            "en": "195 kt groundspeed",
+            "ar": "195 عقدة (سرعة أرضية)"
+          }
+        },
+        {
+          "label": {
+            "en": "Occupants (max)",
+            "ar": "أقصى عدد للأشخاص على متن الطائرة"
+          },
+          "value": {
+            "en": "22, of whom up to 19 passengers",
+            "ar": "22، منهم 19 راكباً كحد أقصى"
+          }
+        },
+        {
+          "label": {
+            "en": "Minimum crew",
+            "ar": "الحد الأدنى للطاقم"
+          },
+          "value": {
+            "en": "2 pilots; no cabin crew required",
+            "ar": "طياران، ولا يُشترط طاقم مقصورة"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Certification",
+        "ar": "الاعتماد"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "FAA type certificate",
+            "ar": "شهادة الطراز من FAA"
+          },
+          "value": {
+            "en": "T00021AT, 20 July 2018",
+            "ar": "T00021AT، 20 يوليو 2018"
+          }
+        },
+        {
+          "label": {
+            "en": "EASA type certificate",
+            "ar": "شهادة الطراز من EASA"
+          },
+          "value": {
+            "en": "IM.A.595, 11 October 2019",
+            "ar": "IM.A.595، 11 أكتوبر 2019"
+          }
+        },
+        {
+          "label": {
+            "en": "Pilot type rating",
+            "ar": "تأهيل الطراز للطيارين"
+          },
+          "value": {
+            "en": "GVII (shared with the G600)",
+            "ar": "GVII (مشترك مع G600)"
+          }
+        },
+        {
+          "label": {
+            "en": "Extended diversion time (ETOPS)",
+            "ar": "عمليات زمن التحويل الممتد (ETOPS)"
+          },
+          "value": {
+            "en": "Design meets 180-min requirements; operational approval is separate",
+            "ar": "التصميم يستوفي متطلبات 180 دقيقة، والموافقة التشغيلية منفصلة"
+          }
+        },
+        {
+          "label": {
+            "en": "Approved operations",
+            "ar": "العمليات المعتمدة"
+          },
+          "value": {
+            "en": "VFR and IFR day and night, icing, CAT I, RVSM, wet and contaminated runways, steep approach (option)",
+            "ar": "VFR وIFR نهاراً وليلاً، والتجمد، والفئة الأولى CAT I، وRVSM، والمدارج المبتلة والملوثة، والاقتراب الحاد (اختياري)"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "G400 and G500 compared (G400 / G500)",
+        "ar": "مقارنة بين G400 وG500 (الرقم الأول لطراز G400)"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Exterior length",
+            "ar": "الطول الخارجي"
+          },
+          "value": {
+            "en": "26.29 m / 27.79 m",
+            "ar": "26.29 م / 27.79 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Wingspan",
+            "ar": "امتداد الجناحين"
+          },
+          "value": {
+            "en": "26.31 m / 26.31 m",
+            "ar": "26.31 م / 26.31 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Height",
+            "ar": "الارتفاع"
+          },
+          "value": {
+            "en": "7.72 m / 7.77 m",
+            "ar": "7.72 م / 7.77 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Cabin length (excl. baggage)",
+            "ar": "طول المقصورة (دون حجرة الأمتعة)"
+          },
+          "value": {
+            "en": "11.07 m / 12.65 m",
+            "ar": "11.07 م / 12.65 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Cabin volume",
+            "ar": "حجم المقصورة"
+          },
+          "value": {
+            "en": "40.80 m³ / 48.56 m³",
+            "ar": "40.80 م³ / 48.56 م³"
+          }
+        },
+        {
+          "label": {
+            "en": "Windows",
+            "ar": "النوافذ"
+          },
+          "value": {
+            "en": "10 / 14",
+            "ar": "10 نوافذ / 14 نافذة"
+          }
+        },
+        {
+          "label": {
+            "en": "Seats (Gulfstream floor plans)",
+            "ar": "المقاعد (تخطيطات غلف ستريم)"
+          },
+          "value": {
+            "en": "up to 12 / up to 19",
+            "ar": "حتى 12 / حتى 19"
+          }
+        },
+        {
+          "label": {
+            "en": "Living areas",
+            "ar": "مناطق المعيشة"
+          },
+          "value": {
+            "en": "2.5 / 3",
+            "ar": "2.5 منطقة / 3 مناطق"
+          }
+        },
+        {
+          "label": {
+            "en": "Engines",
+            "ar": "المحركات"
+          },
+          "value": {
+            "en": "PW812GA / PW814GA",
+            "ar": "المحرك PW812GA / المحرك PW814GA"
+          }
+        },
+        {
+          "label": {
+            "en": "Rated take-off thrust (each)",
+            "ar": "قوة دفع الإقلاع الاسمية (لكل محرك)"
+          },
+          "value": {
+            "en": "60.0 kN / 67.36 kN",
+            "ar": "60.0 كيلونيوتن / 67.36 كيلونيوتن"
+          }
+        },
+        {
+          "label": {
+            "en": "Max range (Mach 0.85, NBAA IFR, 8 pax, 3 crew)",
+            "ar": "أقصى مدى (0.85 ماخ، احتياطي NBAA IFR، 8 ركاب و3 أفراد طاقم)"
+          },
+          "value": {
+            "en": "7,778 km / 9,816 km",
+            "ar": "7,778 كم / 9,816 كم"
+          }
+        },
+        {
+          "label": {
+            "en": "Max operating Mach",
+            "ar": "أقصى رقم ماخ تشغيلي"
+          },
+          "value": {
+            "en": "0.90 / 0.925",
+            "ar": "0.90 ماخ / 0.925 ماخ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max take-off weight",
+            "ar": "أقصى وزن للإقلاع"
+          },
+          "value": {
+            "en": "31,683 kg (Gulfstream, preliminary; FAA: 33,339 kg) / 36,106 kg",
+            "ar": "31,683 كغ (غلف ستريم، أولي؛ FAA: 33,339 كغ) / 36,106 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max fuel",
+            "ar": "أقصى كمية وقود"
+          },
+          "value": {
+            "en": "11,499 kg / 13,721 kg",
+            "ar": "11,499 كغ / 13,721 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Total interior length",
+            "ar": "الطول الداخلي الكلي"
+          },
+          "value": {
+            "en": "12.93 m / 14.50 m",
+            "ar": "12.93 م / 14.50 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Sleeps",
+            "ar": "أماكن النوم"
+          },
+          "value": {
+            "en": "up to 5 / up to 8",
+            "ar": "حتى 5 / حتى 8"
+          }
+        },
+        {
+          "label": {
+            "en": "Take-off distance (SL, ISA, MTOW)",
+            "ar": "مسافة الإقلاع (عند سطح البحر، ISA، بأقصى وزن للإقلاع)"
+          },
+          "value": {
+            "en": "1,524 m / 1,615 m",
+            "ar": "1,524 م / 1,615 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Initial cruise altitude",
+            "ar": "ارتفاع التحليق الأولي"
+          },
+          "value": {
+            "en": "41,000 ft / 43,000 ft",
+            "ar": "41,000 قدم / 43,000 قدم"
+          }
+        },
+        {
+          "label": {
+            "en": "High-speed cruise",
+            "ar": "سرعة التحليق العالية"
+          },
+          "value": {
+            "en": "Mach 0.88 / Mach 0.90",
+            "ar": "0.88 ماخ / 0.90 ماخ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max landing weight",
+            "ar": "أقصى وزن للهبوط"
+          },
+          "value": {
+            "en": "27,216 kg / 29,189 kg",
+            "ar": "27,216 كغ / 29,189 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max zero-fuel weight",
+            "ar": "أقصى وزن بلا وقود"
+          },
+          "value": {
+            "en": "21,387 kg / 23,632 kg",
+            "ar": "21,387 كغ / 23,632 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Basic operating weight (3 crew)",
+            "ar": "وزن التشغيل الأساسي (3 أفراد طاقم)"
+          },
+          "value": {
+            "en": "19,550 kg / 21,251 kg",
+            "ar": "19,550 كغ / 21,251 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max payload / with full fuel",
+            "ar": "أقصى حمولة / مع امتلاء الوقود"
+          },
+          "value": {
+            "en": "1,837 / 816 kg vs 2,381 / 1,315 kg",
+            "ar": "1,837 / 816 كغ مقابل 2,381 / 1,315 كغ"
+          }
+        },
+        {
+          "label": {
+            "en": "Galley",
+            "ar": "المطبخ"
+          },
+          "value": {
+            "en": "forward / forward or aft",
+            "ar": "أمامي / أمامي أو خلفي"
+          }
+        },
+        {
+          "label": {
+            "en": "Lavatories",
+            "ar": "دورات المياه"
+          },
+          "value": {
+            "en": "aft, optional forward / forward and aft",
+            "ar": "خلفية مع أمامية اختيارية / أمامية وخلفية"
+          }
+        },
+        {
+          "label": {
+            "en": "Engine oil (usable)",
+            "ar": "زيت المحرك (القابل للاستخدام)"
+          },
+          "value": {
+            "en": "8.6 L (2.3 L) / 9.5 L (3.6 L)",
+            "ar": "8.6 لتر (2.3) / 9.5 لتر (3.6)"
+          }
+        },
+        {
+          "label": {
+            "en": "Take-off stall protection",
+            "ar": "حماية الانهيار عند الإقلاع"
+          },
+          "value": {
+            "en": "yes / no",
+            "ar": "نعم / لا"
+          }
+        },
+        {
+          "label": {
+            "en": "G400 status",
+            "ar": "حالة G400"
+          },
+          "value": {
+            "en": "Gulfstream figures preliminary; FAA weight from special conditions (2024–2026)",
+            "ar": "أرقام غلف ستريم أولية؛ وزن FAA من الشروط الخاصة (2024–2026)"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gulfstream, G500 product page",
+      "url": "https://www.gulfstream.com/en/aircraft/gulfstream-g500/",
+      "note": {
+        "en": "Dimensions, cabin, weights, range and speeds, engines and thrust, flight deck and cabin features.",
+        "ar": "الأبعاد والمقصورة والأوزان والمدى والسرعات والمحركات وقوة الدفع وميزات قمرة القيادة والمقصورة."
+      }
+    },
+    {
+      "title": "Gulfstream, G500 technical specifications sheet (March 2026)",
+      "url": "https://assets.gulfstream.aero/downloads/g500.pdf",
+      "note": {
+        "en": "Published specifications, fresh-air and cabin-altitude figures, fuel-efficiency comparison with the G450.",
+        "ar": "المواصفات المنشورة وأرقام الهواء النقي وارتفاع ضغط المقصورة ومقارنة كفاءة الوقود مع G450."
+      }
+    },
+    {
+      "title": "Gulfstream, G400 product page",
+      "url": "https://www.gulfstream.com/en/aircraft/gulfstream-g400/",
+      "note": {
+        "en": "G400 figures for the G400 / G500 comparison (preliminary).",
+        "ar": "أرقام G400 لمقارنة G400 بـ G500 (أولية)."
+      }
+    },
+    {
+      "title": "Gulfstream, G400 technical specifications sheet (October 2021)",
+      "url": "https://assets.gulfstream.aero/downloads/g400.pdf",
+      "note": {
+        "en": "G400 engines, cabin features and plasma-ionisation air purification.",
+        "ar": "محركات G400 وميزات مقصورتها وتنقية الهواء بالتأيين بالبلازما."
+      }
+    },
+    {
+      "title": "EASA, Type-Certificate Data Sheet EASA.IM.A.595 Gulfstream GVII, Issue 15 (28 November 2025)",
+      "url": "https://www.easa.europa.eu/en/document-library/type-certificates/aircraft-cs-25-cs-22-cs-23-cs-vla-cs-lsa/easaima595-gulfstream",
+      "note": {
+        "en": "Certification dates, engines, APU model, approved fuels, VMO/MMO, altitude, masses, datum and MAC, levelling points, crew and seating limits, tyres, operating limits.",
+        "ar": "تواريخ الاعتماد والمحركات وطراز وحدة APU وأنواع الوقود المعتمدة والسرعات القصوى والارتفاع والأوزان والنقطة المرجعية والوتر الديناميكي الهوائي المتوسط ونقاط التسوية وحدود الطاقم والمقاعد والإطارات وحدود التشغيل."
+      }
+    },
+    {
+      "title": "EASA, Explanatory Note to TCDS EASA.IM.A.595 (special conditions and equivalent safety findings)",
+      "url": "https://www.easa.europa.eu/en/downloads/141855/en",
+      "note": {
+        "en": "Exits, crew rest, high-altitude operation, windshield coating, thrust reversers, fire extinguishing, standby instruments, EFVS, envelope protection, outflow valves.",
+        "ar": "المخارج واستراحة الطاقم والطيران على ارتفاعات عالية وطلاء الزجاج الأمامي وعاكسا الدفع وإطفاء الحريق والأجهزة الاحتياطية ونظام الرؤية المحسّنة وحماية حدود الطيران وصمامات التصريف."
+      }
+    },
+    {
+      "title": "EASA, Type-Certificate Data Sheet EASA.IM.E.096 PW800 series engines, Issue 07 (8 October 2025)",
+      "url": "https://www.easa.europa.eu/en/document-library/type-certificates/engine-cs-e/easaime096-pw800-series-engines",
+      "note": {
+        "en": "PW814GA and PW812GA architecture, ratings, dimensions, weights, limits, oil capacity, bleed and standard equipment; ITT and N1/N2 limits, ignition, vibration sensors, bleed stations.",
+        "ar": "بنية المحركين PW814GA وPW812GA وتصنيفات الدفع والأبعاد والأوزان والحدود وسعة الزيت وسحب الهواء والتجهيزات القياسية؛ وحدود ITT وN1/N2، والإشعال، وحساسات الاهتزاز، ومحطات سحب الهواء."
+      }
+    },
+    {
+      "title": "FAA special conditions 25-585-SC, GVII series: limit pilot forces for side-stick controller (FR Doc. 2015-14904)",
+      "url": "https://www.federalregister.gov/documents/2015/06/17/2015-14904/special-conditions-gulfstream-model-gvii-series-airplanes-limit-pilot-forces-for-side-stick",
+      "note": {
+        "en": "One-hand sidestick operated by wrist motion; pilot force limits.",
+        "ar": "عصا التحكم الجانبية التي تُشغَّل بيد واحدة بحركة الرسغ، وحدود قوى الطيار."
+      }
+    },
+    {
+      "title": "FAA special conditions, GVII-G500: electronic flight control system, control surface position awareness (FR Doc. 2015-20296)",
+      "url": "https://www.federalregister.gov/documents/2015/08/18/2015-20296/special-conditions-gulfstream-aerospace-corporation-model-gvii-g500-airplanes-electronic-flight",
+      "note": {
+        "en": "Aircraft description: three-axis fly-by-wire with active coupled sidesticks, four primary display units, touch-screen controllers.",
+        "ar": "وصف الطائرة: تحكم بالإشارات الكهربائية في المحاور الثلاثة مع عصي جانبية نشطة مقترنة، وأربع وحدات عرض رئيسية، وشاشات تحكم باللمس."
+      }
+    },
+    {
+      "title": "FAA special conditions, GVII-G500: automatic speed protection for design dive speed (FR Doc. 2015-25275)",
+      "url": "https://www.federalregister.gov/documents/2015/10/05/2015-25275/special-conditions-gulfstream-model-gvii-g500-airplanes-automatic-speed-protection-for-design-dive",
+      "note": {
+        "en": "High-speed protection in the flight control laws.",
+        "ar": "حماية السرعة العالية في قوانين التحكم في الطيران."
+      }
+    },
+    {
+      "title": "FAA special conditions, GVII-G500: side-stick controllers, controllability and maneuverability (FR Doc. 2015-25276)",
+      "url": "https://www.federalregister.gov/documents/2015/10/05/2015-25276/special-conditions-gulfstream-model-gvii-g500-airplanes-side-stick-controllers-controllability-and",
+      "note": {
+        "en": "Sidesticks not mechanically interconnected with the flight controls.",
+        "ar": "عدم ارتباط العصي الجانبية ميكانيكياً بأسطح التحكم."
+      }
+    },
+    {
+      "title": "FAA special conditions, GVII-G500: pilot compartment view with an enhanced flight vision system (FR Doc. 2016-09334)",
+      "url": "https://www.federalregister.gov/documents/2016/04/22/2016-09334/special-conditions-gulfstream-aerospace-corporation-model-gvii-g500-airplanes-pilot-compartment-view",
+      "note": {
+        "en": "EFVS image on the head-up display.",
+        "ar": "صورة نظام الرؤية المحسّنة على شاشة العرض الأمامية."
+      }
+    },
+    {
+      "title": "FAA special conditions, GVII-G500: technical criteria for approving side-facing seats (FR Doc. 2016-10440)",
+      "url": "https://www.federalregister.gov/documents/2016/05/04/2016-10440/special-conditions-gulfstream-aerospace-corporation-model-gvii-g500-airplane-technical-criteria-for",
+      "note": {
+        "en": "Side-facing seats such as divans.",
+        "ar": "المقاعد الجانبية الاتجاه مثل الأرائك."
+      }
+    },
+    {
+      "title": "FAA special conditions, GVII-G500: interaction of systems and structures, three-axis fly-by-wire (FR Doc. 2016-18448)",
+      "url": "https://www.federalregister.gov/documents/2016/08/03/2016-18448/special-conditions-gulfstream-aerospace-corporation-model-gvii-g500-airplanes-interaction-of-systems",
+      "note": {
+        "en": "Fly-by-wire control of pitch, roll and yaw.",
+        "ar": "التحكم بالإشارات الكهربائية في الميل الطولي والميلان والانعراج."
+      }
+    },
+    {
+      "title": "FAA special conditions, GVII-G500: electronic flight control system mode annunciation (FR Doc. 2016-28725)",
+      "url": "https://www.federalregister.gov/documents/2016/12/02/2016-28725/special-conditions-gulfstream-aerospace-corporation-model-gvii-g500-airplanes-electronic",
+      "note": {
+        "en": "Crew alerting when the flight control system changes mode.",
+        "ar": "تنبيه الطاقم عند تغيّر وضع نظام التحكم في الطيران."
+      }
+    },
+    {
+      "title": "FAA special conditions, GVII-G500: non-rechargeable lithium battery installations (FR Doc. 2017-08692)",
+      "url": "https://www.federalregister.gov/documents/2017/05/01/2017-08692/special-conditions-gulfstream-aerospace-corporation-model-gvii-g500-airplane-non-rechargeable",
+      "note": {
+        "en": "Non-rechargeable lithium batteries in aircraft equipment.",
+        "ar": "بطاريات الليثيوم غير القابلة لإعادة الشحن في معدات الطائرة."
+      }
+    },
+    {
+      "title": "FAA special conditions, GVII-G500: airbag systems on side-facing seats (FR Doc. 2017-12617)",
+      "url": "https://www.federalregister.gov/documents/2017/06/19/2017-12617/special-conditions-gulfstream-aerospace-corporation-gvii-g500-airbag-systems-on-multiple-place-and",
+      "note": {
+        "en": "Airbags on single- and multiple-place side-facing seats.",
+        "ar": "الوسائد الهوائية في المقاعد الجانبية الفردية والمتعددة."
+      }
+    },
+    {
+      "title": "FAA special conditions, GVII-G500: operation without normal electrical power (FR Doc. 2018-01963)",
+      "url": "https://www.federalregister.gov/documents/2018/02/01/2018-01963/special-conditions-gulfstream-aerospace-corporation-model-gvii-g500-airplanes-operation-without",
+      "note": {
+        "en": "Batteries, ram air turbine, flight-control permanent-magnet generators, APU in-flight start and glide-to-restart capability.",
+        "ar": "البطاريات وتوربين الهواء الاحتياطي ومولدات المغناطيس الدائم الخاصة بالتحكم في الطيران وبدء تشغيل وحدة APU في الجو والقدرة على الانزلاق حتى إعادة تشغيل المحركين."
+      }
+    },
+    {
+      "title": "FAA special conditions, GVII-G500: flight envelope protection, high incidence protection system (FR Doc. 2018-15071)",
+      "url": "https://www.federalregister.gov/documents/2018/07/16/2018-15071/special-conditions-gulfstream-aerospace-corporation-model-gvii-g500-series-airplanes-flight-envelope",
+      "note": {
+        "en": "Angle-of-attack protection that prevents stalling and cannot be overridden.",
+        "ar": "حماية زاوية الهجوم التي تمنع الانهيار ولا يمكن تجاوزها."
+      }
+    },
+    {
+      "title": "FAA special conditions, GVII-G400: shared and therapeutic oxygen system (FR Doc. 2024-27131)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-11-21/pdf/2024-27131.pdf",
+      "note": {
+        "en": "G400 as a derivative of the G500 on type certificate T00021AT; oxygen shared by crew and passengers.",
+        "ar": "اعتماد G400 طرازاً مشتقاً من G500 ضمن شهادة الطراز T00021AT، ونظام الأكسجين المشترك بين الطاقم والركاب."
+      }
+    },
+    {
+      "title": "FAA special conditions, GVII-G400: automatic speed protection, dive speed definition (FR Doc. 2025-16358)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-08-27/pdf/2025-16358.pdf",
+      "note": {
+        "en": "G400 certification background.",
+        "ar": "خلفية اعتماد G400."
+      }
+    },
+    {
+      "title": "FAA special conditions, GVII-G400: take-off stall protection (FR Doc. 2026-22951)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/pdf/2026-22951.pdf",
+      "note": {
+        "en": "G400 certification background. The FAA describes the G400 with a maximum seating of 19 passengers and a maximum take-off weight of 73,500 lb (33,339 kg), against Gulfstream's preliminary 69,850 lb (31,683 kg) and up to 12 seats.",
+        "ar": "خلفية اعتماد G400. تصف FAA طائرة G400 بسعة قصوى تبلغ 19 مقعداً للركاب وأقصى وزن للإقلاع يبلغ 73,500 رطل (33,339 كغ)، مقابل الرقم الأولي لغلف ستريم البالغ 69,850 رطلاً (31,683 كغ) وما يصل إلى 12 مقعداً."
+      }
+    },
+    {
+      "title": "FAA airworthiness directive 2020-02-18, flight control surface shutdown (FR Doc. 2020-02856)",
+      "url": "https://www.federalregister.gov/documents/2020/02/13/2020-02856/airworthiness-directives-gulfstream-aerospace-corporation-airplanes",
+      "note": {
+        "en": "Damped bypass mode and force-fight protection by the flight control computers.",
+        "ar": "وضع التجاوز المخمَّد، والحماية التي توفرها حواسيب التحكم في الطيران من تعارض قوى المشغّلات (Force Fight)."
+      }
+    },
+    {
+      "title": "FAA airworthiness directive 2021-15-03, flap yoke fittings (FR Doc. 2021-15473)",
+      "url": "https://www.federalregister.gov/documents/2021/07/22/2021-15473/airworthiness-directives-gulfstream-aerospace-corporation-airplanes",
+      "note": {
+        "en": "Inboard and outboard flap yoke fittings, 20,000-cycle life limit, G500 serial numbers.",
+        "ar": "وصلات القلابات الداخلية والخارجية وحدّ عمرها البالغ 20,000 دورة والأرقام التسلسلية لطائرات G500."
+      }
+    },
+    {
+      "title": "FAA withdrawal of proposed airworthiness directive, fuel quantity management system (FR Doc. 2021-15533)",
+      "url": "https://www.federalregister.gov/documents/2021/07/23/2021-15533/airworthiness-directives-gulfstream-aerospace-corporation-airplanes",
+      "note": {
+        "en": "Fuel quantity probes, FQMS software and the overhead touch screens.",
+        "ar": "مجسات كمية الوقود وبرنامج نظام إدارة كمية الوقود (FQMS) وشاشات اللمس العلوية."
+      }
+    },
+    {
+      "title": "FAA airworthiness directive 2022-10-05, alpha limiter (FR Doc. 2022-09925)",
+      "url": "https://www.federalregister.gov/documents/2022/05/09/2022-09925/airworthiness-directives-gulfstream-aerospace-corporation-airplanes",
+      "note": {
+        "en": "Alpha limiter logic, and flight-manual extracts: control-law modes (normal, alternate, direct, backup), flap settings and threshold speeds, autothrottle use, tyre speed limit.",
+        "ar": "منطق محدِّد زاوية الهجوم، ومقتطفات من دليل الطيران: أوضاع قوانين التحكم (العادي والبديل والمباشر والاحتياطي)، وأوضاع القلابات وسرعات العتبة، واستخدام منظِّم الدفع الآلي، وحد سرعة الإطارات."
+      }
+    },
+    {
+      "title": "FAA airworthiness directive 2023-11-09, flight control computer software (FR Doc. 2023-12442)",
+      "url": "https://www.federalregister.gov/documents/2023/06/13/2023-12442/airworthiness-directives-gulfstream-aerospace-corporation-airplanes",
+      "note": {
+        "en": "Thales FCC modules in the left and right electronic equipment racks.",
+        "ar": "وحدات حواسيب التحكم من تاليس في خزانتي المعدات الإلكترونية اليسرى واليمنى."
+      }
+    },
+    {
+      "title": "FAA airworthiness directive 2023-14-08, G600 flap actuator yokes (FR Doc. 2023-15255)",
+      "url": "https://www.federalregister.gov/documents/2023/07/20/2023-15255/airworthiness-directives-gulfstream-aerospace-corporation-airplanes",
+      "note": {
+        "en": "Inboard flap actuator yoke life limit on the G600.",
+        "ar": "العمر الأقصى لوصلات مشغّلات القلابات الداخلية في G600."
+      }
+    },
+    {
+      "title": "FAA airworthiness directive 2024-05-04, fuel boost pumps (FR Doc. 2024-06478)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-03-28/pdf/2024-06478.pdf",
+      "note": {
+        "en": "Fuel boost pump impeller inspection.",
+        "ar": "فحص دفّاعات مضخات تعزيز الوقود."
+      }
+    },
+    {
+      "title": "FAA airworthiness directive 2024-25-03, wing grounding receptacles (FR Doc. 2025-00138)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-08/pdf/2025-00138.pdf",
+      "note": {
+        "en": "Grounding receptacles on top of the wings sealed over.",
+        "ar": "إغلاق مقابس التأريض أعلى الجناحين."
+      }
+    },
+    {
+      "title": "Honeywell Aerospace, HGT400 Auxiliary Power Unit",
+      "url": "https://www.honeywellaerospace.com/us/en/products-and-services/products/power-and-propulsion/auxiliary-power-units/hgt400-auxiliary-power-unit",
+      "note": {
+        "en": "APU power class, 60 kVA output, pneumatic and electrical supply, reliability, G500 application.",
+        "ar": "فئة قدرة وحدة APU وخرجها البالغ 60 كيلوفولت أمبير وإمدادها الهوائي والكهربائي وموثوقيتها واستخدامها في G500."
+      }
+    },
+    {
+      "title": "Honeywell Aerospace, Primus Epic for Gulfstream Symmetry",
+      "url": "https://www.honeywellaerospace.com/us/en/products-and-services/products/cabin-and-cockpit/avionics/integrated-flight-decks/primus-epic-for-gulfstream-symmetry",
+      "note": {
+        "en": "Touch-screen controllers, SmartView synthetic vision, flight management, airport moving maps and ADS-B traffic.",
+        "ar": "شاشات التحكم باللمس والرؤية الاصطناعية SmartView وإدارة الرحلة وخرائط المطارات المتحركة وعرض الحركة الجوية ADS-B."
+      }
+    },
+    {
+      "title": "FAA, Flight Standardization Board report GVIII-G700/G800, Revision 1 (draft), appendix 4",
+      "url": "https://www.faa.gov/aircraft/draft_docs/fsb/FSBR_GVIII-G700_Rev_1_Draft.pdf",
+      "note": {
+        "en": "GVII-G500 baseline limits against which the G700 differences are listed: minimum flight weight, zero-fuel CG range, VMCA, VMCG, VMCL, flaps-39° speed and airport pressure altitude.",
+        "ar": "حدود GVII-G500 الأساسية التي تُقارن بها فروق G700: أدنى وزن للطيران، ونطاق مركز الثقل بلا وقود، وسرعات VMCA وVMCG وVMCL، وسرعة القلابات عند 39°، والارتفاع الضغطي للمطار."
+      }
+    },
+    {
+      "title": "Parker Aerospace, digital flight control system for the Gulfstream G600 (July 2019, via Airframer)",
+      "url": "https://www.airframer.com/news/release/parker-aerospace-supplies-fully-digital-flight-control-system-for-faa-type",
+      "note": {
+        "en": "Fly-by-wire actuation with electric backup hydraulic actuators, shared by the G500 and G600.",
+        "ar": "تشغيل أسطح التحكم الرقمي بمشغّلات هيدروليكية ذات احتياط كهربائي، وهو مشترك بين G500 وG600."
+      }
+    },
+    {
+      "title": "Meggitt, G500 and G600 select Meggitt's advanced braking and monitoring (October 2014, via Airframer)",
+      "url": "https://www.airframer.com/news/release/27677",
+      "note": {
+        "en": "Wheels and carbon brakes, brake-by-wire control, autobrake, tyre-pressure monitoring and brake temperature display.",
+        "ar": "العجلات والمكابح الكربونية، والتحكم الكهربائي في الكبح، والكبح الآلي، ومراقبة ضغط الإطارات، وعرض حرارة المكابح."
+      }
+    },
+    {
+      "title": "FAA, Final comment log, MMEL GVII-G500/G600 Revision 3 (June 2022)",
+      "url": "https://www.faa.gov/sites/faa.gov/files/aircraft/draft_docs/fcl/FCL_MMEL_GVII-G500-G600_Rev-3.pdf",
+      "note": {
+        "en": "Two pressurisation controllers (CPCS 1-2), SSPCs, APU generator control unit, lavatory smoke detection, fixed ELT, cockpit voice recorder.",
+        "ar": "وحدتا التحكم في الضغط CPCS 1-2، ووحدات SSPC، ووحدة التحكم في مولّد APU، وكشف الدخان في دورات المياه، وجهاز ELT الثابت، ومسجل صوت قمرة القيادة."
+      }
+    },
+    {
+      "title": "Gulfstream, press release 'G500 earns both type and production certificates' (20 July 2018), via Airframer",
+      "url": "https://www.airframer.com/news/release/gulfstream-g500-earns-both-type-and-production-certificates",
+      "note": {
+        "en": "Certification day, five flight-test aircraft, HUD II, third-generation EVS.",
+        "ar": "يوم الاعتماد، وطائرات اختبار الطيران الخمس، وشاشة HUD II، ونظام الرؤية المحسّنة من الجيل الثالث."
+      }
+    },
+    {
+      "title": "Gulfstream, Intelligence-by-Wire technology page (archived 2016-17)",
+      "url": "http://web.archive.org/web/2016/http://www.gulfstream.com/technology/fly-by-wire",
+      "note": {
+        "en": "Link of the sidesticks with autopilot, autothrottle, autobrakes and emergency descent mode.",
+        "ar": "ربط العصي الجانبية بالطيار الآلي ومنظِّم الدفع الآلي والكبح الآلي ووضع النزول الطارئ."
+      }
+    },
+    {
+      "title": "FAA airworthiness directive 2024-10-15, engine mounts (FR Doc. 2024-12581)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-06-07/pdf/2024-12581.pdf",
+      "note": {
+        "en": "Aft engine mount strut found partly disconnected; mount inspections.",
+        "ar": "الدعامة الخلفية لتثبيت المحرك التي وُجدت شبه منفصلة، وفحوص نقاط التثبيت."
+      }
+    },
+    {
+      "title": "14 CFR / CS 25.1447 (oxygen dispensing units)",
+      "url": "https://www.law.cornell.edu/cfr/text/14/25.1447",
+      "note": {
+        "en": "Automatic mask presentation, spare masks, lavatory masks.",
+        "ar": "التقديم الآلي للأقنعة، والأقنعة الإضافية، وأقنعة دورات المياه."
+      }
+    },
+    {
+      "title": "BAE Systems, 'An Active Role' (active control sidesticks)",
+      "url": "https://www.baesystems.com/en/feature/an-active-role",
+      "note": {
+        "en": "Supplier and development of the active sidesticks.",
+        "ar": "مورِّد العصي الجانبية النشطة وتطويرها."
+      }
+    },
+    {
+      "title": "Aviation Week, Gulfstream G500/G600 launch report (October 2014)",
+      "url": "https://aviationweek.com/business-aviation/gulfstream-launches-g500-g600",
+      "note": {
+        "en": "Dual 3,000 psi hydraulic systems with a left-side electric auxiliary pump and a power transfer unit.",
+        "ar": "نظامان هيدروليكيان بضغط 3,000 رطل/بوصة² مع مضخة مساعدة كهربائية على الجانب الأيسر ووحدة نقل القدرة."
+      }
+    },
+    {
+      "title": "Oxley Group, LED lights for the Gulfstream G500 and G600",
+      "url": "https://www.oxleygroup.com/news/oxley-led-lights-for-new-gulfstream-g500-g600-executive-jets",
+      "note": {
+        "en": "Exterior lighting suite: wingtip and tail assemblies, LED landing light (400,000 cd, 115 W, 27,000 h MTBF).",
+        "ar": "مجموعة الإضاءة الخارجية: وحدتا طرفي الجناحين والذيل، وضوء الهبوط LED (400,000 شمعة، 115 واط، 27,000 ساعة بين الأعطال)."
+      }
+    },
+    {
+      "title": "Aerospace Global News, What are the metal sticks on aircraft wings for? (static dischargers; secondary)",
+      "url": "https://aerospaceglobalnews.com/?p=35835",
+      "note": {
+        "en": "About 33 static dischargers on an A320neo and where they are.",
+        "ar": "نحو 33 مفرّغاً للشحنات الساكنة في A320neo ومواضعها."
+      }
+    }
+  ]
+}

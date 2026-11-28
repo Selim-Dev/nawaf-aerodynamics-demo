@@ -101,6 +101,25 @@ const paths = {
     </>
   ),
   spark: <path d="M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2 2-7z" fill="currentColor" stroke="none" />,
+  grid: (
+    <>
+      <rect x="4" y="4" width="6.5" height="6.5" rx="1.6" />
+      <rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6" />
+      <rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6" />
+      <rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6" />
+    </>
+  ),
+  /** Bars of rising height: comparing sizes. */
+  compare: <path d="M4 20V14M9.3 20V9M14.6 20V11.5M20 20V5M3 20h18" />,
+  rotor: (
+    <>
+      <circle cx="12" cy="12" r="1.8" />
+      <path d="M13.6 11.2C16 9 18.6 6.6 20.5 5.2M10.4 12.8C8 15 5.4 17.4 3.5 18.8M12.9 13.6c2 2.4 4.3 5.1 5.6 7M11.1 10.4c-2-2.4-4.3-5.1-5.6-7" />
+    </>
+  ),
+  play: <path d="M8 5.5v13l10.5-6.5z" fill="currentColor" stroke="none" />,
+  pause: <path d="M8 5.5v13M16 5.5v13" strokeWidth="2.6" />,
+  layers: <path d="M12 4l8.5 4.5L12 13 3.5 8.5zM3.5 12.5L12 17l8.5-4.5M3.5 16.5L12 21l8.5-4.5" />,
   hand: <path d="M9 11V5.2a1.6 1.6 0 013.2 0V10m0-1.2a1.6 1.6 0 013.2 0V11m0-.6a1.6 1.6 0 013.1.4v4.4A6.2 6.2 0 0112.3 21h-.6a6 6 0 01-5-2.7l-2.9-4.5a1.5 1.5 0 012.4-1.8L9 14.5" />,
 } satisfies Record<string, ReactNode>
 

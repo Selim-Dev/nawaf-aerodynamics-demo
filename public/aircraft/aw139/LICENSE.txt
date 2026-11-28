@@ -1,0 +1,32 @@
+AW139 3D model: licence and source
+==================================
+
+model.glb and preview.glb in this folder are derived from the
+"AgustaWestland AW139" aircraft for the FlightGear flight simulator by
+Heiko Schulz, Maik Justus, Melchior Franz, LesterBoffo and Paolo Amoroso.
+
+  Licence:  GNU General Public License, version 2 (GPL v2), as stated in the
+            aircraft's aw139-set.xml. The full licence text is at
+            https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt
+  Source:   https://github.com/PaoloAmoroso/aw139
+            (commit 89f244a0cbc5a8a3fc0f39705b87dbc437f08326)
+
+Changes made for this app (scripts/convert-model.ts and
+scripts/optimize-model.ts in the app's source code reproduce them exactly):
+
+  - The fuselage, main rotor and tail rotor were converted from AC3D (.ac) to
+    glTF, positioned in the aircraft frame (metres, nose at the origin).
+  - Optional mission equipment (FLIR, hoist, floats, wire cutters, long nose,
+    rafts, countermeasures and similar) and the rotor motion-blur stand-ins
+    were left out, giving the default civil configuration.
+  - The rotors were assembled from the hub and blade files: five main rotor
+    blades and four tail rotor blades, each placed as in the simulator.
+  - The grey livery texture was turned into a neutral white paint, and the
+    rotor head texture from blue to gunmetal. No operator markings are kept.
+  - Meshes were optimised (welded, compressed with meshopt, textures as WebP),
+    and a lighter preview copy was made for the fleet page.
+
+The modified model is distributed under the same licence, GPL v2. You may
+copy, modify and redistribute it under the terms of that licence. The
+corresponding source (the original files and the conversion scripts) is
+available at the addresses above.

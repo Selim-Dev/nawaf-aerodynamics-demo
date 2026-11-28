@@ -101,7 +101,10 @@ const mat = (color: string, roughness: number, metalness: number) =>
   new THREE.MeshStandardMaterial({ color, roughness, metalness })
 
 export function buildPlaceholder(aircraft: Aircraft): THREE.Group {
-  const { wing, hstab, fin } = aircraft.surfaces
+  // The placeholder is an airliner: its data always describes all three surfaces.
+  const wing = aircraft.surfaces.wing!
+  const hstab = aircraft.surfaces.hstab!
+  const fin = aircraft.surfaces.fin!
   const M = {
     skin: mat('#eef1f5', 0.5, 0.15),
     panel: mat('#d6dce4', 0.55, 0.15),

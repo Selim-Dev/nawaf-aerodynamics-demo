@@ -7,8 +7,9 @@ import type { LocalText } from './data/schema'
 const params = new URLSearchParams(window.location.search)
 
 /**
- * The person the demo is presented to. Shown on the opening screen and as a
- * badge in the toolbar. Set to null to remove the dedication everywhere.
+ * The person the demo is presented to, named in one quiet line on the welcome
+ * screen (and on an aircraft's title card when its link is opened directly).
+ * Set to null to remove the dedication.
  */
 const CLIENT: LocalText | null = { en: 'Eng. Nawaf', ar: 'المهندس نواف' }
 

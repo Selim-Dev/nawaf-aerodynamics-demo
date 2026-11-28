@@ -5,7 +5,11 @@
  *  - every part id referenced in mapping/systems exists in parts.json
  *  - part ids are unique; every part has text in both languages
  *  - mesh names in mapping.json exist in the model (GLB or placeholder)
- *  - media files and route endpoints resolve
+ *  - media files, posters, preview models and route endpoints resolve
+ *  - panels sit on a surface the aircraft has; spinning parts exist
+ *
+ * Aircraft marked "draft": true are skipped (they never ship); pass --drafts
+ * to check them too while they are being written.
  *
  * Exit code 1 on any error, so `npm run build` stops before shipping bad data.
  */
@@ -15,6 +19,8 @@ import { AircraftFile, MappingFile, PartsFile, SystemsFile } from '../src/data/s
 import { PLACEHOLDER_MESH_NAMES } from '../src/scene/placeholderNames.ts'
 
 const root = resolve(import.meta.dirname, '..')
+const includeDrafts = process.argv.includes('--drafts')
+const only = process.argv.slice(2).filter((a) => !a.startsWith('--'))
 const dataDir = join(root, 'src/data/aircraft')
 let errors = 0
 let warnings = 0
@@ -59,9 +65,20 @@ function glbNames(file: string): Set<string> {
   return names
 }
 
-for (const dir of readdirSync(dataDir, { withFileTypes: true }).filter((d) => d.isDirectory())) {
+for (const dir of readdirSync(dataDir, { withFileTypes: true }).filter((d) => d.isDirectory() && (!only.length || only.includes(d.name)))) {
   const base = join(dataDir, dir.name)
-  console.log(`\n${dir.name}`)
+  const draft = (() => {
+    try {
+      return JSON.parse(readFileSync(join(base, 'aircraft.json'), 'utf8')).draft === true
+    } catch {
+      return false
+    }
+  })()
+  if (draft && !includeDrafts) {
+    console.log(`\n${dir.name}  (draft: skipped, it is not part of the build)`)
+    continue
+  }
+  console.log(`\n${dir.name}${draft ? '  (draft)' : ''}`)
   const aircraft = load(join(base, 'aircraft.json'), AircraftFile)
   const parts = load(join(base, 'parts.json'), PartsFile)
   const mapping = load(join(base, 'mapping.json'), MappingFile)
@@ -95,6 +112,10 @@ for (const dir of readdirSync(dataDir, { withFileTypes: true }).filter((d) => d.
     else warn('aircraft.json', 'mesh names are only checked for .glb models')
   }
 
+  for (const [key, file] of [['poster', aircraft.poster], ['preview', aircraft.preview]] as const)
+    if (file && !existsSync(join(root, 'public', file))) (draft ? warn : err)('aircraft.json', `${key} public/${file} not found`)
+  for (const spin of aircraft.animations ?? []) known('aircraft.json animations', spin.partId)
+
   const mapped = new Set<string>()
   for (const e of mapping.entries) {
     known('mapping.json', e.partId)
@@ -111,6 +132,8 @@ for (const dir of readdirSync(dataDir, { withFileTypes: true }).filter((d) => d.
     const comps = new Set<string>()
     for (const c of s.components) {
       known(`systems.json ${s.id}`, c.partId)
+      if (c.shape === 'panel' && c.surface && !aircraft.surfaces[c.surface])
+        err(`systems.json ${s.id}`, `"${c.partId}" is a panel on the ${c.surface}, which this aircraft does not have`)
       comps.add(c.partId)
       inSystems.add(c.partId)
       if (c.circuit && !s.circuits?.some((k) => k.id === c.circuit)) err(`systems.json ${s.id}`, `"${c.partId}" uses unknown circuit "${c.circuit}"`)

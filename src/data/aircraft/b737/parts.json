@@ -1,0 +1,3439 @@
+{
+  "parts": [
+    {
+      "id": "radome",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Radome",
+        "ar": "القبة الأنفية (Radome)"
+      },
+      "short": {
+        "en": "The composite nose cone that covers the weather radar.",
+        "ar": "مخروط المقدمة المصنوع من مواد مركّبة الذي يغطي رادار الطقس."
+      },
+      "details": {
+        "en": [
+          "The radome is made of a composite that radio waves pass through, so the weather radar antenna mounted on the forward pressure bulkhead behind it can scan the sky ahead for storms and windshear.",
+          "The thin strips on its surface are lightning diverter strips: they carry the current of a strike over the outside of the radome to the metal structure. The radome hinges open for maintenance and is checked regularly for bird strikes, hail damage and erosion."
+        ],
+        "ar": [
+          "تُصنع القبة الأنفية من مادة مركّبة تمر عبرها موجات الراديو، فيستطيع هوائي رادار الطقس المثبت على حاجز الضغط الأمامي خلفها مسح الأجواء أمام الطائرة بحثاً عن العواصف وقصّ الرياح (Windshear).",
+          "الشرائط الرفيعة على سطحها هي شرائط تحويل الصواعق (Lightning Diverter Strips)، تنقل تيار الصاعقة فوق السطح الخارجي للقبة إلى الهيكل المعدني. وتُفتح القبة على مفصّلات لأعمال الصيانة، وتُفحص بانتظام بحثاً عن آثار اصطدام الطيور والبَرَد والتآكل."
+        ]
+      },
+      "location": {
+        "en": "Front tip of the fuselage",
+        "ar": "الطرف الأمامي لجسم الطائرة"
+      }
+    },
+    {
+      "id": "cockpit",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Cockpit",
+        "ar": "قمرة القيادة (Cockpit)"
+      },
+      "short": {
+        "en": "The two-pilot flight deck, with four large displays and conventional control columns.",
+        "ar": "مقصورة القيادة لطيارَين، بأربع شاشات كبيرة وعمودَي تحكم تقليديين."
+      },
+      "details": {
+        "en": [
+          "The 737 MAX flight deck has four large 38 cm (15 in) displays for the flight instruments, navigation and engine data, while keeping the familiar 737 layout of panels and controls.",
+          "The pilots fly with control columns and wheels linked by steel cables to the hydraulic actuators, not with side-sticks. The forward windows are electrically heated, and the two sliding side windows double as crew emergency exits, each about 48 by 51 cm (EASA). The flight deck is closed off by a reinforced door with a keypad entry system and automatic lock (MMEL 52-51), and the flight deck bulkhead was strengthened for the MAX (FAA special conditions, 2014)."
+        ],
+        "ar": [
+          "تضم قمرة قيادة 737 ماكس أربع شاشات كبيرة مقاس 38 سم (15 بوصة) لأجهزة الطيران والملاحة وبيانات المحركات، مع الحفاظ على الترتيب المألوف للوحات وأدوات التحكم في طائرات 737.",
+          "يقود الطياران الطائرة بعمودَي تحكم وعجلتَي تحكم ترتبط بالمشغّلات الهيدروليكية عبر كابلات فولاذية، لا بعصا تحكم جانبية. والنوافذ الأمامية مُسخَّنة كهربائياً، أما النافذتان الجانبيتان المنزلقتان فتُستخدمان أيضاً مخرجَي طوارئ للطاقم، مقاس كل منهما نحو 48 × 51 سم (حسب EASA). ويُغلق قمرة القيادة باب مقوّى بنظام دخول بلوحة مفاتيح وقفل تلقائي (حسب MMEL 52-51)، وقد قُوّي حاجز قمرة القيادة في 737 ماكس (حسب الشروط الخاصة من FAA لعام 2014)."
+        ]
+      },
+      "location": {
+        "en": "Upper forward fuselage, behind the radome",
+        "ar": "الجزء العلوي الأمامي من جسم الطائرة خلف القبة الأنفية"
+      }
+    },
+    {
+      "id": "fuselage",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Fuselage",
+        "ar": "جسم الطائرة (Fuselage)"
+      },
+      "short": {
+        "en": "The pressurised body that carries the crew, passengers and cargo.",
+        "ar": "الجسم المضغوط الذي يحمل الطاقم والركاب والبضائع."
+      },
+      "details": {
+        "en": [
+          "The fuselage is an aluminium semi-monocoque structure: a skin stiffened by circular frames every 20 inches (0.51 m) and by lengthwise stringers. It is 3.76 m wide and 4.01 m deep (Boeing), with the same upper cross-section as the earlier Boeing 707 and 727.",
+          "The cabin is pressurised to a cabin altitude of about 8,000 ft even at the maximum altitude of 41,000 ft (EASA). Aircraft fitted with Boeing's Lower Cabin Altitude modification (Service Bulletin 737-21-1217) keep the cabin at 6,500 ft instead (EASA). For the 737 MAX, Boeing reshaped the tail cone, making the rear fuselage longer and more streamlined to reduce drag. Antennas for the VHF radios, ATC transponder, TCAS and GPS stand on the top and bottom of the fuselage, together with the red anti-collision beacons (MMEL ATA 23, 33, 34)."
+        ],
+        "ar": [
+          "جسم الطائرة هيكل من الألومنيوم من النوع شبه الأحادي (Semi-monocoque)، أي قشرة مدعّمة بإطارات دائرية كل 20 بوصة (0.51 متر) وبأعصاب طولية (Stringers). يبلغ عرضه 3.76 متر وارتفاعه 4.01 متر (حسب بوينغ)، وله المقطع العلوي نفسه لطائرتي بوينغ 707 و727 الأقدم.",
+          "تُضغط المقصورة بحيث يبقى ارتفاعها المكافئ نحو 8,000 قدم حتى عند أقصى ارتفاع تشغيلي يبلغ 41,000 قدم (حسب EASA). أما الطائرات المزوّدة بتعديل خفض ارتفاع المقصورة (Lower Cabin Altitude) من بوينغ وفق نشرة الخدمة 737-21-1217 فيبقى ارتفاع مقصورتها عند 6,500 قدم بدلاً من ذلك (حسب EASA). وفي طراز 737 ماكس أعادت بوينغ تصميم مخروط الذيل، فأصبح الجزء الخلفي أطول وأكثر انسيابية لتقليل المقاومة. وتبرز على أعلى الجسم وأسفله هوائيات أجهزة الراديو VHF ومُرسِل المراقبة الجوية (Transponder) ونظام TCAS ونظام GPS، إلى جانب منارتي منع التصادم الحمراوين (حسب MMEL، الفصول 23 و33 و34)."
+        ]
+      }
+    },
+    {
+      "id": "wings",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Wings",
+        "ar": "الأجنحة (Wings)"
+      },
+      "short": {
+        "en": "Swept wings that produce the lift and hold the fuel.",
+        "ar": "أجنحة مائلة للخلف تولّد قوة الرفع وتحمل الوقود."
+      },
+      "details": {
+        "en": [
+          "Each wing is built around a box of front and rear spars, ribs and skin panels, swept back about 25 degrees. The span is 35.92 m including the Advanced Technology winglets (Boeing).",
+          "The wing box doubles as the fuel tanks. Its edges carry the high-lift devices and control surfaces: Krueger flaps and slats at the front, and double-slotted flaps, ailerons and spoilers at the back."
+        ],
+        "ar": [
+          "يُبنى كل جناح حول صندوق مكوّن من عارضتين أمامية وخلفية (Spars) وأضلاع (Ribs) وألواح قشرة، ويميل للخلف بنحو 25 درجة. ويبلغ امتداد الجناحين 35.92 متر مع الجنيحات الطرفية المتقدمة (حسب بوينغ).",
+          "يُستخدم صندوق الجناح نفسه خزاناً للوقود، وتحمل حوافه أجهزة زيادة الرفع وأسطح التحكم: قلابات كروغر والشرائح في الأمام، والقلابات مزدوجة الشقوق والجنيحات ومُفسدات الرفع في الخلف."
+        ]
+      }
+    },
+    {
+      "id": "slats",
+      "kind": "exterior",
+      "system": "flight-controls",
+      "name": {
+        "en": "Slats and Krueger flaps",
+        "ar": "الشرائح الأمامية وقلابات كروغر (Slats and Krueger Flaps)"
+      },
+      "short": {
+        "en": "Leading-edge devices that extend for take-off and landing so the wing keeps its lift at low speed.",
+        "ar": "أجهزة على الحافة الأمامية للجناح تمتد عند الإقلاع والهبوط ليحافظ الجناح على قوة الرفع عند السرعات المنخفضة."
+      },
+      "details": {
+        "en": [
+          "Each wing has two Krueger flaps inboard of the engine, which swing down and forward from the lower surface, and four slats outboard, which slide forward and down. Extending them delays the stall at the low speeds of take-off and landing.",
+          "They are powered by hydraulic system B. With the flap lever at 1 to 25 the slats move to an intermediate position, and they extend fully at the landing settings; near the stall the autoslat function drives them fully out automatically. If system B fails, the standby system can still extend them."
+        ],
+        "ar": [
+          "يحتوي كل جناح على قلابَي كروغر (Krueger Flaps) بين المحرك وجسم الطائرة، ينفتحان للأسفل وللأمام من السطح السفلي، وعلى أربع شرائح (Slats) بين المحرك وطرف الجناح تنزلق للأمام وللأسفل، ومدّها يؤخّر الانهيار (Stall) عند السرعات المنخفضة في الإقلاع والهبوط.",
+          "تعمل بقدرة النظام الهيدروليكي B، فعند وضع ذراع القلابات بين 1 و25 تنتقل الشرائح إلى وضع وسيط، وتمتد بالكامل في أوضاع الهبوط، وعند الاقتراب من الانهيار تمدّها وظيفة الشرائح التلقائية (Autoslat) بالكامل. وإذا تعطل النظام B يستطيع النظام الاحتياطي مدّها."
+        ]
+      },
+      "location": {
+        "en": "Leading edge of each wing",
+        "ar": "الحافة الأمامية لكل جناح"
+      }
+    },
+    {
+      "id": "flaps",
+      "kind": "exterior",
+      "system": "flight-controls",
+      "name": {
+        "en": "Trailing-edge flaps",
+        "ar": "القلابات الخلفية (Trailing-edge Flaps)"
+      },
+      "short": {
+        "en": "Double-slotted flaps that move aft and down to add lift at low speed.",
+        "ar": "قلابات مزدوجة الشقوق تتحرك للخلف وللأسفل لزيادة الرفع عند السرعات المنخفضة."
+      },
+      "details": {
+        "en": [
+          "Each wing has an inboard and an outboard double-slotted flap. They run aft on tracks hidden in the canoe-shaped fairings under the wing, opening slots that keep the airflow attached even at large deflections.",
+          "The pilots select 1, 2, 5, 10, 15, 25, 30 or 40 with the flap lever. A hydraulic motor powered by system B drives them through torque tubes, and an electric motor can drive them more slowly as a back-up. At the landing settings, a flap load relief function retracts them partly if the airspeed gets too high."
+        ],
+        "ar": [
+          "يحتوي كل جناح على قلاب داخلي وآخر خارجي من النوع مزدوج الشقوق (Double-slotted)، يتحركان للخلف على سكك مخفية داخل الأغطية الانسيابية الزورقية (Canoe Fairings) أسفل الجناح، فتنفتح شقوق تحافظ على التصاق تيار الهواء حتى عند زوايا الانحراف الكبيرة.",
+          "يختار الطيارون الأوضاع 1 أو 2 أو 5 أو 10 أو 15 أو 25 أو 30 أو 40 بذراع القلابات، ويحرّكها محرك هيدروليكي من النظام B عبر أعمدة نقل الحركة، ويمكن لمحرك كهربائي تحريكها ببطء أكبر كوسيلة احتياطية. وفي أوضاع الهبوط تعيدها وظيفة تخفيف الحمل (Flap Load Relief) جزئياً إذا ارتفعت السرعة أكثر من اللازم."
+        ]
+      },
+      "location": {
+        "en": "Trailing edge of each wing",
+        "ar": "الحافة الخلفية لكل جناح"
+      }
+    },
+    {
+      "id": "ailerons",
+      "kind": "exterior",
+      "system": "flight-controls",
+      "name": {
+        "en": "Ailerons",
+        "ar": "الجنيحات (Ailerons)"
+      },
+      "short": {
+        "en": "Outboard control surfaces that roll the aircraft, helped by the flight spoilers.",
+        "ar": "أسطح تحكم خارجية تُميل الطائرة حول محورها الطولي بمساعدة مُفسدات الطيران."
+      },
+      "details": {
+        "en": [
+          "Turning the control wheel moves cables to two hydraulic power control units (PCUs), one supplied by system A and one by system B, which drive both ailerons through further cables. Either unit alone can move them.",
+          "If both hydraulic systems are lost, the pilots can still move the ailerons by hand through the same cables, helped by balance tabs that reduce the force needed. In normal flight the flight spoilers rise on the down-going wing to add roll power."
+        ],
+        "ar": [
+          "يؤدي تدوير عجلة التحكم إلى تحريك كابلات تصل إلى وحدتَي تحكم بالقدرة الهيدروليكية (PCU)، إحداهما من النظام A والأخرى من النظام B، وتحرّكان الجنيحين عبر كابلات أخرى، وتكفي أي وحدة منهما وحدها لتحريكهما.",
+          "إذا فُقد النظامان الهيدروليكيان معاً يستطيع الطياران تحريك الجنيحين يدوياً عبر الكابلات نفسها، بمساعدة ألسنة موازنة (Balance Tabs) تقلل القوة المطلوبة. وفي الطيران العادي ترتفع مُفسدات الطيران على الجناح الهابط لزيادة قدرة الإمالة."
+        ]
+      },
+      "location": {
+        "en": "Outboard trailing edge of each wing",
+        "ar": "الجزء الخارجي من الحافة الخلفية لكل جناح"
+      }
+    },
+    {
+      "id": "fc-spoilers",
+      "kind": "exterior",
+      "system": "flight-controls",
+      "name": {
+        "en": "Spoilers",
+        "ar": "مُفسدات الرفع (Spoilers)"
+      },
+      "short": {
+        "en": "Panels on top of the wing that rise to cut lift, add drag and help roll the aircraft.",
+        "ar": "ألواح فوق الجناح ترتفع لتقليل الرفع وزيادة المقاومة والمساعدة في إمالة الطائرة."
+      },
+      "details": {
+        "en": [
+          "Each wing has six spoiler panels: four flight spoilers and two ground spoilers. The flight spoilers help the ailerons in roll and act as speed brakes in flight; on landing all the panels rise to dump lift and put the weight on the wheels for braking.",
+          "The 737 MAX is the first 737 with fly-by-wire spoilers: spoiler control electronics read the control wheel and speed brake lever electrically and command each panel's hydraulic actuator, replacing the cables and mechanical mixer of earlier 737s and saving weight. The spoilers are the only fly-by-wire flight controls on the 737-8 (FAA, EASA): the ailerons, elevators and rudder still take the pilots' inputs through cables."
+        ],
+        "ar": [
+          "يحتوي كل جناح على ستة ألواح: أربعة مُفسدات طيران (Flight Spoilers) واثنان أرضيان (Ground Spoilers). تساعد مُفسدات الطيران الجنيحات في الإمالة وتعمل مكابح هوائية أثناء الطيران، وعند الهبوط ترتفع الألواح كلها لإلغاء الرفع ونقل الوزن إلى العجلات من أجل الكبح.",
+          "تُعد 737 ماكس أول طائرة 737 بمُفسدات رفع تعمل بالتحكم الكهربائي (Fly-by-Wire)، إذ تقرأ إلكترونيات التحكم في المُفسدات وضع عجلة التحكم وذراع المكابح الهوائية كهربائياً، وترسل أوامرها إلى المشغّل الهيدروليكي لكل لوح بدلاً من الكابلات والخالط الميكانيكي في طرازات 737 السابقة، مما يوفّر في الوزن. والمُفسدات هي أسطح التحكم الوحيدة العاملة بالتحكم الكهربائي في 737-8 (حسب FAA وEASA)، أما الجنيحات والروافع والدفة فما زالت تتلقى أوامر الطيارين عبر الكابلات."
+        ]
+      },
+      "location": {
+        "en": "Upper wing surface, ahead of the flaps",
+        "ar": "السطح العلوي للجناح، أمام القلابات"
+      }
+    },
+    {
+      "id": "wingtips",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Advanced Technology winglets",
+        "ar": "الجنيحات الطرفية المتقدمة (AT Winglets)"
+      },
+      "short": {
+        "en": "Split winglets with an upper and a lower blade that reduce drag and fuel burn.",
+        "ar": "جنيحات طرفية مشقوقة بنصل علوي وآخر سفلي تقلل المقاومة واستهلاك الوقود."
+      },
+      "details": {
+        "en": [
+          "Unique to the 737 MAX, the AT winglet has a large upper blade and a smaller lower blade, a dual-feather shape in Boeing's words. Together they weaken the wingtip vortex, which lowers induced drag; Boeing states a fuel saving of up to 2%.",
+          "From the tip of the lower blade to the tip of the upper blade the winglet measures 2.92 m vertically, and the upper tip stands up to 6.07 m above the ground (Boeing). The lower blade is the lowest point of the wingtip, about 2.8 to 3.2 m up, worth noting when manoeuvring near vehicles."
+        ],
+        "ar": [
+          "يتميز طراز 737 ماكس بالجنيح الطرفي المتقدم (AT) المكوّن من نصل علوي كبير ونصل سفلي أصغر، بشكل تسميه بوينغ \"الريشة المزدوجة\". يُضعف النصلان معاً دوامة طرف الجناح فتقل المقاومة المُستحثّة، وتذكر بوينغ أنه يوفّر ما يصل إلى 2% من الوقود.",
+          "يبلغ الارتفاع الرأسي للجنيح من طرف النصل السفلي إلى طرف النصل العلوي 2.92 متر، ويرتفع الطرف العلوي حتى 6.07 متر عن الأرض (حسب بوينغ). أما النصل السفلي فهو أخفض نقطة في طرف الجناح على ارتفاع نحو 2.8 إلى 3.2 متر، وهذا مهم عند المناورة قرب المركبات الأرضية."
+        ]
+      },
+      "location": {
+        "en": "Tip of each wing",
+        "ar": "طرف كل جناح"
+      }
+    },
+    {
+      "id": "static-dischargers",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Static dischargers",
+        "ar": "مفرّغات الشحنات الساكنة (Static Dischargers)"
+      },
+      "short": {
+        "en": "Thin wicks on the trailing edges that bleed static electricity off the airframe into the air.",
+        "ar": "أعواد رفيعة على الحواف الخلفية تُفرّغ الكهرباء الساكنة من هيكل الطائرة إلى الهواء."
+      },
+      "details": {
+        "en": [
+          "Flying through cloud, rain, snow, ice crystals and dust charges the airframe with static electricity (precipitation static). Left alone, the charge would leak off sharp edges in noisy corona discharges that blank out VHF, HF and navigation reception. Static dischargers give it a quiet way out: thin rods with a resistive core and fine metal tips, bonded to the trailing edges of the winglets, ailerons, elevators, rudder and tail, where the charge concentrates and far from the antennas.",
+          "Pilots check them on every walk-around, because they break off in service: the Master Minimum Equipment List lets an aircraft be dispatched with only a limited number missing on each surface. They are arranged as on the A320neo, which carries about 33 (five on each wingtip, four on each aileron and elevator, three on the rudder, one on each tailplane tip and on the fin tip); the exact number and positions on this type are set by the manufacturer's maintenance manual."
+        ],
+        "ar": [
+          "يكتسب هيكل الطائرة شحنات كهربائية ساكنة عند الطيران في السحب والمطر والثلج وبلورات الجليد والغبار (Precipitation Static). ولو تُركت هذه الشحنات لتسرّبت من الحواف الحادة في تفريغات إكليلية (Corona) تُحدث ضجيجاً يحجب استقبال أجهزة VHF وHF وأجهزة الملاحة. وتمنحها مفرّغات الشحنات منفذاً هادئاً، فهي أعواد رفيعة ذات قلب مقاوم كهربائياً وأطراف معدنية دقيقة، مثبتة ومربوطة كهربائياً على الحواف الخلفية لـالجنيحات الطرفية والجنيحات والرافعتين والدفة والذيل، حيث تتركز الشحنات بعيداً عن الهوائيات.",
+          "ويفحصها الطيارون في كل جولة تفقدية حول الطائرة لأنها تنكسر أثناء التشغيل، وتسمح قائمة الحد الأدنى الرئيسية للمعدات (MMEL) بإقلاع الطائرة مع فقدان عدد محدود منها فقط على كل سطح. وتتوزع كما في A320neo التي تحمل نحو 33 منها (خمسة على كل طرف جناح، وأربعة على كل جنيح وكل رافعة، وثلاثة على الدفة، وواحد على طرف كل مثبت أفقي وعلى قمة الزعنفة)، أما عددها ومواضعها الدقيقة في هذا الطراز فيحددها دليل الصيانة الصادر عن الشركة المصنّعة."
+        ]
+      },
+      "location": {
+        "en": "Trailing edges of the winglets, ailerons, elevators, rudder and fin tip",
+        "ar": "الحواف الخلفية لـالجنيحات الطرفية والجنيحات والرافعتين والدفة وقمة الزعنفة"
+      }
+    },
+    {
+      "id": "engine-1",
+      "kind": "exterior",
+      "system": "powerplant",
+      "name": {
+        "en": "Engine 1 (left)",
+        "ar": "المحرك رقم 1 (الأيسر)"
+      },
+      "short": {
+        "en": "CFM LEAP-1B high-bypass turbofan that provides thrust and powers the aircraft's systems.",
+        "ar": "محرك مروحي توربيني عالي الالتفاف من طراز CFM LEAP-1B يولّد الدفع ويزوّد أنظمة الطائرة بالطاقة."
+      },
+      "details": {
+        "en": [
+          "The LEAP-1B, by CFM International, was designed for the 737 MAX. It has a single-stage fan about 1.75 m (69 in) across with 18 woven-composite blades, a 3-stage booster, a 10-stage high-pressure compressor, a twin-annular pre-mixing swirler (TAPS) combustor, a 2-stage high-pressure turbine and a 5-stage low-pressure turbine (CFM, EASA).",
+          "On the 737 MAX 8 it is certified at up to 130.4 kN (29,317 lbf) of take-off thrust. A dual-channel FADEC computer controls it. Through its accessory gearbox it also drives the system A hydraulic pump and generator 1, and it supplies bleed air for air conditioning and anti-ice. Its nacelle carries a hydraulic thrust reverser, and the engine hangs from a strut (pylon) that carries the fuel, hydraulic, bleed-air and electrical connections into the wing."
+        ],
+        "ar": [
+          "صممت شركة CFM International محرك LEAP-1B خصيصاً لطائرة 737 ماكس، وهو يتكون من مروحة أحادية المرحلة قطرها نحو 1.75 متر (69 بوصة) بها 18 شفرة من مواد مركّبة منسوجة، وضاغط معزّز من 3 مراحل، وضاغط عالي الضغط من 10 مراحل، وغرفة احتراق حلقية مزدوجة بمُدوِّمات للخلط المسبق (TAPS)، وتوربين عالي الضغط من مرحلتين، وتوربين منخفض الضغط من 5 مراحل (حسب CFM وEASA).",
+          "تبلغ قوة دفعه المعتمدة عند الإقلاع على 737 ماكس 8 ما يصل إلى 130.4 كيلونيوتن (29,317 رطل قوة)، ويتحكم فيه حاسوب FADEC ثنائي القناة. ويدير عبر صندوق التروس الملحقة مضخة النظام الهيدروليكي A والمولد رقم 1، ويوفّر الهواء المسحوب (Bleed Air) للتكييف ومنع التجمد. ويحمل غلافه عاكس دفع هيدروليكياً، ويتدلى المحرك من حامل (Pylon) تمر عبره وصلات الوقود والسائل الهيدروليكي والهواء المسحوب والكهرباء إلى الجناح."
+        ]
+      },
+      "location": {
+        "en": "Under the left wing",
+        "ar": "أسفل الجناح الأيسر"
+      },
+      "subModel": null
+    },
+    {
+      "id": "engine-2",
+      "kind": "exterior",
+      "system": "powerplant",
+      "name": {
+        "en": "Engine 2 (right)",
+        "ar": "المحرك رقم 2 (الأيمن)"
+      },
+      "short": {
+        "en": "The right-hand LEAP-1B, identical to engine 1.",
+        "ar": "محرك LEAP-1B الأيمن، وهو مطابق للمحرك رقم 1."
+      },
+      "details": {
+        "en": [
+          "Engines are numbered from left to right as seen from the cockpit, so engine 2 hangs under the right wing, 4.82 m from the centreline like engine 1 (Boeing). It drives the system B hydraulic pump and generator 2.",
+          "The nacelles sit close to the ground, as low as 0.43 m (Boeing). To give the larger LEAP-1B fan enough clearance, the 737 MAX has a nose landing gear 8 inches (20 cm) longer than the 737NG's."
+        ],
+        "ar": [
+          "تُرقَّم المحركات من اليسار إلى اليمين كما تُرى من قمرة القيادة، لذا يتدلى المحرك رقم 2 أسفل الجناح الأيمن على بُعد 4.82 متر من محور الطائرة مثل المحرك رقم 1 (حسب بوينغ)، ويدير مضخة النظام الهيدروليكي B والمولد رقم 2.",
+          "تقع أغلفة المحركين (Nacelles) قريبة من الأرض، إذ قد لا يتجاوز ارتفاعها 0.43 متر (حسب بوينغ). ولتوفير خلوص كافٍ لمروحة LEAP-1B الأكبر جاءت ساق عجلات الهبوط الأمامية في 737 ماكس أطول بمقدار 8 بوصات (20 سم) منها في 737NG."
+        ]
+      },
+      "location": {
+        "en": "Under the right wing",
+        "ar": "أسفل الجناح الأيمن"
+      },
+      "subModel": null
+    },
+    {
+      "id": "horizontal-stabilizer",
+      "kind": "exterior",
+      "system": "empennage",
+      "name": {
+        "en": "Horizontal stabiliser",
+        "ar": "المثبت الأفقي (Horizontal Stabiliser)"
+      },
+      "short": {
+        "en": "The movable tailplane that trims the aircraft in pitch.",
+        "ar": "سطح الذيل الأفقي المتحرك الذي يوازن الطائرة في حركة الميل الطولي."
+      },
+      "details": {
+        "en": [
+          "The whole stabiliser pivots to trim the aircraft: a jackscrew in the tail moves its leading edge between 4.7 degrees up and 12.4 degrees down. Its span is 14.35 m, and the 737 MAX added small strakelets where it meets the tail cone.",
+          "A single electric trim motor turns the jackscrew, commanded by the pilots' trim switches, the autopilot, or speed trim and MCAS. The pilots can also trim with the manual wheels beside the thrust levers: about 15 turns for each degree of stabiliser movement."
+        ],
+        "ar": [
+          "يدور المثبت بأكمله لموازنة الطائرة، إذ يحرّك لولب (Jackscrew) في الذيل حافته الأمامية بين 4.7 درجة للأعلى و12.4 درجة للأسفل. ويبلغ امتداده 14.35 متر، وأضافت 737 ماكس زعانف صغيرة (Strakelets) عند التقائه بمخروط الذيل.",
+          "يدير اللولب محرك موازنة كهربائي واحد، بأوامر من مفاتيح الموازنة لدى الطيارين أو من الطيار الآلي أو من نظامَي موازنة السرعة وMCAS. ويمكن للطيارين أيضاً الموازنة بالعجلات اليدوية بجانب أذرع الدفع، بنحو 15 دورة لكل درجة من حركة المثبت."
+        ]
+      },
+      "location": {
+        "en": "Tail, either side of the rear fuselage",
+        "ar": "الذيل، على جانبي مؤخرة جسم الطائرة"
+      }
+    },
+    {
+      "id": "elevators",
+      "kind": "exterior",
+      "system": "flight-controls",
+      "name": {
+        "en": "Elevators",
+        "ar": "الروافع (Elevators)"
+      },
+      "short": {
+        "en": "Hinged surfaces on the tailplane that pitch the nose up or down.",
+        "ar": "أسطح مفصلية على المثبت الأفقي ترفع مقدمة الطائرة أو تخفضها."
+      },
+      "details": {
+        "en": [
+          "The control columns move cables to two power control units in the tail; the left unit is powered by hydraulic system A and the right by system B, and together they move both elevators.",
+          "If both systems fail, the pilots can move the elevators by hand through the same cables, helped by balance tabs. An elevator feel computer, using air pressure from two pitot probes on the fin, makes the column heavier as speed increases."
+        ],
+        "ar": [
+          "يحرّك عمودا التحكم كابلات تصل إلى وحدتَي تحكم بالقدرة في الذيل، تعمل اليسرى بالنظام الهيدروليكي A واليمنى بالنظام B، وتحرّكان معاً الرافعَين كليهما.",
+          "إذا تعطل النظامان يستطيع الطياران تحريك الروافع يدوياً عبر الكابلات نفسها بمساعدة ألسنة الموازنة. ويجعل حاسوب الإحساس بالروافع (Elevator Feel Computer)، اعتماداً على ضغط الهواء من مجسّي بيتو على الزعنفة، عمود التحكم أثقل كلما زادت السرعة."
+        ]
+      },
+      "location": {
+        "en": "Trailing edge of the horizontal stabiliser",
+        "ar": "الحافة الخلفية للمثبت الأفقي"
+      }
+    },
+    {
+      "id": "vertical-stabilizer",
+      "kind": "exterior",
+      "system": "empennage",
+      "name": {
+        "en": "Vertical stabiliser (fin)",
+        "ar": "المثبت العمودي (الزعنفة)"
+      },
+      "short": {
+        "en": "The tail fin that keeps the aircraft pointing into the airflow.",
+        "ar": "زعنفة الذيل التي تحافظ على اتجاه الطائرة مع تيار الهواء."
+      },
+      "details": {
+        "en": [
+          "The fin gives directional stability: if the nose swings sideways, the airflow on the fin pushes it back. Depending on load, its tip stands about 11.9 to 12.45 m above the ground (Boeing), and a long dorsal fin at its base smooths the air into the tail.",
+          "Besides the rudder, it carries the two pitot probes that feed the elevator feel computer, which makes the control column heavier as airspeed rises."
+        ],
+        "ar": [
+          "تمنح الزعنفة الطائرة الاستقرار الاتجاهي، فإذا انحرفت المقدمة جانباً دفعها الهواء المار على الزعنفة إلى اتجاهها. ويرتفع طرفها نحو 11.9 إلى 12.45 متر عن الأرض بحسب الحمولة (حسب بوينغ)، وتمتد عند قاعدتها زعنفة ظهرية (Dorsal Fin) طويلة تجعل انسياب الهواء نحو الذيل أنعم.",
+          "تحمل الزعنفة، إلى جانب الدفة، مجسّي بيتو اللذين يغذّيان حاسوب الإحساس بالروافع، الذي يجعل عمود التحكم أثقل كلما زادت السرعة."
+        ]
+      },
+      "location": {
+        "en": "Top of the rear fuselage",
+        "ar": "أعلى مؤخرة جسم الطائرة"
+      }
+    },
+    {
+      "id": "rudder",
+      "kind": "exterior",
+      "system": "flight-controls",
+      "name": {
+        "en": "Rudder",
+        "ar": "الدفة (Rudder)"
+      },
+      "short": {
+        "en": "The hinged surface on the fin that turns the nose left or right.",
+        "ar": "السطح المفصلي على الزعنفة الذي يوجّه المقدمة يميناً أو يساراً."
+      },
+      "details": {
+        "en": [
+          "The rudder pedals move cables to the main rudder power control unit in the fin, powered by hydraulic systems A and B. A separate standby rudder PCU, on the standby hydraulic system, can move the rudder if both fail; the rudder has no manual reversion. The MAX adds a wheel-to-rudder interconnect system (WTRIS) and a rudder force-fight monitor (MMEL 27-24-01, 27-21-02).",
+          "Yaw dampers controlled by the stall management/yaw damper (SMYD) computers make small rudder movements to damp Dutch roll and coordinate turns. The rudder is most important after an engine failure, when it keeps the aircraft straight against the asymmetric thrust."
+        ],
+        "ar": [
+          "تحرّك دواسات الدفة كابلات تصل إلى وحدة التحكم بالقدرة الرئيسية للدفة في الزعنفة، وتعمل بالنظامين A وB، وتوجد وحدة احتياطية منفصلة على النظام الهيدروليكي الاحتياطي تستطيع تحريك الدفة إذا تعطل النظامان. ولا يمكن تحريك الدفة يدوياً دون قدرة هيدروليكية. وأضافت 737 ماكس نظام ربط عجلة التحكم بالدفة (WTRIS) ومراقباً لتعارض قوى مشغّلات الدفة (حسب MMEL 27-24-01 و27-21-02).",
+          "تُجري مخمّدات الانعراج (Yaw Dampers)، التي تتحكم فيها حواسيب إدارة الانهيار ومخمّد الانعراج (SMYD)، حركات صغيرة بالدفة لإخماد التمايل الهولندي (Dutch Roll) وتنسيق الانعطاف. وتبرز أهمية الدفة بعد تعطل أحد المحركين، إذ تحافظ على استقامة الطائرة رغم عدم تماثل الدفع."
+        ]
+      },
+      "location": {
+        "en": "Trailing edge of the fin",
+        "ar": "الحافة الخلفية للزعنفة"
+      }
+    },
+    {
+      "id": "nose-gear",
+      "kind": "exterior",
+      "system": "landing-gear",
+      "name": {
+        "en": "Nose landing gear",
+        "ar": "عجلات الهبوط الأمامية"
+      },
+      "short": {
+        "en": "The steerable twin-wheel nose gear, lengthened for the 737 MAX.",
+        "ar": "عجلات الهبوط الأمامية المزدوجة القابلة للتوجيه، وقد أُطيلت في 737 ماكس."
+      },
+      "details": {
+        "en": [
+          "The nose gear has two 27 × 7.75R15 tyres and retracts forward into a bay under the flight deck, where doors close over it. On the MAX it is 8 inches (20 cm) longer than on the 737NG, to give the bigger engines ground clearance.",
+          "It is steered hydraulically: the tiller turns the wheels up to 78 degrees either side (Boeing). At full lock the outer main gear turns on a radius of only 7.0 m and the wingtip on 22.3 m."
+        ],
+        "ar": [
+          "تتكون عجلات الهبوط الأمامية من إطارين مقاس 27 × 7.75R15، وتنطوي للأمام داخل تجويف أسفل قمرة القيادة تُغلق عليه أبواب. وهي في 737 ماكس أطول بمقدار 8 بوصات (20 سم) منها في 737NG لتوفير خلوص أرضي للمحركات الأكبر.",
+          "تُوجَّه هيدروليكياً، إذ يدير مقبض التوجيه (Tiller) العجلات حتى 78 درجة في كل اتجاه (حسب بوينغ). وعند أقصى زاوية توجيه تدور العجلات الرئيسية الخارجية في نصف قطر لا يتجاوز 7.0 متر، ويدور طرف الجناح في 22.3 متر."
+        ]
+      },
+      "location": {
+        "en": "Under the forward fuselage",
+        "ar": "أسفل الجزء الأمامي من جسم الطائرة"
+      }
+    },
+    {
+      "id": "main-gear",
+      "kind": "exterior",
+      "system": "landing-gear",
+      "name": {
+        "en": "Main landing gear",
+        "ar": "عجلات الهبوط الرئيسية"
+      },
+      "short": {
+        "en": "Two twin-wheel legs that fold into open wheel wells in the belly.",
+        "ar": "ساقان، لكل منهما عجلتان، تنطويان في تجاويف مفتوحة ببطن الطائرة."
+      },
+      "details": {
+        "en": [
+          "Each leg carries two H44.5 × 16.5R21 tyres with multi-disc brakes, anti-skid and autobrake. The track between the legs is 5.72 m and the wheelbase 15.60 m (Boeing).",
+          "The legs fold sideways into the belly and, as a 737 hallmark, there are no doors over the main wheels: the outer face of each tyre fills the opening, sealed by rubber fairings. Hydraulic system A raises the gear; if hydraulics are lost, manual extension handles in the flight deck release it to fall and lock down."
+        ],
+        "ar": [
+          "تحمل كل ساق إطارين مقاس H44.5 × 16.5R21 مع مكابح متعددة الأقراص ونظام منع الانزلاق والكبح التلقائي (Autobrake)، وتبلغ المسافة بين الساقين 5.72 متر وقاعدة العجلات 15.60 متر (حسب بوينغ).",
+          "تنطوي الساقان جانبياً داخل بطن الطائرة، ومن السمات المميزة لطائرات 737 عدم وجود أبواب فوق العجلات الرئيسية، إذ يسد الوجه الخارجي لكل إطار الفتحة بمساعدة حواف مطاطية. ويرفع النظام الهيدروليكي A العجلات، وعند فقدان الضغط الهيدروليكي تحررها مقابض الإنزال اليدوي في قمرة القيادة لتنزل وتُقفل."
+        ]
+      },
+      "location": {
+        "en": "Under the wing roots",
+        "ar": "أسفل جذري الجناحين"
+      }
+    },
+    {
+      "id": "passenger-doors",
+      "kind": "exterior",
+      "system": "doors",
+      "name": {
+        "en": "Passenger and service doors",
+        "ar": "أبواب الركاب والخدمة"
+      },
+      "short": {
+        "en": "Two entry doors on the left and two service doors on the right, each with an escape slide.",
+        "ar": "بابا دخول على الجانب الأيسر وبابا خدمة على الأيمن، ولكل منها منزلق إخلاء."
+      },
+      "details": {
+        "en": [
+          "The forward entry door is 0.86 × 1.83 m and the aft entry door 0.76 × 1.83 m; the service doors on the right are 0.76 × 1.65 m (EASA). The forward pair is 4.67 to 5.03 m aft of the nose and the aft pair 31.88 m, and the forward sill is 2.77 to 3.07 m above the ground (Boeing).",
+          "They are plug-type doors: cabin pressure holds them against their frames, so they cannot be opened in flight. Before departure the crew arms each door, so that opening it in an emergency deploys and inflates its escape slide."
+        ],
+        "ar": [
+          "يبلغ مقاس باب الدخول الأمامي 0.86 × 1.83 متر وباب الدخول الخلفي 0.76 × 1.83 متر، أما بابا الخدمة على الجانب الأيمن فمقاس كل منهما 0.76 × 1.65 متر (حسب EASA). ويقع الزوج الأمامي على بُعد 4.67 إلى 5.03 متر من مقدمة الطائرة والزوج الخلفي على بُعد 31.88 متر، وترتفع عتبة الباب الأمامي بين 2.77 و3.07 متر عن الأرض (حسب بوينغ).",
+          "الأبواب من النوع السدّادي (Plug-type)، إذ يضغطها ضغط المقصورة على إطاراتها فلا يمكن فتحها أثناء الطيران. ويقوم الطاقم بتسليح كل باب قبل المغادرة، فإذا فُتح في حالة طوارئ انطلق منزلق الإخلاء وانتفخ."
+        ]
+      },
+      "location": {
+        "en": "Front and rear of the cabin, both sides",
+        "ar": "مقدمة المقصورة ومؤخرتها، على الجانبين"
+      }
+    },
+    {
+      "id": "emergency-exits",
+      "kind": "exterior",
+      "system": "doors",
+      "name": {
+        "en": "Overwing emergency exits",
+        "ar": "مخارج الطوارئ فوق الجناح"
+      },
+      "short": {
+        "en": "Two Type III exits on each side, over the wing.",
+        "ar": "مخرجان من النوع الثالث (Type III) على كل جانب فوق الجناح."
+      },
+      "details": {
+        "en": [
+          "Each exit is 0.51 m wide and 0.91 m tall (EASA); they are 16.71 m and 17.68 m aft of the nose, with their sills about 3.1 to 3.2 m above the ground (Boeing). Passengers leave through them onto the wing.",
+          "On the 737 MAX they are hinged at the top and swing up and out once the handle is pulled. Passengers seated in these rows must be able and willing to open the exit, which is why the crew briefs them before departure."
+        ],
+        "ar": [
+          "يبلغ عرض كل مخرج 0.51 متر وارتفاعه 0.91 متر (حسب EASA)، ويقعان على بُعد 16.71 و17.68 متر من مقدمة الطائرة، وترتفع عتبتهما نحو 3.1 إلى 3.2 متر عن الأرض (حسب بوينغ)، ويخرج منهما الركاب إلى سطح الجناح.",
+          "المخرجان في 737 ماكس مثبتان بمفصّلات من الأعلى، فيرتفعان وينفتحان للخارج بمجرد سحب المقبض. ويجب أن يكون الركاب الجالسون في هذه الصفوف قادرين على فتح المخرج ومستعدين لذلك، ولهذا يقدّم لهم الطاقم شرحاً قبل المغادرة."
+        ]
+      },
+      "location": {
+        "en": "Above the wings, both sides",
+        "ar": "فوق الجناحين، على الجانبين"
+      }
+    },
+    {
+      "id": "cargo-doors",
+      "kind": "exterior",
+      "system": "doors",
+      "name": {
+        "en": "Cargo doors",
+        "ar": "أبواب عنابر الشحن"
+      },
+      "short": {
+        "en": "Two doors on the lower right side that give access to the bulk-loaded holds.",
+        "ar": "بابان في الجانب الأيمن السفلي يؤديان إلى عنبرَي الشحن السائب."
+      },
+      "details": {
+        "en": [
+          "The forward cargo door (1.30 × 1.22 m) is 8.53 m aft of the nose and the aft door (1.22 × 1.22 m) 27.97 m aft, both on the right side, with sills about 1.3 to 1.7 m above the ground: a convenient height for loading by hand from a belt loader (Boeing). When open, each door sits up inside the hold above the doorway, leaving a clear opening 0.89 m high and 1.22 m wide at the forward door and 0.84 m high and 1.22 m wide at the aft door (Boeing).",
+          "The 737 has no container system as standard: bags and freight are stacked by hand in the holds, which are only about 1.2 m high. Keeping the cargo doors on the right leaves the left side free for passenger boarding. The doors are opened by hand: each is a plug-type door that swings inward and up into the hold, helped by a balance mechanism and held open by a hold-open device (MMEL 52-31)."
+        ],
+        "ar": [
+          "يقع باب الشحن الأمامي (1.30 × 1.22 متر) على بُعد 8.53 متر من مقدمة الطائرة، والباب الخلفي (1.22 × 1.22 متر) على بُعد 27.97 متر، وكلاهما في الجانب الأيمن، وترتفع عتبتاهما نحو 1.3 إلى 1.7 متر عن الأرض، وهو ارتفاع مناسب للتحميل اليدوي من سير ناقل (حسب بوينغ). وعند الفتح يستقر كل باب داخل العنبر فوق المدخل، فتبقى فتحة صافية بارتفاع 0.89 متر وعرض 1.22 متر في الباب الأمامي، وبارتفاع 0.84 متر وعرض 1.22 متر في الباب الخلفي (حسب بوينغ).",
+          "لا تحتوي طائرة 737 على نظام حاويات بشكل قياسي، إذ تُرصّ الأمتعة والبضائع يدوياً داخل العنابر التي لا يتجاوز ارتفاعها نحو 1.2 متر. ويترك وجود أبواب الشحن على الجانب الأيمن الجانب الأيسر حراً لصعود الركاب. وتُفتح الأبواب يدوياً، فكل منها باب سدّادي (Plug Door) يدور إلى الداخل والأعلى نحو العنبر بمساعدة آلية موازنة، وتُبقيه أداة تثبيت مفتوحاً (حسب MMEL 52-31)."
+        ]
+      },
+      "location": {
+        "en": "Lower right side of the fuselage",
+        "ar": "الجانب الأيمن السفلي من جسم الطائرة"
+      }
+    },
+    {
+      "id": "apu",
+      "kind": "exterior",
+      "system": "powerplant",
+      "name": {
+        "en": "Auxiliary power unit (APU)",
+        "ar": "وحدة الطاقة المساعدة (APU)"
+      },
+      "short": {
+        "en": "A small gas turbine in the tail cone that supplies electrical power and bleed air.",
+        "ar": "محرك توربيني غازي صغير في مخروط الذيل يوفّر الطاقة الكهربائية والهواء المسحوب."
+      },
+      "details": {
+        "en": [
+          "The 737 MAX uses a Honeywell 131-9 APU (EASA). On the ground it drives a generator and supplies compressed air for air conditioning and engine starting, so ground power, air-start and air-conditioning carts may not be needed (Boeing).",
+          "In flight it is a back-up source of electrical power and bleed air. The MAX added a retractable inlet door for the APU, and its exhaust is the opening at the very end of the tail cone."
+        ],
+        "ar": [
+          "تستخدم 737 ماكس وحدة طاقة مساعدة من طراز Honeywell 131-9 (حسب EASA)، تدير على الأرض مولداً كهربائياً وتوفّر الهواء المضغوط للتكييف ولتشغيل المحركات، فقد لا تحتاج الطائرة إلى معدات الطاقة الأرضية أو عربات هواء التشغيل والتكييف (حسب بوينغ).",
+          "وتعمل أثناء الطيران مصدراً احتياطياً للطاقة الكهربائية والهواء المسحوب. وأضافت 737 ماكس باباً قابلاً للسحب لمدخل هواء الوحدة، أما فتحة عادمها فهي الفتحة في نهاية مخروط الذيل."
+        ]
+      },
+      "location": {
+        "en": "Tail cone",
+        "ar": "مخروط الذيل"
+      }
+    },
+    {
+      "id": "exterior-lights",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Exterior lights",
+        "ar": "الأضواء الخارجية"
+      },
+      "short": {
+        "en": "Beacons, strobes, position, landing, runway turnoff, taxi, wing illumination and logo lights, now LED.",
+        "ar": "أضواء منع الاصطدام والوميض والموقع والهبوط والانعطاف عن المدرج والسير على الأرض وإضاءة الجناح والشعار، وهي اليوم من نوع LED."
+      },
+      "details": {
+        "en": [
+          "Red anti-collision lights on the top and bottom of the fuselage, white strobes on the wingtips and the tail cone, red (left) and green (right) forward position lights in the wingtips and white aft position lights on the wingtip trailing edges make the 737 visible and show its heading. Boeing moved the 737's exterior lighting to light-emitting diodes (LED), which last far longer than incandescent bulbs.",
+          "Fixed landing lights and runway turnoff lights sit behind clear covers in the wing-root leading edges, and the taxi light is on the nose gear strut. Wing illumination lights on the fuselage, ahead of the wings, light the leading edges and engine inlets for ice checks, and logo lights on the tailplane light the fin."
+        ],
+        "ar": [
+          "تجعل أضواء منع الاصطدام الحمراء أعلى جسم الطائرة وأسفله، وأضواء الوميض البيضاء على طرفي الجناحين ومخروط الذيل، وأضواء الموقع الأمامية الحمراء (يساراً) والخضراء (يميناً) في طرفي الجناحين، وأضواء الموقع الخلفية البيضاء على الحافتين الخلفيتين لطرفي الجناحين، طائرةَ 737 مرئية وتُظهر اتجاهها. وقد حوّلت بوينغ الإضاءة الخارجية في 737 إلى الثنائيات الباعثة للضوء (LED) التي تدوم أطول بكثير من المصابيح المتوهجة.",
+          "وتقع أضواء الهبوط الثابتة وأضواء الانعطاف عن المدرج خلف أغطية شفافة في الحافتين الأماميتين لجذري الجناحين، أما ضوء السير على الأرض فعلى ساق عجلة الهبوط الأمامية. وتضيء أضواء إنارة الجناح على جسم الطائرة أمام الجناحين الحوافَّ الأمامية ومداخل المحركين لفحص الجليد، فيما تضيء أضواء الشعار على المثبت الأفقي الزعنفة."
+        ]
+      },
+      "location": {
+        "en": "Wingtips, fuselage top and bottom, wing roots, nose gear, tail cone and tailplane",
+        "ar": "طرفا الجناحين، وأعلى جسم الطائرة وأسفله، وجذرا الجناحين، وعجلة الهبوط الأمامية، ومخروط الذيل، والمثبت الأفقي"
+      }
+    },
+    {
+      "id": "antennas",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Antennas",
+        "ar": "الهوائيات (Antennas)"
+      },
+      "short": {
+        "en": "Blade and flat antennas on the top and bottom of the fuselage for radio, navigation and surveillance.",
+        "ar": "هوائيات شفرية ومسطحة أعلى جسم الطائرة وأسفله للاتصال اللاسلكي والملاحة والمراقبة."
+      },
+      "details": {
+        "en": [
+          "Blade antennas on the crown and belly serve the 737's VHF radios, the ATC transponders and TCAS, DME, the marker beacon and, on the crown, the two GPS receivers that the flight management computers use for RNP approaches. The radio altimeter antennas are flat plates under the aft fuselage.",
+          "The weather radar and the ILS and GLS antennas sit in or behind the radome, the VOR/localizer antenna is on the fin, and HF (where fitted) uses an antenna in the fin as well."
+        ],
+        "ar": [
+          "تخدم الهوائيات الشفرية أعلى جسم الطائرة وأسفله أجهزة VHF في 737، وجهازي المرسل المستجيب ونظام TCAS، ونظام DME، ومستقبل منارات التحديد، وأعلى الجسم جهازي استقبال GPS اللذين تستخدمهما حواسيب إدارة الطيران (FMC) في اقترابات RNP. أما هوائيات مقياس الارتفاع اللاسلكي فألواح مسطحة أسفل مؤخرة الجسم.",
+          "ويقع رادار الطقس وهوائيات ILS وGLS في القبة الأنفية أو خلفها، وهوائي VOR/Localizer على الزعنفة، ويستخدم نظام HF (حيثما رُكّب) هوائياً في الزعنفة أيضاً."
+        ]
+      },
+      "location": {
+        "en": "Top and bottom of the fuselage",
+        "ar": "أعلى جسم الطائرة وأسفله"
+      }
+    },
+    {
+      "id": "air-data-probes",
+      "kind": "exterior",
+      "system": "airframe",
+      "name": {
+        "en": "Air data probes and sensors",
+        "ar": "مجسّات بيانات الهواء (Air Data Probes)"
+      },
+      "short": {
+        "en": "Pitot probes, angle-of-attack sensors and temperature probes on the nose that measure the air around the aircraft.",
+        "ar": "أنابيب بيتو ومستشعرات زاوية الهجوم ومجسّات درجة الحرارة على مقدمة الطائرة، تقيس الهواء المحيط بها."
+      },
+      "details": {
+        "en": [
+          "The captain's pitot probe is on the left of the nose and the first officer's on the right, with an alternate pitot probe on the left, static ports on both sides, an angle-of-attack (AoA) vane on each side and a total air temperature (TAT) probe. Two air data inertial reference units (ADIRUs) turn them into airspeed, altitude and angle of attack. Two more pitot probes, on the sides of the fin, feed the elevator feel system, which makes the control column heavier as speed rises.",
+          "The probes are electrically heated. On the 737 MAX the AoA vanes also feed the Maneuvering Characteristics Augmentation System (MCAS); since the aircraft's return to service in 2020, MCAS compares both vanes and is inhibited if they disagree by more than 5.5°, and it can act only once per high-AoA event."
+        ],
+        "ar": [
+          "يقع أنبوب بيتو الخاص بالقائد على يسار المقدمة وأنبوب مساعد الطيار على يمينها، مع أنبوب بيتو بديل على اليسار، وفتحات للضغط الساكن على الجانبين، وريشة لزاوية الهجوم (AoA) على كل جانب، ومجسّ لدرجة حرارة الهواء الكلية (TAT). وتحوّلها وحدتا المرجع الجوي بالقصور الذاتي (ADIRU) إلى سرعة جوية وارتفاع وزاوية هجوم. ويغذّي أنبوبا بيتو آخران على جانبي الزعنفة نظامَ إحساس الرافعة (Elevator Feel) الذي يجعل عمود التحكم أثقل كلما زادت السرعة.",
+          "وتُسخَّن المجسّات كهربائياً. وفي 737 MAX تغذّي ريشتا زاوية الهجوم أيضاً نظام تعزيز خصائص المناورة (MCAS)، ومنذ عودة الطائرة إلى الخدمة عام 2020 يقارن النظام بين الريشتين ويتوقف إذا اختلفتا بأكثر من 5.5 درجات، ولا يعمل إلا مرة واحدة في كل حالة زاوية هجوم مرتفعة."
+        ]
+      },
+      "location": {
+        "en": "Both sides of the nose, and both sides of the fin (elevator feel)",
+        "ar": "جانبا مقدمة الطائرة، وجانبا الزعنفة (إحساس الرافعة)"
+      }
+    },
+    {
+      "id": "hyd-a-edp",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "System A engine-driven pump",
+        "ar": "مضخة النظام A المُدارة بالمحرك"
+      },
+      "short": {
+        "en": "Pressurises hydraulic system A to 3,000 psi whenever engine 1 turns.",
+        "ar": "تضغط النظام الهيدروليكي A إلى 3,000 رطل/بوصة² كلما دار المحرك رقم 1."
+      },
+      "details": {
+        "en": [
+          "Mounted on the accessory gearbox of engine 1, this pump is the main pressure source for system A. Systems A and B each have one engine-driven pump and one electric pump.",
+          "If the engine catches fire, pulling the engine fire switch closes a shut-off valve in the pump's supply line, so hydraulic fluid cannot feed the fire."
+        ],
+        "ar": [
+          "تُركَّب هذه المضخة على صندوق التروس الملحقة بالمحرك رقم 1، وهي المصدر الرئيسي لضغط النظام A. ولكل من النظامين A وB مضخة مُدارة بالمحرك وأخرى كهربائية.",
+          "إذا اشتعل حريق في المحرك، فإن سحب مفتاح حريق المحرك يُغلق صماماً على خط تغذية المضخة، فلا يصل السائل الهيدروليكي إلى الحريق."
+        ]
+      },
+      "location": {
+        "en": "Engine 1 accessory gearbox",
+        "ar": "صندوق التروس الملحقة بالمحرك رقم 1"
+      }
+    },
+    {
+      "id": "hyd-b-edp",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "System B engine-driven pump",
+        "ar": "مضخة النظام B المُدارة بالمحرك"
+      },
+      "short": {
+        "en": "Pressurises hydraulic system B to 3,000 psi whenever engine 2 turns.",
+        "ar": "تضغط النظام الهيدروليكي B إلى 3,000 رطل/بوصة² كلما دار المحرك رقم 2."
+      },
+      "details": {
+        "en": [
+          "Engine 2 drives this pump, the main pressure source for system B, whose users include the trailing-edge flaps, the slats and Krueger flaps, and the normal brakes. (In ar[0] replace 'القلابات والشرائح' with 'القلابات الخلفية والشرائح'.)",
+          "Its output also backs up system A for the landing gear: if engine 1 fails just after take-off, the landing gear transfer unit lets this pump raise the gear."
+        ],
+        "ar": [
+          "يدير المحرك رقم 2 هذه المضخة، وهي المصدر الرئيسي لضغط النظام B الذي يغذّي، ضمن ما يغذّيه، القلابات والشرائح وقلابات كروغر والمكابح العادية.",
+          "ويدعم إنتاجها النظام A في رفع عجلات الهبوط أيضاً، فإذا تعطل المحرك رقم 1 بعد الإقلاع مباشرة تسمح وحدة نقل عجلات الهبوط لهذه المضخة برفع العجلات."
+        ]
+      },
+      "location": {
+        "en": "Engine 2 accessory gearbox",
+        "ar": "صندوق التروس الملحقة بالمحرك رقم 2"
+      }
+    },
+    {
+      "id": "hyd-a-emdp",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "System A electric pump",
+        "ar": "المضخة الكهربائية للنظام A"
+      },
+      "short": {
+        "en": "An AC electric motor-driven pump that supplements the engine pump.",
+        "ar": "مضخة تُدار بمحرك كهربائي يعمل بالتيار المتردد وتساند المضخة المُدارة بالمحرك."
+      },
+      "details": {
+        "en": [
+          "It adds pressure to system A when demand is high, and pressurises the system on the ground with the engines stopped, for maintenance or before engine start.",
+          "The pilots switch it from the hydraulic panel on the overhead; amber LOW PRESSURE and OVERHEAT lights warn of a weak or overheating pump."
+        ],
+        "ar": [
+          "تضيف ضغطاً إلى النظام A عند ارتفاع الطلب، وتضغط النظام على الأرض والمحركات متوقفة لأعمال الصيانة أو قبل تشغيل المحركات.",
+          "يشغّلها الطياران من اللوحة الهيدروليكية العلوية، وتنبّه أضواء LOW PRESSURE وOVERHEAT الكهرمانية إلى ضعف المضخة أو ارتفاع حرارتها."
+        ]
+      },
+      "location": {
+        "en": "Main landing gear wheel well",
+        "ar": "تجويف عجلات الهبوط الرئيسية"
+      }
+    },
+    {
+      "id": "hyd-b-emdp",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "System B electric pump",
+        "ar": "المضخة الكهربائية للنظام B"
+      },
+      "short": {
+        "en": "An AC electric motor-driven pump that supplements the system B engine pump.",
+        "ar": "مضخة تُدار بمحرك كهربائي يعمل بالتيار المتردد وتساند مضخة النظام B المُدارة بالمحرك."
+      },
+      "details": {
+        "en": [
+          "Like its system A twin, it supports the engine pump in flight when demand is high, and lets ground crews pressurise system B without running the engines, for example to move the flaps during maintenance."
+        ],
+        "ar": [
+          "تدعم، مثل نظيرتها في النظام A، المضخة المُدارة بالمحرك أثناء الطيران عند ارتفاع الطلب، وتتيح للفنيين ضغط النظام B دون تشغيل المحركات، مثلاً لتحريك القلابات أثناء الصيانة."
+        ]
+      },
+      "location": {
+        "en": "Main landing gear wheel well",
+        "ar": "تجويف عجلات الهبوط الرئيسية"
+      }
+    },
+    {
+      "id": "hyd-a-reservoir",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "System A reservoir",
+        "ar": "خزان النظام A"
+      },
+      "short": {
+        "en": "Stores hydraulic fluid for system A.",
+        "ar": "يخزّن السائل الهيدروليكي للنظام A."
+      },
+      "details": {
+        "en": [
+          "Each main system has its own reservoir. They are pressurised with air from the pneumatic system so that the pumps are always fed and never cavitate.",
+          "Quantity is shown in the flight deck and on gauges in the main wheel well, where technicians top the reservoirs up through a central fill system."
+        ],
+        "ar": [
+          "لكل نظام رئيسي خزانه الخاص، وتُضغط الخزانات بهواء من النظام الهوائي حتى تحصل المضخات على السائل دائماً دون تكهّف.",
+          "تظهر الكمية في قمرة القيادة وعلى مقاييس في تجويف العجلات الرئيسية، حيث يملأ الفنيون الخزانات عبر نظام تعبئة مركزي."
+        ]
+      },
+      "location": {
+        "en": "Main landing gear wheel well",
+        "ar": "تجويف عجلات الهبوط الرئيسية"
+      }
+    },
+    {
+      "id": "hyd-b-reservoir",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "System B reservoir",
+        "ar": "خزان النظام B"
+      },
+      "short": {
+        "en": "Stores hydraulic fluid for system B and tops up the standby system.",
+        "ar": "يخزّن السائل الهيدروليكي للنظام B ويعيد تعبئة النظام الاحتياطي."
+      },
+      "details": {
+        "en": [
+          "The standby system's small reservoir is connected to the system B reservoir and is kept full from it.",
+          "System B pumps supply the trailing-edge flaps, the leading-edge devices, the normal brakes, the yaw damper and the right of the two elevator power control units, among others."
+        ],
+        "ar": [
+          "يتصل الخزان الصغير للنظام الاحتياطي بخزان النظام B ويبقى ممتلئاً منه.",
+          "تغذّي مضخات النظام B، ضمن ما تغذّيه، القلابات الخلفية وأجهزة الحافة الأمامية والمكابح العادية ومخمّد الانعراج والوحدة اليمنى من وحدتَي التحكم بالقدرة للروافع."
+        ]
+      },
+      "location": {
+        "en": "Main landing gear wheel well",
+        "ar": "تجويف عجلات الهبوط الرئيسية"
+      }
+    },
+    {
+      "id": "hyd-standby",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Standby hydraulic system",
+        "ar": "النظام الهيدروليكي الاحتياطي"
+      },
+      "short": {
+        "en": "A small third system with one electric pump that backs up systems A and B.",
+        "ar": "نظام ثالث صغير بمضخة كهربائية واحدة يدعم النظامين A وB."
+      },
+      "details": {
+        "en": [
+          "It has its own reservoir and a single electric motor-driven pump. It starts automatically in some failure cases, or the pilots select it from the flight deck.",
+          "It powers the standby rudder unit, both thrust reversers and the extension of the leading-edge devices. It is not a full third system: it cannot drive the ailerons, elevators or landing gear."
+        ],
+        "ar": [
+          "له خزانه الخاص ومضخة واحدة تُدار بمحرك كهربائي، ويعمل تلقائياً في بعض حالات الأعطال أو يختاره الطياران من قمرة القيادة.",
+          "يغذّي وحدة الدفة الاحتياطية وعاكسَي الدفع ومدّ أجهزة الحافة الأمامية، وليس نظاماً ثالثاً كاملاً، فلا يستطيع تحريك الجنيحات أو الروافع أو عجلات الهبوط."
+        ]
+      },
+      "location": {
+        "en": "Main landing gear wheel well",
+        "ar": "تجويف عجلات الهبوط الرئيسية"
+      }
+    },
+    {
+      "id": "hyd-ptu",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Power transfer unit (PTU)",
+        "ar": "وحدة نقل القدرة (PTU)"
+      },
+      "short": {
+        "en": "Lets system A power system B's leading-edge devices if system B's engine pump fails.",
+        "ar": "تسمح للنظام A بتشغيل أجهزة الحافة الأمامية التابعة للنظام B إذا تعطلت مضخة النظام B المُدارة بالمحرك."
+      },
+      "details": {
+        "en": [
+          "The PTU is a hydraulic motor driven by system A pressure, coupled to a pump that pressurises system B fluid. It transfers power, not fluid, so the two systems never mix.",
+          "It runs automatically in flight when the system B engine-driven pump loses pressure with the flaps extended, so the slats, Krueger flaps and autoslats keep moving at their normal rate."
+        ],
+        "ar": [
+          "تتكون الوحدة من محرك هيدروليكي يدور بضغط النظام A، مقترن بمضخة تضغط سائل النظام B، فهي تنقل القدرة لا السائل، ولا يختلط النظامان أبداً.",
+          "تعمل تلقائياً أثناء الطيران إذا فقدت مضخة النظام B المُدارة بالمحرك ضغطها والقلابات ممدودة، فتواصل الشرائح وقلابات كروغر ووظيفة الشرائح التلقائية الحركة بالسرعة المعتادة."
+        ]
+      },
+      "location": {
+        "en": "Main landing gear wheel well",
+        "ar": "تجويف عجلات الهبوط الرئيسية"
+      }
+    },
+    {
+      "id": "hyd-lgtu",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Landing gear transfer unit",
+        "ar": "وحدة نقل عجلات الهبوط (Landing Gear Transfer Unit)"
+      },
+      "short": {
+        "en": "Lets system B raise the landing gear if engine 1 fails during take-off.",
+        "ar": "تسمح للنظام B برفع عجلات الهبوط إذا تعطل المحرك رقم 1 أثناء الإقلاع."
+      },
+      "details": {
+        "en": [
+          "The landing gear normally retracts on system A, whose engine-driven pump is on engine 1. If engine 1 fails just after lift-off, the transfer unit supplies the volume of fluid needed from system B's engine-driven pump instead.",
+          "It works automatically when the aircraft is airborne, engine 1 has spooled down, the gear lever is up and a main gear is not yet up and locked."
+        ],
+        "ar": [
+          "تُرفع عجلات الهبوط عادةً بالنظام A الذي تقع مضخته المُدارة بالمحرك على المحرك رقم 1، فإذا تعطل هذا المحرك بعد الإقلاع مباشرة وفّرت وحدة النقل كمية السائل اللازمة من مضخة النظام B المُدارة بالمحرك بدلاً منه.",
+          "تعمل تلقائياً عندما تكون الطائرة في الجو وقد انخفضت سرعة المحرك رقم 1 وذراع العجلات في وضع الرفع وإحدى العجلات الرئيسية لم تُرفع وتُقفل بعد."
+        ]
+      },
+      "location": {
+        "en": "Main landing gear wheel well",
+        "ar": "تجويف عجلات الهبوط الرئيسية"
+      }
+    },
+    {
+      "id": "hyd-mlg-actuators",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Main gear retraction actuators",
+        "ar": "مشغّلات طيّ عجلات الهبوط الرئيسية"
+      },
+      "short": {
+        "en": "Hydraulic jacks that swing the main gear legs into the wheel wells.",
+        "ar": "رافعات هيدروليكية تطوي ساقَي العجلات الرئيسية داخل تجاويفها."
+      },
+      "details": {
+        "en": [
+          "Using system A pressure, the actuators fold the legs inboard into the belly, where uplocks hold them. With no doors over the wheels, the tyres become part of the belly surface.",
+          "If hydraulic power is lost, the manual extension handles in the flight deck release the uplocks; the gear falls under its own weight and the airflow, and locks down."
+        ],
+        "ar": [
+          "تطوي المشغّلات الساقين نحو الداخل في بطن الطائرة باستخدام ضغط النظام A، حيث تثبّتها أقفال علوية، ولعدم وجود أبواب فوق العجلات تصبح الإطارات جزءاً من سطح البطن.",
+          "عند فقدان القدرة الهيدروليكية تحرر مقابض الإنزال اليدوي في قمرة القيادة الأقفال العلوية، فتنزل العجلات بثقلها ومع تيار الهواء ثم تُقفل في وضع الإنزال."
+        ]
+      },
+      "location": {
+        "en": "Main landing gear wells",
+        "ar": "تجاويف عجلات الهبوط الرئيسية"
+      }
+    },
+    {
+      "id": "hyd-nose-steering",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Nose wheel steering actuators",
+        "ar": "مشغّلات توجيه العجلة الأمامية"
+      },
+      "short": {
+        "en": "Turn the nose wheels up to 78 degrees either side for taxiing.",
+        "ar": "تدير العجلات الأمامية حتى 78 درجة في كل اتجاه أثناء السير على الأرض."
+      },
+      "details": {
+        "en": [
+          "A tiller in the flight deck commands steering of up to 78 degrees (Boeing); the rudder pedals add a few degrees for the take-off and landing roll. Hydraulic system A powers it, with system B as the alternate source.",
+          "Before pushback, a lockout pin on the nose gear disconnects the steering so that the tug can turn the wheels freely."
+        ],
+        "ar": [
+          "يتحكم مقبض توجيه (Tiller) في قمرة القيادة بالتوجيه حتى 78 درجة (حسب بوينغ)، وتضيف دواسات الدفة بضع درجات أثناء الإقلاع والهبوط. ويعمل التوجيه بالنظام الهيدروليكي A، والنظام B مصدر بديل.",
+          "وقبل دفع الطائرة للخلف يُركَّب مسمار قفل على عجلات الهبوط الأمامية يفصل التوجيه، حتى تتمكن الجرارة من تدوير العجلات بحرية."
+        ]
+      },
+      "location": {
+        "en": "Nose landing gear",
+        "ar": "عجلات الهبوط الأمامية"
+      }
+    },
+    {
+      "id": "hyd-aileron-pcus",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Aileron power control units",
+        "ar": "وحدتا التحكم بالقدرة للجنيحات"
+      },
+      "short": {
+        "en": "Two hydraulic units, one per system, that drive the ailerons through cables.",
+        "ar": "وحدتان هيدروليكيتان، واحدة لكل نظام، تحرّكان الجنيحين عبر الكابلات."
+      },
+      "details": {
+        "en": [
+          "Cables from the control wheels reach the two aileron PCUs; one is powered by system A and one by system B, and either alone can move the ailerons. The autopilot also moves the ailerons through them.",
+          "With no hydraulic pressure, the ailerons revert to manual control through the same cables, with balance tabs reducing the pilot's effort."
+        ],
+        "ar": [
+          "تصل الكابلات من عجلتَي التحكم إلى وحدتَي التحكم بالقدرة للجنيحين، تعمل إحداهما بالنظام A والأخرى بالنظام B، وتكفي أي منهما لتحريك الجنيحين، ويحرّك الطيار الآلي الجنيحين عبرهما أيضاً.",
+          "وعند غياب الضغط الهيدروليكي يتحول التحكم في الجنيحين إلى التحكم اليدوي عبر الكابلات نفسها، مع ألسنة موازنة تقلل جهد الطيار."
+        ]
+      },
+      "location": {
+        "en": "Centre fuselage, near the main gear wells",
+        "ar": "وسط جسم الطائرة، قرب تجاويف العجلات الرئيسية"
+      }
+    },
+    {
+      "id": "hyd-elevator-pcus",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Elevator power control units",
+        "ar": "وحدتا التحكم بالقدرة للروافع"
+      },
+      "short": {
+        "en": "Two units in the tail: the left on system A, the right on system B.",
+        "ar": "وحدتان في الذيل: اليسرى على النظام A واليمنى على النظام B."
+      },
+      "details": {
+        "en": [
+          "The elevator feel computer, using hydraulic pressure from whichever of systems A and B is higher, produces a feel pressure that rises with airspeed (from the two pitot probes on the fin) and with stabilizer position; the elevator feel and centring unit turns it into force on the control columns.",
+          "The elevator feel and centring unit, supplied by whichever of systems A and B has the higher pressure, gives the pilots artificial feel that grows with airspeed."
+        ],
+        "ar": [
+          "ويستخدم حاسوب الإحساس بالروافع (Elevator Feel Computer) الضغط الهيدروليكي من النظام الأعلى ضغطاً بين A وB، فيولّد ضغط إحساس يزداد مع السرعة الجوية (من مجسّي بيتو على الزعنفة) ومع وضع المثبت الأفقي، ثم تحوّله وحدة الإحساس والتوسيط إلى قوة على أعمدة التحكم.",
+          "وتمنح وحدة الإحساس والتوسيط للروافع، التي تتغذى من النظام الأعلى ضغطاً بين A وB، الطيارين إحساساً اصطناعياً يزداد مع السرعة."
+        ]
+      },
+      "location": {
+        "en": "Tail cone, behind the stabiliser rear spar",
+        "ar": "مخروط الذيل، خلف العارضة الخلفية للمثبت الأفقي"
+      }
+    },
+    {
+      "id": "hyd-rudder-pcus",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Rudder power control units",
+        "ar": "وحدتا التحكم بالقدرة للدفة"
+      },
+      "short": {
+        "en": "The main rudder unit on systems A and B, and the standby rudder unit.",
+        "ar": "الوحدة الرئيسية للدفة على النظامين A وB، والوحدة الاحتياطية."
+      },
+      "details": {
+        "en": [
+          "The main PCU is powered by both systems A and B and is driven through two independent input rods. The standby PCU is a separate actuator on the standby hydraulic system that can move the rudder on its own.",
+          "The yaw dampers act through the main PCU, or through the standby PCU when only standby hydraulics remain. A STBY RUD ON light tells the crew when the standby unit is pressurised."
+        ],
+        "ar": [
+          "تعمل الوحدة الرئيسية بالنظامين A وB معاً، وتتلقى الحركة عبر ذراعَي إدخال مستقلين، أما الوحدة الاحتياطية فمشغّل مستقل على النظام الهيدروليكي الاحتياطي يستطيع تحريك الدفة وحده.",
+          "تعمل مخمّدات الانعراج عبر الوحدة الرئيسية، أو عبر الوحدة الاحتياطية عند بقاء النظام الاحتياطي وحده، ويخبر ضوء STBY RUD ON الطاقم بأن الوحدة الاحتياطية مضغوطة."
+        ]
+      },
+      "location": {
+        "en": "Base of the fin, ahead of the rudder",
+        "ar": "قاعدة الزعنفة، أمام الدفة"
+      }
+    },
+    {
+      "id": "hyd-spoiler-actuators",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Spoiler actuators",
+        "ar": "مشغّلات مُفسدات الرفع"
+      },
+      "short": {
+        "en": "One hydraulic actuator under each spoiler panel.",
+        "ar": "مشغّل هيدروليكي واحد أسفل كل لوح من ألواح مُفسدات الرفع."
+      },
+      "details": {
+        "en": [
+          "Each panel is raised by its own actuator, supplied by system A or system B, so losing one system still leaves panels working on both wings.",
+          "On the 737 MAX the flight-spoiler actuators are commanded electrically by the spoiler control electronics (fly-by-wire), while the force still comes from hydraulic pressure."
+        ],
+        "ar": [
+          "يُرفع كل لوح بمشغّله الخاص الذي يتغذى من النظام A أو B، فيبقى بعض الألواح عاملاً على الجناحين إذا فُقد نظام واحد.",
+          "وفي 737 ماكس تتلقى مشغّلات مُفسدات الطيران أوامرها كهربائياً من إلكترونيات التحكم في المُفسدات (Fly-by-Wire)، بينما تبقى القوة المحرّكة من الضغط الهيدروليكي."
+        ]
+      },
+      "location": {
+        "en": "Under the spoiler panels",
+        "ar": "أسفل ألواح مُفسدات الرفع"
+      }
+    },
+    {
+      "id": "hyd-a-lines",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "System A lines",
+        "ar": "خطوط النظام A"
+      },
+      "short": {
+        "en": "Pipes carrying system A fluid from engine 1 to the controls, gear and tail.",
+        "ar": "أنابيب تنقل سائل النظام A من المحرك رقم 1 إلى أسطح التحكم والعجلات والذيل."
+      },
+      "details": {
+        "en": [
+          "Pressure lines run from the engine-driven pump through the engine strut and wing to the wheel well and on to the users; return lines bring the fluid back to the reservoir. Normal pressure is 3,000 psi.",
+          "System A's main users include the ailerons, elevators, rudder, spoilers, the engine 1 thrust reverser, the alternate brakes, landing gear retraction, normal nose wheel steering, autopilot A and the power transfer unit."
+        ],
+        "ar": [
+          "تمتد خطوط الضغط من المضخة المُدارة بالمحرك عبر حامل المحرك والجناح إلى تجويف العجلات ثم إلى الأجهزة المستخدمة، وتعيد خطوط الرجوع السائل إلى الخزان، ويبلغ الضغط العادي 3,000 رطل/بوصة².",
+          "من أهم مستخدمي النظام A الجنيحات والروافع والدفة ومُفسدات الرفع، وعاكس دفع المحرك 1، والمكابح البديلة، وطيّ عجلات الهبوط، والتوجيه العادي للعجلة الأمامية، والطيار الآلي A، ووحدة نقل القدرة."
+        ]
+      }
+    },
+    {
+      "id": "hyd-b-lines",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "System B lines",
+        "ar": "خطوط النظام B"
+      },
+      "short": {
+        "en": "Pipes carrying system B fluid from engine 2.",
+        "ar": "أنابيب تنقل سائل النظام B من المحرك رقم 2."
+      },
+      "details": {
+        "en": [
+          "System B feeds the trailing-edge flaps, slats and Krueger flaps and the autoslats, the normal brakes, the engine 2 thrust reverser, the yaw damper, autopilot B, alternate nose wheel steering and the landing gear transfer unit, as well as the ailerons, elevators, rudder and spoilers.",
+          "Sharing the flight controls between A and B means that a single hydraulic failure never removes control in any axis."
+        ],
+        "ar": [
+          "يغذّي النظام B القلابات الخلفية والشرائح وقلابات كروغر والشرائح التلقائية، والمكابح العادية، وعاكس دفع المحرك 2، ومخمّد الانعراج، والطيار الآلي B، والتوجيه البديل للعجلة الأمامية، ووحدة نقل عجلات الهبوط، إضافة إلى الجنيحات والروافع والدفة ومُفسدات الرفع.",
+          "وتوزيع أسطح التحكم بين النظامين A وB يعني أن تعطل نظام هيدروليكي واحد لا يؤدي أبداً إلى فقدان التحكم في أي محور."
+        ]
+      }
+    },
+    {
+      "id": "hyd-standby-lines",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Standby system lines",
+        "ar": "خطوط النظام الاحتياطي"
+      },
+      "short": {
+        "en": "Lines from the standby pump to the standby rudder unit, reversers and leading edge.",
+        "ar": "خطوط من المضخة الاحتياطية إلى وحدة الدفة الاحتياطية وعاكسَي الدفع والحافة الأمامية."
+      },
+      "details": {
+        "en": [
+          "They run the length of the aircraft to the standby rudder actuator in the fin, and out to both engines for the thrust reversers.",
+          "The standby system can drive the leading-edge devices only to full extension; it cannot retract them."
+        ],
+        "ar": [
+          "تمتد على طول الطائرة إلى مشغّل الدفة الاحتياطي في الزعنفة، وإلى المحركين لتشغيل عاكسَي الدفع.",
+          "ولا يستطيع النظام الاحتياطي إلا مدّ أجهزة الحافة الأمامية حتى الامتداد الكامل، ولا يمكنه إعادتها."
+        ]
+      }
+    },
+    {
+      "id": "fuel-main-tanks",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Main tanks 1 and 2",
+        "ar": "الخزانان الرئيسيان 1 و2"
+      },
+      "short": {
+        "en": "Integral wing tanks of 4,819 litres each.",
+        "ar": "خزانان مدمجان في الجناحين، سعة كل منهما 4,819 لتراً."
+      },
+      "details": {
+        "en": [
+          "Main tank 1 is in the left wing and main tank 2 in the right; EASA gives each a capacity of 4,819 litres (1,273 US gallons). With the centre tank, the aircraft carries 25,817 litres, about 20.7 tonnes at Boeing's standard density.",
+          "Wing fuel is used last: its weight counters the lift and relieves the bending load on the wings. Each main tank has a forward and an aft boost pump."
+        ],
+        "ar": [
+          "يقع الخزان الرئيسي 1 في الجناح الأيسر والخزان 2 في الأيمن، ويتسع كل منهما لـ 4,819 لتراً (1,273 غالوناً أمريكياً) (حسب EASA). ومع الخزان المركزي تحمل الطائرة 25,817 لتراً، أي نحو 20.7 طناً بالكثافة القياسية لدى بوينغ.",
+          "يُستهلك وقود الأجنحة أخيراً، لأن وزنه يعاكس قوة الرفع ويخفف إجهاد الانحناء على الجناحين، ولكل خزان رئيسي مضخة تعزيز أمامية وأخرى خلفية."
+        ]
+      },
+      "location": {
+        "en": "Inside each wing box",
+        "ar": "داخل صندوق كل جناح"
+      }
+    },
+    {
+      "id": "fuel-center-tank",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Centre tank",
+        "ar": "الخزان المركزي"
+      },
+      "short": {
+        "en": "The largest tank, 16,179 litres, in the wing centre section.",
+        "ar": "أكبر الخزانات بسعة 16,179 لتراً، في القسم المركزي من الجناح."
+      },
+      "details": {
+        "en": [
+          "The centre tank holds 16,179 litres (4,274 US gallons), more than both main tanks together (EASA). It sits in the wing centre section under the cabin floor.",
+          "Its fuel is used first: its two pumps deliver a higher pressure than the main tank pumps, so the engines draw centre-tank fuel whenever those pumps are on and the tank has fuel. The centre tank is also inerted: a nitrogen generation system below it passes bleed air through an air separation module and feeds nitrogen-enriched air into the space above the fuel, so that vapour warmed by the air-conditioning packs beneath the tank cannot ignite (EASA, Boeing MMEL)."
+        ],
+        "ar": [
+          "يتسع الخزان المركزي لـ 16,179 لتراً (4,274 غالوناً أمريكياً)، أي أكثر من الخزانين الرئيسيين معاً (حسب EASA)، ويقع في القسم المركزي من الجناح أسفل أرضية المقصورة.",
+          "يُستهلك وقوده أولاً، لأن مضختيه تعطيان ضغطاً أعلى من مضخات الخزانين الرئيسيين، فتسحب المحركات منه ما دامت مضختاه تعملان وفيه وقود. كما يُخمَّد الخزان المركزي بالنيتروجين: إذ يمرّر نظام توليد النيتروجين (Nitrogen Generation System) الواقع أسفله الهواءَ المسحوب عبر وحدة لفصل الهواء، ثم يضخ هواءً غنياً بالنيتروجين في الفراغ فوق الوقود، فلا تشتعل الأبخرة التي تدفئها وحدات التكييف الواقعة تحت الخزان (حسب EASA وقائمة MMEL من بوينغ)."
+        ]
+      },
+      "location": {
+        "en": "Wing centre section, under the cabin floor",
+        "ar": "القسم المركزي من الجناح، أسفل أرضية المقصورة"
+      }
+    },
+    {
+      "id": "fuel-surge-tanks",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Surge tanks",
+        "ar": "خزانا الفائض (Surge Tanks)"
+      },
+      "short": {
+        "en": "Small tanks near each wingtip that vent the fuel system and catch overflow.",
+        "ar": "خزانان صغيران قرب طرفي الجناحين لتهوية نظام الوقود واستقبال الفائض."
+      },
+      "details": {
+        "en": [
+          "The vent system connects every tank to a surge tank near each wingtip, which opens to the outside through a vent on the lower surface. This keeps the tanks near outside air pressure as the aircraft climbs and descends.",
+          "Fuel that overflows into a surge tank, for example during refuelling, drains back into the main tank."
+        ],
+        "ar": [
+          "يصل نظام التهوية كل خزان بخزان فائض قرب طرف كل جناح، ينفتح على الخارج عبر فتحة على السطح السفلي، فيبقى ضغط الخزانات قريباً من ضغط الهواء الخارجي أثناء الصعود والهبوط.",
+          "والوقود الذي يفيض إلى خزان الفائض، أثناء التزود بالوقود مثلاً، يعود إلى الخزان الرئيسي."
+        ]
+      },
+      "location": {
+        "en": "Near each wingtip",
+        "ar": "قرب طرف كل جناح"
+      }
+    },
+    {
+      "id": "fuel-vents",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Fuel vents",
+        "ar": "فتحات تهوية الوقود"
+      },
+      "short": {
+        "en": "The vent openings under the wingtips.",
+        "ar": "فتحات التهوية أسفل طرفي الجناحين."
+      },
+      "details": {
+        "en": [
+          "Boeing places them on the underside of both wings, 23.0 m (75 ft 4 in) aft of the nose and 14.7 m either side of the centreline. Ground crews check them for blockage on the walk-round."
+        ],
+        "ar": [
+          "تضعها بوينغ على السطح السفلي للجناحين، على بُعد 23.0 متر (75 قدماً و4 بوصات) من مقدمة الطائرة و14.7 متر على جانبي المحور، ويتأكد الفنيون من عدم انسدادها أثناء الفحص الخارجي."
+        ]
+      },
+      "location": {
+        "en": "Underside of each wing, near the tip",
+        "ar": "السطح السفلي لكل جناح، قرب الطرف"
+      }
+    },
+    {
+      "id": "fuel-ngs",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Nitrogen generation system (NGS)",
+        "ar": "نظام توليد النيتروجين (NGS)"
+      },
+      "short": {
+        "en": "Fills the space above the fuel in the centre tank with nitrogen-enriched air so that the vapour cannot ignite.",
+        "ar": "يملأ الفراغ فوق الوقود في الخزان المركزي بهواء غني بالنيتروجين حتى لا تشتعل الأبخرة فيه."
+      },
+      "details": {
+        "en": [
+          "The NGS is the 737 MAX's fuel tank flammability reduction system. It takes bleed air from the pneumatic system, filters it and passes it through an air separation module (ASM) that removes much of the oxygen. The nitrogen-enriched air goes to the centre tank, the tank most exposed to heat from the air-conditioning packs below it, while the oxygen-rich air is dumped overboard.",
+          "EASA's type certificate requires the system to stay installed and working; it may be inoperative for dispatch only under the MMEL. An oxygen sensor checks the quality of the nitrogen-enriched air, and since 2023 the FAA has required it to be replaced, or tested and replaced if necessary, at set intervals (AD 2023-05-06)."
+        ],
+        "ar": [
+          "نظام توليد النيتروجين هو نظام خفض قابلية الاشتعال في خزانات الوقود على 737 ماكس، إذ يأخذ الهواء المسحوب من النظام الهوائي فيرشّحه ثم يمرّره عبر وحدة فصل الهواء (Air Separation Module) التي تنزع جزءاً كبيراً من الأكسجين. ويذهب الهواء الغني بالنيتروجين إلى الخزان المركزي، وهو الخزان الأكثر تعرضاً لحرارة وحدات التكييف الواقعة أسفله، بينما يُطرد الهواء الغني بالأكسجين إلى الخارج.",
+          "تشترط شهادة الطراز الصادرة عن EASA أن يبقى النظام مركّباً وعاملاً، ولا يجوز الإقلاع مع تعطله إلا وفق قائمة MMEL. ويراقب مجسّ أكسجين جودة الهواء الغني بالنيتروجين، وتُلزم FAA منذ عام 2023 باستبداله، أو اختباره ثم استبداله عند الحاجة، على فترات محددة (التوجيه AD 2023-05-06)."
+        ]
+      },
+      "location": {
+        "en": "Wing-to-body fairing, below the centre tank",
+        "ar": "غطاء الوصل بين الجناح والجسم، أسفل الخزان المركزي"
+      }
+    },
+    {
+      "id": "fuel-main-pumps",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Main tank boost pumps",
+        "ar": "مضخات التعزيز في الخزانين الرئيسيين"
+      },
+      "short": {
+        "en": "Four AC pumps, a forward and an aft one in each main tank, that feed the engines.",
+        "ar": "أربع مضخات تعمل بالتيار المتردد، أمامية وخلفية في كل خزان رئيسي، تغذّي المحركات."
+      },
+      "details": {
+        "en": [
+          "Either pump of a tank can supply its engine at take-off power. The pilots control them with the FWD and AFT switches on the overhead fuel panel.",
+          "If both pumps in a tank fail, the engine can still draw fuel by suction through a bypass, although at high altitude this may not be enough."
+        ],
+        "ar": [
+          "تستطيع أي من مضختَي الخزان تزويد محركه بالوقود بقدرة الإقلاع، ويتحكم فيها الطياران بمفاتيح FWD وAFT على لوحة الوقود العلوية.",
+          "وإذا تعطلت جميع مضخات الخزان يستطيع المحرك سحب الوقود بالشفط عبر ممر جانبي، وإن كان ذلك قد لا يكفي على الارتفاعات العالية."
+        ]
+      },
+      "location": {
+        "en": "Inboard end of each main tank",
+        "ar": "الطرف الداخلي لكل خزان رئيسي"
+      }
+    },
+    {
+      "id": "fuel-center-pumps",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Centre tank boost pumps",
+        "ar": "مضختا التعزيز في الخزان المركزي"
+      },
+      "short": {
+        "en": "Two higher-pressure pumps that empty the centre tank first.",
+        "ar": "مضختان بضغط أعلى تُفرغان الخزان المركزي أولاً."
+      },
+      "details": {
+        "en": [
+          "The left and right centre pumps push fuel into the left and right engine feed manifolds. Because they deliver more pressure than the main tank pumps, centre fuel is used first while they run.",
+          "Running them dry would be a fire risk, so they are switched off when the tank is empty, and the 737 MAX also has an automatic shut-off system for them."
+        ],
+        "ar": [
+          "تدفع المضختان اليسرى واليمنى الوقود إلى مجمّعَي تغذية المحركين، ولأنهما تعطيان ضغطاً أعلى من مضخات الخزانين الرئيسيين يُستهلك الوقود المركزي أولاً ما دامتا تعملان.",
+          "وتشغيلهما دون وقود قد يسبب خطر حريق، لذلك تُطفآن عند فراغ الخزان، وتحتوي 737 ماكس أيضاً على نظام إيقاف تلقائي لهما."
+        ]
+      },
+      "location": {
+        "en": "Centre tank",
+        "ar": "الخزان المركزي"
+      }
+    },
+    {
+      "id": "fuel-crossfeed-valve",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Crossfeed valve",
+        "ar": "صمام التغذية المتقاطعة"
+      },
+      "short": {
+        "en": "Connects the left and right engine feed manifolds.",
+        "ar": "يصل بين مجمّعَي تغذية المحركين الأيسر والأيمن."
+      },
+      "details": {
+        "en": [
+          "Normally closed, it is opened to feed both engines from one side, for example to correct a fuel imbalance or after a pump failure.",
+          "It must be closed for take-off and landing; a VALVE OPEN light on the fuel panel shows its position."
+        ],
+        "ar": [
+          "يكون مغلقاً عادةً، ويُفتح لتغذية المحركين من جانب واحد، مثلاً لتصحيح عدم توازن الوقود أو بعد تعطل مضخة.",
+          "ويجب أن يكون مغلقاً عند الإقلاع والهبوط، ويبيّن ضوء VALVE OPEN على لوحة الوقود وضعه."
+        ]
+      },
+      "location": {
+        "en": "Centre fuselage, in the engine feed manifold",
+        "ar": "وسط جسم الطائرة، في مجمّع تغذية المحركات"
+      }
+    },
+    {
+      "id": "fuel-spar-valves",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Engine fuel shut-off (spar) valves",
+        "ar": "صمامات قطع الوقود عن المحركين (صمامات العارضة)"
+      },
+      "short": {
+        "en": "Valves at the wing front spar that cut the fuel to each engine.",
+        "ar": "صمامات عند العارضة الأمامية للجناح تقطع الوقود عن كل محرك."
+      },
+      "details": {
+        "en": [
+          "Each engine has a spar valve where its feed line leaves the wing, and a second fuel valve on the engine. Both close when the start lever is moved to CUTOFF or the engine fire switch is pulled.",
+          "SPAR VALVE CLOSED and ENG VALVE CLOSED lights on the overhead fuel panel show their position. On the MAX these valves have their own battery and charger (MMEL 28-22-07)."
+        ],
+        "ar": [
+          "لكل محرك صمام عارضة (Spar Valve) حيث يغادر خط التغذية الجناح، وصمام وقود ثانٍ على المحرك نفسه، ويُغلقان عند نقل ذراع التشغيل إلى CUTOFF أو سحب مفتاح حريق المحرك.",
+          "وتبيّن أضواء SPAR VALVE CLOSED وENG VALVE CLOSED على لوحة الوقود العلوية وضعهما. وفي 737 ماكس لهذه الصمامات بطارية وشاحن خاصان بها (حسب MMEL 28-22-07)."
+        ]
+      },
+      "location": {
+        "en": "Wing front spar, at each engine strut",
+        "ar": "العارضة الأمامية للجناح، عند حامل كل محرك"
+      }
+    },
+    {
+      "id": "fuel-scavenge-pump",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Centre tank scavenge pump",
+        "ar": "مضخة الكسح في الخزان المركزي"
+      },
+      "short": {
+        "en": "A jet pump that recovers the last fuel in the centre tank.",
+        "ar": "مضخة نفّاثة تستعيد آخر كمية من وقود الخزان المركزي."
+      },
+      "details": {
+        "en": [
+          "When the centre-tank boost pumps can no longer pick up fuel, a jet pump of the fuel scavenge system moves the remaining centre-tank fuel into a main tank, so it is used rather than carried as dead weight."
+        ],
+        "ar": [
+          "عندما تعجز مضختا التعزيز عن سحب ما تبقى من وقود الخزان المركزي، تنقل مضخة نفّاثة تابعة لنظام الكسح (Scavenge) هذا الوقود إلى خزان رئيسي، فيُستهلك بدلاً من حمله وزناً لا فائدة منه."
+        ]
+      },
+      "location": {
+        "en": "Centre tank",
+        "ar": "الخزان المركزي"
+      }
+    },
+    {
+      "id": "fuel-refuel-station",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Pressure refuelling station",
+        "ar": "محطة التزود بالوقود بالضغط"
+      },
+      "short": {
+        "en": "The underwing refuelling connector and control panel on the right wing.",
+        "ar": "وصلة التزود بالوقود أسفل الجناح الأيمن ولوحة التحكم فيها."
+      },
+      "details": {
+        "en": [
+          "From the fuelling panel beside it the operator opens each tank's refuel valve and monitors the quantities until the planned load is reached. The two main tanks can also be filled by gravity through an overwing filler port on each wing, but the centre tank can be filled only under pressure.",
+          "From the fuelling panel beside it the operator opens each tank's refuel valve and monitors the quantities until the planned load is reached. The tanks can also be filled by gravity through overwing filler caps."
+        ],
+        "ar": [
+          "ومن لوحة التزود المجاورة يفتح المشغّل صمام تعبئة كل خزان ويراقب الكميات حتى بلوغ الحمولة المخطط لها، ويمكن أيضاً ملء الخزانين الرئيسيين بالجاذبية عبر فتحة تعبئة فوق كل جناح، أما الخزان المركزي فلا يُملأ إلا بالضغط.",
+          "ومن لوحة التزود المجاورة يفتح المشغّل صمام تعبئة كل خزان ويراقب الكميات حتى بلوغ الحمولة المخطط لها، ويمكن أيضاً ملء الخزانات بالجاذبية عبر أغطية تعبئة فوق الجناح."
+        ]
+      },
+      "location": {
+        "en": "Under the right wing",
+        "ar": "أسفل الجناح الأيمن"
+      }
+    },
+    {
+      "id": "fuel-engine-feed",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Engine feed lines",
+        "ar": "خطوط تغذية المحركين"
+      },
+      "short": {
+        "en": "Lines from the boost pumps through the spar valves to each engine.",
+        "ar": "خطوط تمتد من مضخات التعزيز عبر صمامات العارضة إلى كل محرك."
+      },
+      "details": {
+        "en": [
+          "Each main tank feeds its own engine through a manifold along the front spar; the centre tank pumps feed into the same manifolds.",
+          "On the engine, a gearbox-driven fuel pump raises the pressure further, and the fuel cools the engine oil in a heat exchanger on its way to the metering unit controlled by the FADEC."
+        ],
+        "ar": [
+          "يغذّي كل خزان رئيسي محركه عبر مجمّع يمتد على طول العارضة الأمامية، وتضخ مضختا الخزان المركزي في المجمّعين نفسيهما.",
+          "وعلى المحرك ترفع مضخة وقود مُدارة بصندوق التروس الضغط أكثر، ويبرّد الوقود زيت المحرك في مبادل حراري في طريقه إلى وحدة القياس التي يتحكم فيها نظام FADEC."
+        ]
+      }
+    },
+    {
+      "id": "fuel-apu-feed",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "APU fuel line",
+        "ar": "خط وقود وحدة APU"
+      },
+      "short": {
+        "en": "Carries fuel from the feed manifold to the APU in the tail.",
+        "ar": "ينقل الوقود من مجمّع التغذية إلى وحدة APU في الذيل."
+      },
+      "details": {
+        "en": [
+          "The line runs aft under the cabin floor to the tail cone. When no AC boost pump is running, a DC fuel boost pump, on aircraft fitted with one, feeds the APU; otherwise the APU's own fuel pump draws the fuel by suction.",
+          "A shut-off valve closes the line when the APU is shut down or its fire switch is pulled."
+        ],
+        "ar": [
+          "يمتد الخط للخلف أسفل أرضية المقصورة حتى مخروط الذيل، وعندما لا تعمل أي مضخة تعزيز تعمل بالتيار المتردد تغذّي الوحدةَ مضخةُ تعزيز تعمل بالتيار المستمر (DC) في الطائرات المزوّدة بها، وإلا سحبت مضخة الوقود الخاصة بالوحدة الوقود بالشفط.",
+          "ويُغلق صمام قطع الخط عند إيقاف الوحدة أو سحب مفتاح حريقها."
+        ]
+      }
+    },
+    {
+      "id": "elec-idg-1",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Generator 1 (IDG 1)",
+        "ar": "المولد 1 (IDG 1)"
+      },
+      "short": {
+        "en": "Engine 1's integrated drive generator, the main AC source for the left side.",
+        "ar": "المولد المتكامل للمحرك رقم 1، المصدر الرئيسي للتيار المتردد في الجانب الأيسر."
+      },
+      "details": {
+        "en": [
+          "An integrated drive generator combines a constant-speed drive with an alternator, so it delivers 115 V AC at a steady 400 Hz whatever the engine speed. It has its own oil for cooling and lubrication.",
+          "If the drive fails or loses oil pressure, an amber DRIVE light comes on and the pilots can disconnect the generator from the engine with a guarded switch; it can only be reconnected on the ground."
+        ],
+        "ar": [
+          "يجمع المولد المتكامل (IDG) بين وحدة إدارة بسرعة ثابتة ومولد تيار متردد، فيُنتج 115 فولت بتردد ثابت 400 هرتز مهما كانت سرعة المحرك، وله زيته الخاص للتبريد والتزييت.",
+          "إذا تعطلت وحدة الإدارة أو انخفض ضغط زيتها يضيء ضوء DRIVE الكهرماني، ويستطيع الطياران فصل المولد عن المحرك بمفتاح محمي، ولا يمكن إعادة توصيله إلا على الأرض."
+        ]
+      },
+      "location": {
+        "en": "Engine 1 accessory gearbox",
+        "ar": "صندوق التروس الملحقة بالمحرك رقم 1"
+      }
+    },
+    {
+      "id": "elec-idg-2",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Generator 2 (IDG 2)",
+        "ar": "المولد 2 (IDG 2)"
+      },
+      "short": {
+        "en": "Engine 2's integrated drive generator, the main AC source for the right side.",
+        "ar": "المولد المتكامل للمحرك رقم 2، المصدر الرئيسي للتيار المتردد في الجانب الأيمن."
+      },
+      "details": {
+        "en": [
+          "Generator 2 is identical to generator 1 and normally powers the right side of the electrical system. The two are never connected in parallel.",
+          "If one generator is lost, the other engine generator or the APU generator takes over its buses. The aircraft may be dispatched with one engine generator inoperative only if the APU generator works (FAA MMEL)."
+        ],
+        "ar": [
+          "المولد 2 مطابق للمولد 1، ويغذّي عادةً الجانب الأيمن من النظام الكهربائي، ولا يُوصل المولدان على التوازي أبداً.",
+          "إذا فُقد أحد المولدين تولّى مولد المحرك الآخر أو مولد وحدة APU نواقله. ولا يُسمح بالإقلاع مع تعطل أحد مولدَي المحركين إلا إذا كان مولد وحدة APU يعمل (حسب قائمة MMEL المعتمدة من FAA)."
+        ]
+      },
+      "location": {
+        "en": "Engine 2 accessory gearbox",
+        "ar": "صندوق التروس الملحقة بالمحرك رقم 2"
+      }
+    },
+    {
+      "id": "elec-apu-generator",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "APU generator",
+        "ar": "مولد وحدة APU"
+      },
+      "short": {
+        "en": "A generator on the APU that can power the aircraft on the ground and in flight.",
+        "ar": "مولد مركّب على وحدة APU يستطيع تغذية الطائرة على الأرض وأثناء الطيران."
+      },
+      "details": {
+        "en": [
+          "On the ground it replaces external power; in flight it can replace a failed engine generator.",
+          "The APU runs at a constant speed, so the generator is driven directly by the APU gearbox without a separate constant-speed drive. It also works as the APU's starter: a start converter unit and a start power unit run it as a motor from the battery or from AC power (MMEL 49-40)."
+        ],
+        "ar": [
+          "يحل محل الطاقة الخارجية على الأرض، ويمكن أن يحل أثناء الطيران محل مولد محرك متعطل.",
+          "ولأن وحدة APU تدور بسرعة ثابتة، يُدار المولد مباشرة بصندوق تروسها دون وحدة إدارة منفصلة بسرعة ثابتة. ويعمل المولد أيضاً بادئاً لتشغيل الوحدة، إذ تديره وحدة تحويل البدء (Start Converter Unit) ووحدة طاقة البدء (Start Power Unit) كمحرك كهربائي من البطارية أو من التيار المتردد (حسب MMEL 49-40)."
+        ]
+      },
+      "location": {
+        "en": "Tail cone",
+        "ar": "مخروط الذيل"
+      }
+    },
+    {
+      "id": "elec-ext-power",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "External power receptacle",
+        "ar": "مقبس الطاقة الخارجية"
+      },
+      "short": {
+        "en": "Where the ground power cable plugs in.",
+        "ar": "النقطة التي يُوصل بها كابل الطاقة الأرضية."
+      },
+      "details": {
+        "en": [
+          "Boeing places the single receptacle 2.6 m aft of the nose and 0.9 m right of the centreline, up to 2.5 m above the ground. It takes 90 kVA of 115/200 V, 400 Hz, three-phase power.",
+          "A light shows when ground power of good quality is connected, and the crew switches it onto the aircraft's buses from the overhead panel."
+        ],
+        "ar": [
+          "تضع بوينغ المقبس الوحيد على بُعد 2.6 متر من مقدمة الطائرة و0.9 متر يمين المحور، وعلى ارتفاع يصل إلى 2.5 متر عن الأرض، ويستقبل طاقة ثلاثية الأطوار بقدرة 90 كيلو فولت أمبير، بجهد 115/200 فولت وتردد 400 هرتز.",
+          "يضيء ضوء عند توصيل طاقة أرضية بجودة مناسبة، ثم يحوّلها الطاقم إلى نواقل الطائرة من اللوحة العلوية."
+        ]
+      },
+      "location": {
+        "en": "Lower right side of the nose",
+        "ar": "الجانب الأيمن السفلي من المقدمة"
+      }
+    },
+    {
+      "id": "elec-ee-bay",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Electronic equipment (E/E) bay",
+        "ar": "حجرة المعدات الإلكترونية (E/E Bay)"
+      },
+      "short": {
+        "en": "Houses the computers, buses and power conversion equipment.",
+        "ar": "تضم الحواسيب ونواقل التوزيع ومعدات تحويل الطاقة."
+      },
+      "details": {
+        "en": [
+          "Below the forward cabin floor, the E/E bay holds the flight control computers, the air data inertial reference units (ADIRUs), the generator control units and most of the electrical distribution.",
+          "Supply and exhaust fans cool the equipment racks, and the warm air is dumped overboard through an exhaust valve. Technicians reach the bay through a hatch aft of the nose gear."
+        ],
+        "ar": [
+          "تقع الحجرة أسفل أرضية المقصورة الأمامية، وتضم حواسيب التحكم في الطيران ووحدات بيانات الهواء والمرجع القصوري (ADIRU) ووحدات التحكم بالمولدات ومعظم التوزيع الكهربائي.",
+          "تتولى مراوح الإمداد والعادم تبريد رفوف المعدات، ويُطرد الهواء الدافئ إلى الخارج عبر صمام عادم، ويصل الفنيون إلى الحجرة عبر فتحة خلف عجلات الهبوط الأمامية."
+        ]
+      },
+      "location": {
+        "en": "Below the forward cabin floor",
+        "ar": "أسفل أرضية المقصورة الأمامية"
+      }
+    },
+    {
+      "id": "elec-batteries",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Batteries",
+        "ar": "البطاريات"
+      },
+      "short": {
+        "en": "The main battery and, on aircraft fitted with it, an auxiliary battery.",
+        "ar": "البطارية الرئيسية، والبطارية المساعدة في الطائرات المزودة بها."
+      },
+      "details": {
+        "en": [
+          "The main battery powers the battery bus and can start the APU when no other power is available; aircraft fitted with the optional auxiliary battery use the two together.",
+          "The 737 has no ram air turbine. If both engine generators and the APU generator are lost, the batteries are the emergency source: they keep the standby buses powered, so the essential instruments and radios stay on while the crew lands."
+        ],
+        "ar": [
+          "تغذّي البطارية الرئيسية ناقل البطارية وتستطيع تشغيل وحدة APU عند عدم توفر مصدر آخر، وفي الطائرات المزودة بالبطارية المساعدة الاختيارية تعمل البطاريتان معاً.",
+          "لا تحتوي طائرة 737 على توربين هواء احتياطي (RAT)، فإذا فُقد مولدا المحركين ومولد وحدة APU تصبح البطاريات مصدر الطوارئ، إذ تُبقي النواقل الاحتياطية مغذّاة فتظل الأجهزة والاتصالات الأساسية عاملة حتى يهبط الطاقم."
+        ]
+      },
+      "location": {
+        "en": "Electronic equipment bay",
+        "ar": "حجرة المعدات الإلكترونية"
+      }
+    },
+    {
+      "id": "elec-trus",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Transformer rectifier units (TRUs)",
+        "ar": "وحدات المحوّل المقوّم (TRU)"
+      },
+      "short": {
+        "en": "Convert 115 V AC into 28 V DC.",
+        "ar": "تحوّل التيار المتردد 115 فولت إلى تيار مستمر 28 فولت."
+      },
+      "details": {
+        "en": [
+          "Three TRUs supply the DC buses that power many instruments, controls and relays; a TR UNIT light warns the crew if one fails.",
+          "The DC system is split into two sides that can be cross-tied, so a single TRU failure is absorbed without losing any bus."
+        ],
+        "ar": [
+          "تغذّي ثلاث وحدات TRU نواقل التيار المستمر التي تشغّل كثيراً من الأجهزة وأدوات التحكم والمرحّلات، وينبّه ضوء TR UNIT الطاقم إذا تعطلت إحداها.",
+          "وينقسم نظام التيار المستمر إلى جانبين يمكن الربط بينهما، فيُستوعب تعطل وحدة واحدة دون فقدان أي ناقل."
+        ]
+      },
+      "location": {
+        "en": "Electronic equipment bay",
+        "ar": "حجرة المعدات الإلكترونية"
+      }
+    },
+    {
+      "id": "elec-ac-feeders",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "AC feeder cables",
+        "ar": "كابلات تغذية التيار المتردد"
+      },
+      "short": {
+        "en": "Heavy cables from the generators and ground power to the E/E bay.",
+        "ar": "كابلات كبيرة من المولدات والطاقة الأرضية إلى حجرة المعدات الإلكترونية."
+      },
+      "details": {
+        "en": [
+          "Feeders run from each IDG through the engine strut and along the wing, from the APU generator along the rear fuselage, and from the external power receptacle.",
+          "They end at breakers and contactors in the E/E bay that connect each source to its buses, always one source per bus."
+        ],
+        "ar": [
+          "تمتد الكابلات من كل مولد IDG عبر حامل المحرك وعلى طول الجناح، ومن مولد وحدة APU عبر مؤخرة الجسم، ومن مقبس الطاقة الخارجية.",
+          "وتنتهي عند قواطع وملامسات في حجرة المعدات الإلكترونية توصل كل مصدر بنواقله، بحيث يغذّي كل ناقل مصدر واحد دائماً."
+        ]
+      }
+    },
+    {
+      "id": "elec-dc-cables",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "DC cables",
+        "ar": "كابلات التيار المستمر"
+      },
+      "short": {
+        "en": "Cables from the batteries and TRUs to the DC buses.",
+        "ar": "كابلات من البطاريات ووحدات TRU إلى نواقل التيار المستمر."
+      },
+      "details": {
+        "en": [
+          "They connect the battery and TRU outputs to the DC buses and to the hot battery bus, which stays powered as long as the battery has charge, for items such as the fire extinguisher bottle squibs."
+        ],
+        "ar": [
+          "توصل خرج البطاريات ووحدات TRU بنواقل التيار المستمر وبناقل البطارية الدائم (Hot Battery Bus) التي تبقى مغذّاة ما دام في البطارية شحن، لأجهزة مثل مفجّرات قوارير إطفاء الحريق."
+        ]
+      }
+    },
+    {
+      "id": "air-bleed-valves",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Engine bleed valves",
+        "ar": "صمامات الهواء المسحوب من المحركين"
+      },
+      "short": {
+        "en": "Take compressed air from each engine's high-pressure compressor.",
+        "ar": "تسحب الهواء المضغوط من الضاغط عالي الضغط في كل محرك."
+      },
+      "details": {
+        "en": [
+          "Air is taken from two points on the compressor: a high-pressure shut-off valve (HPSOV) opens the higher stage at low engine power, and a pressure-regulating and shut-off valve (PRSOV) controls the flow into the aircraft.",
+          "On the 737 MAX the bleed system is electronically controlled: an air supply controller (ASC) with primary and back-up control cards manages the valves, replacing the largely pneumatic controls of earlier 737s."
+        ],
+        "ar": [
+          "يُسحب الهواء من نقطتين في الضاغط، إذ يفتح صمام القطع عالي الضغط (HPSOV) المرحلة الأعلى عند انخفاض قدرة المحرك، ويتحكم صمام تنظيم الضغط والقطع (PRSOV) في تدفق الهواء إلى الطائرة.",
+          "ونظام الهواء المسحوب في 737 ماكس يُدار إلكترونياً، إذ يتحكم في الصمامات حاسوب إمداد الهواء (ASC) ببطاقتي تحكم رئيسية واحتياطية، بدلاً من أدوات التحكم الهوائية في طرازات 737 السابقة."
+        ]
+      },
+      "location": {
+        "en": "Each engine",
+        "ar": "كل محرك"
+      }
+    },
+    {
+      "id": "air-precoolers",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Precoolers",
+        "ar": "المبرّدات الأولية (Precoolers)"
+      },
+      "short": {
+        "en": "Heat exchangers that cool the hot bleed air with fan air.",
+        "ar": "مبادلات حرارية تبرّد الهواء المسحوب الساخن بهواء المروحة."
+      },
+      "details": {
+        "en": [
+          "Bleed air leaves the compressor too hot for the ducts in the wing. In the precooler, mounted in the engine strut, cooler air from the fan stream removes the excess heat before the air enters the pneumatic manifold. A fan air modulating valve controls how much fan air passes through it, to hold the bleed air at the right temperature (MMEL 36-12-01)."
+        ],
+        "ar": [
+          "يخرج الهواء المسحوب من الضاغط بحرارة أعلى مما تتحمله القنوات في الجناح، وفي المبرّد الأولي المركّب في حامل المحرك يزيل هواء أبرد من تيار المروحة الحرارة الزائدة قبل دخول الهواء إلى المجمّع الهوائي. ويتحكم صمام تعديل هواء المروحة (Fan Air Modulating Valve) في كمية هواء المروحة المارّة عبره للحفاظ على درجة الحرارة المناسبة للهواء المسحوب (حسب MMEL 36-12-01)."
+        ]
+      },
+      "location": {
+        "en": "Each engine strut",
+        "ar": "حامل كل محرك"
+      }
+    },
+    {
+      "id": "air-bleed-ducts",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Bleed air ducts",
+        "ar": "قنوات الهواء المسحوب"
+      },
+      "short": {
+        "en": "The pneumatic manifold that carries bleed air to its users.",
+        "ar": "المجمّع الهوائي الذي ينقل الهواء المسحوب إلى الأنظمة المستخدمة."
+      },
+      "details": {
+        "en": [
+          "Ducts run from each engine strut along the wing leading edge into the fuselage, where they join the pneumatic manifold. Its users include the air-conditioning packs, wing and engine anti-ice, engine starting and the pressurisation of the hydraulic reservoirs.",
+          "Sensing elements along the ducts detect hot-air leaks, and wing-body overheat and bleed fault lights on the overhead panel warn the crew."
+        ],
+        "ar": [
+          "تمتد القنوات من حامل كل محرك على طول الحافة الأمامية للجناح إلى جسم الطائرة حيث تتصل بالمجمّع الهوائي، ومن مستخدميه وحدات التكييف ومنع التجمد على الجناحين والمحركين وتشغيل المحركات وضغط الخزانات الهيدروليكية.",
+          "وتكشف عناصر استشعار على طول القنوات تسرّب الهواء الساخن، وتنبّه الطاقمَ أضواءُ ارتفاع الحرارة في منطقة الجناح والجسم (Wing-Body Overheat) وأضواءُ أعطال الهواء المسحوب على اللوحة العلوية."
+        ]
+      }
+    },
+    {
+      "id": "air-isolation-valve",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Isolation valve",
+        "ar": "صمام العزل (Isolation Valve)"
+      },
+      "short": {
+        "en": "Splits the pneumatic manifold into left and right halves.",
+        "ar": "يقسم المجمّع الهوائي إلى نصفين أيسر وأيمن."
+      },
+      "details": {
+        "en": [
+          "With it closed, each engine supplies its own pack; opened, one source can supply both sides, as when the APU feeds both packs or starts an engine."
+        ],
+        "ar": [
+          "عند إغلاقه يغذّي كل محرك وحدة التكييف الخاصة به، وعند فتحه يستطيع مصدر واحد تغذية الجانبين، كما يحدث عندما تغذّي وحدة APU وحدتي التكييف أو تشغّل أحد المحركين."
+        ]
+      },
+      "location": {
+        "en": "Centre of the pneumatic manifold",
+        "ar": "وسط المجمّع الهوائي"
+      }
+    },
+    {
+      "id": "air-apu-bleed",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "APU bleed valve and duct",
+        "ar": "صمام الهواء المسحوب من وحدة APU وقناته"
+      },
+      "short": {
+        "en": "Brings compressed air from the APU forward to the pneumatic manifold.",
+        "ar": "ينقل الهواء المضغوط من وحدة APU إلى المجمّع الهوائي في الأمام."
+      },
+      "details": {
+        "en": [
+          "On the ground, APU bleed air can run both packs or start the engines without an air cart. The duct runs from the tail cone along the lower fuselage to the left side of the manifold.",
+          "A surge control system protects the APU's compressor when the bleed demand changes suddenly."
+        ],
+        "ar": [
+          "يستطيع الهواء المسحوب من الوحدة على الأرض تشغيل وحدتي التكييف أو تشغيل المحركين دون عربة هواء، وتمتد القناة من مخروط الذيل على طول الجزء السفلي من الجسم إلى الجانب الأيسر من المجمّع.",
+          "ويحمي نظام للتحكم في الاندفاع (Surge Control) ضاغط الوحدة عند تغيّر الطلب على الهواء فجأة."
+        ]
+      }
+    },
+    {
+      "id": "air-ground-pneumatic",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "High-pressure ground air connection",
+        "ar": "وصلة الهواء الأرضي عالي الضغط"
+      },
+      "short": {
+        "en": "A 3-inch port for an air cart to start the engines or run the packs.",
+        "ar": "منفذ قطره 3 بوصات لعربة الهواء لتشغيل المحركين أو وحدتي التكييف."
+      },
+      "details": {
+        "en": [
+          "Boeing places it 15.7 m aft of the nose, 0.9 m right of the centreline and up to 1.5 m above the ground. The air enters the pneumatic manifold; for running the air cycle machines Boeing limits it to 60 psia and 450 °F."
+        ],
+        "ar": [
+          "تضعه بوينغ على بُعد 15.7 متر من مقدمة الطائرة و0.9 متر يمين المحور، وعلى ارتفاع يصل إلى 1.5 متر عن الأرض، ويدخل الهواء منه إلى المجمّع الهوائي، وتحدد بوينغ لتشغيل آلات دورة الهواء ضغطاً مطلقاً أقصى 60 رطل/بوصة² (psia) وحرارة 450 درجة فهرنهايت."
+        ]
+      },
+      "location": {
+        "en": "Under the fuselage, right of the centreline",
+        "ar": "أسفل جسم الطائرة، يمين المحور"
+      }
+    },
+    {
+      "id": "air-packs",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Air conditioning packs",
+        "ar": "وحدات تكييف الهواء (Packs)"
+      },
+      "short": {
+        "en": "Two air-cycle units that cool and dry the bleed air.",
+        "ar": "وحدتان تعملان بدورة الهواء تبرّدان الهواء المسحوب وتجففانه."
+      },
+      "details": {
+        "en": [
+          "Each pack cools bleed air in heat exchangers fed with ram air, then expands it through an air cycle machine, which makes it very cold; a water separator removes moisture.",
+          "They sit in the wing-to-body fairing below the wing centre section. One pack can pressurise the aircraft alone, but the FAA master minimum equipment list (MMEL) allows dispatch with a pack inoperative only if the flight stays at or below FL 250. On the MAX each pack's flow control and shutoff valve is electronically controlled, and hot trim air, admitted through a trim air pressure-regulating and shutoff valve, is added to each zone to set its temperature (FAA FSB report; MMEL 21-51, 21-62)."
+        ],
+        "ar": [
+          "تبرّد كل وحدة الهواء المسحوب في مبادلات حرارية يغذّيها هواء الصدم (Ram Air)، ثم تمدّده عبر آلة دورة الهواء فيصبح شديد البرودة، ويزيل فاصل الماء الرطوبة منه.",
+          "تقع الوحدتان في غطاء الوصل بين الجناح والجسم أسفل القسم المركزي للجناح، وتستطيع وحدة واحدة ضغط الطائرة وحدها، لكن القائمة الرئيسية للحد الأدنى من المعدات (MMEL) المعتمدة من FAA لا تسمح بالإقلاع مع تعطل إحداهما إلا إذا بقيت الرحلة عند مستوى الطيران FL 250 أو أدنى. وفي 737 ماكس يُتحكّم إلكترونياً في صمام التحكم بالتدفق والإغلاق لكل وحدة، ويُضاف هواء ساخن للتعديل (Trim Air) يمر عبر صمام لتنظيم الضغط والإغلاق إلى كل منطقة لضبط حرارتها (حسب تقرير FSB من FAA وMMEL 21-51 و21-62)."
+        ]
+      },
+      "location": {
+        "en": "Wing-to-body fairing, under the wing centre section",
+        "ar": "غطاء الوصل بين الجناح والجسم، أسفل القسم المركزي للجناح"
+      }
+    },
+    {
+      "id": "air-ram-air",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Ram air inlets",
+        "ar": "مداخل هواء الصدم (Ram Air)"
+      },
+      "short": {
+        "en": "Inlets under the fairing that bring cooling air to the pack heat exchangers.",
+        "ar": "مداخل أسفل غطاء الوصل بين الجناح والجسم تجلب هواء التبريد إلى المبادلات الحرارية لوحدات التكييف."
+      },
+      "details": {
+        "en": [
+          "Outside air enters through inlets on the underside of the wing-to-body fairing, passes through the pack heat exchangers and leaves through exits further aft. Their doors open wide on the ground and close progressively in cruise."
+        ],
+        "ar": [
+          "يدخل الهواء الخارجي عبر مداخل على السطح السفلي لغطاء الوصل بين الجناح والجسم، ويمر عبر المبادلات الحرارية للوحدات ثم يخرج من فتحات في الخلف، وتنفتح أبوابها كاملاً على الأرض وتنغلق تدريجياً أثناء الطيران المستوي."
+        ]
+      },
+      "location": {
+        "en": "Underside of the wing-to-body fairing",
+        "ar": "السطح السفلي لغطاء الوصل بين الجناح والجسم"
+      }
+    },
+    {
+      "id": "air-mix-manifold",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Mix manifold",
+        "ar": "مجمّع الخلط (Mix Manifold)"
+      },
+      "short": {
+        "en": "Blends fresh air from the packs with filtered cabin air.",
+        "ar": "يخلط الهواء النقي القادم من وحدات التكييف بهواء المقصورة المرشَّح."
+      },
+      "details": {
+        "en": [
+          "Fresh air from the packs mixes here with recirculated cabin air drawn through filters by the recirculation fans; the mixed air then goes to the flight deck and the cabin zones.",
+          "On the ground, conditioned air from a ground unit enters the mix manifold directly through an 8-inch connection, bypassing the packs (Boeing)."
+        ],
+        "ar": [
+          "يمتزج هنا الهواء النقي من وحدات التكييف بهواء المقصورة المُعاد تدويره الذي تسحبه مراوح إعادة التدوير عبر مرشحات، ثم يُوزَّع الهواء المخلوط على قمرة القيادة ومناطق المقصورة.",
+          "وعلى الأرض يدخل الهواء المكيّف من وحدة أرضية إلى مجمّع الخلط مباشرة عبر وصلة قطرها 8 بوصات متجاوزاً وحدات التكييف (حسب بوينغ)."
+        ]
+      },
+      "location": {
+        "en": "Under the cabin floor, ahead of the wing",
+        "ar": "أسفل أرضية المقصورة، أمام الجناح"
+      }
+    },
+    {
+      "id": "air-ground-conditioned",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Low-pressure ground air connection",
+        "ar": "وصلة الهواء الأرضي منخفض الضغط"
+      },
+      "short": {
+        "en": "An 8-inch connection for pre-conditioned air from the ground.",
+        "ar": "وصلة قطرها 8 بوصات للهواء المكيّف مسبقاً من الأرض."
+      },
+      "details": {
+        "en": [
+          "Boeing places it on the centreline under the fuselage, 15.1 m aft of the nose and up to 1.3 m above the ground. A check valve stops cabin air escaping through it in flight."
+        ],
+        "ar": [
+          "تضعها بوينغ على المحور أسفل جسم الطائرة، على بُعد 15.1 متر من المقدمة وعلى ارتفاع يصل إلى 1.3 متر عن الأرض، ويمنع صمامٌ لا رجعي (Check Valve) هواءَ المقصورة من الخروج عبرها أثناء الطيران."
+        ]
+      },
+      "location": {
+        "en": "Under the fuselage, on the centreline",
+        "ar": "أسفل جسم الطائرة، على المحور"
+      }
+    },
+    {
+      "id": "air-recirc-fans",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Recirculation fans",
+        "ar": "مراوح إعادة التدوير"
+      },
+      "short": {
+        "en": "Two fans that return filtered cabin air to the mix manifold.",
+        "ar": "مروحتان تعيدان هواء المقصورة المرشَّح إلى مجمّع الخلط."
+      },
+      "details": {
+        "en": [
+          "Reusing part of the cabin air reduces the bleed air the packs need, which saves fuel, and keeps a steady airflow through the cabin. There is a left and a right fan."
+        ],
+        "ar": [
+          "تقلل إعادة استخدام جزء من هواء المقصورة كمية الهواء المسحوب التي تحتاجها وحدات التكييف، فيُوفَّر الوقود ويبقى تدفق الهواء في المقصورة ثابتاً، وتوجد مروحة يسرى وأخرى يمنى."
+        ]
+      },
+      "location": {
+        "en": "Under the cabin floor, near the mix manifold",
+        "ar": "أسفل أرضية المقصورة، قرب مجمّع الخلط"
+      }
+    },
+    {
+      "id": "air-distribution",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Air distribution ducts",
+        "ar": "قنوات توزيع الهواء"
+      },
+      "short": {
+        "en": "Ducts that carry conditioned air to the flight deck and cabin.",
+        "ar": "قنوات تنقل الهواء المكيّف إلى قمرة القيادة والمقصورة."
+      },
+      "details": {
+        "en": [
+          "Risers in the sidewalls carry mixed air up to an overhead duct along the cabin, which feeds the outlets above the seats; the flight deck has its own supply.",
+          "The zone temperature control adjusts the flight deck and the forward and aft cabin separately."
+        ],
+        "ar": [
+          "تنقل قنوات صاعدة في الجدران الجانبية الهواء المخلوط إلى قناة علوية على طول المقصورة تغذّي الفتحات فوق المقاعد، ولقمرة القيادة إمدادها الخاص.",
+          "ويضبط نظام التحكم في حرارة المناطق درجة حرارة قمرة القيادة والمقصورة الأمامية والخلفية كلاً على حدة."
+        ]
+      }
+    },
+    {
+      "id": "air-outflow-valve",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Outflow valve",
+        "ar": "صمام التدفق الخارج (Outflow Valve)"
+      },
+      "short": {
+        "en": "Controls cabin pressure by setting how much air leaves the fuselage.",
+        "ar": "يتحكم في ضغط المقصورة بتحديد كمية الهواء الخارج من جسم الطائرة."
+      },
+      "details": {
+        "en": [
+          "The packs blow air in continuously; the cabin pressure controller opens or closes the main outflow valve in the lower aft fuselage to set the cabin altitude.",
+          "In automatic mode the cabin altitude stays at about 8,000 ft even at the aircraft's 41,000 ft ceiling (EASA). On aircraft fitted with Boeing's Lower Cabin Altitude modification (Service Bulletin 737-21-1217) it is held at 6,500 ft instead (EASA). Two automatic modes and a manual mode give redundancy, and relief valves protect the structure from over-pressure."
+        ],
+        "ar": [
+          "تضخ وحدات التكييف الهواء إلى الداخل باستمرار، ويفتح حاسوب ضغط المقصورة صمام التدفق الخارج الرئيسي في الجزء السفلي الخلفي من الجسم أو يغلقه لضبط ارتفاع المقصورة.",
+          "في الوضع التلقائي يبقى ارتفاع المقصورة نحو 8,000 قدم حتى عند أقصى ارتفاع للطائرة البالغ 41,000 قدم (حسب EASA). أما في الطائرات المزوّدة بتعديل خفض ارتفاع المقصورة (Lower Cabin Altitude) من بوينغ وفق نشرة الخدمة 737-21-1217 فيبقى عند 6,500 قدم بدلاً من ذلك (حسب EASA). ويوفّر وضعان تلقائيان ووضع يدوي مستويات احتياطية متعددة، وتحمي صمامات التنفيس الهيكلَ من الضغط الزائد."
+        ]
+      },
+      "location": {
+        "en": "Lower aft fuselage, right side",
+        "ar": "الجزء السفلي الخلفي من جسم الطائرة، الجانب الأيمن"
+      }
+    },
+    {
+      "id": "air-wing-anti-ice",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Wing anti-ice",
+        "ar": "منع التجمد على الجناح"
+      },
+      "short": {
+        "en": "Hot bleed air heats the leading-edge slats.",
+        "ar": "يسخّن الهواء المسحوب الساخن الشرائح الأمامية للجناح."
+      },
+      "details": {
+        "en": [
+          "The engine inlets are protected separately by their own cowl anti-ice valves, also supplied with bleed air. On the 737 MAX the flight manual limits engine anti-ice use in dry air: the FAA found that running it for more than five minutes outside visible moisture, at certain altitudes, temperatures and thrust settings, can overheat the LEAP-1B inlet's inner barrel beyond its design limit and break it (AD 2023-15-05).",
+          "The engine inlets are protected separately by their own cowl anti-ice valves, also supplied with bleed air."
+        ],
+        "ar": [
+          "أما مداخل المحركين فتحميها صمامات منفصلة لمنع التجمد على أغطيتها، وتتغذى كذلك بالهواء المسحوب. وفي 737 ماكس يقيّد دليل الطيران استخدام منع التجمد للمحركين في الهواء الجاف، إذ وجدت FAA أن تشغيله أكثر من خمس دقائق خارج الرطوبة المرئية، عند تركيبات معينة من الارتفاع ودرجة الحرارة وقوة الدفع، قد يرفع حرارة الجدار الداخلي لمدخل محرك LEAP-1B فوق حدود تصميمه ويؤدي إلى تلفه (التوجيه AD 2023-15-05).",
+          "أما مداخل المحركين فتحميها صمامات منفصلة لمنع التجمد على أغطيتها، وتتغذى كذلك بالهواء المسحوب."
+        ]
+      },
+      "location": {
+        "en": "Wing leading edge",
+        "ar": "الحافة الأمامية للجناح"
+      }
+    },
+    {
+      "id": "fc-control-columns",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Control columns and wheels",
+        "ar": "عمودا التحكم وعجلتاهما"
+      },
+      "short": {
+        "en": "Conventional columns for pitch and wheels for roll, linked between the two pilots.",
+        "ar": "عمودا تحكم تقليديان للميل الطولي وعجلتان للإمالة، يرتبط كل منها بنظيره لدى الطيار الآخر."
+      },
+      "details": {
+        "en": [
+          "Moving a column fore and aft drives the elevator cables; turning the wheel drives the aileron cables and, through the spoiler control electronics, the flight spoilers. The two columns are mechanically interconnected.",
+          "Each column has a stick shaker that vibrates it to warn of an approaching stall, and each wheel carries the electric trim switches for the stabiliser."
+        ],
+        "ar": [
+          "يؤدي تحريك العمود للأمام أو للخلف إلى تحريك كابلات الروافع، ويؤدي تدوير العجلة إلى تحريك كابلات الجنيحات وتحريك مُفسدات الطيران عبر إلكترونيات التحكم في المُفسدات، والعمودان مترابطان ميكانيكياً.",
+          "في كل عمود هزّاز (Stick Shaker) يهتز للتحذير من اقتراب الانهيار، وعلى كل عجلة مفاتيح الموازنة الكهربائية للمثبت الأفقي."
+        ]
+      },
+      "location": {
+        "en": "Flight deck, in front of each pilot",
+        "ar": "قمرة القيادة، أمام كل طيار"
+      }
+    },
+    {
+      "id": "fc-rudder-pedals",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Rudder pedals",
+        "ar": "دواسات الدفة"
+      },
+      "short": {
+        "en": "Move the rudder in the air, and brake and steer on the ground.",
+        "ar": "تحرّك الدفة في الجو، وتُستخدم للكبح والتوجيه على الأرض."
+      },
+      "details": {
+        "en": [
+          "Pushing a pedal moves cables to the rudder power control units in the tail; pressing the top of the pedals applies the wheel brakes.",
+          "On the ground the pedals also steer the nose wheels by a few degrees, which helps keep the aircraft straight during the take-off and landing roll."
+        ],
+        "ar": [
+          "يحرّك الضغط على الدواسة كابلات تصل إلى وحدتَي التحكم بالقدرة للدفة في الذيل، ويؤدي الضغط على الجزء العلوي من الدواسات إلى تفعيل مكابح العجلات.",
+          "وعلى الأرض توجّه الدواسات العجلات الأمامية أيضاً ببضع درجات، مما يساعد على الحفاظ على استقامة الطائرة أثناء الإقلاع والهبوط."
+        ]
+      },
+      "location": {
+        "en": "Flight deck, at each pilot's feet",
+        "ar": "قمرة القيادة، عند قدمي كل طيار"
+      }
+    },
+    {
+      "id": "fc-trim-wheels",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Stabiliser trim wheels",
+        "ar": "عجلتا موازنة المثبت الأفقي"
+      },
+      "short": {
+        "en": "Manual wheels that move the stabiliser through cables.",
+        "ar": "عجلتان يدويتان تحرّكان المثبت الأفقي عبر الكابلات."
+      },
+      "details": {
+        "en": [
+          "The two wheels on the sides of the control stand are connected by cables to the stabiliser jackscrew in the tail. They turn whenever electric trim runs, and the pilots can turn them by hand: about 15 turns for each degree of stabiliser movement.",
+          "Grasping a turning wheel stops electric trim, and the two STAB TRIM CUTOUT switches on the control stand, wired in series, remove power from the trim motor if it runs away."
+        ],
+        "ar": [
+          "ترتبط العجلتان على جانبي منصة التحكم بكابلات تصل إلى لولب المثبت الأفقي في الذيل، وتدوران كلما عملت الموازنة الكهربائية، ويمكن للطيارين تدويرهما يدوياً بنحو 15 دورة لكل درجة من حركة المثبت.",
+          "والإمساك بالعجلة أثناء دورانها يوقف الموازنة الكهربائية. وفي منصة التحكم مفتاحا STAB TRIM CUTOUT الموصولان على التوالي، ويقطع أيٌّ منهما الطاقة عن محرك الموازنة إذا تحرك دون أمر."
+        ]
+      },
+      "location": {
+        "en": "Flight deck, either side of the control stand",
+        "ar": "قمرة القيادة، على جانبي منصة التحكم"
+      }
+    },
+    {
+      "id": "fc-fccs",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Flight control computers (FCC A and B)",
+        "ar": "حاسوبا التحكم في الطيران (FCC)"
+      },
+      "short": {
+        "en": "Run the autopilot, the speed trim system and MCAS.",
+        "ar": "يشغّلان الطيار الآلي ونظام موازنة السرعة ونظام MCAS."
+      },
+      "details": {
+        "en": [
+          "The two FCCs host the autopilot and flight director and the speed trim system, which moves the stabiliser automatically in manual flight to improve speed stability. MCAS, part of speed trim, adds nose-down stabiliser trim at high angle of attack with the flaps up, so that the column force keeps rising as certification requires. The FCCs also provide Mach trim through a Mach trim actuator (MMEL 22-21-01), and column cutout switching modules stop electric trim that opposes the pilot's column input, except while MCAS is active (ET302 final report).",
+          "After the 2018 and 2019 accidents the FAA required new FCC software (AD 2020-24-02). MCAS now compares both angle-of-attack sensors and is disabled for the flight if they differ by more than 5.5 degrees; it acts only once per high-AOA event, by at most 2.5 degrees; and it can never trim so far that the column cannot control the aircraft. Each FCC now also monitors the other."
+        ],
+        "ar": [
+          "يستضيف حاسوبا FCC الطيار الآلي وموجّه الطيران ونظام موازنة السرعة (Speed Trim) الذي يحرّك المثبت تلقائياً في الطيران اليدوي لتحسين استقرار السرعة. ونظام MCAS جزء من موازنة السرعة، يضيف موازنة تخفض المقدمة عند زوايا الهجوم العالية والقلابات مرفوعة، حتى تستمر قوة عمود التحكم في الازدياد كما تشترط متطلبات الاعتماد. وتوفّر حواسيب FCC أيضاً موازنة ماخ (Mach Trim) عبر مشغّل خاص بها (حسب MMEL 22-21-01)، وتوقف وحدات قطع العمود (Column Cutout) الموازنة الكهربائية المعاكسة لحركة عمود الطيار، إلا أثناء عمل MCAS (حسب التقرير النهائي لحادث ET302).",
+          "بعد حادثتي 2018 و2019 فرضت FAA برنامجاً جديداً للحاسوبين (توجيه صلاحية الطيران AD 2020-24-02)، فأصبح MCAS يقارن مجسّي زاوية الهجوم ويتوقف بقية الرحلة إذا اختلفا بأكثر من 5.5 درجة، ولا يعمل إلا مرة واحدة في كل حالة زاوية هجوم عالية وبحد أقصى 2.5 درجة، ولا يمكنه أبداً الموازنة إلى حد يعجز معه عمود التحكم عن السيطرة على الطائرة، كما أصبح كل حاسوب يراقب الآخر."
+        ]
+      },
+      "location": {
+        "en": "Electronic equipment bay",
+        "ar": "حجرة المعدات الإلكترونية"
+      }
+    },
+    {
+      "id": "fc-sce",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Spoiler control electronics (SCE)",
+        "ar": "إلكترونيات التحكم في مُفسدات الرفع (SCE)"
+      },
+      "short": {
+        "en": "The fly-by-wire controller for the 737 MAX spoilers.",
+        "ar": "وحدة التحكم الكهربائي في مُفسدات الرفع بطائرة 737 ماكس."
+      },
+      "details": {
+        "en": [
+          "Earlier 737s moved the spoilers through cables and a mechanical mixer. On the MAX, the control wheel and speed brake lever positions are measured electrically, and the spoiler control electronics command each flight spoiler's actuator, saving weight.",
+          "The spoiler control has three channels, so losing one does not stop the spoilers (FAA MMEL).",
+          "Fly-by-wire control also gives the MAX's spoilers new jobs that pilots must be trained on: the Landing Attitude Modifier (LAM) raises the flight spoilers a little on approach to increase the landing pitch attitude, Elevator Jam Landing Assist uses them for pitch control if an elevator jams (with an ASSIST ON light), and the Emergency Descent Speedbrakes (EDS) function, without which the MMEL limits the aircraft to FL 300 (FAA FSB report; MMEL 27-61-03)."
+        ],
+        "ar": [
+          "كانت مُفسدات الرفع في طرازات 737 السابقة تتحرك عبر كابلات وخالط ميكانيكي، أما في 737 ماكس فيُقاس وضع عجلة التحكم وذراع المكابح الهوائية كهربائياً، وترسل إلكترونيات التحكم أوامرها إلى مشغّل كل مُفسد طيران، مما يوفّر في الوزن.",
+          "ولنظام التحكم في المُفسدات ثلاث قنوات، فلا يتوقف عمل المُفسدات عند تعطل إحداها (حسب قائمة MMEL المعتمدة من FAA).",
+          "ويمنح التحكم الكهربائي مُفسدات الرفع في 737 ماكس وظائف جديدة يجب تدريب الطيارين عليها: معدِّل وضع الهبوط (Landing Attitude Modifier) الذي يرفع مُفسدات الطيران قليلاً في الاقتراب لزيادة زاوية ميل الطائرة عند الهبوط، ومساعد الهبوط عند انحشار الرافعة (Elevator Jam Landing Assist) الذي يستخدمها للتحكم في الميل إذا انحشرت إحدى الروافع مع ضوء ASSIST ON، ووظيفة المكابح الهوائية للهبوط الطارئ (EDS) التي تقصر قائمة MMEL الطيران دونها على المستوى FL 300 فما دون (حسب تقرير FSB من FAA وMMEL 27-61-03)."
+        ]
+      },
+      "location": {
+        "en": "Electronic equipment bay",
+        "ar": "حجرة المعدات الإلكترونية"
+      }
+    },
+    {
+      "id": "fc-aoa-sensors",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Angle-of-attack (AOA) sensors",
+        "ar": "مجسّا زاوية الهجوم (AOA)"
+      },
+      "short": {
+        "en": "Two heated vanes, one each side of the nose, that measure the angle of attack.",
+        "ar": "ريشتان مُسخَّنتان، واحدة على كل جانب من المقدمة، تقيسان زاوية الهجوم."
+      },
+      "details": {
+        "en": [
+          "Each sensor is a heated vane that aligns with the local airflow, with two resolvers inside measuring its angle: one feeds the air data inertial reference unit on its side and the other the SMYD computer on its side. Boeing places them 1.57 m aft of the nose, just below the door-sill line and beside the pitot probes.",
+          "Their data drives the stall warning and, through the FCCs, speed trim and MCAS. Since the 2020 changes MCAS uses both sensors, and the AOA DISAGREE alert is always available to the crew. Boeing is adding an Enhanced Angle of Attack (EAOA) system to the MAX, and the FAA's draft FSB report sets the ground training for aircraft fitted with it."
+        ],
+        "ar": [
+          "كل مجس ريشة مسخّنة تصطف مع تيار الهواء المحلي، وبداخلها جهازا قياس زاوية (Resolvers): يغذّي أحدهما وحدة بيانات الهواء والمرجع القصوري في جانبه، ويغذّي الآخر حاسوب SMYD في الجانب نفسه. وتضعهما بوينغ على بُعد 1.57 متر من مقدمة الطائرة تحت مستوى عتبة الباب بقليل وبجانب مجسّات بيتو.",
+          "تعتمد على بياناتهما أجهزة التحذير من الانهيار، وكذلك موازنة السرعة ونظام MCAS عبر حاسوبي FCC. ومنذ تعديلات 2020 يستخدم MCAS المجسّين معاً، وأصبح تنبيه AOA DISAGREE متاحاً للطاقم دائماً. وتضيف بوينغ إلى 737 ماكس نظاماً محسّناً لزاوية الهجوم (EAOA)، ويحدد مشروع تقرير FSB من FAA التدريب الأرضي للطائرات المزودة به."
+        ]
+      },
+      "location": {
+        "en": "Both sides of the nose, below the cockpit windows",
+        "ar": "جانبا المقدمة، أسفل نوافذ قمرة القيادة"
+      }
+    },
+    {
+      "id": "fc-stab-trim",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Stabiliser trim jackscrew and motor",
+        "ar": "لولب موازنة المثبت الأفقي ومحركه"
+      },
+      "short": {
+        "en": "Moves the whole horizontal stabiliser to trim the aircraft in pitch.",
+        "ar": "يحرّك المثبت الأفقي بأكمله لموازنة الطائرة في الميل الطولي."
+      },
+      "details": {
+        "en": [
+          "The jackscrew turns in a ballnut on the stabiliser's front spar fitting, so each turn raises or lowers the leading edge; its full travel is 17.1 degrees, from 4.7 degrees leading edge up to 12.4 degrees leading edge down. The electric trim motor that drives it takes its commands from the pilots' trim switches, the autopilot, speed trim and MCAS.",
+          "Two independent brakes hold the stabiliser when there is no command, and the trim wheel cables reach the same jackscrew, so the pilots can still trim by hand without electric power. At high speed with a large mistrim, though, the wheels can become too heavy to turn, as the ET302 investigation found."
+        ],
+        "ar": [
+          "يدور اللولب (Jackscrew) داخل صامولة كروية (Ballnut) مثبتة في وصلة العارضة الأمامية للمثبت، فترتفع الحافة الأمامية أو تنخفض مع دورانه، ويبلغ مدى حركتها الكامل 17.1 درجة، من 4.7 درجة للأعلى إلى 12.4 درجة للأسفل. ويتلقى محرك الموازنة الكهربائي الذي يديره أوامره من مفاتيح الموازنة لدى الطيارين ومن الطيار الآلي ومن موازنة السرعة ونظام MCAS.",
+          "ويثبّت مكبحان مستقلان المثبت عند عدم وجود أمر، وتصل كابلات عجلتَي الموازنة إلى اللولب نفسه، فيستطيع الطياران الموازنة يدوياً دون قدرة كهربائية، غير أن العجلتين قد تثقلان إلى حد يتعذر معه تدويرهما عند السرعات العالية مع انحراف كبير في الموازنة، كما بيّن التحقيق في حادث ET302."
+        ]
+      },
+      "location": {
+        "en": "Tail, at the stabiliser front spar",
+        "ar": "الذيل، عند العارضة الأمامية للمثبت"
+      }
+    },
+    {
+      "id": "fc-flap-drive",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Flap drive unit",
+        "ar": "وحدة تحريك القلابات"
+      },
+      "short": {
+        "en": "Drives the trailing-edge flaps through torque tubes.",
+        "ar": "تحرّك القلابات الخلفية عبر أعمدة نقل الحركة."
+      },
+      "details": {
+        "en": [
+          "A hydraulic motor on system B turns torque tubes that run along each wing to the flap transmissions. An electric motor provides a slower alternate drive if system B is lost.",
+          "Sensors compare the flap positions on the two wings and stop the drive if they disagree, so an asymmetry cannot develop."
+        ],
+        "ar": [
+          "يدير محرك هيدروليكي على النظام B أعمدة نقل الحركة الممتدة على طول كل جناح حتى ناقلات حركة القلابات، ويوفّر محرك كهربائي وسيلة تحريك بديلة أبطأ إذا فُقد النظام B.",
+          "وتقارن مجسّاتٌ وضعَ القلابات على الجناحين، فإذا اختلف الوضعان أوقفت التحريك، فلا يحدث عدم تماثل بين الجناحين."
+        ]
+      },
+      "location": {
+        "en": "Centre fuselage, near the main gear wells",
+        "ar": "وسط جسم الطائرة، قرب تجاويف العجلات الرئيسية"
+      }
+    },
+    {
+      "id": "fc-cables",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Control cables",
+        "ar": "كابلات التحكم"
+      },
+      "short": {
+        "en": "Steel cables that link the pilots' controls to the actuators.",
+        "ar": "كابلات فولاذية تربط أدوات تحكم الطيارين بالمشغّلات."
+      },
+      "details": {
+        "en": [
+          "Cables run under the cabin floor from the columns, wheels, pedals and trim wheels to the aileron, elevator and rudder actuators and the stabiliser jackscrew. They command the hydraulic power control units, and in manual reversion they move the ailerons and elevators directly.",
+          "This is why the 737 MAX is not a fly-by-wire aircraft: apart from the spoilers, the pilots' inputs reach the control surfaces mechanically, as on every earlier 737."
+        ],
+        "ar": [
+          "تمتد الكابلات أسفل أرضية المقصورة من الأعمدة والعجلات والدواسات وعجلتَي الموازنة إلى مشغّلات الجنيحات والروافع والدفة ولولب المثبت، فتنقل الأوامر إلى وحدات التحكم بالقدرة الهيدروليكية، وفي وضع التحكم اليدوي الاحتياطي (Manual Reversion) تحرّك الجنيحات والروافع مباشرة.",
+          "ولهذا لا تُعد 737 ماكس طائرة تحكم كهربائي (Fly-by-Wire)، إذ تصل أوامر الطيارين إلى أسطح التحكم ميكانيكياً، باستثناء مُفسدات الرفع، كما في جميع طرازات 737 السابقة."
+        ]
+      }
+    },
+    {
+      "id": "fc-signal-wiring",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Flight control signal wiring",
+        "ar": "أسلاك إشارات التحكم في الطيران"
+      },
+      "short": {
+        "en": "Wiring for the fly-by-wire spoilers, the autopilot and stabiliser trim.",
+        "ar": "أسلاك مُفسدات الرفع بالتحكم الكهربائي والطيار الآلي وموازنة المثبت."
+      },
+      "details": {
+        "en": [
+          "Electrical signals link the angle-of-attack sensors and air data units to the FCCs, the FCCs to the stabiliser trim motor, and the control wheel sensors to the spoiler control electronics and on to each flight spoiler actuator.",
+          "As part of the 2020 changes, the stabiliser trim wiring was rerouted in 12 areas of the electronic equipment bay and the tail section to keep the circuits apart."
+        ],
+        "ar": [
+          "تربط الإشارات الكهربائية مجسّي زاوية الهجوم ووحدات بيانات الهواء بحاسوبي FCC، والحاسوبين بمحرك موازنة المثبت، ومجسّات عجلة التحكم بإلكترونيات التحكم في المُفسدات ومنها إلى مشغّل كل مُفسد طيران.",
+          "وضمن تعديلات 2020 أُعيد توجيه أسلاك موازنة المثبت في 12 موضعاً في حجرة المعدات الإلكترونية وقسم الذيل للفصل بين الدوائر."
+        ]
+      }
+    },
+    {
+      "id": "fc-torque-tubes",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Flap torque tubes",
+        "ar": "أعمدة نقل الحركة للقلابات"
+      },
+      "short": {
+        "en": "Rotating shafts that carry the flap drive along each wing.",
+        "ar": "أعمدة دوّارة تنقل حركة تشغيل القلابات على طول كل جناح."
+      },
+      "details": {
+        "en": [
+          "They turn the transmissions at each flap track, which move the flaps aft and down on their carriages. The leading-edge devices do not use torque tubes: each slat and Krueger flap has its own hydraulic actuator."
+        ],
+        "ar": [
+          "تدير الأعمدة ناقلات الحركة عند كل سكة من سكك القلابات، فتتحرك القلابات للخلف وللأسفل على عرباتها. ولا تستخدم أجهزة الحافة الأمامية أعمدة نقل حركة، إذ لكل شريحة وقلاب كروغر مشغّل هيدروليكي خاص."
+        ]
+      }
+    },
+    {
+      "id": "int-pressure-bulkheads",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Pressure bulkheads",
+        "ar": "الحاجزان الضاغطان"
+      },
+      "short": {
+        "en": "The front and rear walls of the pressurised part of the fuselage.",
+        "ar": "الجداران الأمامي والخلفي للجزء المضغوط من جسم الطائرة."
+      },
+      "details": {
+        "en": [
+          "The forward bulkhead sits behind the radome and carries the weather radar; the aft bulkhead closes the cabin behind the rear galley. Everything between them, flight deck, cabin, holds and equipment bay, is pressurised.",
+          "The radome, the nose gear bay, the main gear wells and the tail cone with the APU are outside the pressure shell, at outside air pressure."
+        ],
+        "ar": [
+          "يقع الحاجز الأمامي خلف القبة الأنفية ويحمل رادار الطقس، ويُغلق الحاجز الخلفي المقصورة خلف المطبخ الخلفي، وكل ما بينهما مضغوط: قمرة القيادة والمقصورة والعنابر وحجرة المعدات.",
+          "أما القبة الأنفية وتجويف عجلات الهبوط الأمامية وتجاويف العجلات الرئيسية ومخروط الذيل الذي يضم وحدة APU فتقع خارج الغلاف المضغوط، وضغطها يساوي ضغط الهواء الخارجي."
+        ]
+      }
+    },
+    {
+      "id": "int-cabin-floor",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Cabin floor",
+        "ar": "أرضية المقصورة"
+      },
+      "short": {
+        "en": "Separates the passenger cabin from the holds and equipment bays below.",
+        "ar": "تفصل مقصورة الركاب عن العنابر وحجرات المعدات في الأسفل."
+      },
+      "details": {
+        "en": [
+          "Floor panels rest on beams across the fuselage frames, and the seats lock into tracks along the cabin, so airlines can change the layout.",
+          "At the forward door the sill is 2.77 to 3.07 m above the ground (Boeing), so passengers board by jet bridge, stairs or the optional built-in forward airstairs."
+        ],
+        "ar": [
+          "ترتكز ألواح الأرضية على عوارض عرضية مثبتة بإطارات جسم الطائرة، وتُثبَّت المقاعد في سكك على طول المقصورة، مما يسمح لشركات الطيران بتغيير التخطيط.",
+          "وترتفع عتبة الباب الأمامي بين 2.77 و3.07 متر عن الأرض (حسب بوينغ)، لذا يصعد الركاب عبر جسر أو سلّم، أو عبر السلّم الأمامي المدمج الاختياري."
+        ]
+      }
+    },
+    {
+      "id": "int-wing-center-box",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Wing centre box",
+        "ar": "الصندوق المركزي للجناح"
+      },
+      "short": {
+        "en": "The structure that joins the two wings through the fuselage.",
+        "ar": "الهيكل الذي يصل الجناحين عبر جسم الطائرة."
+      },
+      "details": {
+        "en": [
+          "The centre box carries the bending loads of both wings across the fuselage, making it one of the most heavily loaded parts of the airframe. It passes under the cabin floor.",
+          "It is sealed to form the centre fuel tank, which holds 16,179 litres (EASA)."
+        ],
+        "ar": [
+          "ينقل الصندوق المركزي أحمال الانحناء من الجناحين عبر جسم الطائرة، فهو من أكثر أجزاء الهيكل تحمّلاً للأحمال، ويمر أسفل أرضية المقصورة.",
+          "وهو محكم الإغلاق ليشكّل الخزان المركزي الذي يتسع لـ 16,179 لتراً (حسب EASA)."
+        ]
+      },
+      "location": {
+        "en": "Under the cabin floor, between the wings",
+        "ar": "أسفل أرضية المقصورة، بين الجناحين"
+      }
+    },
+    {
+      "id": "int-flight-deck-panels",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Flight deck displays and panels",
+        "ar": "شاشات قمرة القيادة ولوحاتها"
+      },
+      "short": {
+        "en": "Four large displays, the autopilot panel, the overhead panel and the control stand.",
+        "ar": "أربع شاشات كبيرة ولوحة الطيار الآلي واللوحة العلوية ومنصة التحكم."
+      },
+      "details": {
+        "en": [
+          "The main panel carries four 38 cm (15 in) displays for flight instruments, navigation and engine indications (Boeing), plus an integrated standby flight display. The mode control panel (MCP) on the glareshield sets the autopilot. Two display processing computers drive the MAX Display System.",
+          "The overhead panel holds the fuel, hydraulic, electrical, air-conditioning and anti-ice controls; the control stand between the pilots carries the thrust levers, flap and speed brake levers and the stabiliser trim wheels."
+        ],
+        "ar": [
+          "تحمل اللوحة الرئيسية أربع شاشات مقاس 38 سم (15 بوصة) لأجهزة الطيران والملاحة ومؤشرات المحركات (حسب بوينغ)، إضافة إلى شاشة طيران احتياطية متكاملة، وتُضبط أوضاع الطيار الآلي من لوحة التحكم في الأوضاع (MCP) على واقي الوهج (Glareshield) أعلى اللوحة الرئيسية. ويدير نظام عرض 737 ماكس (MDS) حاسوبان لمعالجة العرض (DPC).",
+          "وتضم اللوحة العلوية أدوات التحكم في الوقود والهيدروليك والكهرباء والتكييف ومنع التجمد، أما منصة التحكم بين الطيارين فتحمل أذرع الدفع وذراعي القلابات والمكابح الهوائية وعجلتَي موازنة المثبت."
+        ]
+      },
+      "location": {
+        "en": "Flight deck",
+        "ar": "قمرة القيادة"
+      }
+    },
+    {
+      "id": "int-cockpit-seats",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Pilot seats",
+        "ar": "مقعدا الطيارين"
+      },
+      "short": {
+        "en": "Adjustable seats for the captain (left) and first officer (right).",
+        "ar": "مقعدان قابلان للضبط لقائد الطائرة (يساراً) ومساعد الطيار (يميناً)."
+      },
+      "details": {
+        "en": [
+          "The seats move fore and aft and up and down so that each pilot can bring their eyes to the design eye position, for a correct view of the instruments and the runway.",
+          "Behind them are one or two observer seats for a check pilot or inspector."
+        ],
+        "ar": [
+          "يتحرك المقعدان للأمام والخلف وللأعلى والأسفل حتى يضع كل طيار عينيه في موضع الرؤية التصميمي، فيرى الأجهزة والمدرج بشكل صحيح.",
+          "وخلفهما مقعد أو مقعدان للمراقبين، لطيار فاحص أو مفتش."
+        ]
+      },
+      "location": {
+        "en": "Flight deck",
+        "ar": "قمرة القيادة"
+      }
+    },
+    {
+      "id": "int-crew-oxygen",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Crew oxygen cylinder",
+        "ar": "أسطوانة أكسجين الطاقم"
+      },
+      "short": {
+        "en": "Stores oxygen for the pilots' quick-donning masks.",
+        "ar": "تخزّن الأكسجين لأقنعة الطيارين سريعة الارتداء."
+      },
+      "details": {
+        "en": [
+          "The pilots' masks are fed from a high-pressure cylinder in the lower forward fuselage; Boeing lists its service point 5.8 m aft of the nose. Passengers get their oxygen from chemical generators in each passenger service unit instead."
+        ],
+        "ar": [
+          "تتغذى أقنعة الطيارين من أسطوانة عالية الضغط في الجزء السفلي الأمامي من جسم الطائرة، وتحدد بوينغ نقطة خدمتها على بُعد 5.8 متر من المقدمة، أما الركاب فيحصلون على الأكسجين من مولدات كيميائية في وحدة الخدمة فوق كل صف."
+        ]
+      },
+      "location": {
+        "en": "Lower forward fuselage",
+        "ar": "الجزء السفلي الأمامي من جسم الطائرة"
+      }
+    },
+    {
+      "id": "int-seats-business",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Business-class seats",
+        "ar": "مقاعد درجة الأعمال"
+      },
+      "short": {
+        "en": "12 seats, four abreast, in Boeing's typical two-class layout.",
+        "ar": "12 مقعداً، أربعة في الصف، في التخطيط النموذجي بدرجتين لدى بوينغ."
+      },
+      "details": {
+        "en": [
+          "Boeing's reference layout has 12 business seats in three rows of 2 + 2 at 36-inch (91 cm) pitch, ahead of 166 economy seats, for 178 in total.",
+          "Airlines choose their own layouts. The 737 MAX 8 is certified for up to 189 passengers; the high-density 737-8-200 adds a pair of mid-cabin exits and is certified for up to 202 passengers (EASA)."
+        ],
+        "ar": [
+          "يضم التخطيط المرجعي لدى بوينغ 12 مقعداً لدرجة الأعمال في ثلاثة صفوف بترتيب 2 + 2 وبمسافة 36 بوصة (91 سم) بين الصفوف، أمام 166 مقعداً سياحياً، أي 178 مقعداً إجمالاً.",
+          "تختار شركات الطيران تخطيطها الخاص، و737 ماكس 8 معتمدة لما يصل إلى 189 راكباً، أما طراز 737-8-200 عالي الكثافة فيضيف زوجاً من المخارج في منتصف المقصورة، وهو معتمد لما يصل إلى 202 من الركاب (حسب EASA)."
+        ]
+      },
+      "location": {
+        "en": "Front of the cabin",
+        "ar": "مقدمة المقصورة"
+      }
+    },
+    {
+      "id": "int-seats-economy",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Economy seats",
+        "ar": "المقاعد السياحية"
+      },
+      "short": {
+        "en": "166 seats, six abreast with one aisle, in the typical two-class layout.",
+        "ar": "166 مقعداً، ستة في الصف مع ممر واحد، في التخطيط النموذجي بدرجتين."
+      },
+      "details": {
+        "en": [
+          "Boeing gives the triple seat as 1.50 m (59 in) wide and the aisle as 0.51 m (20 in). The reference layout has 166 economy seats, most at 30-inch pitch and 24 at 29 inches; a single-class layout has 189 seats.",
+          "Above each row a passenger service unit holds reading lights, air outlets, call buttons and the oxygen masks, which drop if cabin pressure is lost and are fed by chemical oxygen generators."
+        ],
+        "ar": [
+          "تذكر بوينغ أن عرض المقعد الثلاثي 1.50 متر (59 بوصة) وعرض الممر 0.51 متر (20 بوصة). ويضم التخطيط المرجعي 166 مقعداً سياحياً، معظمها بمسافة 30 بوصة بين الصفوف و24 منها بمسافة 29 بوصة، أما التخطيط بدرجة واحدة فيضم 189 مقعداً.",
+          "وفوق كل صف وحدة خدمة للركاب تضم مصابيح القراءة وفتحات الهواء وأزرار النداء وأقنعة الأكسجين التي تسقط عند فقدان ضغط المقصورة وتتغذى من مولدات أكسجين كيميائية."
+        ]
+      },
+      "location": {
+        "en": "Main deck, from behind business class to the rear doors",
+        "ar": "الطابق الرئيسي، من خلف درجة الأعمال حتى الأبواب الخلفية"
+      }
+    },
+    {
+      "id": "int-overhead-bins",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Overhead stowage bins",
+        "ar": "خزائن الأمتعة العلوية"
+      },
+      "short": {
+        "en": "Pivoting bins above the seats for cabin baggage.",
+        "ar": "خزائن متحركة فوق المقاعد لحقائب اليد."
+      },
+      "details": {
+        "en": [
+          "The 737 MAX cabin has the larger pivoting bins of the Boeing Sky Interior, and many airlines fit Boeing's Space Bins, which hold six standard roll-aboard bags each, two more than the pivoting bins (Boeing)."
+        ],
+        "ar": [
+          "تضم مقصورة 737 ماكس الخزائن المتحركة الأكبر من تصميم Boeing Sky Interior، ويركّب كثير من شركات الطيران خزائن Space Bins من بوينغ، التي يتسع كل منها لست حقائب قياسية بعجلات، أي بزيادة حقيبتين عن الخزائن المتحركة (حسب بوينغ)."
+        ]
+      },
+      "location": {
+        "en": "Above the seats, both sides",
+        "ar": "فوق المقاعد، على الجانبين"
+      }
+    },
+    {
+      "id": "int-galleys",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Galleys",
+        "ar": "المطابخ (Galleys)"
+      },
+      "short": {
+        "en": "Kitchen units at the front and rear of the cabin.",
+        "ar": "وحدات المطبخ في مقدمة المقصورة ومؤخرتها."
+      },
+      "details": {
+        "en": [
+          "Boeing's reference two-class layout has two galleys at the front on the right, near the forward service door, and two at the rear on the right, one just ahead of the aft service door and one behind it.",
+          "They hold ovens, chillers, trolleys and storage, and are supplied with potable water and electrical power."
+        ],
+        "ar": [
+          "يضم التخطيط المرجعي بدرجتين مطبخين في المقدمة على الجانب الأيمن قرب باب الخدمة الأمامي، ومطبخين في المؤخرة على الجانب الأيمن، أحدهما أمام باب الخدمة الخلفي مباشرة والآخر خلفه.",
+          "وتحتوي على أفران ومبرّدات وعربات تقديم ومساحات تخزين، وتتزود بمياه الشرب والطاقة الكهربائية."
+        ]
+      },
+      "location": {
+        "en": "Front and rear of the cabin",
+        "ar": "مقدمة المقصورة ومؤخرتها"
+      }
+    },
+    {
+      "id": "int-lavatories",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Lavatories",
+        "ar": "دورات المياه"
+      },
+      "short": {
+        "en": "Vacuum toilets at the front and rear of the cabin.",
+        "ar": "مراحيض بنظام التفريغ في مقدمة المقصورة ومؤخرتها."
+      },
+      "details": {
+        "en": [
+          "The reference two-class layout has one lavatory at the front, behind the flight deck on the left, and three at the rear (Boeing).",
+          "The toilets use a vacuum system that draws waste to a tank in the lower aft fuselage, which ground crews empty through a service panel 28.9 m aft of the nose. Each lavatory has a smoke detector, and an automatic extinguisher in the waste bin discharges if a fire starts there (MMEL 26-14, 26-24)."
+        ],
+        "ar": [
+          "يضم التخطيط المرجعي بدرجتين دورة مياه في المقدمة خلف قمرة القيادة على الجانب الأيسر، وثلاثاً في المؤخرة (حسب بوينغ).",
+          "وتعمل المراحيض بنظام التفريغ الذي يسحب الفضلات إلى خزان في الجزء السفلي الخلفي من الجسم، يفرغه الفنيون عبر لوحة خدمة على بُعد 28.9 متر من المقدمة. وفي كل دورة مياه كاشف دخان، ومطفأة تلقائية في سلة النفايات تعمل إذا نشب حريق فيها (حسب MMEL 26-14 و26-24)."
+        ]
+      },
+      "location": {
+        "en": "Front and rear of the cabin",
+        "ar": "مقدمة المقصورة ومؤخرتها"
+      }
+    },
+    {
+      "id": "int-fwd-cargo",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Forward cargo hold",
+        "ar": "عنبر الشحن الأمامي"
+      },
+      "short": {
+        "en": "18.7 m³ of bulk cargo space under the forward cabin.",
+        "ar": "18.7 م³ من مساحة الشحن السائب أسفل المقصورة الأمامية."
+      },
+      "details": {
+        "en": [
+          "The hold is 7.52 m long and 1.12 m high, and is loaded by hand through a door on the right side with a clear opening 0.89 m high and 1.22 m wide (Boeing).",
+          "Both holds are Class C compartments (EASA): pressurised and heated with the cabin, fitted with smoke detectors, and protected by fire extinguishers fired from the flight deck."
+        ],
+        "ar": [
+          "يبلغ طول العنبر 7.52 متر وارتفاعه 1.12 متر، ويُحمَّل يدوياً عبر باب في الجانب الأيمن فتحته الصافية بارتفاع 0.89 متر وعرض 1.22 متر (حسب بوينغ).",
+          "والعنبران من الفئة C (حسب EASA)، أي أنهما مضغوطان ومُدفّآن مع المقصورة، ومزوّدان بكواشف دخان، وتحميهما مطافئ تُطلق من قمرة القيادة."
+        ]
+      },
+      "location": {
+        "en": "Under the floor, ahead of the wing",
+        "ar": "تحت الأرضية، أمام الجناح"
+      }
+    },
+    {
+      "id": "int-aft-cargo",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Aft cargo hold",
+        "ar": "عنبر الشحن الخلفي"
+      },
+      "short": {
+        "en": "25.0 m³ of bulk cargo space behind the wing.",
+        "ar": "25.0 م³ من مساحة الشحن السائب خلف الجناح."
+      },
+      "details": {
+        "en": [
+          "The aft hold is 10.90 m long and 1.19 m high, narrowing towards the tail; its door is on the right side, 27.97 m aft of the nose, with a clear opening 0.84 m high and 1.22 m wide (Boeing).",
+          "Bags are loaded loose, often from a belt loader, and held in place by nets and dividers."
+        ],
+        "ar": [
+          "يبلغ طول العنبر الخلفي 10.90 متر وارتفاعه 1.19 متر، ويضيق نحو الذيل، ويقع بابه في الجانب الأيمن على بُعد 27.97 متر من المقدمة، وفتحته الصافية بارتفاع 0.84 متر وعرض 1.22 متر (حسب بوينغ).",
+          "تُحمَّل الحقائب سائبة، غالباً من سير ناقل، وتثبّتها شبكات وحواجز."
+        ]
+      },
+      "location": {
+        "en": "Under the floor, behind the wing",
+        "ar": "تحت الأرضية، خلف الجناح"
+      }
+    },
+    {
+      "id": "int-nlg-bay",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Nose gear bay",
+        "ar": "تجويف عجلات الهبوط الأمامية"
+      },
+      "short": {
+        "en": "Holds the retracted nose gear, closed by doors.",
+        "ar": "يستقبل عجلات الهبوط الأمامية عند طيّها، وتُغلق عليه أبواب."
+      },
+      "details": {
+        "en": [
+          "The nose gear folds forward into this unpressurised bay below the flight deck, and doors close over it after retraction."
+        ],
+        "ar": [
+          "تنطوي عجلات الهبوط الأمامية للأمام في هذا التجويف غير المضغوط أسفل قمرة القيادة، وتُغلق عليه أبواب بعد الطيّ."
+        ]
+      },
+      "location": {
+        "en": "Below the flight deck",
+        "ar": "أسفل قمرة القيادة"
+      }
+    },
+    {
+      "id": "int-mlg-bay",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Main gear wheel well",
+        "ar": "تجويف العجلات الرئيسية"
+      },
+      "short": {
+        "en": "The open wells where the main gear retracts, and home to much of the hydraulic equipment.",
+        "ar": "التجاويف المفتوحة التي تنطوي فيها العجلات الرئيسية، وتضم كثيراً من المعدات الهيدروليكية."
+      },
+      "details": {
+        "en": [
+          "The legs fold inboard so the wheels lie side by side in the belly. There are no doors over the wheels: the tyres themselves close the openings, sealed by rubber fairings.",
+          "The well houses the hydraulic reservoirs with their quantity gauges, the power transfer and landing gear transfer units and the brake accumulator gauge, so it is a key stop on the walk-round inspection."
+        ],
+        "ar": [
+          "تنطوي الساقان نحو الداخل فتستقر العجلات جنباً إلى جنب في بطن الطائرة، ولا توجد أبواب فوق العجلات، إذ تسد الإطارات نفسها الفتحات بمساعدة حواف مطاطية.",
+          "ويضم التجويف الخزانات الهيدروليكية ومقاييس كمياتها، ووحدتي نقل القدرة ونقل عجلات الهبوط، ومقياس مُركِم المكابح، لذا فهو محطة أساسية في الفحص الخارجي."
+        ]
+      },
+      "location": {
+        "en": "Belly, behind the wing centre box",
+        "ar": "بطن الطائرة، خلف الصندوق المركزي للجناح"
+      }
+    },
+    {
+      "id": "int-water-tank",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Potable water tank",
+        "ar": "خزان مياه الشرب"
+      },
+      "short": {
+        "en": "Stores drinking water for the galleys and lavatories.",
+        "ar": "يخزّن مياه الشرب للمطابخ ودورات المياه."
+      },
+      "details": {
+        "en": [
+          "The tank is pressurised to push water to the taps, and is filled through a service panel 30.5 m aft of the nose, 0.3 m right of the centreline (Boeing)."
+        ],
+        "ar": [
+          "يُضغط الخزان لدفع المياه إلى الصنابير، ويُملأ عبر لوحة خدمة على بُعد 30.5 متر من المقدمة و0.3 متر يمين المحور (حسب بوينغ)."
+        ]
+      },
+      "location": {
+        "en": "Lower aft fuselage",
+        "ar": "الجزء السفلي الخلفي من جسم الطائرة"
+      }
+    },
+    {
+      "id": "int-waste-tank",
+      "kind": "component",
+      "system": "cabin",
+      "name": {
+        "en": "Waste tank",
+        "ar": "خزان الفضلات"
+      },
+      "short": {
+        "en": "Collects waste from the vacuum toilets.",
+        "ar": "يجمع الفضلات من المراحيض العاملة بالتفريغ."
+      },
+      "details": {
+        "en": [
+          "Waste is drawn here by vacuum: a blower provides it on the ground and at low altitude, and higher up the difference between cabin and outside pressure does the work. The tank is emptied through the lavatory service panel."
+        ],
+        "ar": [
+          "تُسحب الفضلات إلى هنا بالتفريغ، إذ يوفّره منفاخ على الأرض وعلى الارتفاعات المنخفضة، وعلى الارتفاعات الأعلى يتكفل بذلك فرق الضغط بين المقصورة والهواء الخارجي، ويُفرَّغ الخزان عبر لوحة خدمة دورات المياه."
+        ]
+      },
+      "location": {
+        "en": "Lower aft fuselage",
+        "ar": "الجزء السفلي الخلفي من جسم الطائرة"
+      }
+    },
+    {
+      "id": "gs-crew-oxygen",
+      "kind": "component",
+      "system": "ground",
+      "name": {
+        "en": "Crew oxygen service point",
+        "ar": "نقطة خدمة أكسجين الطاقم"
+      },
+      "short": {
+        "en": "Where the crew oxygen system is serviced.",
+        "ar": "النقطة التي يُخدَم منها نظام أكسجين الطاقم."
+      },
+      "details": {
+        "en": [
+          "Boeing places it 5.8 m aft of the nose, 0.3 m right of the centreline and up to 2.1 m above the ground. Passenger oxygen needs no servicing here, because it comes from chemical generators in the service units."
+        ],
+        "ar": [
+          "تضعها بوينغ على بُعد 5.8 متر من المقدمة و0.3 متر يمين المحور، وعلى ارتفاع يصل إلى 2.1 متر عن الأرض، ولا يحتاج أكسجين الركاب إلى خدمة هنا لأنه يأتي من مولدات كيميائية في وحدات الخدمة."
+        ]
+      },
+      "location": {
+        "en": "Lower forward fuselage",
+        "ar": "الجزء السفلي الأمامي من جسم الطائرة"
+      }
+    },
+    {
+      "id": "gs-lavatory-service",
+      "kind": "component",
+      "system": "ground",
+      "name": {
+        "en": "Lavatory service panel",
+        "ar": "لوحة خدمة دورات المياه"
+      },
+      "short": {
+        "en": "One connection for emptying the vacuum toilet system.",
+        "ar": "وصلة واحدة لتفريغ نظام المراحيض العامل بالتفريغ."
+      },
+      "details": {
+        "en": [
+          "Boeing places it 28.9 m aft of the nose, 0.8 m left of the centreline and up to 1.8 m above the ground. The lavatory truck drains and rinses the waste tank here."
+        ],
+        "ar": [
+          "تضعها بوينغ على بُعد 28.9 متر من المقدمة و0.8 متر يسار المحور، وعلى ارتفاع يصل إلى 1.8 متر عن الأرض، وتفرغ شاحنة الخدمة خزان الفضلات وتشطفه من هنا."
+        ]
+      },
+      "location": {
+        "en": "Under the rear fuselage, left side",
+        "ar": "أسفل مؤخرة جسم الطائرة، الجانب الأيسر"
+      }
+    },
+    {
+      "id": "gs-potable-water",
+      "kind": "component",
+      "system": "ground",
+      "name": {
+        "en": "Potable water service panel",
+        "ar": "لوحة خدمة مياه الشرب"
+      },
+      "short": {
+        "en": "The fill connection for the drinking water tank.",
+        "ar": "وصلة تعبئة خزان مياه الشرب."
+      },
+      "details": {
+        "en": [
+          "Boeing places a single 0.75-inch (1.9 cm) fill connection here, 30.5 m aft of the nose, 0.3 m right of the centreline and up to 1.9 m above the ground."
+        ],
+        "ar": [
+          "تضع بوينغ هنا وصلة تعبئة واحدة قطرها 0.75 بوصة (1.9 سم)، على بُعد 30.5 متر من المقدمة و0.3 متر يمين المحور، وعلى ارتفاع يصل إلى 1.9 متر عن الأرض."
+        ]
+      },
+      "location": {
+        "en": "Under the rear fuselage",
+        "ar": "أسفل مؤخرة جسم الطائرة"
+      }
+    },
+    {
+      "id": "hyd-thrust-reversers",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Thrust reversers",
+        "ar": "عاكسا الدفع (Thrust Reversers)"
+      },
+      "short": {
+        "en": "Hydraulically moved sleeves on each engine that turn the fan air forward to help slow the aircraft after landing.",
+        "ar": "أغلفة متحركة هيدروليكياً على كل محرك توجّه هواء المروحة إلى الأمام لتساعد على إبطاء الطائرة بعد الهبوط."
+      },
+      "details": {
+        "en": [
+          "After touchdown the pilots lift the reverse thrust levers and hydraulic actuators slide the aft part of each nacelle rearward. This uncovers cascade vanes in the side of the nacelle, through which the fan air is turned forward, adding deceleration to the wheel brakes and spoilers.",
+          "Each reverser is normally powered by the hydraulic system on its own side, A for engine 1 and B for engine 2, and the standby system can operate both. Interlocks prevent reverse thrust in the air. The MAX shows REVERSER COMMAND, REVERSER AIR/GND and REVERSER LIMITED alerts, and a failed reverser can be secured in the forward-thrust position for dispatch (FAA FSB report; MMEL 78-31-01)."
+        ],
+        "ar": [
+          "بعد ملامسة المدرج يرفع الطياران ذراعي عكس الدفع، فتدفع مشغّلات هيدروليكية الجزء الخلفي من غلاف كل محرك إلى الخلف، فتنكشف شفرات توجيه (Cascades) في جانب الغلاف يتحول عبرها هواء المروحة إلى الأمام، فيضيف تباطؤاً إلى جانب مكابح العجلات ومُفسدات الرفع.",
+          "يعمل كل عاكس عادةً بالنظام الهيدروليكي في جانبه، النظام A للمحرك 1 والنظام B للمحرك 2، ويستطيع النظام الاحتياطي تشغيل العاكسين، وتمنع أقفال الأمان عكس الدفع في الجو. وتعرض 737 ماكس تنبيهات REVERSER COMMAND وREVERSER AIR/GND وREVERSER LIMITED، ويمكن تثبيت العاكس المعطّل في وضع الدفع الأمامي ليُسمح بإقلاع الطائرة (حسب تقرير FSB من FAA وMMEL 78-31-01)."
+        ]
+      },
+      "location": {
+        "en": "Aft part of each engine nacelle",
+        "ar": "الجزء الخلفي من غلاف كل محرك"
+      }
+    },
+    {
+      "id": "fc-elevator-feel",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Elevator feel system",
+        "ar": "نظام الإحساس بالروافع (Elevator Feel System)"
+      },
+      "short": {
+        "en": "Makes the control column heavier as speed rises, using air pressure from two pitot probes on the fin.",
+        "ar": "يجعل عمود التحكم أثقل كلما زادت السرعة، اعتماداً على ضغط الهواء من مجسّي بيتو على الزعنفة."
+      },
+      "details": {
+        "en": [
+          "Because the elevators are moved by hydraulic power control units, no real air load reaches the control column. The elevator feel computer creates an artificial one from the total pressure measured by two dedicated pitot probes on the vertical stabilizer and from the stabilizer position, and the elevator feel and centering unit passes the force to both columns. It works on whichever of hydraulic systems A and B has the higher pressure.",
+          "Near the stall, the elevator feel shift (EFS) module raises the hydraulic pressure to the feel unit, roughly doubling the column force for a typical stall entry. If the A and B pressures at the feel computer differ by 25 percent for more than 30 seconds, the amber FEEL DIFF PRESS light comes on (ET302 final report)."
+        ],
+        "ar": [
+          "لأن الروافع تتحرك بوحدات تحكم هيدروليكية، لا يصل إلى عمود التحكم أي حِمل هوائي حقيقي، لذلك يولّد حاسوب الإحساس بالروافع (Elevator Feel Computer) قوة اصطناعية اعتماداً على الضغط الكلي الذي يقيسه مجسّا بيتو مخصّصان على المثبت العمودي وعلى وضع المثبت الأفقي، وتنقل وحدة الإحساس والتمركز (Feel and Centering Unit) هذه القوة إلى العمودين. ويعمل النظام بضغط النظام الهيدروليكي A أو B، أيهما أعلى.",
+          "وعند الاقتراب من الانهيار ترفع وحدة إزاحة الإحساس (EFS) الضغط الهيدروليكي المرسل إلى وحدة الإحساس، فتتضاعف تقريباً قوة عمود التحكم في الدخول المعتاد في الانهيار. وإذا اختلف ضغطا النظامين A وB في الحاسوب بنسبة 25 بالمئة لأكثر من 30 ثانية يضيء ضوء FEEL DIFF PRESS الكهرماني (حسب التقرير النهائي لحادث ET302)."
+        ]
+      },
+      "location": {
+        "en": "Tail cone, aft of the stabilizer rear spar; probes on both sides of the fin",
+        "ar": "مخروط الذيل خلف العارضة الخلفية للمثبت الأفقي، والمجسّان على جانبي الزعنفة"
+      }
+    },
+    {
+      "id": "fc-smyd",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Stall management/yaw damper computers (SMYD 1 and 2)",
+        "ar": "حاسوبا إدارة الانهيار ومخمّد الانعراج (SMYD)"
+      },
+      "short": {
+        "en": "Two computers that run the stall warning, the autoslats and the yaw dampers.",
+        "ar": "حاسوبان يديران التحذير من الانهيار والشرائح التلقائية ومخمّدات الانعراج."
+      },
+      "details": {
+        "en": [
+          "Each SMYD takes angle of attack from one of the two resolvers in the AOA vane on its side, together with data from both ADIRUs, the flap position and the air/ground state. Near the stall, SMYD 1 runs the captain's stick shaker and SMYD 2 the first officer's; because the columns are interconnected, either shaker is felt in both. The SMYDs also compute the minimum and manoeuvring speeds shown on the speed tape.",
+          "With flaps 1 to 25 the slats are extended; as the aircraft nears the stall the SMYDs drive them to full extension (autoslats), and either computer can do this alone. They also command the main or the standby yaw damper through the rudder power control units, damping Dutch roll and coordinating turns (ET302 final report)."
+        ],
+        "ar": [
+          "يأخذ كل حاسوب SMYD زاوية الهجوم من أحد جهازي القياس (Resolvers) في ريشة زاوية الهجوم بجانبه، مع بيانات وحدتي ADIRU ووضع القلابات وحالة الطائرة في الجو أو على الأرض. وعند الاقتراب من الانهيار يشغّل SMYD 1 هزّاز عمود القائد (Stick Shaker) ويشغّل SMYD 2 هزّاز عمود مساعد الطيار، ولأن العمودين مترابطان ميكانيكياً يُحسّ الاهتزاز في كليهما. ويحسب الحاسوبان أيضاً السرعات الدنيا وسرعات المناورة المعروضة على شريط السرعة.",
+          "عند اختيار القلابات من 1 إلى 25 تكون الشرائح ممدودة، فإذا اقتربت الطائرة من الانهيار مدّها الحاسوبان إلى وضعها الكامل تلقائياً (Autoslats)، ويكفي أحدهما للقيام بذلك. ويوجّهان كذلك مخمّد الانعراج الرئيسي أو الاحتياطي عبر وحدتي التحكم بالقدرة للدفة، لإخماد التمايل الهولندي وتنسيق الانعطاف (حسب التقرير النهائي لحادث ET302)."
+        ]
+      },
+      "location": {
+        "en": "Electronic equipment bay",
+        "ar": "حجرة المعدات الإلكترونية"
+      }
+    },
+    {
+      "id": "fc-air-data",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Air data and inertial reference system",
+        "ar": "نظام بيانات الهواء والمرجع القصوري (ADIRS)"
+      },
+      "short": {
+        "en": "Two ADIRUs fed by three pitot probes and six static ports measure airspeed, altitude and attitude.",
+        "ar": "وحدتا ADIRU تغذّيهما ثلاثة مجسّات بيتو وست فتحات ضغط ساكن لقياس السرعة الجوية والارتفاع ووضع الطائرة."
+      },
+      "details": {
+        "en": [
+          "Each air data inertial reference unit (ADIRU) combines an inertial reference system, with its own gyros and accelerometers, with an air data computer. Three pitot probes and six flush static ports measure total and static pressure: two probes and four ports feed air data modules that send digital data to the ADIRUs, while the auxiliary pitot probe and the alternate static ports feed the standby instruments.",
+          "From these pressures, the total air temperature and the angle of attack, each ADIRU computes altitude, airspeed and Mach, and passes the AOA of its own side directly to the FCC on that side for MCAS. The pitot, temperature and AOA probes are electrically heated (ET302 final report; MMEL 30-31)."
+        ],
+        "ar": [
+          "تجمع كل وحدة لبيانات الهواء والمرجع القصوري (ADIRU) بين نظام مرجع قصوري له جيروسكوباته ومقاييس تسارعه وحاسوب لبيانات الهواء. وتقيس ثلاثة مجسّات بيتو وست فتحات ضغط ساكن مستوية مع سطح الجسم الضغطين الكلي والساكن، إذ يغذّي مجسّان وأربع فتحات وحدات بيانات الهواء (ADM) التي ترسل بيانات رقمية إلى وحدتي ADIRU، بينما يغذّي مجس بيتو المساعد وفتحتا الضغط البديلتان الأجهزة الاحتياطية.",
+          "ومن هذه الضغوط ودرجة حرارة الهواء الكلية وزاوية الهجوم تحسب كل وحدة ADIRU الارتفاع والسرعة الجوية ورقم ماخ، وترسل زاوية الهجوم في جانبها مباشرة إلى حاسوب FCC في الجانب نفسه لاستخدامها في نظام MCAS. وتُسخَّن مجسّات بيتو والحرارة وزاوية الهجوم كهربائياً (حسب التقرير النهائي لحادث ET302 وMMEL 30-31)."
+        ]
+      },
+      "location": {
+        "en": "Electronic equipment bay; probes and static ports on the nose",
+        "ar": "حجرة المعدات الإلكترونية، والمجسّات وفتحات الضغط على مقدمة الطائرة"
+      }
+    },
+    {
+      "id": "air-engine-anti-ice",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Engine anti-ice (cowl anti-ice valves)",
+        "ar": "منع التجمد في المحركين (صمامات منع التجمد في الأغطية)"
+      },
+      "short": {
+        "en": "Hot bleed air keeps ice off each engine's inlet lip.",
+        "ar": "يُبقي الهواء المسحوب الساخن حافة مدخل كل محرك خالية من الجليد."
+      },
+      "details": {
+        "en": [
+          "Each engine has its own cowl anti-ice valve, which sends hot compressor air into the hollow lip of the inlet. The crew selects it whenever there are icing conditions, on the ground and in flight, and the LEAP-1B's control system adds an icing idle speed so that enough hot air is available (FAA FSB report).",
+          "On the MAX the COWL VALVE indication is amber when the valve disagrees with its switch, and a separate ENG ANTI-ICE alert was added (FAA FSB report). The FAA also required a fix for a single failure in the standby power control unit that could remove control and indication of both engines' anti-ice at once (AD 2024-19-06)."
+        ],
+        "ar": [
+          "لكل محرك صمام خاص لمنع التجمد في غطائه (Cowl Anti-ice Valve) يرسل هواء الضاغط الساخن إلى حافة المدخل المجوّفة. ويشغّله الطاقم كلما وُجدت ظروف تجمد، على الأرض وفي الجو، ويضيف نظام التحكم في محرك LEAP-1B سرعة خمول خاصة بالتجمد (Icing Idle) لضمان توافر هواء ساخن كافٍ (حسب تقرير FSB من FAA).",
+          "وفي 737 ماكس يظهر بيان COWL VALVE باللون الكهرماني عندما لا يتطابق وضع الصمام مع مفتاحه، وأُضيف تنبيه مستقل ENG ANTI-ICE (حسب تقرير FSB). كما ألزمت FAA بإصلاح عطل منفرد في وحدة التحكم بالطاقة الاحتياطية كان قد يُفقد التحكم في منع التجمد وبيانه في المحركين معاً (التوجيه AD 2024-19-06)."
+        ]
+      },
+      "location": {
+        "en": "Inlet lip of each engine",
+        "ar": "حافة مدخل كل محرك"
+      }
+    },
+    {
+      "id": "air-window-heat",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Window and probe heat",
+        "ar": "تسخين النوافذ والمجسّات"
+      },
+      "short": {
+        "en": "Electric heating that keeps the flight deck windows and the air data probes clear of ice and fog.",
+        "ar": "تسخين كهربائي يُبقي نوافذ قمرة القيادة ومجسّات بيانات الهواء خالية من الجليد والضباب."
+      },
+      "details": {
+        "en": [
+          "The forward flight deck windows (No. 1 and No. 2) are electrically heated to keep them clear of ice and fog, the No. 3 windows have their own heat, and a windshield defog system and wipers keep the view clear in rain (MMEL 30-41, 30-42).",
+          "The three pitot probes, the total air temperature probe, both angle-of-attack vanes and the two elevator feel pitot probes on the fin are heated too. On the MAX the air data probe heat switches on automatically, and the drain masts are heated so that water drained overboard cannot freeze (MMEL 30-31, 30-71)."
+        ],
+        "ar": [
+          "تُسخَّن نوافذ قمرة القيادة الأمامية (رقم 1 ورقم 2) كهربائياً لإبقائها خالية من الجليد والضباب، وللنوافذ رقم 3 تسخينها الخاص، ويحافظ نظام إزالة الضباب عن الزجاج الأمامي والمسّاحات على وضوح الرؤية في المطر (حسب MMEL 30-41 و30-42).",
+          "وتُسخَّن كذلك مجسّات بيتو الثلاثة ومجس درجة حرارة الهواء الكلية وريشتا زاوية الهجوم ومجسّا بيتو الخاصان بالإحساس بالروافع على الزعنفة. وفي 737 ماكس يعمل تسخين مجسّات بيانات الهواء تلقائياً، وتُسخَّن صواري التصريف (Drain Masts) حتى لا يتجمد الماء المطروح إلى الخارج (حسب MMEL 30-31 و30-71)."
+        ]
+      },
+      "location": {
+        "en": "Flight deck windows; probes on the nose and fin",
+        "ar": "نوافذ قمرة القيادة، والمجسّات على المقدمة والزعنفة"
+      }
+    },
+    {
+      "id": "air-relief-valves",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Pressure relief valves",
+        "ar": "صمامات تنفيس الضغط (Pressure Relief Valves)"
+      },
+      "short": {
+        "en": "Valves that open on their own to protect the fuselage if cabin pressure gets too high or falls below outside pressure.",
+        "ar": "صمامات تُفتح ذاتياً لحماية جسم الطائرة إذا ارتفع ضغط المقصورة كثيراً أو انخفض عن الضغط الخارجي."
+      },
+      "details": {
+        "en": [
+          "They work independently of the cabin pressure controller and the outflow valve. The positive pressure relief valves open if the difference between cabin and outside pressure exceeds the structural limit, and a negative pressure relief valve lets outside air in if it ever becomes higher than cabin pressure, for example in a rapid descent.",
+          "Because they are the last protection for the pressure shell, the MMEL lets the 737-8 fly with a positive relief valve inoperative only unpressurised, with the outflow valve fully open and the holds empty (MMEL 21-32-01)."
+        ],
+        "ar": [
+          "تعمل هذه الصمامات مستقلةً عن حاسوب ضغط المقصورة وعن صمام التدفق الخارج، فتُفتح صمامات تنفيس الضغط الموجب إذا تجاوز فرق الضغط بين المقصورة والخارج الحد الإنشائي، ويسمح صمام تنفيس الضغط السالب بدخول الهواء الخارجي إذا أصبح ضغطه أعلى من ضغط المقصورة، كما قد يحدث في الهبوط السريع.",
+          "ولأنها خط الحماية الأخير لهيكل الضغط، لا تسمح قائمة MMEL بطيران 737-8 مع تعطل أحد صمامات التنفيس الموجب إلا دون ضغط، مع فتح صمام التدفق الخارج بالكامل وإبقاء العنابر فارغة (حسب MMEL 21-32-01)."
+        ]
+      },
+      "location": {
+        "en": "Lower aft fuselage, near the outflow valve",
+        "ar": "الجزء السفلي الخلفي من الجسم قرب صمام التدفق الخارج"
+      }
+    },
+    {
+      "id": "air-equipment-cooling",
+      "kind": "component",
+      "system": "air",
+      "name": {
+        "en": "Equipment cooling",
+        "ar": "تبريد المعدات الإلكترونية"
+      },
+      "short": {
+        "en": "Fans that draw cabin air through the electronic racks and flight deck displays to keep them cool.",
+        "ar": "مراوح تسحب هواء المقصورة عبر رفوف المعدات الإلكترونية وشاشات قمرة القيادة لتبقى باردة."
+      },
+      "details": {
+        "en": [
+          "Supply and exhaust fans move cabin air through the equipment racks in the E/E bay and behind the flight deck displays; low-flow detectors warn the crew if the airflow stops, and one fan may be inoperative for dispatch only if all the others are working (MMEL 21-27-01, 21-27-03).",
+          "The warm air leaves through an overboard exhaust valve in the lower fuselage; if that valve is stuck open the aircraft may only fly unpressurised (MMEL 21-27-02). The 737 MAX added an equipment smoke detection system with an EQUIP SMOKE light (FAA FSB report)."
+        ],
+        "ar": [
+          "تحرّك مراوح الإمداد والعادم هواء المقصورة عبر رفوف المعدات في حجرة المعدات الإلكترونية وخلف شاشات قمرة القيادة، وتنبّه كواشف انخفاض التدفق (Low Flow Detectors) الطاقمَ إذا توقف الهواء، ولا يجوز الإقلاع مع تعطل مروحة إلا إذا كانت المراوح الأخرى كلها تعمل (حسب MMEL 21-27-01 و21-27-03).",
+          "ويخرج الهواء الدافئ عبر صمام عادم خارجي (Overboard Exhaust Valve) في الجزء السفلي من الجسم، وإذا علق هذا الصمام مفتوحاً لا يجوز الطيران إلا دون ضغط (حسب MMEL 21-27-02). وأضافت 737 ماكس نظاماً لكشف الدخان في حجرة المعدات مع ضوء EQUIP SMOKE (حسب تقرير FSB من FAA)."
+        ]
+      },
+      "location": {
+        "en": "Electronic equipment bay, below the flight deck",
+        "ar": "حجرة المعدات الإلكترونية أسفل قمرة القيادة"
+      }
+    },
+    {
+      "id": "elec-standby-power",
+      "kind": "component",
+      "system": "electrical",
+      "name": {
+        "en": "Standby power control unit (SPCU) and battery charger",
+        "ar": "وحدة التحكم بالطاقة الاحتياطية (SPCU) وشاحن البطارية"
+      },
+      "short": {
+        "en": "Connects the battery and standby buses automatically and keeps the battery charged.",
+        "ar": "تصل ناقل البطارية والنواقل الاحتياطية تلقائياً وتُبقي البطارية مشحونة."
+      },
+      "details": {
+        "en": [
+          "On the 737 MAX the standby power control unit gives automatic and manual control of the battery bus and the standby buses (FAA AD 2026-04-05). If normal AC power is lost they are supplied from the battery, and a static inverter turns battery power into AC for the AC standby bus, so the essential flight instruments, radios and controls keep working.",
+          "A battery charger keeps the main battery charged from AC power; with the ELEC light inoperative, the standby power test must be done each flight day and the charger checked (MMEL 24-30-01). The SPCU's battery bus also powers air-conditioning and pressurisation functions, such as the pack flow control valve solenoids and the cabin pressure manual mode, and in 2026 the FAA added crew procedures for when its circuit breaker trips (AD 2026-04-05)."
+        ],
+        "ar": [
+          "في 737 ماكس تتحكم وحدة التحكم بالطاقة الاحتياطية تلقائياً ويدوياً في ناقل البطارية والنواقل الاحتياطية (حسب التوجيه AD 2026-04-05 من FAA). فإذا فُقدت الطاقة المترددة العادية غذّتها البطارية، ويحوّل عاكس ساكن (Static Inverter) تيار البطارية إلى تيار متردد لناقل التيار المتردد الاحتياطي، فتبقى أجهزة الطيران والاتصالات والتحكم الأساسية عاملة.",
+          "ويُبقي شاحن البطارية البطاريةَ الرئيسية مشحونة من التيار المتردد، وإذا تعطّل ضوء ELEC وجب إجراء اختبار الطاقة الاحتياطية كل يوم طيران والتحقق من الشاحن (حسب MMEL 24-30-01). ويغذّي ناقل البطارية في الوحدة أيضاً وظائف للتكييف والضغط، مثل ملفات صمامات التحكم بتدفق وحدتي التكييف والوضع اليدوي لضغط المقصورة، وقد أضافت FAA عام 2026 إجراءات للطاقم عند انفصال قاطع دائرتها (التوجيه AD 2026-04-05)."
+        ]
+      },
+      "location": {
+        "en": "Electronic equipment bay",
+        "ar": "حجرة المعدات الإلكترونية"
+      }
+    },
+    {
+      "id": "fuel-quantity",
+      "kind": "component",
+      "system": "fuel",
+      "name": {
+        "en": "Fuel quantity and temperature indication",
+        "ar": "بيان كمية الوقود ودرجة حرارته"
+      },
+      "short": {
+        "en": "Probes in every tank measure the fuel load, a sensor reports fuel temperature, and measuring sticks are the back-up.",
+        "ar": "مجسّات في كل خزان تقيس كمية الوقود، ومجسّ يبيّن درجة حرارته، وعصي قياس احتياطية."
+      },
+      "details": {
+        "en": [
+          "Probes in the main and centre tanks measure the fuel in each tank. The quantities and the total are shown on the flight deck displays and on the refuelling panel, and the MAX's flight management computer adds alerts such as FUEL DISAGREE and INSUFFICIENT FUEL (MMEL 28-21, 28-41; FAA FSB report).",
+          "A temperature sensor shows the tank fuel temperature, which must stay below 49 °C and above −43 °C or 3 °C above the fuel's freezing point, whichever is higher (EASA). If the quantity indication fails, the fuel can be measured on the ground with the measuring sticks under the wings (MMEL 28-43, 28-44)."
+        ],
+        "ar": [
+          "تقيس مجسّات في الخزانين الرئيسيين والخزان المركزي كمية الوقود في كل خزان، وتظهر الكميات والمجموع على شاشات قمرة القيادة وعلى لوحة التزود بالوقود، ويضيف حاسوب إدارة الطيران في 737 ماكس تنبيهات مثل FUEL DISAGREE وINSUFFICIENT FUEL (حسب MMEL 28-21 و28-41 وتقرير FSB من FAA).",
+          "ويبيّن مجسّ حرارة درجة حرارة الوقود في الخزان، التي يجب أن تبقى دون 49 درجة مئوية وفوق 43- درجة مئوية أو فوق نقطة تجمد الوقود بثلاث درجات، أيهما أعلى (حسب EASA). وإذا تعطّل بيان الكمية يمكن قياس الوقود على الأرض بعصي القياس الموجودة أسفل الجناحين (حسب MMEL 28-43 و28-44)."
+        ]
+      },
+      "location": {
+        "en": "Inside the fuel tanks",
+        "ar": "داخل خزانات الوقود"
+      }
+    },
+    {
+      "id": "hyd-brakes",
+      "kind": "component",
+      "system": "hydraulic",
+      "name": {
+        "en": "Wheel brakes and brake accumulator",
+        "ar": "مكابح العجلات ومُركِم المكابح"
+      },
+      "short": {
+        "en": "Multi-disc hydraulic brakes on the four main wheels, with antiskid, autobrake and a back-up accumulator.",
+        "ar": "مكابح هيدروليكية متعددة الأقراص على العجلات الرئيسية الأربع، مع منع الانزلاق والكبح التلقائي ومُركِم احتياطي."
+      },
+      "details": {
+        "en": [
+          "The normal brakes are powered by hydraulic system B and the alternate brakes by system A. If both are lost, the brake accumulator still holds pressure for braking and the parking brake; its pressure is shown on the flight deck and on a gauge in the main wheel well (MMEL 32-41).",
+          "Antiskid protection on each wheel prevents skids, and the autobrake applies a selected deceleration on landing or maximum braking in a rejected take-off. Gear retraction braking stops the main wheels spinning before they enter the wheel wells, and brake temperatures and, where fitted, tyre pressures are monitored (MMEL 32-41 to 32-49)."
+        ],
+        "ar": [
+          "تعمل المكابح العادية بالنظام الهيدروليكي B والمكابح البديلة بالنظام A، وإذا فُقد النظامان يحتفظ مُركِم المكابح (Brake Accumulator) بضغط يكفي للكبح ولمكبح التوقف (Parking Brake)، ويظهر ضغطه في قمرة القيادة وعلى مقياس في تجويف العجلات الرئيسية (حسب MMEL 32-41).",
+          "ويمنع نظام منع الانزلاق (Antiskid) انزلاق كل عجلة، ويطبّق الكبح التلقائي (Autobrake) تباطؤاً مختاراً عند الهبوط أو كبحاً أقصى عند إيقاف الإقلاع. ويوقف كبحُ طيّ العجلات دورانَ العجلات الرئيسية قبل دخولها تجاويفها، وتُراقَب درجات حرارة المكابح وضغط الإطارات في الطائرات المجهّزة بذلك (حسب MMEL من 32-41 إلى 32-49)."
+        ]
+      },
+      "location": {
+        "en": "Main wheels; accumulator in the main gear wheel well",
+        "ar": "العجلات الرئيسية، والمُركِم في تجويف العجلات الرئيسية"
+      }
+    },
+    {
+      "id": "int-fire-protection",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "Engine and APU fire bottles",
+        "ar": "أسطوانات إطفاء المحركين ووحدة الطاقة المساعدة"
+      },
+      "short": {
+        "en": "Two engine bottles in the left main wheel well, each able to discharge into either engine, and one APU bottle in the tail.",
+        "ar": "أسطوانتان للمحركين في تجويف العجلات الرئيسي الأيسر، يمكن تفريغ كل منهما في أي من المحركين، وأسطوانة لوحدة APU في الذيل."
+      },
+      "details": {
+        "en": [
+          "The two engine fire extinguisher bottles, filled with Halon and pressurised with nitrogen, are in the left main wheel well (FAA AD 2004-18-02, 737NG; the MAX keeps the arrangement). Each bottle has a squib for each engine: rotating a pulled engine fire switch to the left fires bottle 1 into that engine, and to the right fires bottle 2, so both shots can go into the same engine.",
+          "The APU bottle is in the tail cone, ahead of the APU firewall, and has a single squib fired from the APU fire switch or the ground control panel. If a bottle overheats, its safety relief discharges it into the wheel well; BOTTLE DISCHARGE lights tell the crew a bottle is empty."
+        ],
+        "ar": [
+          "تقع أسطوانتا إطفاء حريق المحركين، المملوءتان بالهالون والمضغوطتان بالنيتروجين، في تجويف العجلات الرئيسي الأيسر (التوجيه AD 2004-18-02 من FAA لطراز 737NG، وتحتفظ MAX بالترتيب نفسه). ولكل أسطوانة صمّام متفجر لكل محرك، فيؤدي تدوير مفتاح حريق المحرك المسحوب إلى اليسار إلى إطلاق الأسطوانة 1 في ذلك المحرك، وإلى اليمين إلى إطلاق الأسطوانة 2، فيمكن توجيه الشحنتين إلى المحرك نفسه.",
+          "أما أسطوانة وحدة APU فتقع في مخروط الذيل أمام الجدار الناري للوحدة، ولها صمّام متفجر واحد يُطلق بمفتاح حريق الوحدة أو من لوحة التحكم الأرضية. وإذا ارتفعت حرارة الأسطوانة يفرّغها صمام التنفيس الآمن في تجويف العجلات، وتُعلم أضواء BOTTLE DISCHARGE الطاقمَ بفراغ الأسطوانة."
+        ]
+      },
+      "location": {
+        "en": "Left main wheel well (engines) and tail cone (APU)",
+        "ar": "تجويف العجلات الرئيسي الأيسر (المحركان) ومخروط الذيل (وحدة APU)"
+      }
+    },
+    {
+      "id": "fc-le-actuators",
+      "kind": "component",
+      "system": "flight-controls",
+      "name": {
+        "en": "Leading-edge device actuators",
+        "ar": "مشغّلات أجهزة الحافة الأمامية"
+      },
+      "short": {
+        "en": "One hydraulic actuator for each slat and Krueger flap, powered by system B or the standby system.",
+        "ar": "مشغّل هيدروليكي لكل شريحة ولكل قلاب كروغر، يعمل بالنظام B أو بالنظام الاحتياطي."
+      },
+      "details": {
+        "en": [
+          "Unlike the trailing-edge flaps, which share torque tubes, each of the four slats and two Krueger flaps on a wing has its own hydraulic actuator. System B pressure moves them when the flap lever is selected, and the autoslat function drives the slats from extended to full extended near the stall (ET302 final report).",
+          "If system B's engine pump fails, the power transfer unit keeps them moving at the normal rate, and in an emergency the standby system can drive them to full extension but not retract them. Lights on the overhead panel show each device in transit, extended or fully extended (MMEL 27-88)."
+        ],
+        "ar": [
+          "على عكس القلابات الخلفية التي تشترك في أعمدة نقل الحركة، لكل شريحة من الشرائح الأربع ولكل قلاب من قلابي كروغر في الجناح مشغّل هيدروليكي خاص. ويحرّكها ضغط النظام B عند تحريك ذراع القلابات، وتدفع وظيفة الشرائح التلقائية الشرائح من الوضع الممدود إلى الوضع الكامل قرب الانهيار (حسب التقرير النهائي لحادث ET302).",
+          "وإذا تعطلت المضخة المُدارة بالمحرك في النظام B تُبقيها وحدة نقل القدرة تتحرك بسرعتها العادية، وفي الطوارئ يستطيع النظام الاحتياطي مدّها بالكامل دون إعادتها. وتبيّن أضواء على اللوحة العلوية حالة كل جهاز: متحرك أو ممدود أو ممدود بالكامل (حسب MMEL 27-88)."
+        ]
+      },
+      "location": {
+        "en": "Wing leading edge, behind each slat and Krueger flap",
+        "ar": "الحافة الأمامية للجناح خلف كل شريحة وقلاب كروغر"
+      }
+    },
+    {
+      "id": "fire-engine-detectors",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "Engine overheat and fire detector loops",
+        "ar": "حلقات كشف السخونة الزائدة وحريق المحركين"
+      },
+      "short": {
+        "en": "Two overheat and fire detector loops, A and B, in each engine nacelle.",
+        "ar": "حلقتا كشف للسخونة الزائدة والحريق (A وB) في نَسَلة كل محرك."
+      },
+      "details": {
+        "en": [
+          "Each engine has two overheat/fire detector loops, A and B. In the normal setting both loops must sense a fire before the warning is given, which guards against false alarms; the OVHT DET switches on the fire panel let the crew select loop A or B alone if one has failed, and the system switches to the good loop automatically when a fault is detected.",
+          "An overheat lights the amber ENG OVERHEAT light. A fire rings the fire warning bell, lights both master FIRE WARN lights and unlocks the engine's fire switch; pulling it closes the engine's fuel and hydraulic shutoff valves, the bleed and thrust reverser isolation, and trips its generator, and rotating it discharges a bottle."
+        ],
+        "ar": [
+          "لكل محرك حلقتا كشف للسخونة الزائدة والحريق (A وB)، ويجب في الوضع العادي أن تستشعر الحلقتان الحريق معاً قبل إطلاق الإنذار، تجنباً للإنذارات الكاذبة. وتتيح مفاتيح OVHT DET في لوحة الحريق للطاقم اختيار الحلقة A أو B وحدها إذا تعطلت الأخرى، كما ينتقل النظام تلقائياً إلى الحلقة السليمة عند اكتشاف عطل.",
+          "وتضيء السخونة الزائدة ضوء ENG OVERHEAT الكهرماني، أما الحريق فيدق جرس إنذار الحريق ويضيء ضوأي FIRE WARN الرئيسيين ويحرّر مفتاح حريق المحرك، ويؤدي سحبه إلى إغلاق صمامي الوقود والسوائل الهيدروليكية للمحرك وعزل الهواء المسحوب وعاكس الدفع وفصل مولّده، ويؤدي تدويره إلى تفريغ أسطوانة."
+        ]
+      },
+      "location": {
+        "en": "Around each engine",
+        "ar": "حول كل محرك"
+      }
+    },
+    {
+      "id": "fire-apu-detector",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "APU fire detector",
+        "ar": "كاشف حريق وحدة الطاقة المساعدة"
+      },
+      "short": {
+        "en": "A single detector loop around the APU; a fire shuts the APU down and sounds a horn in the wheel well on the ground.",
+        "ar": "حلقة كشف واحدة حول وحدة APU، ويؤدي الحريق إلى إيقافها ويدوّي بوق في تجويف العجلات على الأرض."
+      },
+      "details": {
+        "en": [
+          "One detector loop surrounds the APU in the tail cone. A fire lights the APU fire switch and the master FIRE WARN lights and shuts the APU down automatically.",
+          "On the ground a horn sounds in the main wheel well, and the APU ground control panel in the right main wheel well lets ground crew discharge the APU bottle and stop the APU from outside (Boeing, 737 MAX rescue and fire fighting information)."
+        ],
+        "ar": [
+          "تحيط حلقة كشف واحدة بوحدة APU في مخروط الذيل، ويضيء الحريق مفتاح حريق الوحدة وأضواء FIRE WARN الرئيسية ويوقف الوحدة تلقائياً.",
+          "وعلى الأرض يدوّي بوق في تجويف العجلات الرئيسية، وتتيح لوحة التحكم الأرضية لوحدة APU في تجويف العجلات الرئيسي الأيمن للطاقم الأرضي تفريغ أسطوانة الوحدة وإيقافها من الخارج (بوينغ، معلومات الإنقاذ ومكافحة الحريق لطائرة 737 MAX)."
+        ]
+      },
+      "location": {
+        "en": "Around the APU, tail cone",
+        "ar": "حول وحدة APU في مخروط الذيل"
+      }
+    },
+    {
+      "id": "fire-wheel-well-detector",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "Main wheel well fire detector",
+        "ar": "كاشف الحريق في تجويف العجلات الرئيسية"
+      },
+      "short": {
+        "en": "A detector loop in the main wheel well, for fires from overheated brakes after take-off.",
+        "ar": "حلقة كشف في تجويف العجلات الرئيسية، لرصد الحرائق الناتجة عن المكابح شديدة السخونة بعد الإقلاع."
+      },
+      "details": {
+        "en": [
+          "A fire detector loop runs through the main wheel well, where a hot brake or a dragging wheel retracted after take-off could start a fire. A warning lights WHEEL WELL on the fire panel with the fire bell.",
+          "There is no extinguisher in the wheel well: the checklist has the crew extend the landing gear, below the gear limit speed, so the airflow cools the brakes and the wheels are out of the fuselage."
+        ],
+        "ar": [
+          "تمتد حلقة كشف حريق في تجويف العجلات الرئيسية، حيث قد تشعل المكابحُ الساخنة أو العجلةُ المحتكّة المرفوعة بعد الإقلاع حريقاً. ويضيء الإنذار ضوء WHEEL WELL في لوحة الحريق مع جرس الحريق.",
+          "ولا توجد مطفأة في التجويف، فتطلب قائمة التحقق من الطاقم إنزال عجلات الهبوط بسرعة أقل من حدها، ليبرّد تيار الهواء المكابح وتخرج العجلات من جسم الطائرة."
+        ]
+      },
+      "location": {
+        "en": "Main wheel well",
+        "ar": "تجويف العجلات الرئيسية"
+      }
+    },
+    {
+      "id": "fire-cargo-detectors",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "Cargo smoke detectors",
+        "ar": "كواشف الدخان في عنابر الشحن"
+      },
+      "short": {
+        "en": "Smoke detectors in the ceilings of the forward and aft holds, in dual loops.",
+        "ar": "كواشف دخان في أسقف العنبرين الأمامي والخلفي ضمن حلقتين مزدوجتين."
+      },
+      "details": {
+        "en": [
+          "Smoke detectors in the ceilings of the forward and aft cargo holds are connected in dual loops; normally both loops must detect smoke, and the crew can select a single loop if one fails. Both holds are Class C compartments, so they need detection and a built-in extinguishing system (14 CFR 25.857).",
+          "Smoke lights the FWD or AFT cargo fire warning and rings the fire bell; the crew arms that hold and discharges the cargo bottle."
+        ],
+        "ar": [
+          "تتصل كواشف الدخان في أسقف عنبري الشحن الأمامي والخلفي ضمن حلقتين مزدوجتين، ويجب عادةً أن تكتشف الحلقتان الدخان معاً، ويمكن للطاقم اختيار حلقة واحدة إذا تعطلت الأخرى. والعنبران من الفئة C، فيحتاجان إلى كشف ونظام إطفاء مدمج (14 CFR 25.857).",
+          "ويضيء الدخان إنذار حريق الشحن FWD أو AFT ويدق جرس الحريق، فيسلّح الطاقم ذلك العنبر ويفرّغ أسطوانة الشحن."
+        ]
+      },
+      "location": {
+        "en": "Ceilings of the forward and aft cargo holds",
+        "ar": "أسقف عنبري الشحن الأمامي والخلفي"
+      }
+    },
+    {
+      "id": "fire-cargo-bottle",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "Cargo fire extinguishing bottle",
+        "ar": "أسطوانة إطفاء حريق عنابر الشحن"
+      },
+      "short": {
+        "en": "One Halon bottle, discharged into the forward or aft hold after the crew arms it.",
+        "ar": "أسطوانة هالون واحدة تُفرَّغ في العنبر الأمامي أو الخلفي بعد أن يسلّحه الطاقم."
+      },
+      "details": {
+        "en": [
+          "The cargo fire extinguishing system has one Halon bottle with pipes to nozzles in both holds. The crew pushes the FWD or AFT ARM switch, which opens the way to that hold, then the DISCH switch fires the bottle; a light confirms the discharge.",
+          "The agent is released at a rate that keeps its concentration in the hold for the rest of the flight, and the crew lands at the nearest suitable airport."
+        ],
+        "ar": [
+          "لنظام إطفاء حريق الشحن أسطوانة هالون واحدة، تمتد أنابيبها إلى فوهات في العنبرين. ويضغط الطاقم مفتاح FWD أو AFT ARM الذي يفتح الطريق إلى ذلك العنبر، ثم يطلق مفتاح DISCH الأسطوانة ويؤكد ضوءٌ التفريغ.",
+          "وتُطلق مادة الإطفاء بمعدل يحافظ على تركيزها في العنبر بقية الرحلة، ويهبط الطاقم في أقرب مطار مناسب."
+        ]
+      },
+      "location": {
+        "en": "Lower fuselage, between the holds",
+        "ar": "أسفل جسم الطائرة، بين العنبرين"
+      }
+    },
+    {
+      "id": "fire-smoke-detectors",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "Lavatory and equipment-bay smoke detectors",
+        "ar": "كواشف الدخان في دورات المياه وحجرة المعدات"
+      },
+      "short": {
+        "en": "Smoke detectors in each lavatory and the equipment bay, and automatic extinguishers in the lavatory waste bins.",
+        "ar": "كواشف دخان في كل دورة مياه وفي حجرة المعدات، مع مطافئ تلقائية في سلال النفايات بدورات المياه."
+      },
+      "details": {
+        "en": [
+          "Each lavatory has a smoke detector in its extraction duct, which sounds an alarm in the cabin and warns the crew (14 CFR 25.854), and a small automatic extinguisher above the waste bin that discharges by itself when a heat-sensitive tip melts. The equipment cooling system also watches the electronics bay: a smoke detector in its exhaust lights the EQUIP SMOKE light.",
+          "Smoking in lavatories is prohibited, and tampering with or disabling a lavatory smoke detector is a federal offence in the United States: the placard on every lavatory door says so."
+        ],
+        "ar": [
+          "في كل دورة مياه كاشف دخان في مجرى سحب الهواء يطلق إنذاراً في المقصورة وينبّه الطاقم (14 CFR 25.854)، ومطفأة تلقائية صغيرة فوق سلة النفايات تُفرغ مادتها من تلقاء نفسها حين يذوب طرفها الحساس للحرارة. ويراقب نظام تبريد المعدات أيضاً حجرة الإلكترونيات، إذ يضيء كاشف دخان في مجرى عادمه ضوء EQUIP SMOKE.",
+          "ويُحظر التدخين في دورات المياه، ويُعد العبث بكاشف الدخان أو تعطيله جريمة اتحادية في الولايات المتحدة، كما تنص اللوحة على باب كل دورة مياه."
+        ]
+      },
+      "location": {
+        "en": "Each lavatory, and the electronics bay",
+        "ar": "كل دورة مياه، وحجرة الإلكترونيات"
+      }
+    },
+    {
+      "id": "fire-discharge-lines",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "Fire extinguisher discharge lines",
+        "ar": "خطوط تفريغ مادة الإطفاء"
+      },
+      "short": {
+        "en": "Pipes that carry the extinguishing agent from the bottles to the engines, the APU and the cargo holds.",
+        "ar": "أنابيب تنقل مادة الإطفاء من الأسطوانات إلى المحركين ووحدة APU وعنابر الشحن."
+      },
+      "details": {
+        "en": [
+          "From the left main wheel well, discharge pipes run out through the wing-to-body area and along each wing's front spar into the engine struts and nacelles; the APU bottle feeds the APU compartment, and the cargo bottle's pipes run to nozzles in the hold ceilings.",
+          "When a squib fires, the agent leaves the bottle in about a second and floods the protected zone through spray nozzles. A pressure switch on each bottle then lights its DISCH indication on the fire panel, so the crew knows the shot has gone."
+        ],
+        "ar": [
+          "تمتد أنابيب التفريغ من تجويف العجلات الرئيسي الأيسر عبر منطقة اتصال الجناح بالجسم وعلى طول الصاري الأمامي لكل جناح إلى ركيزة المحرك ونَسَلته، وتغذّي أسطوانة وحدة APU حجرتها، وتمتد أنابيب أسطوانة الشحن إلى فوهات في أسقف العنابر.",
+          "عند انفجار الصمّام المتفجر (Squib) تخرج مادة الإطفاء من الأسطوانة في نحو ثانية وتغمر المنطقة المحمية عبر فوهات رش. ثم يضيء مفتاح الضغط في كل أسطوانة مؤشر التفريغ DISCH على لوحة الحريق، فيعرف الطاقم أن الشحنة أُطلقت."
+        ]
+      },
+      "location": {
+        "en": "From the bottles to the engines, APU and holds",
+        "ar": "من الأسطوانات إلى المحركين ووحدة APU والعنابر"
+      }
+    },
+    {
+      "id": "fire-portable-extinguishers",
+      "kind": "component",
+      "system": "fire",
+      "name": {
+        "en": "Portable fire extinguishers",
+        "ar": "طفايات الحريق المحمولة"
+      },
+      "short": {
+        "en": "Hand-held extinguishers in the flight deck and the cabin, for the crew to fight a fire on board.",
+        "ar": "طفايات يدوية في قمرة القيادة والمقصورة يستخدمها الطاقم لمكافحة أي حريق على متن الطائرة."
+      },
+      "details": {
+        "en": [
+          "Certification rules set the minimum number of hand fire extinguishers by passenger seats (14 CFR 25.851): three for 61 to 200 seats, four for 201 to 300, five for 301 to 400, and at least one in the flight deck. A 737 MAX 8 with 189 seats carries three in the cabin, plus one in the flight deck.",
+          "They are usually Halon 1211 units, with water extinguishers for burning paper, fabric and seats, stowed next to protective breathing equipment (smoke hoods). Cabin crew train to fight fires, including lithium battery fires in passengers' devices, and the crew checks the extinguishers' seals and pressure gauges before flight."
+        ],
+        "ar": [
+          "تحدد قواعد الاعتماد الحد الأدنى لعدد طفايات الحريق اليدوية حسب عدد مقاعد الركاب (14 CFR 25.851): ثلاث لما بين 61 و200 مقعد، وأربع لما بين 201 و300، وخمس لما بين 301 و400، وواحدة على الأقل في قمرة القيادة. وتحمل 737 MAX 8 بـ189 مقعداً ثلاثاً في المقصورة، إضافة إلى واحدة في قمرة القيادة.",
+          "وهي عادة من نوع الهالون 1211، مع طفايات مائية لحرائق الورق والأقمشة والمقاعد، وتُحفظ بجوار معدات التنفس الواقية (أقنعة الدخان). ويتدرب طاقم المقصورة على مكافحة الحرائق، بما فيها حرائق بطاريات الليثيوم في أجهزة الركاب، ويتحقق الطاقم قبل الرحلة من أختام الطفايات ومقاييس ضغطها."
+        ]
+      },
+      "location": {
+        "en": "Flight deck, and the cabin by the doors and galleys",
+        "ar": "قمرة القيادة، والمقصورة قرب الأبواب والمطابخ"
+      }
+    }
+  ]
+}

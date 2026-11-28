@@ -65,7 +65,7 @@ export function StageNotes({ data }: { data: AircraftData }) {
             {data.aircraft.disclaimer && <p dir="auto">{L(data.aircraft.disclaimer)}</p>}
             <ul>
               {credits.map((c, i) => (
-                <li key={i} dir="ltr">
+                <li key={i} dir="auto">
                   {c.url ? (
                     <a href={c.url} target="_blank" rel="noreferrer">
                       {c.title}
@@ -73,7 +73,7 @@ export function StageNotes({ data }: { data: AircraftData }) {
                   ) : (
                     c.title
                   )}{' '}
-                  by {c.author} ({c.license})
+                  {t('by')} {c.author} ({c.license})
                 </li>
               ))}
             </ul>

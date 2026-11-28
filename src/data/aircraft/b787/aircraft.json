@@ -1,0 +1,798 @@
+{
+  "id": "b787",
+  "category": "widebody",
+  "order": 2,
+  "name": {
+    "en": "Boeing 787-8 Dreamliner",
+    "ar": "بوينغ 787-8 دريملاينر"
+  },
+  "manufacturer": {
+    "en": "Boeing",
+    "ar": "بوينغ"
+  },
+  "designation": "B787",
+  "tagline": {
+    "en": "Long-range, twin-aisle composite airliner",
+    "ar": "طائرة ركاب بممرين بعيدة المدى من المواد المركّبة"
+  },
+  "dimensions": {
+    "length": 56.72,
+    "span": 60.12,
+    "height": 16.92
+  },
+  "preview": "aircraft/b787/preview.glb",
+  "highlights": [
+    {
+      "label": {
+        "en": "Length",
+        "ar": "الطول"
+      },
+      "value": {
+        "en": "56.72 m",
+        "ar": "56.72 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Wingspan",
+        "ar": "امتداد الجناحين"
+      },
+      "value": {
+        "en": "60.12 m",
+        "ar": "60.12 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Height",
+        "ar": "الارتفاع"
+      },
+      "value": {
+        "en": "16.92 m",
+        "ar": "16.92 م"
+      }
+    },
+    {
+      "label": {
+        "en": "Seats",
+        "ar": "المقاعد"
+      },
+      "value": {
+        "en": "242",
+        "ar": "242"
+      }
+    },
+    {
+      "label": {
+        "en": "Max take-off",
+        "ar": "أقصى وزن للإقلاع"
+      },
+      "value": {
+        "en": "227.9 t",
+        "ar": "227.9 طناً"
+      }
+    },
+    {
+      "label": {
+        "en": "Max Mach",
+        "ar": "أقصى رقم ماخ"
+      },
+      "value": {
+        "en": "0.90",
+        "ar": "0.90"
+      }
+    }
+  ],
+  "model": "aircraft/b787/model.glb",
+  "frame": {
+    "scale": 1.023927,
+    "rotation": [
+      0,
+      -90,
+      0
+    ],
+    "offset": [
+      19.198,
+      5.67,
+      0.051
+    ]
+  },
+  "camera": {
+    "position": [
+      -28.63,
+      25.34,
+      69.45
+    ],
+    "target": [
+      27.23,
+      5.41,
+      0
+    ],
+    "fov": 38
+  },
+  "surfaces": {
+    "wing": {
+      "rootLE": [
+        19.78,
+        3.95,
+        3.25
+      ],
+      "rootChord": 11.5,
+      "tipLE": [
+        36.17,
+        7.85,
+        27.75
+      ],
+      "tipChord": 2.09,
+      "thickness": [
+        0.083,
+        0.11
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "mirror": true
+    },
+    "hstab": {
+      "rootLE": [
+        48.64,
+        5.82,
+        1.8
+      ],
+      "rootChord": 5.28,
+      "tipLE": [
+        54.88,
+        6.88,
+        9.6
+      ],
+      "tipChord": 1.66,
+      "thickness": [
+        0.095,
+        0.065
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "mirror": true
+    },
+    "fin": {
+      "rootLE": [
+        45.49,
+        8.2,
+        0
+      ],
+      "rootChord": 7.34,
+      "tipLE": [
+        53.17,
+        16.2,
+        0
+      ],
+      "tipChord": 2.68,
+      "thickness": [
+        0.09,
+        0.115
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "fuselage": {
+    "yc": 5.2,
+    "r": 3.0,
+    "ky": 1.0,
+    "from": 10.5,
+    "to": 40.5,
+    "floor": 4.85,
+    "beams": [
+      10.5,
+      40.5
+    ],
+    "framePitch": 0.61
+  },
+  "cutaway": {
+    "top": 6.1
+  },
+  "credits": [
+    {
+      "title": "Boeing 787-8",
+      "author": "rocket0314",
+      "license": "CC BY 4.0",
+      "url": "https://sketchfab.com/3d-models/boeing-787-8-22a06131abdf4158a81f9ad2ddfde5b9"
+    }
+  ],
+  "disclaimer": {
+    "en": "Training illustration. The exterior is a third-party 3D model (see credits). Dimensions, door positions and ground service points follow Boeing's public airport-planning data, and system figures come from the public documents listed under Data sources. Internal layouts and system routing are simplified and are not for maintenance or operational use.",
+    "ar": "رسم توضيحي لأغراض التدريب. الشكل الخارجي نموذج ثلاثي الأبعاد من طرف ثالث (انظر المصادر). الأبعاد ومواقع الأبواب ونقاط الخدمة الأرضية مأخوذة من بيانات بوينغ المنشورة لتخطيط المطارات، وأرقام الأنظمة مأخوذة من الوثائق العامة المذكورة في مصادر البيانات، أما التخطيط الداخلي ومسارات الأنظمة فمبسطة ولا تُستخدم لأعمال الصيانة أو التشغيل."
+  },
+  "specs": [
+    {
+      "title": {
+        "en": "Dimensions",
+        "ar": "الأبعاد"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Overall length",
+            "ar": "الطول الكلي"
+          },
+          "value": {
+            "en": "56.72 m",
+            "ar": "56.72 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Wingspan",
+            "ar": "امتداد الجناحين"
+          },
+          "value": {
+            "en": "60.12 m",
+            "ar": "60.12 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Height",
+            "ar": "الارتفاع"
+          },
+          "value": {
+            "en": "16.92 m",
+            "ar": "16.92 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Fuselage width",
+            "ar": "عرض جسم الطائرة"
+          },
+          "value": {
+            "en": "5.77 m",
+            "ar": "5.77 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Fuselage height",
+            "ar": "ارتفاع جسم الطائرة"
+          },
+          "value": {
+            "en": "5.94 m",
+            "ar": "5.94 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Tailplane span",
+            "ar": "امتداد المثبت الأفقي"
+          },
+          "value": {
+            "en": "19.81 m",
+            "ar": "19.81 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Wheelbase",
+            "ar": "قاعدة العجلات"
+          },
+          "value": {
+            "en": "22.78 m",
+            "ar": "22.78 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Main gear track",
+            "ar": "المسافة بين العجلات الرئيسية"
+          },
+          "value": {
+            "en": "9.80 m",
+            "ar": "9.80 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Engine to centreline",
+            "ar": "بُعد المحرك عن محور الطائرة"
+          },
+          "value": {
+            "en": "9.73 m",
+            "ar": "9.73 م"
+          }
+        },
+        {
+          "label": {
+            "en": "Mean aerodynamic chord",
+            "ar": "متوسط الوتر الديناميكي الهوائي (MAC)"
+          },
+          "value": {
+            "en": "6.27 m",
+            "ar": "6.27 م"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Cabin and cargo",
+        "ar": "المقصورة والشحن"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Seats, two class",
+            "ar": "المقاعد، درجتان"
+          },
+          "value": {
+            "en": "242 (24 + 218)",
+            "ar": "242 (24 + 218)"
+          }
+        },
+        {
+          "label": {
+            "en": "Seats, one class",
+            "ar": "المقاعد، درجة واحدة"
+          },
+          "value": {
+            "en": "359 (all economy)",
+            "ar": "359 (كلها في الدرجة السياحية)"
+          }
+        },
+        {
+          "label": {
+            "en": "Exit limit",
+            "ar": "الحد الأقصى وفق المخارج"
+          },
+          "value": {
+            "en": "381 passengers",
+            "ar": "381 راكباً"
+          }
+        },
+        {
+          "label": {
+            "en": "Forward hold",
+            "ar": "عنبر الشحن الأمامي"
+          },
+          "value": {
+            "en": "16 LD-3 containers",
+            "ar": "16 حاوية LD-3"
+          }
+        },
+        {
+          "label": {
+            "en": "Aft hold",
+            "ar": "عنبر الشحن الخلفي"
+          },
+          "value": {
+            "en": "12 LD-3 containers",
+            "ar": "12 حاوية LD-3"
+          }
+        },
+        {
+          "label": {
+            "en": "Bulk hold",
+            "ar": "عنبر البضائع السائبة"
+          },
+          "value": {
+            "en": "11.4 m³",
+            "ar": "11.4 م³"
+          }
+        },
+        {
+          "label": {
+            "en": "Total lower-deck cargo",
+            "ar": "إجمالي حجم الشحن السفلي"
+          },
+          "value": {
+            "en": "136.7 m³",
+            "ar": "136.7 م³"
+          }
+        },
+        {
+          "label": {
+            "en": "Flight crew",
+            "ar": "طاقم القيادة"
+          },
+          "value": {
+            "en": "2 pilots",
+            "ar": "طياران"
+          }
+        },
+        {
+          "label": {
+            "en": "Exits",
+            "ar": "المخارج"
+          },
+          "value": {
+            "en": "8 Type A doors (4 pairs)",
+            "ar": "8 أبواب من النوع A (4 أزواج)"
+          }
+        },
+        {
+          "label": {
+            "en": "Cabin crew at 381 seats",
+            "ar": "طاقم المقصورة عند 381 مقعداً"
+          },
+          "value": {
+            "en": "8",
+            "ar": "8"
+          }
+        },
+        {
+          "label": {
+            "en": "Max hold loads (fwd / aft / bulk)",
+            "ar": "أقصى حمولة للعنابر (الأمامي / الخلفي / السائب)"
+          },
+          "value": {
+            "en": "25,514 / 19,132 / 2,735 kg",
+            "ar": "25,514 / 19,132 / 2,735 كغ"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Weights and fuel",
+        "ar": "الأوزان والوقود"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Max take-off weight",
+            "ar": "أقصى وزن للإقلاع"
+          },
+          "value": {
+            "en": "227.9 t",
+            "ar": "227.9 طناً"
+          }
+        },
+        {
+          "label": {
+            "en": "Max landing weight",
+            "ar": "أقصى وزن للهبوط"
+          },
+          "value": {
+            "en": "172.4 t",
+            "ar": "172.4 طناً"
+          }
+        },
+        {
+          "label": {
+            "en": "Max zero-fuel weight",
+            "ar": "أقصى وزن بلا وقود"
+          },
+          "value": {
+            "en": "161 t",
+            "ar": "161 طناً"
+          }
+        },
+        {
+          "label": {
+            "en": "Main tanks",
+            "ar": "الخزانات الرئيسية"
+          },
+          "value": {
+            "en": "2 × 21,085 L",
+            "ar": "2 × 21,085 لتراً"
+          }
+        },
+        {
+          "label": {
+            "en": "Centre tank",
+            "ar": "الخزان المركزي"
+          },
+          "value": {
+            "en": "84,036 L",
+            "ar": "84,036 لتراً"
+          }
+        },
+        {
+          "label": {
+            "en": "Total usable fuel",
+            "ar": "إجمالي الوقود القابل للاستخدام"
+          },
+          "value": {
+            "en": "126,206 L",
+            "ar": "126,206 لترات"
+          }
+        },
+        {
+          "label": {
+            "en": "Max taxi weight",
+            "ar": "أقصى وزن للسير على الأرض"
+          },
+          "value": {
+            "en": "228.4 t",
+            "ar": "228.4 طناً"
+          }
+        },
+        {
+          "label": {
+            "en": "Usable fuel mass",
+            "ar": "كتلة الوقود القابل للاستخدام"
+          },
+          "value": {
+            "en": "101.3 t",
+            "ar": "101.3 طناً"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Performance",
+        "ar": "الأداء"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Range",
+            "ar": "المدى"
+          },
+          "value": {
+            "en": "up to 14,820 km",
+            "ar": "حتى 14,820 كم"
+          }
+        },
+        {
+          "label": {
+            "en": "Max operating Mach",
+            "ar": "أقصى رقم ماخ تشغيلي"
+          },
+          "value": {
+            "en": "M 0.90",
+            "ar": "0.90 ماخ"
+          }
+        },
+        {
+          "label": {
+            "en": "Max operating altitude",
+            "ar": "أقصى ارتفاع تشغيلي"
+          },
+          "value": {
+            "en": "43,100 ft",
+            "ar": "43,100 قدم"
+          }
+        },
+        {
+          "label": {
+            "en": "Engines",
+            "ar": "المحركات"
+          },
+          "value": {
+            "en": "GEnx-1B or Trent 1000",
+            "ar": "GEnx-1B أو Trent 1000"
+          }
+        },
+        {
+          "label": {
+            "en": "Take-off thrust, each",
+            "ar": "قوة الدفع عند الإقلاع لكل محرك"
+          },
+          "value": {
+            "en": "265 to 331 kN",
+            "ar": "265 إلى 331 كيلونيوتن"
+          }
+        },
+        {
+          "label": {
+            "en": "Max operating speed (VMO)",
+            "ar": "أقصى سرعة تشغيلية (VMO)"
+          },
+          "value": {
+            "en": "350 kt EAS",
+            "ar": "350 عقدة (سرعة مكافئة)"
+          }
+        },
+        {
+          "label": {
+            "en": "APU",
+            "ar": "وحدة الطاقة المساعدة"
+          },
+          "value": {
+            "en": "Hamilton Sundstrand APS5000 (no bleed)",
+            "ar": "Hamilton Sundstrand APS5000 (دون هواء مسحوب)"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Systems",
+        "ar": "الأنظمة"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Electrical generation",
+            "ar": "توليد الكهرباء"
+          },
+          "value": {
+            "en": "4 × 250 kVA + 2 × 225 kVA (APU)",
+            "ar": "4 × 250 + 2 × 225 كيلو فولت أمبير (APU)"
+          }
+        },
+        {
+          "label": {
+            "en": "Main AC power",
+            "ar": "التيار المتردد الرئيسي"
+          },
+          "value": {
+            "en": "235 V, 360–800 Hz",
+            "ar": "235 فولت، 360–800 هرتز"
+          }
+        },
+        {
+          "label": {
+            "en": "Hydraulic systems",
+            "ar": "الأنظمة الهيدروليكية"
+          },
+          "value": {
+            "en": "3 at 5,000 psi",
+            "ar": "3 بضغط 5,000 رطل/بوصة²"
+          }
+        },
+        {
+          "label": {
+            "en": "Cabin altitude",
+            "ar": "ارتفاع ضغط المقصورة"
+          },
+          "value": {
+            "en": "6,000 ft",
+            "ar": "6,000 قدم"
+          }
+        },
+        {
+          "label": {
+            "en": "Brakes",
+            "ar": "المكابح"
+          },
+          "value": {
+            "en": "Electric, 32 actuators",
+            "ar": "كهربائية، 32 مشغّلاً"
+          }
+        },
+        {
+          "label": {
+            "en": "Wing ice protection",
+            "ar": "حماية الجناح من الجليد"
+          },
+          "value": {
+            "en": "Electrothermal, 48 zones",
+            "ar": "كهروحرارية، 48 منطقة"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boeing, 787 Airplane Characteristics for Airport Planning, D6-58333 Rev Q (October 2025)",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/787_ACAP_Rev_Q.pdf",
+      "note": {
+        "en": "Dimensions, ground clearances and door sill heights, door and cargo-door stations and openings, typical cabin layout, cargo holds and ULD capacity, weights, landing gear and tyres, ground service connection positions, electrical ground power for engine start.",
+        "ar": "الأبعاد والارتفاعات عن الأرض وارتفاعات عتبات الأبواب، ومواقع الأبواب وأبواب الشحن وفتحاتها، والتخطيط النموذجي للمقصورة، وعنابر الشحن وسعة الحاويات، والأوزان، وعجلات الهبوط والإطارات، ومواقع نقاط الخدمة الأرضية، ومتطلبات الطاقة الأرضية لتشغيل المحركات."
+      }
+    },
+    {
+      "title": "EASA, Type-Certificate Data Sheet EASA.IM.A.115, Boeing 787 (Issue 30, December 2025)",
+      "url": "https://www.easa.europa.eu/en/downloads/7302/en",
+      "note": {
+        "en": "Approved engine models and take-off thrust ratings, no-bleed APU model, tank capacities, VMO/MMO, maximum operating altitude, certified weights, crew.",
+        "ar": "طرازات المحركات المعتمدة وقوة دفعها عند الإقلاع، وطراز وحدة الطاقة المساعدة دون هواء مسحوب، وسعات الخزانات، وحدود السرعة القصوى ورقم ماخ، وأقصى ارتفاع تشغيلي، والأوزان المعتمدة، والطاقم."
+      }
+    },
+    {
+      "title": "Boeing, 787 Dreamliner (product page and \"787 Dreamliner by design\")",
+      "url": "https://www.boeing.com/commercial/787",
+      "note": {
+        "en": "Range, seating range, composite share of the airframe, cabin altitude, windows, flight deck displays, fuel-use reduction.",
+        "ar": "المدى، ونطاق عدد المقاعد، ونسبة المواد المركّبة في الهيكل، والارتفاع المكافئ لضغط المقصورة، والنوافذ، وشاشات قمرة القيادة، وخفض استهلاك الوقود."
+      }
+    },
+    {
+      "title": "Boeing AERO magazine, Q4 2007: \"787 No-Bleed Systems: Saving Fuel and Enhancing Operational Efficiencies\" (M. Sinnett)",
+      "url": "https://web.archive.org/web/20240119185107/https://www.boeing.com/commercial/aeromagazine/articles/qtr_4_07/AERO_Q407_article2.pdf",
+      "note": {
+        "en": "No-bleed architecture: generators and voltages, E/E bays and remote power distribution, three 5,000 psi hydraulic systems and their pumps, electric cabin air compressors, electrothermal wing ice protection, electric engine and APU start.",
+        "ar": "البنية دون هواء مسحوب: المولدات والجهود الكهربائية، وحجرتا الإلكترونيات ووحدات توزيع الطاقة الطرفية، والأنظمة الهيدروليكية الثلاثة بضغط 5,000 رطل/بوصة² ومضخاتها، وضواغط هواء المقصورة الكهربائية، وحماية الجناح من الجليد بالتسخين الكهربائي، والتشغيل الكهربائي للمحركات ووحدة APU."
+      }
+    },
+    {
+      "title": "Boeing AERO magazine, Q4 2006: \"Boeing 787 from the Ground Up\" (J. Hale)",
+      "url": "https://arquivo.pt/wayback/20230219003710/https://boeing.com/commercial/aeromagazine/articles/qtr_4_06/aero_q406_article4.pdf",
+      "note": {
+        "en": "Airframe materials, electric brakes with four actuators per wheel, dimmable windows, engine-inlet anti-ice as the only remaining bleed system; starter-generator reliability (MTBF 30,000 h), LED and HID lighting, engine interchangeability, window design life.",
+        "ar": "مواد الهيكل، والمكابح الكهربائية بأربعة مشغّلات لكل عجلة، والنوافذ القابلة للتعتيم، ومنع تجمد مداخل المحركات بوصفه النظام الوحيد المتبقي الذي يستخدم الهواء المسحوب؛ وموثوقية المولدات البادئة (30,000 ساعة بين الأعطال)، وإضاءة LED وHID، وقابلية تبديل نوع المحرك، والعمر التصميمي للنوافذ."
+      }
+    },
+    {
+      "title": "FAA, Master Minimum Equipment List, Boeing 787 (Rev. 19, May 2025)",
+      "url": "https://www.boeing.com/content/dam/boeing/boeingdotcom/commercial/mmel/B787_Rev_19_5_20_2025.pdf",
+      "note": {
+        "en": "Installed equipment counts: generators, hydraulic pumps, fuel pumps and valves, cabin air compressors and packs, outflow valves, flight control modules, spoiler actuators, brake actuators, head-up displays.",
+        "ar": "أعداد المعدات المركّبة: المولدات والمضخات الهيدروليكية ومضخات الوقود وصماماته وضواغط هواء المقصورة ووحدات التكييف وصمامات التدفق الخارج ووحدات التحكم بالطيران ومشغّلات مُفسدات الرفع ومشغّلات المكابح وأجهزة العرض الأمامي (HUD)."
+      }
+    },
+    {
+      "title": "Boeing, 787 Airplane Rescue and Fire Fighting Information (April 2024)",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/arff/arff787.pdf",
+      "note": {
+        "en": "Fuel tank layout and capacities, surge tanks, hydraulic reservoir and accumulator locations, battery locations, crew rest access, oxygen bottles, escape hatch.",
+        "ar": "ترتيب خزانات الوقود وسعاتها وخزانات الفائض، ومواقع الخزانات الهيدروليكية والمركم، ومواقع البطاريات، ومداخل استراحات الطاقم، وأسطوانات الأكسجين، وفتحة الهروب."
+      }
+    },
+    {
+      "title": "NTSB, Aircraft Incident Report AIR-14/01: Auxiliary Power Unit Battery Fire, Japan Airlines Boeing 787-8, Boston (2014)",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AIR1401.pdf",
+      "note": {
+        "en": "Main and APU battery specifications and the locations of the forward and aft E/E bays.",
+        "ar": "مواصفات البطارية الرئيسية وبطارية وحدة APU، وموقعا حجرتي الإلكترونيات الأمامية والخلفية."
+      }
+    },
+    {
+      "title": "FAA special conditions for the Boeing 787 (Federal Register): 25-365-SC, 25-418-SC and 25-419-SC",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2008-02-27/html/E8-3714.htm",
+      "note": {
+        "en": "Alternate power sources (battery, ram air turbine, flight control permanent-magnet generators) and the overhead crew rests near doors 1 and 4.",
+        "ar": "مصادر الطاقة البديلة (البطارية وتوربين الهواء الاحتياطي ومولدات المغناطيس الدائم الخاصة بالتحكم بالطيران) واستراحات الطاقم العلوية قرب البابين 1 و4."
+      }
+    },
+    {
+      "title": "EASA engine type-certificate data sheets E.036 (Rolls-Royce Trent 1000) and IM.E.102 (GE GEnx)",
+      "url": "https://www.easa.europa.eu/en/downloads/7733/en",
+      "note": {
+        "en": "Engine architecture: Trent 1000 three-shaft layout and 2.85 m fan; GEnx-1B two-spool layout with FADEC.",
+        "ar": "بنية المحركين: محرك Trent 1000 بثلاثة أعمدة ومروحة قطرها 2.85 متر، ومحرك GEnx-1B بعمودين ونظام تحكم رقمي FADEC."
+      }
+    },
+    {
+      "title": "GE Aerospace, GEnx engine page",
+      "url": "https://www.geaerospace.com/commercial/aircraft-engines/genx",
+      "note": {
+        "en": "GEnx-1B fan diameter, bypass ratio, composite fan blades and fan case.",
+        "ar": "قطر مروحة محرك GEnx-1B ونسبة الالتفاف وشفرات المروحة وغلافها المصنوعة من مواد مركّبة."
+      }
+    },
+    {
+      "title": "Boeing, 787 Aircraft Rescue & Firefighting: Composite Structure (2025)",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/arff/787_composite_arff_data_2025.pdf",
+      "note": {
+        "en": "Share of composites and other materials in the structure, and the nominal 24 in (61 cm) fuselage frame spacing.",
+        "ar": "نسب المواد المركّبة وغيرها في الهيكل، والتباعد الاسمي بين إطارات جسم الطائرة البالغ 24 بوصة (61 سم)."
+      }
+    },
+    {
+      "title": "FAA special conditions 25-348-SC (composite wing and fuel tank structure, fire protection) and 25-414-SC (lightning protection of fuel tank structure), Boeing 787-8",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2010-11-23/html/2010-29409.htm",
+      "note": {
+        "en": "Why the composite fuel tanks needed special conditions: behaviour in a post-crash fire, lightning protection, and the nitrogen generation system that lowers wing-tank flammability.",
+        "ar": "أسباب الشروط الخاصة لخزانات الوقود المركّبة: سلوكها في الحريق بعد الحوادث، والحماية من الصواعق، ونظام توليد النيتروجين الذي يخفض قابلية خزانات الجناح للاشتعال."
+      }
+    },
+    {
+      "title": "CompositesWorld, \"787 integrates new composite wing deicing system\" (GKN Aerospace heater mats)",
+      "url": "https://www.compositesworld.com/articles/787-integrates-new-composite-wing-deicing-system",
+      "note": {
+        "en": "Wing ice protection: eight GKN heater mats forming the slat leading edges, six heating areas per mat, controllers in the equipment bay.",
+        "ar": "الحماية من الجليد في الجناح: ثماني حصائر تسخين من GKN تشكّل الحواف الأمامية للشرائح، وست مناطق تسخين لكل حصيرة، ووحدات تحكم في حجرة المعدات."
+      }
+    },
+    {
+      "title": "Aerospace Global News, What are the metal sticks on aircraft wings for? (static dischargers; secondary)",
+      "url": "https://aerospaceglobalnews.com/?p=35835",
+      "note": {
+        "en": "About 33 static dischargers on an A320neo and where they are.",
+        "ar": "نحو 33 مفرّغاً للشحنات الساكنة في A320neo ومواضعها."
+      }
+    }
+  ]
+}
