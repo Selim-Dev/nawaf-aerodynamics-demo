@@ -5,6 +5,7 @@ assets-src/*
 *.local
 .screenshots
 .vercel
+Documentation
 
 # Scratch output of the model scripts
 .work
