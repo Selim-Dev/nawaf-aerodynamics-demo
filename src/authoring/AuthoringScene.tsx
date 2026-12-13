@@ -13,7 +13,7 @@ import { TransformControls } from '@react-three/drei'
 import type CameraControlsImpl from 'camera-controls'
 import { acceleratedRaycast } from 'three-mesh-bvh'
 import type { AircraftData } from '../data/aircraft'
-import type { Mapping, V3 } from '../data/schema'
+import type { Mapping, V3, Volume } from '../data/schema'
 import { useStore } from '../store'
 import { volumeMatrix } from '../scene/classifyParts'
 import { sceneRegistry } from '../scene/registry'
@@ -125,6 +125,17 @@ function RoutePreview() {
   )
 }
 
+function VolumeGeometry({ volume }: { volume: Volume }) {
+  const cut = useMemo(() => {
+    if (!volume.outline) return null
+    const shape = new THREE.Shape(volume.outline.map(([x, y]) => new THREE.Vector2(x, y)))
+    return new THREE.ExtrudeGeometry(shape, { depth: 1, bevelEnabled: false }).translate(0, 0, -0.5)
+  }, [volume.outline])
+  useEffect(() => () => cut?.dispose(), [cut])
+  if (cut) return <primitive object={cut} attach="geometry" />
+  return volume.shape === 'box' ? <boxGeometry args={[1, 1, 1]} /> : <sphereGeometry args={[0.5, 18, 12]} />
+}
+
 function VolumeEditor({ data }: { data: AircraftData }) {
   const override = useStore((s) => s.mappingOverride)
   const setOverride = useStore((s) => s.setMappingOverride)
@@ -167,7 +178,6 @@ function VolumeEditor({ data }: { data: AircraftData }) {
     <group>
       {volumes.map(({ ei, vi, v, m }) => {
         const isSel = ei === selected?.entry && vi === selected?.volume
-        const geo = v.shape === 'box' ? <boxGeometry args={[1, 1, 1]} /> : <sphereGeometry args={[0.5, 18, 12]} />
         const mats = [m, ...(v.mirror ? [new THREE.Matrix4().makeScale(1, 1, -1).multiply(m)] : [])]
         return mats.map((mm, k) => (
           <mesh
@@ -178,7 +188,7 @@ function VolumeEditor({ data }: { data: AircraftData }) {
             renderOrder={20}
             visible={!(isSel && k === 0)}
           >
-            {geo}
+            <VolumeGeometry volume={v} />
             <meshBasicMaterial color={isSel ? '#ff2bd6' : '#00e5ff'} wireframe depthTest={false} transparent opacity={0.7} />
           </mesh>
         ))
@@ -186,7 +196,7 @@ function VolumeEditor({ data }: { data: AircraftData }) {
       {sel && (
         <>
           <mesh ref={target} renderOrder={22}>
-            {sel.v.shape === 'box' ? <boxGeometry args={[1, 1, 1]} /> : <sphereGeometry args={[0.5, 18, 12]} />}
+            <VolumeGeometry volume={sel.v} />
             <meshBasicMaterial color="#ff2bd6" wireframe depthTest={false} />
           </mesh>
           <TransformControls object={target as React.RefObject<THREE.Object3D>} mode={gizmo} onMouseUp={commit} />

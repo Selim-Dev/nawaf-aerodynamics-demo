@@ -12,13 +12,15 @@ export function HotspotLayer({ data }: { data: AircraftData }) {
   const forced = useStore((s) => s.level === 'systems' && !!data.systemsById.get(s.activeSystem ?? '')?.markers)
   const show = useStore((s) => s.showHotspots) || forced
   const selected = useStore((s) => s.selected)
+  const system = useStore((s) => s.level === 'systems' ? data.systemsById.get(s.activeSystem ?? '') : undefined)
+  const inspectingFace = !!selected && !!system?.components.some((c) => c.partId === selected && c.image)
   const select = useStore((s) => s.select)
   const setHovered = useStore((s) => s.setHovered)
   const ids = useHotspotIds(data)
   const L = useL()
   if (!show) return null
   return (
-    <div className="hotspot-layer">
+    <div className="hotspot-layer" data-inspect-face={inspectingFace}>
       {ids.map((id) => {
         const part = data.partsById.get(id)!
         return (

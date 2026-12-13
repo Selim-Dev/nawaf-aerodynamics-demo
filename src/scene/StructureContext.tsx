@@ -19,6 +19,8 @@ export function StructureContext({ data }: { data: AircraftData }) {
   const level = useStore((s) => s.level)
   const show = useStore((s) => s.showStructure)
   const cutaway = useStore((s) => s.cutaway)
+  // Inside the cabin the walls are solid: frame lines over them would only be in the way.
+  const inside = useStore((s) => s.inside)
   const placeholder = data.aircraft.model === 'placeholder'
   const section = data.aircraft.fuselage
 
@@ -77,6 +79,6 @@ export function StructureContext({ data }: { data: AircraftData }) {
   useEffect(() => () => geometry?.dispose(), [geometry])
   useEffect(() => () => material.dispose(), [material])
 
-  if (level !== 'systems' || !show || !geometry) return null
+  if (level !== 'systems' || !show || inside || !geometry) return null
   return <lineSegments geometry={geometry} material={material} raycast={() => null} renderOrder={9} />
 }

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="510" viewBox="0 0 1050 510">
+ <rect width="1050" height="510" fill="#12243a"/>
+ <g font-family="system-ui,sans-serif" font-size="25" text-anchor="middle" font-weight="600" fill="#e5f0f7"><g transform="translate(0,70)">
+ <text x="71" y="9">LH</text>
+ <path d="M122 0H418" stroke="#adc3c8" stroke-width="14"/>
+ <rect x="300" y="-23" width="98" height="46" rx="8" fill="#698096"/>
+ <path d="M347 19L430 113" stroke="#dbaa5a" stroke-width="17"/>
+ <circle cx="447" cy="121" r="57" fill="#415776" stroke="#97b5c4" stroke-width="8"/>
+ <text x="447" y="164" font-size="17">GRA</text>
+ <path d="M447 121L559 74H600M559 74L597 55" fill="none" stroke="#dbaa5a" stroke-linejoin="round" stroke-width="18"/>
+ <path d="M584 66L847 95" stroke="#bac8d0" stroke-width="15"/>
+ <path d="M466 0L846 38" stroke="#6fc8b9" stroke-width="10"/>
+ <path d="M843 12L1002 44L994 90L843 130Z" fill="#536b85"/>
+ <g fill="#e4cc92"><circle cx="449" cy="119" r="10"/><circle cx="584" cy="66" r="10"/><circle cx="847" cy="95" r="10"/></g>
+ </g><g transform="translate(0,316)">
+ <text x="71" y="9">RH</text>
+ <path d="M122 0H418" stroke="#adc3c8" stroke-width="14"/>
+ <rect x="300" y="-23" width="98" height="46" rx="8" fill="#698096"/>
+ <path d="M347 19L430 113" stroke="#dbaa5a" stroke-width="17"/>
+ <circle cx="447" cy="121" r="57" fill="#415776" stroke="#97b5c4" stroke-width="8"/>
+ <text x="447" y="164" font-size="17">GRA</text>
+ <path d="M447 121L559 74H600M559 74L597 55" fill="none" stroke="#dbaa5a" stroke-linejoin="round" stroke-width="18"/>
+ <path d="M584 66L847 95" stroke="#bac8d0" stroke-width="15"/>
+ <path d="M466 0L846 38" stroke="#6fc8b9" stroke-width="10"/>
+ <path d="M843 12L1002 44L994 90L843 130Z" fill="#536b85"/>
+ <g fill="#e4cc92"><circle cx="449" cy="119" r="10"/><circle cx="584" cy="66" r="10"/><circle cx="847" cy="95" r="10"/></g>
+ </g></g></svg>

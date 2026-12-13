@@ -1,5 +1,4 @@
-# Files Vercel does not need to build the site. Leaving them out keeps the upload
-# small: assets-src/ alone holds about 50 MB of original model downloads.
+# Local dependencies, model sources and working files
 node_modules
 dist
 assets-src
@@ -7,3 +6,6 @@ assets-src
 *.local
 .screenshots
 .work
+.handoff
+Documentation
+.DS_Store

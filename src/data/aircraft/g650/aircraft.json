@@ -1,5 +1,6 @@
 {
   "id": "g650",
+  "modelRevision": "d05168ec5a66",
   "category": "bizjet",
   "order": 7,
   "name": {
@@ -116,92 +117,44 @@
   },
   "surfaces": {
     "wing": {
-      "rootLE": [
-        10.05,
-        1.38,
-        1
-      ],
-      "rootChord": 6.4,
-      "tipLE": [
-        19.85,
-        2.076,
-        14.28
-      ],
-      "tipChord": 1.32,
-      "thickness": [
-        0.125,
-        0.09
-      ],
-      "normal": [
-        0,
-        1,
-        0
-      ],
+      "rootLE": [9.537, 1.3, 1.0],
+      "rootChord": 6.83,
+      "tipLE": [19.656, 2.01, 14.05],
+      "tipChord": 1.55,
+      "thickness": [0.125, 0.09],
+      "normal": [0, 1, 0],
       "mirror": true
     },
     "hstab": {
-      "rootLE": [
-        27.35,
-        7.55,
-        0
-      ],
-      "rootChord": 2.75,
-      "tipLE": [
-        29.25,
-        7.45,
-        5.3
-      ],
-      "tipChord": 1.12,
-      "thickness": [
-        0.1,
-        0.085
-      ],
-      "normal": [
-        0,
-        1,
-        0
-      ],
+      "rootLE": [25.12, 6.82, 0],
+      "rootChord": 3.31,
+      "tipLE": [29.08, 6.8, 5.574],
+      "tipChord": 1.33,
+      "thickness": [0.1, 0.085],
+      "normal": [0, 1, 0],
       "mirror": true
     },
     "fin": {
-      "rootLE": [
-        22.4,
-        3.3,
-        0
-      ],
-      "rootChord": 5.8,
-      "tipLE": [
-        27.25,
-        7.42,
-        0
-      ],
-      "tipChord": 2.75,
-      "thickness": [
-        0.11,
-        0.1
-      ],
-      "normal": [
-        0,
-        0,
-        1
-      ]
+      "rootLE": [21.91, 3.15, 0],
+      "rootChord": 4.62,
+      "tipLE": [25.035, 6.75, 0],
+      "tipChord": 3.04,
+      "thickness": [0.11, 0.1],
+      "normal": [0, 0, 1]
     }
   },
   "fuselage": {
-    "yc": 2.36,
-    "r": 1.4,
-    "ky": 1.007,
-    "from": 6,
-    "to": 18,
-    "floor": 1.25,
-    "beams": [
-      5.4,
-      21.4
-    ],
+    "yc": 2.7005,
+    "r": 1.38,
+    "ky": 0.93,
+    "from": 5.5,
+    "to": 17.0,
+    "floor": 1.965,
+    "beams": [3.632, 19.964],
     "framePitch": 0.508
   },
   "cutaway": {
-    "top": 2.6
+    "top": 3.315
   },
   "credits": [
     {
@@ -230,6 +183,16 @@
           "value": {
             "en": "30.40 m (99 ft 9 in)",
             "ar": "30.40 م (99 قدماً و9 بوصات)"
+          }
+        },
+        {
+          "label": {
+            "en": "Fuselage length · training drawing",
+            "ar": "طول البدن · الرسم التدريبي"
+          },
+          "value": {
+            "en": "87.84 ft (G650, Fig 6-1)",
+            "ar": "87.84 قدماً (G650، شكل 6-1)"
           }
         },
         {
@@ -651,6 +614,13 @@
   ],
   "sources": [
     {
+      "title": "FlightSafety · G650/G650ER · Rev 0.3 · ATA 06, pp.96–97",
+      "note": {
+        "en": "Fig 6-1 is titled G650. Overall and fuselage lengths use different aft datums. The G650ER exterior value is independently published in Gulfstream sheet GS1500, p.2.",
+        "ar": "يحمل الشكل 6-1 تسمية G650. يختلف المرجع الخلفي للطول الكلي عن مرجع طول البدن. وتنشر غلف ستريم القيمة الخارجية لـG650ER في نشرة GS1500، ص 2."
+      }
+    },
+    {
       "title": "Gulfstream Aerospace, G650ER technical specifications (product sheet GS1500, February 2022)",
       "url": "https://assets.gulfstream.aero/downloads/22_464552_G650ER_Product_Sheet_PROD_DAM.pdf",
       "note": {
@@ -786,5 +756,6 @@
         "ar": "نحو 33 مفرّغاً للشحنات الساكنة في A320neo ومواضعها."
       }
     }
-  ]
+  ],
+  "dimensionsPart": "fuselage"
 }

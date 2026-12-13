@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 600">
+  <defs>
+    <marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 7 3.5 0 7Z" fill="#695386"/></marker>
+    <marker id="airtip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 7 3.5 0 7Z" fill="#0a7082"/></marker>
+  </defs>
+  <rect width="1050" height="600" fill="#f0f5f5"/>
+  <g fill="#fff" stroke="#859da1" stroke-width="2">
+    <rect x="75" y="111" width="236" height="60" rx="8"/><rect x="75" y="217" width="236" height="60" rx="8"/>
+    <rect x="405" y="159" width="245" height="70" rx="8"/><rect x="730" y="159" width="235" height="70" rx="8"/>
+    <rect x="401" y="319" width="200" height="92" rx="8"/><rect x="730" y="319" width="232" height="92" rx="8"/>
+    <rect x="75" y="451" width="236" height="66" rx="8"/>
+  </g>
+  <g fill="none" stroke="#695386" stroke-width="4" stroke-linejoin="round" marker-end="url(#tip)">
+    <path d="M311 140H352V179H400"/><path d="M311 246H352V208H400"/>
+    <path d="M500 229V311"/><path d="M500 274H846V311"/><path d="M650 193H724"/>
+    <path d="M193 450V365H393" stroke-dasharray="8 6"/><path d="M193 428H700V365H722" stroke-dasharray="8 6"/>
+  </g>
+  <g fill="none" stroke="#0a7082" stroke-width="5" marker-end="url(#airtip)">
+    <path d="M499 413V503"/><path d="M846 413V503" stroke-width="9"/>
+  </g>
+  <g fill="#24434d" font-family="sans-serif" font-size="19" font-weight="600">
+    <text x="60" y="59" font-size="24">CABIN PRESSURE CONTROL</text>
+    <text x="113" y="149">AMBIENT PRESSURE</text><text x="132" y="255">FMC FLIGHT PLAN</text>
+    <text x="434" y="200">AUTO CONTROLLERS</text><text x="789" y="200">EICAS POSITION</text>
+    <text x="428" y="372">FORWARD OUTFLOW</text><text x="780" y="372">AFT OUTFLOW</text>
+    <text x="111" y="490">P5 MANUAL INPUTS</text>
+  </g>
+  <text x="421" y="534" fill="#0a6475" font-family="sans-serif" font-size="17">TO ATMOSPHERE</text>
+  <text x="755" y="534" fill="#0a6475" font-family="sans-serif" font-size="17">LARGER NORMAL SHARE</text>
+  <text x="782" y="57" fill="#575f68" font-family="sans-serif" font-size="17">FUNCTIONAL CONNECTIONS</text>
+</svg>

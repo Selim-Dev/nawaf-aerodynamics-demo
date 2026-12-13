@@ -9,11 +9,16 @@
  *   &hl=wing|flap           paint nodes whose name (or an ancestor's) matches in orange
  *   &only=gear              show only matching nodes;  &hide=BL\|  hide matching nodes
  *                           (names as in the glTF file and mapping.json, e.g. ^1MainWing\.004_157$)
- *   &colors=1               paint each node its own colour
+ *   &colors=1               paint each node its own colour (&colors=material: each material)
  *   &view=3q|side|top|front|bottom|rear   a single large view instead of the sheet
  *   &box=x0,y0,z0,x1,y1,z1  frame only this region (aircraft-frame metres), for close-ups
  *
  * Hover the 3/4 view to read node names and triangle counts.
+ *
+ *   /?review=equipment      every detailed equipment shape (src/scene/equipment.ts) in the Systems view lighting
+ *   &only=pump              only the families whose name matches
+ *   &turn=200  &tilt=15     look from another side;  &look=hover|selected  show a highlight
+ *   &paint=%23c0392b        repaint the main body, as a documented colour does
  */
 import { useEffect, useMemo, useRef, useState } from 'react'
 import * as THREE from 'three'
@@ -24,7 +29,10 @@ import { DRACOLoader } from 'three/examples/jsm/loaders/DRACOLoader.js'
 import { OBJLoader } from 'three/examples/jsm/loaders/OBJLoader.js'
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js'
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js'
+import type { Component as EquipmentComponent, V3 } from '../data/schema'
 import { frameMatrix } from '../scene/classifyParts'
+import { EQUIPMENT_MODELS, equipmentGeometry, HardwareMaterial, type HardwareLook } from '../scene/equipment'
+import { MOODS } from '../scene/moods'
 
 const params = new URLSearchParams(window.location.search)
 const aircraftFiles = import.meta.glob<{ default: { frame: unknown } }>('../data/aircraft/*/aircraft.json', { eager: true })
@@ -55,7 +63,7 @@ function prepare(src: THREE.Object3D) {
   const hl = re('hl')
   const only = re('only')
   const hide = re('hide')
-  const colors = params.get('colors') === '1'
+  const colors = params.get('colors')
   const root = new THREE.Group()
   const frame = readFrame()
   if (frame) {
@@ -77,7 +85,7 @@ function prepare(src: THREE.Object3D) {
     const test = (r: RegExp) => names.some((n) => n && r.test(n)) || r.test(label)
     if ((only && !test(only)) || (hide && test(hide))) m.visible = false
     if (hl && test(hl)) m.material = orange
-    else if (colors) m.material = new THREE.MeshStandardMaterial({ color: new THREE.Color().setHSL((hash(label) % 360) / 360, 0.65, 0.55) })
+    else if (colors) m.material = new THREE.MeshStandardMaterial({ color: new THREE.Color().setHSL((hash(colors === 'material' ? (m.material as THREE.Material).name : label) % 360) / 360, 0.65, 0.45) })
     else if (!m.material || (m.material as THREE.Material).name === '') m.material = m.material ?? grey
   })
   root.add(model)
@@ -104,18 +112,19 @@ function prepare(src: THREE.Object3D) {
 
 type ViewName = '3q' | 'side' | 'top' | 'front' | 'bottom' | 'rear'
 
-function Env() {
+function Env({ intensity = 1 }: { intensity?: number }) {
   const gl = useThree((s) => s.gl)
   const scene = useThree((s) => s.scene)
   useEffect(() => {
     const pm = new THREE.PMREMGenerator(gl)
     const tex = pm.fromScene(new RoomEnvironment(), 0.04).texture
     scene.environment = tex
+    scene.environmentIntensity = intensity
     return () => {
       tex.dispose()
       pm.dispose()
     }
-  }, [gl, scene])
+  }, [gl, scene, intensity])
   return null
 }
 
@@ -225,6 +234,129 @@ function Spin() {
 }
 
 export default function ModelReview() {
+  return params.get('review') === 'equipment' ? <EquipmentReview /> : <FileReview />
+}
+
+/** Sizes taken from the aircraft data, so each shape is judged at the proportions it is really used at. */
+const SAMPLES: Partial<Record<string, { shape: EquipmentComponent['shape']; size: V3 }>> = {
+  'engine-driven-pump': { shape: 'cylinder', size: [0.3, 0.5, 0.3] },
+  'electric-motor-pump': { shape: 'cylinder', size: [0.26, 0.42, 0.26] },
+  'hydraulic-reservoir': { shape: 'capsule', size: [0.38, 0.85, 0.38] },
+  accumulator: { shape: 'capsule', size: [0.26, 0.6, 0.26] },
+  'filter-manifold': { shape: 'box', size: [0.21, 0.14, 0.22] },
+  'power-transfer-unit': { shape: 'cylinder', size: [0.26, 0.55, 0.26] },
+  'linear-actuator': { shape: 'cylinder', size: [0.16, 1.1, 0.16] },
+  'servo-actuator': { shape: 'cylinder', size: [0.12, 0.55, 0.12] },
+  'rotary-actuator': { shape: 'cylinder', size: [0.24, 0.4, 0.24] },
+  'ball-screw-actuator': { shape: 'cylinder', size: [0.2, 0.9, 0.2] },
+  'power-drive-unit': { shape: 'box', size: [0.5, 0.3, 0.5] },
+  gearbox: { shape: 'cylinder', size: [0.26, 0.34, 0.26] },
+  generator: { shape: 'cylinder', size: [0.36, 0.48, 0.36] },
+  'starter-generator': { shape: 'cylinder', size: [0.38, 0.5, 0.38] },
+  battery: { shape: 'box', size: [0.3, 0.3, 0.42] },
+  'transformer-rectifier': { shape: 'box', size: [0.38, 0.3, 0.3] },
+  'power-panel': { shape: 'box', size: [0.6, 1.3, 0.95] },
+  computer: { shape: 'box', size: [0.45, 0.25, 0.25] },
+  'equipment-rack': { shape: 'box', size: [0.5, 1.4, 1.1] },
+  'external-power-receptacle': { shape: 'box', size: [0.12, 0.2, 0.3] },
+  'fuel-pump': { shape: 'cylinder', size: [0.24, 0.42, 0.24] },
+  'butterfly-valve': { shape: 'ellipsoid', size: [0.3, 0.3, 0.3] },
+  'motor-valve': { shape: 'ellipsoid', size: [0.26, 0.26, 0.26] },
+  'pressure-valve': { shape: 'cylinder', size: [0.16, 0.26, 0.16] },
+  'non-return-valve': { shape: 'cylinder', size: [0.13, 0.21, 0.13] },
+  'outflow-valve': { shape: 'box', size: [0.3, 0.4, 0.4] },
+  'safety-valve': { shape: 'cylinder', size: [0.25, 0.22, 0.25] },
+  'air-cycle-pack': { shape: 'box', size: [2.2, 0.6, 1.0] },
+  'heat-exchanger': { shape: 'box', size: [0.55, 0.3, 0.36] },
+  'mixer-unit': { shape: 'cylinder', size: [0.75, 1.4, 0.75] },
+  fan: { shape: 'cylinder', size: [0.4, 0.5, 0.4] },
+  'ram-air-turbine': { shape: 'ellipsoid', size: [0.9, 0.42, 0.42] },
+  'fire-bottle': { shape: 'ellipsoid', size: [0.24, 0.24, 0.24] },
+  'portable-extinguisher': { shape: 'cylinder', size: [0.13, 0.42, 0.13] },
+  'oxygen-cylinder': { shape: 'cylinder', size: [0.24, 0.85, 0.24] },
+  'water-tank': { shape: 'cylinder', size: [0.55, 1.2, 0.55] },
+  'waste-tank': { shape: 'cylinder', size: [0.6, 1.1, 0.6] },
+  'wheel-brake': { shape: 'cylinder', size: [0.6, 0.3, 0.6] },
+  'smoke-detector': { shape: 'box', size: [0.15, 0.06, 0.15] },
+  'fire-loop': { shape: 'cylinder', size: [0.035, 0.8, 0.035] },
+  'drain-mast': { shape: 'box', size: [0.2, 0.22, 0.1] },
+  'service-coupling': { shape: 'box', size: [0.3, 0.14, 0.3] },
+  probe: { shape: 'box', size: [0.26, 0.12, 0.14] },
+  'antenna-blade': { shape: 'box', size: [0.3, 0.28, 0.1] },
+  handset: { shape: 'box', size: [0.06, 0.24, 0.09] },
+  galley: { shape: 'box', size: [0.75, 2.0, 1.6] },
+  lavatory: { shape: 'box', size: [0.95, 2.0, 0.95] },
+  'overhead-bin': { shape: 'box', size: [3.2, 0.45, 0.6] },
+  'attendant-seat': { shape: 'box', size: [0.4, 1.15, 0.46] },
+  'crew-rest-module': { shape: 'box', size: [0.8, 1.1, 4.0] },
+  'cargo-container': { shape: 'box', size: [1.53, 1.6, 2.0] },
+  'slide-pack': { shape: 'box', size: [0.25, 0.5, 0.85] },
+  'life-vest': { shape: 'box', size: [0.1, 0.5, 0.35] },
+  'screen-bezel': { shape: 'box', size: [0.18, 0.2, 0.2] },
+  sidestick: { shape: 'box', size: [0.12, 0.3, 0.12] },
+  'control-column': { shape: 'box', size: [0.2, 0.7, 0.36] },
+  'rudder-pedals': { shape: 'box', size: [0.25, 0.22, 0.34] },
+  'throttle-quadrant': { shape: 'box', size: [0.45, 0.5, 0.34] },
+}
+
+const SWATCHES = ['#22b04f', '#2f7cf6', '#f2c230', '#ef4444', '#38bdf8', '#a855f7']
+
+/** One cell per family: the shape, fitted to the cell, with its name, its triangles and any misfit. */
+function EquipmentReview() {
+  const only = params.get('only')
+  const names = EQUIPMENT_MODELS.filter((m) => !only || new RegExp(only, 'i').test(m))
+  const cols = Number(params.get('cols') ?? Math.ceil(Math.sqrt(names.length * 1.6))), rows = Math.ceil(names.length / cols)
+  const items = useMemo(() => names.map((model, i) => {
+    const c = { model, ...(SAMPLES[model] ?? { shape: 'box' as const, size: [0.4, 0.4, 0.4] as V3 }) }
+    const t0 = performance.now()
+    const geometry = equipmentGeometry(c)!
+    const size = geometry.boundingBox!.getSize(new THREE.Vector3()).toArray()
+    const misfit = Math.max(...size.map((v, k) => Math.abs(v - c.size[k])))
+    const material = new HardwareMaterial(SWATCHES[i % SWATCHES.length], params.get('paint') ?? undefined)
+    material.look((params.get('look') ?? 'base') as HardwareLook)
+    const fit = geometry.userData.fit as number[]
+    return { model, geometry, material, detail: geometry.userData.detail as number, stretch: Math.max(...fit) / Math.min(...fit), size: c.size, tris: geometry.index!.count / 3, misfit, ms: performance.now() - t0 }
+  }), [])
+  const turn = Number(params.get('turn') ?? -56) * Math.PI / 180, tilt = Number(params.get('tilt') ?? 24) * Math.PI / 180
+  const total = items.reduce((sum, it) => sum + it.tris, 0)
+  const bad = items.filter((it) => it.misfit > 1e-4 || it.tris > 2500 || it.tris < 300 || it.stretch > 1.2 || it.detail < 0.6).map((it) => `${it.model} ${Math.round(it.tris)} tris stretch ${it.stretch.toFixed(2)} detail ${it.detail}${it.misfit > 1e-4 ? ' MISFIT' : ''}`)
+  const mood = MOODS.xray
+  return (
+    <div style={{ position: 'fixed', inset: 0, background: '#0a1424', color: '#dbe5f5', font: '11px/1.3 ui-monospace, Menlo, monospace' }}>
+      <Canvas orthographic camera={{ position: [0, 0, 2000], zoom: 1, near: 0.1, far: 4000 }} gl={{ antialias: true, preserveDrawingBuffer: true }} dpr={[1, 2]}>
+        <Env intensity={mood.env} />
+        <hemisphereLight args={[mood.hemiSky, mood.hemiGround, mood.hemi]} />
+        <directionalLight position={[-12, 40, 34]} intensity={mood.keyStrength} color={mood.key} />
+        <directionalLight position={[34, 14, -26]} intensity={mood.rimStrength} color={mood.rim} />
+        <EquipmentCells items={items} cols={cols} rows={rows} turn={turn} tilt={tilt} />
+      </Canvas>
+      {items.map((it, i) => (
+        <div key={it.model} style={{ position: 'absolute', left: `${((i % cols) / cols) * 100}%`, top: `${(Math.floor(i / cols) / rows) * 100}%`, padding: 4, opacity: 0.85 }}>
+          {it.model} <span style={{ opacity: 0.6 }}>{Math.round(it.tris)}</span>
+        </div>
+      ))}
+      <div id="review-stats" style={{ position: 'absolute', right: 8, bottom: 6, background: 'rgba(5,8,15,0.8)', padding: '3px 8px', borderRadius: 6 }}>
+        {items.length} families, {Math.round(total).toLocaleString()} triangles, {Math.max(...items.map((it) => it.ms)).toFixed(0)} ms slowest{bad.length ? ` · CHECK: ${bad.join('; ')}` : ''}
+      </div>
+    </div>
+  )
+}
+
+function EquipmentCells({ items, cols, rows, turn, tilt }: { items: { model: string; geometry: THREE.BufferGeometry; material: THREE.Material; size: V3 }[]; cols: number; rows: number; turn: number; tilt: number }) {
+  const { width, height } = useThree((s) => s.size)
+  const w = width / cols, h = height / rows
+  return items.map((it, i) => {
+    // Fit the turned box, seen from the front, into the cell.
+    const euler = new THREE.Euler(tilt, turn, 0)
+    const m = new THREE.Matrix4().makeRotationFromEuler(euler)
+    const seen = it.geometry.boundingBox!.clone().applyMatrix4(m).getSize(new THREE.Vector3())
+    const scale = Math.min((w * 0.86) / seen.x, (h * 0.8) / seen.y)
+    return <mesh key={it.model} geometry={it.geometry} material={it.material} rotation={euler} scale={scale}
+      position={[((i % cols) + 0.5) * w - width / 2, height / 2 - (Math.floor(i / cols) + 0.54) * h, 0]} />
+  })
+}
+
+function FileReview() {
   const url = params.get('review')!
   const [src, setSrc] = useState<THREE.Object3D | null>(null)
   const [err, setErr] = useState<string | null>(null)

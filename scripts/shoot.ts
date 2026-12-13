@@ -1,7 +1,7 @@
 /// <reference lib="dom" />
 /**
  * Screenshots of the running dev server, for visual checks (dev tool).
- * Uses the installed Google Chrome through playwright-core, so nothing large is downloaded.
+ * Reuses one muted, headless page. CHROME_PATH can point to chrome-headless-shell.
  *
  *   npm run dev                       # in another terminal (http://localhost:5173)
  *   npm run shoot -- b737-review '/?review=/assets-src/b737/source.glb'
@@ -15,7 +15,8 @@
  *   --transparent  keep the page background transparent (for posters)
  *
  * Interactions: after the path, steps separated by " :: " run before the shot:
- *   click=<css>  hover=<css>  key=<key>  wait=<ms>  eval=<js>  ready (wait for data-ready again)
+ *   click=<css>  hover=<css>  key=<key>  text=<text> (insert into focused field)
+ *   wait=<ms>  eval=<js>  ready (wait for data-ready again)
  *   drag=x0,y0,x1,y1[,right]   drag the mouse (left button orbits the 3D view, right pans)
  *   wheel=dy[,x,y]             scroll at a point (negative dy zooms in)
  * A path that is only steps (":: key=ArrowRight") stays on the current page,
@@ -59,11 +60,20 @@ const [w, h] = String(flags.get('--size') ?? (phone ? '390x844' : '1600x1000')).
 const settle = Number(flags.get('--wait') ?? 1200)
 mkdirSync(out, { recursive: true })
 
-const browser = await chromium.launch({
-  executablePath: process.env.CHROME_PATH ?? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
-  headless: true,
-  args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist', '--enable-unsafe-swiftshader', '--autoplay-policy=no-user-gesture-required'],
-})
+async function launchCaptureBrowser() {
+  const options = {
+    headless: true,
+    args: ['--mute-audio', '--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist', '--enable-unsafe-swiftshader'],
+  }
+  if (process.env.CHROME_PATH) return chromium.launch({ ...options, executablePath: process.env.CHROME_PATH })
+  try {
+    return await chromium.launch(options)
+  } catch (error) {
+    if (!(error instanceof Error) || !error.message.includes("Executable doesn't exist")) throw error
+    return chromium.launch({ ...options, channel: 'chrome' })
+  }
+}
+await using browser = await launchCaptureBrowser()
 const context = await browser.newContext({
   viewport: { width: w, height: h },
   deviceScaleFactor: phone ? 3 : 1,
@@ -95,8 +105,11 @@ for (const [name, spec] of shots) {
   const [path, ...steps] = spec.split('::').map((x) => x.trim())
   const t0 = Date.now()
   if (path) {
-    const url = path.startsWith('http') ? path : base + (path.startsWith('/') ? path : '/' + path)
-    await page.goto(url, { waitUntil: 'load' })
+    const url = new URL(path, base)
+    url.searchParams.set('sound', '0')
+    // Navigating to the same hash URL can leave the previous scene or dialog open.
+    if (url.href === page.url()) await page.reload({ waitUntil: 'load' })
+    else await page.goto(url.href, { waitUntil: 'load' })
     await waitReady(name)
   }
   for (const step of steps) {
@@ -106,6 +119,7 @@ for (const [name, spec] of shots) {
       if (op === 'click') await page.click(arg, { timeout: 5000 })
       else if (op === 'hover') await page.hover(arg, { timeout: 5000 })
       else if (op === 'key') await page.keyboard.press(arg)
+      else if (op === 'text') await page.keyboard.insertText(arg)
       else if (op === 'wait') await page.waitForTimeout(Number(arg))
       else if (op === 'eval') console.log(`  ${name} eval:`, JSON.stringify(await page.evaluate(arg)))
       else if (op === 'drag') {
@@ -133,4 +147,3 @@ for (const [name, spec] of shots) {
   await page.screenshot({ path: file, omitBackground: flags.has('--transparent') })
   console.log(`${file}  (${((Date.now() - t0) / 1000).toFixed(1)} s)`)
 }
-await browser.close()

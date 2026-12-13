@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1030 640">
+  <rect width="1030" height="640" fill="#f0f5f5"/>
+  <g fill="#203f47" font-family="sans-serif" font-size="23" font-weight="700">
+    <text x="55" y="54">AP-BMS OVERHEAD CREW RESTS</text>
+    <text x="55" y="113" font-size="19">FLIGHT CREW · DOOR 1L</text>
+    <text x="55" y="355" font-size="19">FLIGHT ATTENDANTS · ACROSS FROM DOOR 5L</text>
+  </g>
+  <g fill="#fff" stroke="#849da1" stroke-width="2">
+    <rect x="55" y="146" width="553" height="136" rx="11"/>
+    <rect x="55" y="387" width="925" height="169" rx="11"/>
+  </g>
+  <g fill="#e1e9e9" stroke="#7e989b" stroke-width="2">
+    <rect x="68" y="161" width="108" height="105" rx="7"/>
+    <rect x="70" y="403" width="124" height="137" rx="7"/>
+    <path d="M83 180H136V241H83ZM87 192H132M87 204H132M87 216H132M87 228H132"/>
+    <path d="M90 429H158V508H90ZM95 443H152M95 457H152M95 471H152M95 485H152M95 499H152"/>
+  </g>
+  <g fill="#b6ccbf" stroke="#6b8e7d" stroke-width="2">
+    <rect x="212" y="168" width="91" height="38" rx="10"/><rect x="212" y="225" width="91" height="38" rx="10"/>
+  </g>
+  <g fill="#b5d6e7" stroke="#7199ad" stroke-width="2">
+    <rect x="367" y="161" width="222" height="45" rx="7"/><rect x="367" y="222" width="222" height="45" rx="7"/>
+    <rect x="219" y="400" width="163" height="51" rx="7"/><rect x="400" y="400" width="163" height="51" rx="7"/>
+    <rect x="581" y="400" width="163" height="51" rx="7"/><rect x="762" y="400" width="163" height="51" rx="7"/>
+    <rect x="219" y="490" width="163" height="51" rx="7"/><rect x="400" y="490" width="163" height="51" rx="7"/>
+    <rect x="581" y="490" width="163" height="51" rx="7"/><rect x="762" y="490" width="163" height="51" rx="7"/>
+  </g>
+  <g fill="#20434c" font-family="sans-serif" font-size="17">
+    <text x="66" y="306">STAIRS</text><text x="220" y="306">TWO SEATS</text><text x="415" y="306">TWO BERTHS</text>
+    <text x="65" y="582">STAIRS</text><text x="497" y="478">CENTRAL AISLE</text><text x="462" y="582">EIGHT BERTHS</text>
+    <text x="55" y="614">← FORWARD</text><text x="784" y="614">SCHEMATIC FLOOR PLANS</text>
+  </g>
+</svg>

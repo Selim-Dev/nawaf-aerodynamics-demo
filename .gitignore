@@ -9,3 +9,5 @@ Documentation
 
 # Scratch output of the model scripts
 .work
+.handoff/
+.DS_Store

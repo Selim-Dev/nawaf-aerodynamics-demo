@@ -3,14 +3,15 @@ import { useProgress } from '@react-three/drei'
 import { useSound } from '../audio/sound'
 import type { Aircraft } from '../data/schema'
 import { useL, useT } from '../i18n/useT'
+import { useReducedMotion } from '../motion'
 import { presentation } from '../presentation'
+import { useModelWait } from '../scene/modelLoad'
 import { useStore } from '../store'
 import { Icon, PlaneMark } from './icons'
 import { Equaliser } from './SoundControl'
 import { LangButton } from './Toolbar'
 import { useUi } from './uiStore'
 
-const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
 
 /**
  * An aircraft's title card: its name over the live 3D view, and one button to
@@ -24,6 +25,7 @@ const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').ma
  * that embeds the viewer can still be scrolled past it.
  */
 export function Intro({ aircraft }: { aircraft: Aircraft }) {
+  const reducedMotion = useReducedMotion()
   const t = useT()
   const L = useL()
   const phase = useUi((s) => s.phase)
@@ -31,9 +33,11 @@ export function Intro({ aircraft }: { aircraft: Aircraft }) {
   const enter = useUi((s) => s.enter)
   const modelIn = useStore((s) => s.sceneVersion > 0)
   const { active, progress } = useProgress()
+  // The model's own download is followed from the tap in the hangar, and its wait lasts until it is drawn.
+  const model = useModelWait(aircraft.model === 'placeholder' ? null : import.meta.env.BASE_URL + aircraft.model)
   const sound = useSound((s) => s.enabled)
   const toggleSound = useSound((s) => s.toggle)
-  const ready = modelIn && !active
+  const ready = modelIn && !active && !model.waiting
   const leaving = phase === 'explore'
   const [gone, setGone] = useState(false)
   const startBtn = useRef<HTMLButtonElement>(null)
@@ -44,9 +48,9 @@ export function Intro({ aircraft }: { aircraft: Aircraft }) {
 
   useEffect(() => {
     if (!leaving) return
-    const id = window.setTimeout(() => setGone(true), 1000)
+    const id = window.setTimeout(() => setGone(true), reducedMotion ? 0 : 1000)
     return () => window.clearTimeout(id)
-  }, [leaving])
+  }, [leaving, reducedMotion])
 
   // Arriving from the fleet: carry on by itself shortly after the model is in.
   const arrival = mode === 'arrival'
@@ -54,7 +58,7 @@ export function Intro({ aircraft }: { aircraft: Aircraft }) {
     if (!ready || !arrival || leaving) return
     const id = window.setTimeout(enter, reducedMotion ? 500 : 1700)
     return () => window.clearTimeout(id)
-  }, [ready, arrival, leaving, enter])
+  }, [ready, arrival, leaving, enter, reducedMotion])
 
   if (gone) return null
 
@@ -135,7 +139,7 @@ export function Intro({ aircraft }: { aircraft: Aircraft }) {
             ) : (
               <div className="intro-loading" role="status">
                 <div className="loading-bar">
-                  <span style={{ width: `${Math.max(6, Math.round(modelIn ? 100 : progress * 0.9))}%` }} />
+                  <span style={{ width: `${Math.max(6, modelIn ? 100 : aircraft.model === 'placeholder' ? Math.round(progress * 0.9) : model.progress)}%` }} />
                 </div>
                 <p>{t('loading')}</p>
               </div>

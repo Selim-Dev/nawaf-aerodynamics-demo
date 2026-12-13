@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500">
+<rect width="1000" height="500" fill="#edf3f3"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M190 400V159H810V400M64 278H190M936 278H810M190 218V77M810 218V77M375 159V234M625 159V234M375 234V370" stroke="#086f77" stroke-width="9"/>
+<path d="M190 400H105V377M810 400H895V377" stroke="#aa6a25" stroke-width="7"/>
+</g>
+<g fill="#edf3f3" stroke="#086f77" stroke-width="4">
+<circle cx="290" cy="159" r="20"/><circle cx="500" cy="159" r="20"/><circle cx="710" cy="159" r="20"/>
+<circle cx="130" cy="278" r="20"/><circle cx="870" cy="278" r="20"/>
+</g>
+<g stroke="#086f77" stroke-width="5" stroke-linecap="round">
+<path d="M274 159h32M500 143v32M694 159h32M114 278h32M854 278h32"/>
+</g>
+<g fill="#24424a" font-family="Arial,sans-serif" font-size="22" font-weight="bold" text-anchor="middle">
+<text x="190" y="62">L PACK</text><text x="810" y="62">R PACK</text>
+<text x="290" y="124">L ISLN</text><text x="500" y="124">C ISLN</text><text x="710" y="124">R ISLN</text>
+<text x="375" y="267">AIR C1</text><text x="625" y="267">AIR C2</text><text x="375" y="403">APU</text>
+<text x="90" y="248">L WAI</text><text x="910" y="248">R WAI</text>
+<text x="190" y="438">L ENG</text><text x="810" y="438">R ENG</text>
+<text x="105" y="356">L EAI</text><text x="895" y="356">R EAI</text>
+</g>
+</svg>

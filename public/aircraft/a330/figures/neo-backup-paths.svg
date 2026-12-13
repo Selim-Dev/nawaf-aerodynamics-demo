@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="510" viewBox="0 0 1050 510">
+ <rect width="1050" height="510" fill="#12243a"/>
+ <g font-family="system-ui,sans-serif" font-size="25" text-anchor="middle" font-weight="600" fill="#e5f0f7"><text x="524" y="52">THS</text><path d="M111 132H943" stroke="#e1bb75" stroke-width="7"/>
+<circle cx="113" cy="132" r="45" fill="#263b58" stroke="#e1bb75" stroke-width="14"/>
+<g fill="#52718b"><rect x="340" y="95" width="142" height="74" rx="11"/><rect x="551" y="95" width="108" height="74" rx="11"/><rect x="728" y="95" width="116" height="74" rx="11"/></g>
+<text x="411" y="140">INDEX</text><text x="605" y="140">CHAIN</text><text x="786" y="140">THSA</text><path d="M913 87l80 45 -80 45Z" fill="#75c7b9"/>
+<text x="524" y="247">RUDDER</text><path d="M141 362H938M501 441V362" fill="none" stroke="#7ac4b8" stroke-width="7"/>
+<rect x="64" y="323" width="111" height="78" rx="8" fill="#475f77"/><text x="118" y="370">PED</text>
+<rect x="443" y="323" width="116" height="78" rx="8" fill="#475f77"/><text x="501" y="370">BCM</text>
+<rect x="441" y="441" width="120" height="56" rx="8" fill="#475f77"/><text x="501" y="478">BPS</text>
+<rect x="697" y="323" width="147" height="78" rx="8" fill="#475f77"/><text x="770" y="370">SERVO</text>
+<path d="M913 317l80 45 -80 45Z" fill="#75c7b9"/></g></svg>

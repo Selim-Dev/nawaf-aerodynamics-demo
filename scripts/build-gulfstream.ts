@@ -36,16 +36,42 @@ interface Spec {
   title: string
   length: number
   fuselage: { crown: P2[]; belly: P2[]; halfWidth: P2[]; end: number }
+  /** Station of the radome joint. */
+  radome: number
+  /**
+   * The two windshield panes of each side as corners (station, angle from the top of the section in degrees): front pane
+   * [forward inboard, forward outboard, aft outboard, aft inboard], side window [forward upper, forward lower, aft lower,
+   * aft upper].
+   */
+  windshield: { front: P2[]; side: P2[] }
   /** Oval windows; `exits` are the window positions (0 = first) that sit in the overwing emergency exits, on both sides. */
   windows: { count: number; first: number; pitch: number; y: number; a: number; b: number; exits: number[] }
+  /** Overwing emergency exit hatch: half width and half height, centred on its window. */
+  exit: { a: number; b: number }
   door: { x0: number; x1: number; y0: number; y1: number }
   baggage: { x0: number; x1: number; y0: number; y1: number }
+  /**
+   * Wing-to-body fairing hanging under the fuselage: a rounded tube (superellipse section, exponent `p`) whose centre is
+   * `rise` above the fuselage bottom; `depth` is how far it reaches below the fuselage bottom and `width` its half width,
+   * both as [station, metres]. Its top half stays inside the fuselage, so only the bulge below shows.
+   */
+  fairing: { x0: number; x1: number; rise: number; p: number; depth: P2[]; width: P2[] }
   wing: { rootLE: [number, number, number]; rootChord: number; tipLE: [number, number, number]; tipChord: number; t: [number, number]; twist: number }
   winglet: { height: number; cant: number; sweep: number; tipChord: number }
   fin: { rootLE: P2; rootChord: number; tipLE: P2; tipChord: number }
   hstab: { rootLE: [number, number]; rootChord: number; tipLE: [number, number, number]; tipChord: number }
-  /** `scallops`: lobes cut into the exhaust nozzle's trailing edge (the BR725's signature), 0 for a plain lip. */
-  nacelle: { x: number; length: number; y: number; z: number; r: number; scallops: number }
+  /** The pointed fairing on top of the fin where the tailplane meets it: from x0 to x1, its axis at height y, radius r. */
+  cap: { x0: number; x1: number; y: number; r: number }
+  /**
+   * Dorsal fillet: a thin fairing on the tail cone whose top line ([station, height] points) rises into the fin's leading
+   * edge; `w` is its half width at the base.
+   */
+  dorsal?: { top: P2[]; w: number }
+  /**
+   * `scallops`: lobes cut into the exhaust nozzle's trailing edge (the BR725's signature), 0 for a plain lip. `pylon`: where
+   * the pylon starts and ends along the nacelle, as shares of its length.
+   */
+  nacelle: { x: number; length: number; y: number; z: number; r: number; scallops: number; pylon: [number, number] }
   gear: { noseX: number; noseR: number; mainX: number; mainR: number; track: number }
   /**
    * Air data sensors on the nose: `smart` = four multifunction probes, two per side (G650, each with its own
@@ -53,59 +79,159 @@ interface Spec {
    * Points are [station, height] on the skin, as in systems.json.
    */
   airData: { kind: 'smart' | 'vanes'; probes: P2[]; vanes?: P2[] }
+  /**
+   * Lights besides the wingtip, landing, taxi and inspection lights: `topBeacon` a red beacon on the crown as well as
+   * the one under the belly, `tailCone` a white light on the tail cone, and `finCapLight` whether the white light at
+   * the end of the fin-top fairing is drawn as an exterior light (the tail navigation / anti-collision light).
+   */
+  lights: { topBeacon: boolean; tailCone: boolean; finCapLight: boolean }
+  /** Centre station of the ELT blade antenna on the crown. */
+  elt: number
+  /**
+   * Stations kept apart from the door so they stay put when it moves: the VHF 2 blade on the belly, the end of the
+   * livery's nose sweep and the first skin joint behind the flight deck.
+   */
+  layout: { vhf2: number; sweepEnd: number; firstJoint: number }
 }
 
 // ---------------------------------------------------------------- the two aircraft
+
+/** Adds a datum height to profile points written as [station, height above the datum]. */
+const up = (datum: number, points: P2[]): P2[] => points.map(([x, h]) => [x, Math.round((h + datum) * 1e4) / 1e4])
+
+// G650, measured by the gulf agent (11 Dec 2026) on the FlightSafety G650/G650ER maintenance training manual
+// (Documentation/Aircraft Explorer G650 Files/G650.pdf):
+// - p.97, Figure 6-1, side view: vector drawing to scale, 3.6762 in per point. Its printed dimensions check: overall length
+//   1197.40 in sets the scale (radome tip at x = 267.96 pt, aft end 593.68 pt), fuselage length reads 1053.9 in (printed
+//   1054.05), wheelbase 536.5 (536.16), FS 243 reads 242.8, FS 805.5 reads 805.3, depth 101.17 (101.08), overall height
+//   307.2 (307.03). The FS 886 extension line is drawn 17.7 in aft of its station; the printed value is used.
+// - p.97, front view: 2.8324 in per point (span 99.60 ft between the extension lines).
+// - p.104, Figure 6-8: window stations; p.105: WL 0 is 49.98 in below the fuselage bottom, the WL planes are parallel to
+//   the fuselage centre line; p.106, Figure 6-10: orthographic plan render, 0.9478 in per pixel (span and overall length
+//   both fit it); p.2540: door sizes; p.108: wing jack pads FS 752.091, BL 218.351, WL 48.697.
+// Station x = (FS - 100) × 0.0254 m (FS 0 is 100 in ahead of the radome tip, p.104). Heights are written above WL 100
+// (the fuselage datum, p.105) and lifted by G650_WL, the model height of WL 100: the drawing stands the aircraft 1.3°
+// nose down (ground at WL +0.5 under the nose wheel, WL -11.6 under the main wheels); the model stands level, so its
+// ground is the mean, WL -6.3, and WL 100 is 2.70 m up. The fin top (WL 285.9) then stands 7.42 m high, not the 7.80 m
+// measured in the drawing's nose-down attitude.
+const G650_WL = 2.7
 
 const G650: Spec = {
   id: 'g650',
   title: 'Gulfstream G650ER (built in code)',
   length: 30.4,
   fuselage: {
-    crown: [[0, 1.95], [0.03, 2.04], [0.1, 2.12], [0.25, 2.22], [0.9, 2.53], [1.9, 2.92], [2.9, 3.33], [3.9, 3.62], [5.0, 3.74], [6.0, 3.77], [19.0, 3.77], [22.5, 3.72], [25.5, 3.6], [28.0, 3.44], [29.5, 3.34], [29.95, 3.31]],
-    belly: [[0, 1.95], [0.03, 1.86], [0.1, 1.78], [0.25, 1.68], [0.9, 1.42], [1.9, 1.2], [3.0, 1.05], [4.5, 0.97], [6.0, 0.95], [16.5, 0.95], [19.5, 1.1], [22.5, 1.5], [25.5, 2.15], [28.0, 2.66], [29.5, 2.9], [29.95, 2.95]],
-    halfWidth: [[0, 0], [0.03, 0.09], [0.1, 0.18], [0.25, 0.3], [0.6, 0.5], [1.2, 0.76], [2.2, 1.03], [3.4, 1.24], [4.8, 1.36], [6.0, 1.4], [18.0, 1.4], [21.0, 1.31], [24.0, 1.06], [26.5, 0.72], [28.5, 0.42], [29.5, 0.27], [29.95, 0.2]],
-    end: 29.95,
+    // p.97 side view, traced every 0.25 m (heights above WL 100): radome tip at -0.57, crown 1.2835 and bottom -1.2825
+    // in the constant section (depth 101.08 in, printed), tail cone ending at the printed fuselage length, 1054.05 in =
+    // 26.77 m, with the APU exhaust 0.20-0.46 above WL 100. Crown 18-23.75 m hides behind the nacelle: interpolated.
+    crown: up(G650_WL, [[0, -0.57], [0.03, -0.505], [0.1, -0.435], [0.25, -0.335], [0.5, -0.19], [0.75, -0.065], [1.0, 0.035], [1.25, 0.16], [1.5, 0.29], [1.75, 0.375], [2.0, 0.53], [2.25, 0.7], [2.5, 0.865], [2.75, 0.985], [3.0, 1.075], [3.25, 1.135], [3.5, 1.185], [3.75, 1.22], [4.0, 1.24], [4.5, 1.27], [5.0, 1.2835], [17.0, 1.2835], [17.5, 1.27], [18.0, 1.25], [19.0, 1.2], [20.0, 1.14], [21.0, 1.075], [22.0, 1.005], [23.0, 0.935], [24.0, 0.84], [24.5, 0.77], [25.0, 0.7], [25.5, 0.64], [26.0, 0.575], [26.5, 0.505], [26.77, 0.46]]),
+    belly: up(G650_WL, [[0, -0.57], [0.03, -0.635], [0.1, -0.68], [0.25, -0.745], [0.5, -0.85], [0.75, -0.915], [1.0, -0.99], [1.25, -1.055], [1.5, -1.105], [1.75, -1.145], [2.0, -1.18], [2.5, -1.215], [3.0, -1.235], [3.5, -1.25], [4.0, -1.265], [4.5, -1.278], [5.0, -1.2825], [18.6, -1.2825], [19.5, -1.27], [20.0, -1.23], [21.0, -1.09], [22.0, -0.92], [23.0, -0.725], [24.0, -0.515], [25.0, -0.275], [26.0, -0.015], [26.5, 0.125], [26.77, 0.2]]),
+    // p.106 plan render: 1.38 m in the constant section (p.97 front view: 1.383; 2.76 m wide), tail cone 0.614 at 24.5 m.
+    halfWidth: [[0, 0], [0.03, 0.084], [0.1, 0.132], [0.25, 0.229], [0.5, 0.349], [0.75, 0.45], [1.0, 0.566], [1.25, 0.656], [1.5, 0.75], [1.75, 0.835], [2.0, 0.927], [2.25, 0.985], [2.5, 1.023], [2.75, 1.066], [3.0, 1.119], [3.25, 1.16], [3.5, 1.192], [3.75, 1.234], [4.0, 1.264], [4.5, 1.336], [5.0, 1.365], [5.5, 1.38], [17.0, 1.38], [17.5, 1.36], [18.0, 1.312], [18.5, 1.264], [19.0, 1.21], [20.0, 1.1], [21.0, 0.985], [22.0, 0.87], [23.0, 0.76], [24.0, 0.66], [24.5, 0.614], [25.0, 0.518], [25.5, 0.43], [26.0, 0.33], [26.5, 0.225], [26.77, 0.16]],
+    end: 26.77,
   },
-  windows: { count: 8, first: 7.6, pitch: 1.56, y: 2.5, a: 0.355, b: 0.26, exits: [3, 4] },
-  // Sill at the cabin floor (1.25 m in this section).
-  door: { x0: 5.62, x1: 6.56, y0: 1.27, y1: 3.07 },
-  // Just behind the 16.33 m interior (main door to the aft pressure bulkhead).
-  baggage: { x0: 20.65, x1: 21.5, y0: 1.72, y1: 2.6 },
-  // The type certificate gives a 4.756 m MAC; its leading edge is placed as on the G500 (EASA TCDS IM.A.595:
-  // L.E. of MAC at fuselage station 582.5 in, datum 100 in ahead of the radome = 44 % of the length).
-  wing: { rootLE: [10.05, 1.38, 1.0], rootChord: 6.4, tipLE: [19.85, 2.076, 14.28], tipChord: 1.32, t: [0.125, 0.09], twist: -3 },
-  winglet: { height: 2.15, cant: 75, sweep: 42, tipChord: 0.42 },
-  fin: { rootLE: [22.4, 3.3], rootChord: 5.8, tipLE: [27.25, 7.42], tipChord: 2.75 },
-  hstab: { rootLE: [27.35, 7.55], rootChord: 2.75, tipLE: [29.25, 7.45, 5.3], tipChord: 1.12 },
-  nacelle: { x: 19.55, length: 5.4, y: 3.32, z: 2.62, r: 0.8, scallops: 24 },
-  gear: { noseX: 3.05, noseR: 0.29, mainX: 15.95, mainR: 0.45, track: 2.25 },
-  airData: { kind: 'smart', probes: [[2.15, 2.42], [2.3, 1.85]] },
+  // p.97: radome joint at 1.21 m (1.10 m at its foot).
+  radome: 1.21,
+  // p.97 side view (glass): front pane 1.82-2.80 m, 0.40-0.76 above WL 100; side window 2.47-3.45 m; p.97 front view:
+  // front panes reach 0.80 m out, side windows 1.05 m. Angles put those corners on this model's skin.
+  windshield: { front: [[1.84, 5], [2.31, 52], [2.8, 38], [2.36, 5]], side: [[2.88, 39], [2.47, 56], [3.16, 66], [3.42, 51]] },
+  // p.104: windows No. 1-4 at FS 354, 406.5, 459, 511.5 (6.452 m, pitch 52.5 in = 1.3335 m); p.97 shows eight a side at
+  // that pitch, the fifth and sixth in the overwing exits, each 0.71 × 0.52 m (28 × 20.5 in), centred 0.23 above WL 100.
+  windows: { count: 8, first: 6.4516, pitch: 1.3335, y: G650_WL + 0.23, a: 0.3556, b: 0.2604, exits: [4, 5] },
+  // p.2540: four overwing exits, "approximately 30 inches wide and 26 inches high".
+  exit: { a: 0.381, b: 0.33 },
+  // p.2540: main entry door "on the left side of the aircraft, aft of the flight deck (FS 273-FS 309)", "approximately
+  // 75 inches high and 36 inches wide"; centred on the door outline of p.97 (0.0 above WL 100).
+  door: { x0: 4.394, x1: 5.309, y0: G650_WL - 0.95, y1: G650_WL + 0.955 },
+  // p.2540: the baggage door is "located under the left engine", 42.5 × 35.5 in; p.97: baggage area between the
+  // auxiliary pressure bulkhead (FS 805.5) and the pressure bulkhead (FS 886). Centred on the compartment, sill at the
+  // floor (WL 71.063, p.97).
+  baggage: { x0: 18.4, x1: 19.48, y0: G650_WL - 0.7, y1: G650_WL + 0.2 },
+  // p.97 side view: below the fuselage the wing-to-body fairing reaches 1.925 below WL 100 (0.645 under the fuselage)
+  // at 12-13 m and blends back between 6.0 and 19.7 m; p.97 front view: about 2.9 m wide.
+  fairing: {
+    x0: 6.0, x1: 19.7, rise: 0.23, p: 2.5,
+    depth: [[6.0, 0], [7.0, 0.035], [8.0, 0.14], [9.0, 0.31], [10.0, 0.49], [11.0, 0.61], [12.0, 0.645], [13.0, 0.645], [14.0, 0.625], [15.0, 0.61], [16.0, 0.56], [17.0, 0.47], [18.0, 0.265], [19.0, 0.1], [19.7, 0]],
+    width: [[6.0, 0.55], [7.0, 0.95], [8.0, 1.25], [9.0, 1.4], [10.0, 1.45], [16.0, 1.45], [17.0, 1.38], [18.0, 1.15], [19.0, 0.75], [19.7, 0.5]],
+  },
+  // p.106 plan: leading edge x = 12.0 + 0.7754 (z - 4.177), trailing edge x = 17.5 + 0.371 (z - 4.056), wing to winglet
+  // at z 14.05; p.97 side view: leading edge 1.40 below WL 100 at the root, 0.69 at the tip. Mean chord of this planform
+  // 4.745 m (type certificate, EASA/UK CAA: 4.756 m); the jack pads (FS 752.091, BL 218.351, WL 48.697, p.108) sit 0.09 m
+  // under its lower skin at the rear spar.
+  wing: { rootLE: [9.537, G650_WL - 1.4, 1.0], rootChord: 6.83, tipLE: [19.656, G650_WL - 0.69, 14.05], tipChord: 1.55, t: [0.125, 0.09], twist: -3 },
+  // p.97: winglet tip leading edge at x 21.2-21.3, 1.22-1.27 above WL 100; front view: canted to reach 15.0-15.2 m out
+  // (span 99.6 ft); these values put its tip there.
+  winglet: { height: 2.2, cant: 70, sweep: 37, tipChord: 0.42 },
+  // p.97 side view: fin leading edge x = 23.54 + 0.867 (h - 2.326), trailing edge x = 26.543 + 0.4285 (h - 0.486)
+  // (h above WL 100), cut at h 0.45 (root, inside the tail cone) and 4.05 (under the tailplane).
+  fin: { rootLE: [21.91, G650_WL + 0.45], rootChord: 4.62, tipLE: [25.035, G650_WL + 4.05], tipChord: 3.04 },
+  // p.106 plan: leading edge x = 26.0 + 0.712 (z - 1.24), trailing edge x = 29.0 + 0.355 (z - 1.601); span 36.57 ft
+  // (11.15 m, p.96); trailing-edge tip at the printed overall length, 1197.40 in = 30.41 m; p.97: 4.1 above WL 100.
+  hstab: { rootLE: [25.12, G650_WL + 4.12], rootChord: 3.31, tipLE: [29.08, G650_WL + 4.1, 5.574], tipChord: 1.33 },
+  // p.97: the fin-top fairing from 24.8 to 29.2 m, its top 4.722 above WL 100 (WL 285.9; p.105 "top of stab ≈ WL 286.40").
+  cap: { x0: 24.8, x1: 29.2, y: G650_WL + 4.46, r: 0.27 },
+  // p.97: the fin's leading edge curves down into a dorsal fillet (1.565 above WL 100 at 22.0 m, 1.64 at 22.5, 1.81 at
+  // 23.0; hidden by the nacelle further forward); p.106: a narrow strip on the centre line from about 19.8 m.
+  dorsal: { top: up(G650_WL, [[19.8, 1.17], [20.6, 1.33], [21.5, 1.49], [22.0, 1.565], [22.5, 1.64], [23.0, 1.81], [23.43, 2.2]]), w: 0.08 },
+  // p.97 side view: inlet lip at 18.45 m, nozzle exit 23.6 m, exhaust plug to 24.3 m, 1.55 to -0.31 above WL 100; p.106:
+  // 18.51 / 23.64 m, 1.66 m across, centred 2.38 m out, pylon 18.73-24.34 m; p.97 front view: fan 1.30 m, outer 1.75 m,
+  // centred 2.29 m out and 0.65 above the fuselage centre. Taken: centre 2.33 m out, 0.63 above WL 100, about 1.70 m across;
+  // the pylon from 18.73 m to the nozzle exit (its thin aft fairing beyond the nozzle is left out).
+  nacelle: { x: 18.43, length: 5.4, y: G650_WL + 0.63, z: 2.33, r: 0.87, scallops: 24, pylon: [0.055, 0.97] },
+  // p.97: nose axle at the wheelbase line (x 2.326; wheel 0.30 m radius), main axle 536.16 in behind it (15.95-15.98,
+  // wheel 0.46 m); front view: main wheel pairs centred 2.15 m out.
+  gear: { noseX: 2.33, noseR: 0.29, mainX: 15.975, mainR: 0.45, track: 2.15 },
+  // Four multifunction probes, two a side (p.3235, Figure AVN-95; p.1458, Figure 30-2): kept where they were against
+  // the windshield (0.47 and 0.32 m ahead of its foot) at their old heights on the section.
+  airData: { kind: 'smart', probes: [[1.35, G650_WL + 0.05], [1.5, G650_WL - 0.46]] },
+  // Same manual: one red anti-collision beacon, under the fuselage (Figure 33-28 p.1857, Figure 33-32 p.1861, powered
+  // through BCN LT BOT, p.1877); the white tail navigation / anti-collision light is in the fin-top fairing
+  // ("AFT NAV / ACL", Figure 33-28; Figure 33-30 p.1859). No crown beacon and no tail-cone light.
+  lights: { topBeacon: false, tailCone: false, finCapLight: true },
+  // ELT antenna "on the top of the aircraft at FS 825" (p.670, Figure 25-54).
+  elt: 18.415,
+  // VHF 2 and the livery sweep were drawn around the old door and stay where they were (no document places them);
+  // the first skin joint is the M-DBAY splice at FS 324.5 (Figure 6-8, p.104).
+  layout: { vhf2: 6.02, sweepEnd: 5.27, firstJoint: 5.702 },
 }
 
 const G500: Spec = {
   id: 'g500',
   title: 'Gulfstream G500 (built in code)',
   length: 27.79,
+  // Profile stations measured on the long-lens N50PH GVII-G500 photograph
+  // (Wikimedia Commons, 55245354631), scaled to the published overall length.
+  // The photographs of S/N 72030 and 72047 corroborate the revised nose and
+  // tail extent. These estimates are modelling stations, with perspective error.
   fuselage: {
-    crown: [[0, 1.9], [0.03, 1.99], [0.1, 2.07], [0.25, 2.16], [0.9, 2.47], [1.9, 2.83], [2.85, 3.2], [3.8, 3.48], [4.8, 3.6], [5.7, 3.63], [16.6, 3.63], [20.0, 3.58], [23.0, 3.47], [25.5, 3.33], [27.0, 3.25], [27.35, 3.23]],
-    belly: [[0, 1.9], [0.03, 1.81], [0.1, 1.73], [0.25, 1.63], [0.9, 1.38], [1.9, 1.16], [3.0, 1.0], [4.4, 0.93], [5.7, 0.92], [14.8, 0.92], [17.8, 1.07], [20.8, 1.45], [23.4, 2.05], [25.6, 2.58], [27.0, 2.84], [27.35, 2.88]],
-    halfWidth: [[0, 0], [0.03, 0.085], [0.1, 0.17], [0.25, 0.28], [0.6, 0.47], [1.2, 0.72], [2.2, 0.97], [3.4, 1.16], [4.6, 1.27], [5.7, 1.3], [16.3, 1.3], [19.3, 1.21], [22.0, 0.98], [24.4, 0.66], [26.2, 0.37], [27.0, 0.24], [27.35, 0.19]],
-    end: 27.35,
+    crown: [[0, 1.9], [0.03, 1.99], [0.1, 2.07], [0.25, 2.16], [0.9, 2.47], [1.75, 2.91], [2.5, 3.32], [3.25, 3.54], [4.35, 3.62], [5.3, 3.63], [16.6, 3.63], [19.3, 3.58], [21.35, 3.47], [22.7, 3.33], [23.65, 3.25], [23.95, 3.23]],
+    belly: [[0, 1.9], [0.03, 1.81], [0.1, 1.73], [0.25, 1.63], [0.9, 1.38], [1.9, 1.16], [3.0, 1.0], [4.4, 0.93], [5.7, 0.92], [14.8, 0.92], [17.8, 1.07], [19.75, 1.45], [21.35, 2.05], [22.7, 2.58], [23.65, 2.84], [23.95, 2.88]],
+    halfWidth: [[0, 0], [0.03, 0.085], [0.1, 0.17], [0.25, 0.28], [0.6, 0.47], [1.2, 0.72], [2.2, 1.03], [3.4, 1.21], [4.6, 1.28], [5.3, 1.3], [16.3, 1.3], [18.7, 1.21], [20.65, 0.98], [22.1, 0.66], [23.15, 0.37], [23.65, 0.24], [23.95, 0.19]],
+    end: 23.95,
   },
-  windows: { count: 7, first: 7.15, pitch: 1.56, y: 2.42, a: 0.355, b: 0.26, exits: [3, 4] },
+  radome: 1.55,
+  windshield: { front: [[1.75, 5], [2.14, 47], [2.85, 52], [2.66, 5]], side: [[2.34, 55], [2.57, 86], [3.57, 84], [3.21, 56]] },
+  windows: { count: 7, first: 6.38, pitch: 1.31, y: 2.57, a: 0.355, b: 0.26, exits: [3, 4] },
+  exit: { a: 0.49, b: 0.5 },
   // Sill at the cabin floor (1.4 m in this section).
-  door: { x0: 5.3, x1: 6.22, y0: 1.42, y1: 3.18 },
+  door: { x0: 4.32, x1: 5.24, y0: 1.42, y1: 3.42 },
   baggage: { x0: 18.7, x1: 19.55, y0: 1.66, y1: 2.5 },
+  fairing: { x0: 7.9, x1: 16.79, rise: 0.42, p: 2, depth: [[7.9, 0], [12.34, 0.05], [16.79, 0]], width: [[7.9, 0.4], [12.34, 1.34], [16.79, 0.4]] },
   // EASA TCDS IM.A.595: MAC 4.0894 m, its leading edge at fuselage station 582.5 in with the datum 100 in
   // ahead of the radome, i.e. 12.26 m behind the nose; this planform puts it there.
   wing: { rootLE: [9.38, 1.33, 0.95], rootChord: 5.7, tipLE: [17.98, 1.936, 12.43], tipChord: 1.15, t: [0.125, 0.09], twist: -3 },
   winglet: { height: 1.75, cant: 75, sweep: 42, tipChord: 0.38 },
-  fin: { rootLE: [20.3, 3.2], rootChord: 5.4, tipLE: [24.95, 7.36], tipChord: 2.6 },
-  hstab: { rootLE: [25.0, 7.49], rootChord: 2.6, tipLE: [26.75, 7.41, 5.0], tipChord: 1.03 },
-  nacelle: { x: 17.7, length: 5.1, y: 3.2, z: 2.48, r: 0.74, scallops: 0 },
-  gear: { noseX: 2.95, noseR: 0.27, mainX: 14.6, mainR: 0.42, track: 2.1 },
+  fin: { rootLE: [20.2, 3.2], rootChord: 3.95, tipLE: [22.4, 7.36], tipChord: 3.4 },
+  hstab: { rootLE: [22.6, 7.49], rootChord: 3.08, tipLE: [26.48, 7.41, 5.0], tipChord: 1.31 },
+  cap: { x0: 22, x1: 26.05, y: 7.445, r: 0.3 },
+  nacelle: { x: 16.3, length: 5.1, y: 3.2, z: 2.48, r: 0.74, scallops: 0, pylon: [0.28, 0.8] },
+  gear: { noseX: 2.35, noseR: 0.27, mainX: 14.6, mainR: 0.42, track: 2.1 },
   airData: { kind: 'vanes', probes: [[2.1, 2.3]], vanes: [[2.35, 1.95]] },
+  // No G500 document places these: the lights, the ELT blade (just ahead of the baggage door), the VHF 2 blade and
+  // the livery stations are those the model was first drawn with.
+  lights: { topBeacon: true, tailCone: true, finCapLight: false },
+  elt: 18.22,
+  layout: { vhf2: 5.7, sweepEnd: 4.95, firstJoint: 4.4 },
 }
 
 // ---------------------------------------------------------------- materials
@@ -339,6 +465,41 @@ function makeFuselage(spec: Spec) {
 
 type Fus = ReturnType<typeof makeFuselage>
 
+/** The wing-to-body fairing under the fuselage (Spec.fairing): its surface and the outer skin under any point. */
+function makeFairing(spec: Spec, f: Fus) {
+  const s = spec.fairing
+  const depth = curve(s.depth)
+  const width = curve(s.width)
+  const yc = (x: number) => f.belly(x) + s.rise
+  const half = (x: number) => s.rise + depth(x)
+  const e = 2 / s.p
+  const pow = (v: number) => Math.sign(v) * Math.pow(Math.abs(v), e)
+  /** Surface point at station x and angle a (0 = top, PI = bottom, +PI/2 = port). */
+  const point = (x: number, a: number) => new THREE.Vector3(x, yc(x) + half(x) * pow(Math.cos(a)), width(x) * pow(Math.sin(a)))
+  /** Outward normal of the section at a surface point (the slope along the length is left out). */
+  const normal = (p: THREE.Vector3) => {
+    const dy = (p.y - yc(p.x)) / half(p.x)
+    const dz = p.z / width(p.x)
+    const g = (v: number, k: number) => Math.sign(v) * Math.pow(Math.abs(v), s.p - 1) / k
+    return new THREE.Vector3(0, g(dy, half(p.x)), g(dz, width(p.x))).normalize()
+  }
+  const inside = (x: number) => x > s.x0 && x < s.x1
+  /** The outer skin straight below (x, z): the fairing where it hangs lower than the fuselage, else the fuselage. */
+  const below = (x: number, z = 0) => {
+    const c = f.crown(x)
+    const b = f.belly(x)
+    const k = Math.min(1, Math.abs(z) / f.hw(x))
+    const fus = new THREE.Vector3(x, (c + b) / 2 - ((c - b) / 2) * Math.sqrt(1 - k * k), z)
+    if (inside(x) && Math.abs(z) < width(x)) {
+      const dy = half(x) * Math.pow(1 - Math.pow(Math.abs(z) / width(x), s.p), 1 / s.p)
+      const fp = new THREE.Vector3(x, yc(x) - dy, z)
+      if (fp.y < fus.y) return { point: fp, normal: normal(fp) }
+    }
+    return { point: fus, normal: f.outward(fus.clone()).normalize() }
+  }
+  return { point, normal, below, yc, half, width, x0: s.x0, x1: s.x1 }
+}
+
 /** A patch of skin between stations x0..x1 and heights y0..y1 on one side, slightly proud of the skin. */
 function skinPatch(f: Fus, x0: number, x1: number, y0: number, y1: number, side: 1 | -1, out: number, steps = 10) {
   const g = grid(steps, steps, (u, v) => {
@@ -393,7 +554,7 @@ function buildFuselage(b: Builder, spec: Spec, f: Fus) {
     b.add(name, g, mat.paint)
   }
   // Split the skin into the radome, the main fuselage and the tail cone (APU) along stations.
-  const radomeEnd = 1.55
+  const radomeEnd = spec.radome
   const apuStart = f.end - 1.15
   const rows = 300
   const stations: number[] = []
@@ -440,11 +601,12 @@ function buildFuselage(b: Builder, spec: Spec, f: Fus) {
   b.add('passenger-doors', skinOutline(f, dcx, dcy, (d.x1 - d.x0) / 2, (d.y1 - d.y0) / 2, 1, 0.0032, { disc: true, power: 5, uv: true }), mat.livery)
   b.add('passenger-doors', skinOutline(f, dcx, dcy, (d.x1 - d.x0) / 2, (d.y1 - d.y0) / 2, 1, 0.0045, { width: 0.018, power: 5 }), mat.seam)
   // Four overwing emergency exits (two each side, over the wing), each framing one window.
+  const e = spec.exit
   for (const k of w.exits)
     for (const side of [1, -1] as const) {
       const ex = w.first + k * w.pitch
-      b.add('emergency-exits', skinOutline(f, ex, w.y - 0.05, 0.36 + 0.13, 0.5, side, 0.0032, { disc: true, power: 5, uv: true }), mat.livery)
-      b.add('emergency-exits', skinOutline(f, ex, w.y - 0.05, 0.36 + 0.13, 0.5, side, 0.0045, { width: 0.018, power: 5 }), mat.seam)
+      b.add('emergency-exits', skinOutline(f, ex, w.y, e.a, e.b, side, 0.0032, { disc: true, power: 5, uv: true }), mat.livery)
+      b.add('emergency-exits', skinOutline(f, ex, w.y, e.a, e.b, side, 0.0045, { width: 0.018, power: 5 }), mat.seam)
       b.add('emergency-exits', skinOutline(f, ex, w.y, w.a, w.b, side, 0.009, { disc: true }), mat.glass)
     }
   // Baggage door (port, aft).
@@ -455,23 +617,10 @@ function buildFuselage(b: Builder, spec: Spec, f: Fus) {
   b.add('cargo-doors', skinOutline(f, gcx, gcy, (g.x1 - g.x0) / 2, (g.y1 - g.y0) / 2, 1, 0.0045, { width: 0.016, power: 5 }), mat.seam)
 }
 
-/** Four-pane Gulfstream windshield and a small brow, all in the cockpit part. */
-function buildCockpit(b: Builder, f: Fus) {
+/** Four-pane Gulfstream windshield, all in the cockpit part. */
+function buildCockpit(b: Builder, spec: Spec, f: Fus) {
   // Corners in (station, angle from the top in degrees), from the centre post outwards.
-  const panes: [number, number][][] = [
-    [
-      [2.62, 5],
-      [2.86, 47],
-      [3.58, 52],
-      [3.5, 5],
-    ],
-    [
-      [2.98, 55],
-      [3.22, 86],
-      [4.32, 84],
-      [3.9, 56],
-    ],
-  ]
+  const panes: P2[][] = [spec.windshield.front, spec.windshield.side]
   const toDeg = Math.PI / 180
   for (const side of [1, -1] as const)
     for (const pane of panes) {
@@ -727,7 +876,7 @@ function buildWinglet(b: Builder, spec: Spec, p: Planform, mirror: boolean) {
   b.add('exterior-lights', strobe, mat.white)
 }
 
-function buildTail(b: Builder, spec: Spec) {
+function buildTail(b: Builder, spec: Spec, f: Fus) {
   const fin: Planform = { rootLE: new THREE.Vector3(spec.fin.rootLE[0], spec.fin.rootLE[1], 0), tipLE: new THREE.Vector3(spec.fin.tipLE[0], spec.fin.tipLE[1], 0), rootChord: spec.fin.rootChord, tipChord: spec.fin.tipChord, t: [0.11, 0.1], camber: 0, axis: 'y' }
   const RUD = 0.7
   for (const [s0, s1] of [
@@ -744,6 +893,23 @@ function buildTail(b: Builder, spec: Spec) {
   controlSurface(b, 'rudder', fin, 0.08, 0.95, RUD, false, { skin: mat.liveryFin, uv: true, outer: mat.navy })
   b.add('vertical-stabilizer', endCap(fin, 1, 0, 1, false, true), mat.navy)
   mat.liveryFin.userData.image = { data: paintFin(fin), mimeType: 'image/png' }
+  // Dorsal fillet: a lens section standing on the tail cone (its base a little inside the skin), narrowing at both ends;
+  // its aft end lies inside the fin, behind the leading edge.
+  if (spec.dorsal) {
+    const d = spec.dorsal
+    const top = curve(d.top)
+    const xa = d.top[0][0]
+    const xb = d.top[d.top.length - 1][0]
+    const dorsal = grid(48, 28, (u, v) => {
+      const x = xa + (xb - xa) * u
+      const base = f.crown(x) - 0.06
+      const h = Math.max(0.002, top(x) - base)
+      const phi = Math.PI * v
+      const w = d.w * Math.sqrt(Math.min(1, u * 6)) * (1 - 0.4 * u)
+      return new THREE.Vector3(x, base + h * Math.pow(Math.sin(phi), 0.35), w * Math.cos(phi))
+    })
+    b.add('vertical-stabilizer', orient(dorsal, (q) => new THREE.Vector3(0, 0.15, q.z)), mat.paint)
+  }
 
   const hs: Planform = {
     rootLE: new THREE.Vector3(spec.hstab.rootLE[0], spec.hstab.rootLE[1], 0),
@@ -765,19 +931,16 @@ function buildTail(b: Builder, spec: Spec) {
     b.add('horizontal-stabilizer', endCap(hs, 1, 0, 1, mirror, true), mat.paint)
   }
   // The pointed "bullet" fairing where the tailplane meets the fin, with the white tail light at its end.
-  const top = fin.tipLE
-  const x0 = Math.min(top.x, hs.rootLE.x) - 0.7
-  const x1 = hs.rootLE.x + hs.rootChord + 0.12
-  const yc = (top.y + hs.rootLE.y) / 2 + 0.02
+  const { x0, x1, y: yc, r: rc } = spec.cap
   const prof: P2[] = []
   for (let i = 0; i <= 48; i++) {
     const t = i / 48
-    prof.push([x0 + (x1 - x0) * t, 0.3 * Math.pow(Math.sin(Math.PI * Math.pow(t, 0.72)), 0.62)])
+    prof.push([x0 + (x1 - x0) * t, rc * Math.pow(Math.sin(Math.PI * Math.pow(t, 0.72)), 0.62)])
   }
   b.add('horizontal-stabilizer', lathe(prof, 48, new THREE.Vector3(0, yc, 0)), mat.navy)
   const light = new THREE.SphereGeometry(0.05, 12, 8)
   light.translate(x1 - 0.02, yc, 0)
-  b.add('horizontal-stabilizer', light, mat.white)
+  b.add(spec.lights.finCapLight ? 'exterior-lights' : 'horizontal-stabilizer', light, mat.white)
 }
 
 // ---------------------------------------------------------------- engines
@@ -872,8 +1035,8 @@ function buildEngine(b: Builder, spec: Spec, f: Fus, side: 1 | -1) {
   }
   b.add(name, lathe(plug, 48, c), mat.exhaust)
   // Pylon: a lens-section strut from the fuselage side to the nacelle.
-  const px0 = n.x + L * 0.28
-  const px1 = n.x + L * 0.8
+  const px0 = n.x + L * n.pylon[0]
+  const px1 = n.x + L * n.pylon[1]
   const yAxis = n.y + 0.06
   const pylon = grid(12, 40, (u, v) => {
     const t = v * Math.PI * 2
@@ -995,27 +1158,36 @@ function buildGear(b: Builder, spec: Spec, f: Fus) {
 
 function buildDetails(b: Builder, spec: Spec, f: Fus) {
   const up = new THREE.Vector3(0, 1, 0)
+  const fairing = makeFairing(spec, f)
+  /** A shape standing at a point with the given outward normal: `g` is built around the origin with +Y as that normal. */
+  const stand = (g: THREE.BufferGeometry, at: THREE.Vector3, n: THREE.Vector3, out = 0) => {
+    g.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(up, n))
+    g.translate(at.x + n.x * out, at.y + n.y * out, at.z + n.z * out)
+    return g
+  }
   /** A shape standing on the skin at (x, th): `g` is built around the origin with +Y as the outward normal. */
   const onSkin = (g: THREE.BufferGeometry, x: number, th: number, out = 0) => {
     const at = f.point(x, th, out)
-    const n = f.outward(at).normalize()
-    g.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(up, n))
-    g.translate(at.x, at.y, at.z)
-    return g
+    return stand(g, at, f.outward(at.clone()).normalize())
+  }
+  /** A shape standing on the outer skin underneath (the fairing where it hangs below the fuselage). */
+  const onBelly = (g: THREE.BufferGeometry, x: number, z: number, out = 0) => {
+    const { point, normal } = fairing.below(x, z)
+    return stand(g, point, normal, out)
   }
   const sides = [1, -1] as const
 
   // ---- Exterior lights (the wingtip navigation lights and strobes are added with the winglets).
-  // Red anti-collision beacons, top and bottom.
+  // Red anti-collision beacons: under the belly, and on the crown where the aircraft has one.
   const beacon = (x: number, top: boolean) => {
     const g = new THREE.SphereGeometry(0.075, 18, 10, 0, Math.PI * 2, 0, Math.PI / 2)
     g.scale(1.4, 0.8, 1)
-    b.add('exterior-lights', onSkin(g, x, top ? 0 : Math.PI, -0.005), mat.red)
+    b.add('exterior-lights', top ? onSkin(g, x, 0, -0.005) : onBelly(g, x, 0, -0.005), mat.red)
   }
-  beacon(spec.windows.first + spec.windows.pitch * 3.5, true)
+  if (spec.lights.topBeacon) beacon(spec.windows.first + spec.windows.pitch * 3.5, true)
   beacon(spec.wing.rootLE[0] + spec.wing.rootChord * 0.75, false)
   // White aft position light on the tail cone, above the APU exhaust.
-  {
+  if (spec.lights.tailCone) {
     const x = f.end - 0.55
     const g = new THREE.SphereGeometry(0.05, 14, 8, 0, Math.PI * 2, 0, Math.PI / 2)
     g.scale(1.5, 0.8, 1)
@@ -1033,11 +1205,13 @@ function buildDetails(b: Builder, spec: Spec, f: Fus) {
     const insp = new THREE.SphereGeometry(0.04, 12, 8, 0, Math.PI * 2, 0, Math.PI / 2)
     insp.scale(1, 0.5, 1)
     b.add('exterior-lights', onSkin(insp, xi, f.angleAt(xi, spec.windows.y - 0.55, side), -0.004), mat.white)
-    // Landing lights behind clear covers in the wing-to-body fairing, ahead of each wing root.
-    const xl = spec.wing.rootLE[0] - 0.05
+    // Landing lights behind clear covers in the wing-to-body fairing, ahead of each wing root (Figure 33-28 of the G650
+    // manual: low on the fairing's flank).
+    const xl = spec.wing.rootLE[0] - 0.25
     const land = new THREE.SphereGeometry(0.075, 16, 10, 0, Math.PI * 2, 0, Math.PI / 2)
     land.scale(1, 0.45, 1.3)
-    b.add('exterior-lights', onSkin(land, xl, f.angleAt(xl, f.belly(xl) + 0.42, side), 0.03), mat.white)
+    const lp = fairing.point(xl, side * Math.PI * 0.62)
+    b.add('exterior-lights', stand(land, lp, fairing.normal(lp), -0.01), mat.white)
   }
 
   // ---- Antennas: blades for VHF, transponders and the ELT, flat TCAS antennas, GPS patches on the crown
@@ -1052,21 +1226,21 @@ function buildDetails(b: Builder, spec: Spec, f: Fus) {
     const g = new THREE.ExtrudeGeometry(shape, { depth: 0.03, bevelEnabled: true, bevelThickness: 0.008, bevelSize: 0.008, bevelSegments: 2 })
     g.translate(0, 0, -0.015)
     if (!top) g.scale(1, -1, 1)
-    g.translate(x, (top ? f.crown(x) : f.belly(x)) - (top ? 0.01 : -0.01), 0)
+    g.translate(x, top ? f.crown(x) - 0.01 : fairing.below(x + len / 2).point.y + 0.01, 0)
     b.add('antennas', g, mat.antenna)
   }
   const w0 = spec.windows.first
   const pitch = spec.windows.pitch
   blade(w0 + 1.0, true, 0.24) // VHF 1
   blade(w0 + pitch * 6, true, 0.2) // VHF 3
-  blade(spec.door.x0 + 0.4, false, 0.2) // VHF 2
+  blade(spec.layout.vhf2, false, 0.2) // VHF 2
   blade(w0 + pitch * 2.2, true, 0.12, 0.18) // transponder (top)
   blade(w0 + pitch * 2.2, false, 0.12, 0.18) // transponder (bottom)
-  blade(spec.baggage.x0 - 0.6, true, 0.16, 0.24) // ELT
+  blade(spec.elt - 0.12, true, 0.16, 0.24) // ELT, its 0.24 m base centred on spec.elt
   const disc = (x: number, top: boolean, r: number, h: number) => {
     const g = new THREE.SphereGeometry(r, 24, 8, 0, Math.PI * 2, 0, Math.PI / 2)
     g.scale(1.25, h / r, 1)
-    b.add('antennas', onSkin(g, x, top ? 0 : Math.PI, -0.006), mat.antenna)
+    b.add('antennas', top ? onSkin(g, x, 0, -0.006) : onBelly(g, x, 0, -0.006), mat.antenna)
   }
   disc(w0 + pitch * 4.6, true, 0.16, 0.05) // TCAS (top)
   disc(spec.wing.rootLE[0] - 1.6, false, 0.16, 0.05) // TCAS (bottom)
@@ -1074,10 +1248,9 @@ function buildDetails(b: Builder, spec: Spec, f: Fus) {
   disc(w0 + pitch * 2.9, true, 0.07, 0.025) // GPS 2
   for (const dz of [0.32, -0.32]) {
     const x = spec.wing.rootLE[0] + spec.wing.rootChord + 0.9
-    const th = Math.PI - Math.asin(dz / f.hw(x))
     for (const dx of [0, 0.55]) {
       const pad = new THREE.BoxGeometry(0.22, 0.02, 0.14)
-      b.add('antennas', onSkin(pad, x + dx, th, 0.004), mat.antenna)
+      b.add('antennas', onBelly(pad, x + dx, dz, 0.004), mat.antenna)
     }
   }
 
@@ -1119,17 +1292,10 @@ function buildDetails(b: Builder, spec: Spec, f: Fus) {
       b.add('air-data-probes', onSkin(fin, x, th, 0.006), mat.chrome)
     }
   }
-  // Wing-to-body fairing: a smooth belly blister around the wing root.
-  const w = spec.wing
-  const cx = w.rootLE[0] + w.rootChord * 0.52
-  const len = w.rootChord * 0.78
-  const fairing = grid(48, 64, (u, v) => {
-    const x = cx - len + 2 * len * u
-    const env = Math.pow(Math.sin(Math.PI * u), 0.55)
-    const a = Math.PI / 2 + v * Math.PI
-    return new THREE.Vector3(x, f.belly(x) + 0.42 + 0.47 * env * Math.cos(a), f.hw(x) * 1.03 * env * Math.sin(a))
-  })
-  b.add('fuselage', orient(fairing, (q) => new THREE.Vector3(0, q.y - (f.belly(q.x) + 0.42), q.z)), mat.paint)
+  // Wing-to-body fairing: a rounded tube under the fuselage whose top half stays inside the skin; its ends shrink into it.
+  const nu = Math.ceil((fairing.x1 - fairing.x0) * 10)
+  const tube = grid(nu, 96, (u, v) => fairing.point(fairing.x0 + (fairing.x1 - fairing.x0) * u, v * Math.PI * 2), { closeV: true })
+  b.add('fuselage', orient(tube, (q) => new THREE.Vector3(0, q.y - fairing.yc(q.x), q.z)), mat.paint)
 }
 
 // ---------------------------------------------------------------- livery
@@ -1171,13 +1337,13 @@ function paintFuselage(spec: Spec, f: Fus) {
   const kBotC = (yTop - 0.44 - f.belly(xc)) / hc
   const kMid = (kTopC + kBotC) / 2
   const xs0 = 1.95
-  const xs1 = spec.door.x0 - 0.35
+  const xs1 = spec.layout.sweepEnd
   const xt0 = 0.6 * L
   const xt1 = 0.975 * L
   const GAP = 0.034
   const PIN = 0.052
   // Skin joints: behind the flight deck, between window pairs, and on the tail cone.
-  const joints = [spec.door.x0 - 0.9, w.first + w.pitch * 1.5, w.first + w.pitch * 3.5, w.first + w.pitch * 5.5, w.first + w.pitch * (w.count - 0.4), 0.78 * L, 0.88 * L]
+  const joints = [spec.layout.firstJoint, w.first + w.pitch * 1.5, w.first + w.pitch * 3.5, w.first + w.pitch * 5.5, w.first + w.pitch * (w.count - 0.4), 0.78 * L, 0.88 * L]
   const yLap = w.y + w.b + 0.42
   const col = Array.from({ length: W }, (_, i) => {
     const x = ((i + 0.5) / W) * L
@@ -1263,9 +1429,9 @@ async function build(spec: Spec) {
   const f = makeFuselage(spec)
   mat.livery.userData.image = { data: paintFuselage(spec, f), mimeType: 'image/png' }
   buildFuselage(b, spec, f)
-  buildCockpit(b, f)
+  buildCockpit(b, spec, f)
   buildWing(b, spec)
-  buildTail(b, spec)
+  buildTail(b, spec, f)
   buildEngine(b, spec, f, 1)
   buildEngine(b, spec, f, -1)
   buildGear(b, spec, f)

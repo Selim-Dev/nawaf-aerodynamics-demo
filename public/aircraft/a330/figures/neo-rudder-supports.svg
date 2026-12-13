@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="510" viewBox="0 0 1050 510">
+ <rect width="1050" height="510" fill="#12243a"/>
+ <g font-family="system-ui,sans-serif" font-size="25" text-anchor="middle" font-weight="600" fill="#e5f0f7"><rect x="50" y="61" width="92" height="247" fill="#506578"/><path d="M138 110H463M138 262H463" stroke="#a7bdcb" stroke-width="54"/>
+<path d="M455 56V318" stroke="#dbaf61" stroke-width="50"/><path d="M469 187H943" stroke="#6fc2b1" stroke-width="80"/><rect x="909" y="96" width="78" height="194" fill="#506578"/>
+<text x="98" y="195">FIN</text><text x="708" y="196" fill="#12243a">RUDDER</text><text x="524" y="73">#4</text>
+<path d="M117 419H649" stroke="#b2c3cb" stroke-width="34"/><path d="M652 419H955" stroke="#6fc2b1" stroke-width="32"/><circle cx="652" cy="419" r="49" fill="#395371" stroke="#dbaf61" stroke-width="22"/>
+<text x="304" y="384">SERVO</text></g></svg>

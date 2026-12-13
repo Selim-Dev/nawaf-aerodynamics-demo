@@ -1,0 +1,151 @@
+{
+  "short-nose-dimensions": {
+    "type": "image",
+    "src": "aircraft/aw139/figures/short-nose-dimensions.webp",
+    "preview": "aircraft/aw139/figures/short-nose-dimensions-preview.webp",
+    "width": 2274,
+    "height": 1390,
+    "caption": {
+      "en": "Short-nose AW139. The plan gives the 13.8 m diameter of the main rotor. In the side view the 13.53 m dimension follows the body, while the 16.62 m overall dimension spans the forward main-rotor tip and aft tail-rotor envelope.",
+      "ar": "AW139 ذات المقدمة القصيرة. يبيّن المسقط العلوي قطر الدوار الرئيسي 13.8 م. في الجانب يبلغ بُعد البدن 13.53 م، ويمتد الطول الكلي 16.62 م من الطرف الأمامي للدوار الرئيسي إلى أقصى نطاق الدوار الخلفي."
+    },
+    "source": {
+      "manual": "Leonardo · PMC-39-A0126-AF001-00 · ATA 06",
+      "revision": "Issue 009 · 2018-08-09",
+      "page": 185,
+      "figure": "39-A-06-10-00-00A-046A-T · ICN-39-A-000000-G-A0126-01594-A-01-1",
+      "applicability": {
+        "en": "AW139 · short nose",
+        "ar": "AW139 · المقدمة القصيرة"
+      },
+      "credit": "© Leonardo Helicopters",
+      "pageFile": "aircraft/aw139/source-pages/airframe-issue009-p185.pdf",
+      "evidence": "geometryPlan"
+    },
+    "callouts": [
+      {
+        "label": {
+          "en": "Main rotor disc",
+          "ar": "قرص الدوار الرئيسي"
+        },
+        "x": 57.59,
+        "y": 24.13,
+        "partId": "main-rotor"
+      },
+      {
+        "label": {
+          "en": "Short nose",
+          "ar": "المقدمة القصيرة"
+        },
+        "x": 40.43,
+        "y": 78.42,
+        "partId": "fuselage"
+      },
+      {
+        "label": {
+          "en": "Tail rotor",
+          "ar": "دوار الذيل"
+        },
+        "x": 89.93,
+        "y": 60.79,
+        "partId": "tail-rotor"
+      }
+    ]
+  },
+  "leonardo-aw139-instrument-panel": {
+    "type": "image",
+    "src": "aircraft/aw139/figures/leonardo-aw139-instrument-panel.webp",
+    "preview": "aircraft/aw139/figures/leonardo-aw139-instrument-panel-preview.webp",
+    "width": 2103,
+    "height": 1196,
+    "title": {
+      "en": "Instrument panel and displays",
+      "ar": "لوحة العدادات والشاشات"
+    },
+    "caption": {
+      "en": "The two outboard PFDs flank the two inboard multifunction displays.",
+      "ar": "تحيط شاشتا PFD الخارجيتان بالشاشتين الداخليتين متعدّدتي الوظائف."
+    },
+    "source": {
+      "manual": "Leonardo · AW139 Airframe Training Publication PMC-39-A0126-AF001-00",
+      "revision": "Issue 009 · 2018-08-09",
+      "page": 57,
+      "figure": "Instrument panel and displays",
+      "credit": "Leonardo Helicopters",
+      "evidence": "installationDrawing",
+      "applicability": {
+        "en": "AW139 · cockpit layout",
+        "ar": "AW139 · ترتيب قمرة القيادة"
+      },
+      "pageFile": "aircraft/aw139/source-pages/leonardo-aw139-p57.pdf"
+    },
+    "modelLocation": {
+      "partId": "int-instrument-panel",
+      "system": "cabin"
+    }
+  },
+  "leonardo-aw139-centre-console": {
+    "type": "image",
+    "src": "aircraft/aw139/figures/leonardo-aw139-centre-console.webp",
+    "preview": "aircraft/aw139/figures/leonardo-aw139-centre-console-preview.webp",
+    "width": 2112,
+    "height": 1290,
+    "title": {
+      "en": "Centre console",
+      "ar": "الكونسول الأوسط"
+    },
+    "caption": {
+      "en": "The console sits between the pilot seats with an MCDU on each side.",
+      "ar": "يقع الكونسول بين مقعدي الطيارين ويضم وحدة MCDU على كل جانب."
+    },
+    "source": {
+      "manual": "Leonardo · AW139 Airframe Training Publication PMC-39-A0126-AF001-00",
+      "revision": "Issue 009 · 2018-08-09",
+      "page": 58,
+      "figure": "Centre console",
+      "credit": "Leonardo Helicopters",
+      "evidence": "installationDrawing",
+      "applicability": {
+        "en": "AW139 · cockpit layout",
+        "ar": "AW139 · ترتيب قمرة القيادة"
+      },
+      "pageFile": "aircraft/aw139/source-pages/leonardo-aw139-p58.pdf"
+    },
+    "modelLocation": {
+      "partId": "int-interseat-console",
+      "system": "cabin"
+    }
+  },
+  "leonardo-aw139-overhead": {
+    "type": "image",
+    "src": "aircraft/aw139/figures/leonardo-aw139-overhead.webp",
+    "preview": "aircraft/aw139/figures/leonardo-aw139-overhead-preview.webp",
+    "width": 2097,
+    "height": 1299,
+    "title": {
+      "en": "Overhead console",
+      "ar": "الكونسول العلوي"
+    },
+    "caption": {
+      "en": "The overhead drawing identifies the circuit breakers, electrical controls, engine levers and rotor brake handle.",
+      "ar": "يحدد رسم اللوحة العلوية قواطع الدوائر وعناصر التحكم الكهربائية وأذرع المحرك ومقبض فرملة الدوار."
+    },
+    "source": {
+      "manual": "Leonardo · AW139 Airframe Training Publication PMC-39-A0126-AF001-00",
+      "revision": "Issue 009 · 2018-08-09",
+      "page": 59,
+      "figure": "Overhead console",
+      "credit": "Leonardo Helicopters",
+      "evidence": "installationDrawing",
+      "applicability": {
+        "en": "AW139 · cockpit layout",
+        "ar": "AW139 · ترتيب قمرة القيادة"
+      },
+      "pageFile": "aircraft/aw139/source-pages/leonardo-aw139-p59.pdf"
+    },
+    "modelLocation": {
+      "partId": "int-overhead-panel",
+      "system": "cabin"
+    }
+  }
+}

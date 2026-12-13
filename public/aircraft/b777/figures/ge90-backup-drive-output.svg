@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img"><title>GE90-115B Backup generator drive and output</title><desc>Sectional teaching view of the forward accessory gearbox face. Separate mechanical and electrical paths.</desc>
+ <rect width="1200" height="620" fill="#f3f6f5"/><rect width="1200" height="8" fill="#216779"/>
+ <g font-family="Arial,Helvetica,sans-serif" fill="#203647"><text x="40" y="65" font-weight="bold" font-size="33">GE90-115B  /  Backup generator</text><text x="41" y="105" font-size="21">Forward face of the engine accessory gearbox</text>
+ <rect x="36" y="141" width="1128" height="388" rx="14" fill="white" stroke="#b6c6cc" stroke-width="2"/>
+ <text x="65" y="191" font-size="18">← Forward</text><text x="1089" y="191" font-size="18">Aft →</text>
+ <rect x="539" y="268" width="202" height="130" rx="12" fill="#cad7dc" stroke="#526773" stroke-width="3"/><text x="556" y="346" font-size="21" font-weight="bold">Accessory gearbox</text>
+ <rect x="488" y="279" width="24" height="112" rx="4" fill="#79949f" stroke="#485f6d" stroke-width="3"/>
+ <rect x="451" y="295" width="28" height="80" rx="3" fill="#a5b7bd" stroke="#51636d" stroke-width="3"/>
+ <rect x="198" y="283" width="266" height="105" rx="28" fill="#c2d4d6" stroke="#526b76" stroke-width="3"/>
+ <text x="306" y="343" font-size="23" text-anchor="middle" font-weight="bold">Backup generator</text>
+ <rect x="354" y="265" width="44" height="19" rx="4" fill="#826747"/><path d="M376 264V220H875Q892 220 892 237V264" fill="none" stroke="#b47732" stroke-width="6"/>
+ <rect x="828" y="264" width="298" height="75" rx="8" fill="#f6e9d5" stroke="#af8758" stroke-width="3"/><text x="976" y="309" text-anchor="middle" font-size="20">Backup converter</text>
+ <path d="M976 341v34m-6-9 6 10 6-10" stroke="#af8758" stroke-width="4" fill="none"/><text x="978" y="412" text-anchor="middle" font-size="20">AC transfer bus(es)</text>
+ <text x="65" y="481" font-size="19">Variable-frequency AC  /  converter input</text><text x="40" y="581" font-size="17">BOEING GF 777  /  11B-4    •    EASA IM.E.002  /  §9    •    CENIPA PT-MUG  /  FIG. 4    •    SCHEMATIC</text></g></svg>

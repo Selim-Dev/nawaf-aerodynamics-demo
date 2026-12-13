@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430"><title>787-8 left forward wing lights, inboard to outboard</title>
+<defs><linearGradient id="skin" x2="0" y2="1"><stop stop-color="#c7d1d7"/><stop offset=".6" stop-color="#f0f3f4"/><stop offset="1" stop-color="#b2bfc6"/></linearGradient></defs>
+<rect width="900" height="430" fill="#f4f7f6"/><g font-family="Arial,sans-serif" fill="#283f4d"><text x="38" y="55" font-size="32" font-weight="bold">Left wing  /  forward edge</text>
+<text x="38" y="88" font-size="21">Front view looking aft   ·   relative locations</text>
+<path d="M0 208Q210 232 900 118V259Q485 295 0 344Z" fill="url(#skin)" stroke="#929fa5" stroke-width="3"/>
+<g transform="translate(272 252) rotate(-5)"><ellipse rx="106" ry="45" fill="#ced5d5" stroke="#855b51" stroke-width="4"/>
+<g fill="#655357" stroke="#e3dddd" stroke-width="5"><rect x="-54" y="-23" width="43" height="46" rx="7"/><rect x="8" y="-23" width="43" height="46" rx="7"/></g></g>
+<g transform="translate(602 210) rotate(-8)"><ellipse rx="126" ry="53" fill="#dbe2e4" stroke="#855b51" stroke-width="4"/><g fill="#566765" stroke="#fafbfa" stroke-width="6"><rect x="-79" y="-31" width="67" height="62" rx="8"/><rect x="9" y="-31" width="67" height="62" rx="8"/></g></g>
+<path d="M264 306v29H68m533-66v66h224" fill="none" stroke="#506772" stroke-width="2"/>
+<text x="48" y="367" font-size="23" font-weight="bold">Inboard · position</text><text x="48" y="398" font-size="19">Steady red when lit</text>
+<text x="843" y="367" text-anchor="end" font-size="23" font-weight="bold">Outboard · anti-collision</text><text x="843" y="398" text-anchor="end" font-size="19">White strobe</text></g></svg>

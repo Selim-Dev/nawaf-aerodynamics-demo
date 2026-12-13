@@ -4,22 +4,39 @@
  * on the floor, and the lights.
  *
  * Everything here is generated (two small shaders, a few canvas textures and
- * three.js's built-in room for reflections), so nothing is downloaded and it
+ * painted surroundings for reflections), so nothing is downloaded and it
  * adds only a handful of draw calls. The look blends smoothly between moods
  * (see moods.ts) when the learner changes view or backdrop.
  */
 import { useEffect, useMemo, useRef } from 'react'
 import * as THREE from 'three'
 import { useFrame, useThree } from '@react-three/fiber'
-import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'
 import type { Aircraft } from '../data/schema'
 import { strings } from '../i18n/strings'
 import { useStore } from '../store'
 import { useUi } from '../ui/uiStore'
+import { bakeEnvironment } from './environment'
 import { at, flatten, liveMood, MOODS, type ColorKey, type MoodName } from './moods'
-import { skinBox } from './registry'
+import { useNight } from './night'
+import { liteGraphics } from './quality'
+import { sceneRegistry, skinBox } from './registry'
+import { prefersReducedMotion } from '../motion'
 
 const noRaycast = () => null
+const mapSize = liteGraphics ? 2048 : 4096
+const studioRim = new THREE.Vector3(34, 14, -26).normalize()
+export const studioKey = new THREE.Vector3(-12, 40, 14).normalize()
+
+// three.js moves each point along its normal before looking up the shadow. Some source meshes are
+// modelled inside out, which would push the point the wrong way and speckle the surface: always
+// move it towards the light.
+THREE.ShaderChunk.shadowmap_vertex = THREE.ShaderChunk.shadowmap_vertex.replace(
+  'vec4 shadowWorldPosition;',
+  `shadowWorldNormal *= dot(shadowWorldNormal, vec3(${studioKey.toArray().map((n) => n.toFixed(5)).join(', ')})) < 0.0 ? -1.0 : 1.0;
+  vec4 shadowWorldPosition;`,
+)
+
+const inspectionWhite = new THREE.Color('#fff9ed')
 
 /** The horizon glow sits behind the aircraft as seen from its default camera position (x, z). */
 export function glowDirection(aircraft: Aircraft) {
@@ -244,34 +261,42 @@ interface BackdropProps {
   mood?: MoodName
   /** Floor lettering and FWD/AFT labels. Default: hidden during the title card, shown after. */
   lettering?: boolean
+  /** The shadow the aircraft throws on itself: raise to redraw it, 0 = off. */
+  shadows?: number
   /** Turntable ring and grid (the landing page hides them in the fleet line-up). */
   ring?: boolean
 }
 
-export function Backdrop({ aircraft, bounds, mood: moodProp, lettering: letteringProp, ring: ringProp = true }: BackdropProps) {
+export function Backdrop({ aircraft, bounds, mood: moodProp, lettering: letteringProp, ring: ringProp = true, shadows = 1 }: BackdropProps) {
   const gl = useThree((s) => s.gl)
   const scene = useThree((s) => s.scene)
+  const invalidate = useThree((s) => s.invalidate)
   const level = useStore((s) => s.level)
   const lang = useStore((s) => s.lang)
   const version = useStore((s) => s.sceneVersion)
   const backdrop = useUi((s) => s.backdrop)
   const intro = useUi((s) => s.phase === 'intro')
-  const mood: MoodName = moodProp ?? (level === 'systems' ? 'xray' : backdrop)
+  const inside = useStore((s) => s.inside)
+  const night = useNight((s) => s.on)
+  const mood: MoodName = moodProp ?? (level === 'systems' ? (inside ? 'cabin' : 'xray') : night ? 'night' : backdrop)
   const showLettering = letteringProp ?? !intro
 
-  // Reflections and soft fill light from three.js's built-in room: no HDR file to download.
+  // Reflections and soft fill light: painted once per mood, and kept so switching back costs nothing.
+  const surroundings = useRef(new Map<MoodName, ReturnType<typeof bakeEnvironment>>())
   useEffect(() => {
-    const pmrem = new THREE.PMREMGenerator(gl)
-    const room = new RoomEnvironment()
-    const env = pmrem.fromScene(room, 0.04).texture
-    scene.environment = env
-    room.dispose()
-    pmrem.dispose()
+    const made = surroundings.current
     return () => {
       scene.environment = null
-      env.dispose()
+      for (const environment of made.values()) environment.dispose()
+      made.clear()
     }
   }, [gl, scene])
+  useEffect(() => {
+    const made = surroundings.current
+    if (!made.has(mood)) made.set(mood, bakeEnvironment(gl, mood))
+    scene.environment = made.get(mood)!.texture
+    invalidate()
+  }, [gl, scene, mood, invalidate])
 
   const sky = useMemo(skyMaterial, [])
   const floor = useMemo(floorMaterial, [])
@@ -283,7 +308,7 @@ export function Backdrop({ aircraft, bounds, mood: moodProp, lettering: letterin
   // The floor markings are sized from the aircraft as loaded, so another aircraft type fits without edits.
   const layout = useMemo(() => {
     void version
-    const box = bounds?.clone() ?? skinBox()
+    const box = bounds?.clone() ?? skinBox(new THREE.Box3())
     // Until the model is in: its published size.
     if (box.isEmpty()) box.copy(nominalBox(aircraft))
     const len = box.max.x - box.min.x
@@ -338,11 +363,12 @@ export function Backdrop({ aircraft, bounds, mood: moodProp, lettering: letterin
     blend.current.dirty = true
   }, [name, labels])
 
-  useFrame(({ camera }, dt) => {
+  useFrame(({ camera, invalidate }, dt) => {
     domeRef.current?.position.copy(camera.position)
     const b = blend.current
     if (b.t >= 1 && !b.dirty) return
-    b.t = Math.min(1, b.t + dt / 0.9)
+    b.t = Math.min(1, b.t + Math.min(dt, 0.1) / 0.9)
+    if (b.t < 1) invalidate()
     b.dirty = false
     const e = b.t * b.t * (3 - 2 * b.t)
     for (let i = 0; i < b.now.length; i++) b.now[i] = b.from[i] + (b.to[i] - b.from[i]) * e
@@ -387,6 +413,87 @@ export function Backdrop({ aircraft, bounds, mood: moodProp, lettering: letterin
     }
     scene.environmentIntensity = num('env')
     liveMood.shadow = num('shadow')
+    liveMood.castShadow = num('castShadow')
+  })
+
+  // The key light's shadow on the aircraft itself. Nothing in the exterior moves, so its map is
+  // drawn when the model arrives and then only looked up.
+  const shadowTarget = useMemo(() => new THREE.Object3D(), [])
+  const shadowDue = useRef(0)
+  useEffect(() => {
+    const light = key.current
+    if (!light) return
+    // Switched with a number, not with castShadow: that would rebuild every shader.
+    light.shadow.intensity = shadows ? 1 : 0
+    light.shadow.autoUpdate = false
+    if (!shadows) return
+    const box = bounds?.clone() ?? skinBox(new THREE.Box3())
+    if (box.isEmpty()) return
+    const centre = box.getCenter(shadowTarget.position)
+    const radius = box.getSize(new THREE.Vector3()).length() / 2
+    light.position.copy(centre).addScaledVector(studioKey, radius + 5)
+    shadowTarget.updateMatrixWorld()
+    light.updateMatrixWorld()
+    // Fit the map to the aircraft as the light sees it.
+    const camera = light.shadow.camera
+    camera.position.copy(light.position)
+    camera.lookAt(centre)
+    camera.updateMatrixWorld()
+    const seen = box.clone().applyMatrix4(camera.matrixWorldInverse.copy(camera.matrixWorld).invert())
+    Object.assign(camera, { left: seen.min.x - .3, right: seen.max.x + .3, bottom: seen.min.y - .3, top: seen.max.y + .3, near: 1, far: 2 * radius + 10 })
+    camera.updateProjectionMatrix()
+    const texel = Math.max(camera.right - camera.left, camera.top - camera.bottom) / light.shadow.mapSize.width
+    light.shadow.radius = 2.4
+    light.shadow.normalBias = texel * 4
+    light.shadow.bias = -0.0006
+    // The model's own materials settle a frame later: draw now and once more.
+    shadowDue.current = 3
+    invalidate()
+  }, [version, bounds, level, shadowTarget, shadows, invalidate])
+  useFrame(({ invalidate }) => {
+    const shadow = key.current?.shadow
+    if (!shadow) return
+    // The shaders need a map to look up from the very first frame, even an empty one.
+    if (!shadow.map) shadow.needsUpdate = true
+    if (!shadowDue.current || (!moodProp && level !== 'exterior')) return
+    shadow.needsUpdate = true
+    if (--shadowDue.current) invalidate()
+  }, -2)
+
+  // Reuse the studio rim as a neutral fill when inspecting a small fitting in
+  // shadow. The exterior overview and the fleet showroom keep their fixed rig.
+  const fill = useMemo(() => ({
+    amount: 0, centre: new THREE.Vector3(), direction: new THREE.Vector3(),
+    offset: new THREE.Vector3(), rotation: new THREE.Quaternion(), partial: new THREE.Quaternion(),
+  }), [])
+  useFrame(({ camera, invalidate }, dt) => {
+    if (moodProp || !rim.current) return
+    const state = useStore.getState()
+    const box = state.level === 'exterior' && state.selected ? sceneRegistry.bounds.get(state.selected) : undefined
+    let wanted = 0
+    if (box && box.min.distanceToSquared(box.max) < 3.5 * 3.5) {
+      box.getCenter(fill.centre)
+      fill.direction.subVectors(camera.position, fill.centre)
+      const distance = fill.direction.length()
+      if (distance > 0.001) {
+        fill.direction.divideScalar(distance)
+        const shadow = 1 - THREE.MathUtils.smoothstep(fill.direction.dot(studioKey), -.55, .6)
+        wanted = shadow * (1 - THREE.MathUtils.smoothstep(distance, 2.4, 5.5))
+        // Offset the fill from the lens so the specular highlight stays off the centre of a placard.
+        fill.offset.set(-.25, .20, 0).applyQuaternion(camera.quaternion)
+        fill.rotation.setFromUnitVectors(studioRim, fill.direction.add(fill.offset).normalize())
+      }
+    }
+    if (!wanted && !fill.amount) return
+    if (prefersReducedMotion() || Math.abs(wanted - fill.amount) < .002) fill.amount = wanted
+    else {
+      fill.amount = THREE.MathUtils.damp(fill.amount, wanted, 10, Math.min(dt, .1))
+      invalidate()
+    }
+    const light = rim.current, values = blend.current.now, i = at('rim')
+    light.position.copy(studioRim).applyQuaternion(fill.partial.identity().slerp(fill.rotation, fill.amount)).multiplyScalar(45)
+    light.color.setRGB(values[i], values[i + 1], values[i + 2], THREE.SRGBColorSpace).lerp(inspectionWhite, fill.amount)
+    light.intensity = THREE.MathUtils.lerp(values[at('rimStrength')], 1.25, fill.amount)
   })
 
   const { cx, cz, nose, len, span, ring } = layout
@@ -405,7 +512,8 @@ export function Backdrop({ aircraft, bounds, mood: moodProp, lettering: letterin
     <group name="backdrop">
       <hemisphereLight ref={hemi} />
       {/* Key light from above and ahead, so the fuselage shades from top to belly; a cool rim light from behind. */}
-      <directionalLight ref={key} position={[-12, 40, 14]} />
+      <directionalLight ref={key} position={[-12, 40, 14]} target={shadowTarget} castShadow shadow-mapSize={[mapSize, mapSize]} />
+      <primitive object={shadowTarget} />
       <directionalLight ref={rim} position={[34, 14, -26]} />
 
       <mesh ref={domeRef} geometry={dome} material={sky} scale={1800} renderOrder={-20} frustumCulled={false} raycast={noRaycast} />

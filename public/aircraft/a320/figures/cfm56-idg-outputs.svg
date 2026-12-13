@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 500">
+<rect width="1060" height="500" fill="#f0f5f5"/>
+ <defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 7 3.5 0 7Z" fill="#156c78"/></marker></defs>
+ <g fill="#fff" stroke="#72979b" stroke-width="2">
+  <rect x="60" y="155" width="185" height="86" rx="8"/><rect x="293" y="155" width="224" height="86" rx="8"/>
+  <rect x="602" y="155" width="130" height="86" rx="8"/><rect x="800" y="155" width="193" height="86" rx="8"/>
+  <rect x="60" y="342" width="185" height="86" rx="8"/><rect x="293" y="342" width="224" height="86" rx="8"/>
+  <rect x="602" y="342" width="130" height="86" rx="8"/><rect x="800" y="342" width="193" height="86" rx="8"/>
+ </g>
+ <g fill="none" stroke="#156c78" stroke-width="4" marker-end="url(#a)">
+  <path d="M245 198H288"/><path d="M517 198H597"/><path d="M732 198H795"/>
+  <path d="M245 385H288"/><path d="M517 385H597"/><path d="M732 385H795"/>
+ </g>
+ <g fill="#203e49" font-family="sans-serif" font-size="19" font-weight="600">
+  <text x="59" y="55" font-size="24">CFM56 IDG OUTPUT CONNECTIONS</text>
+  <text x="763" y="54" font-size="16">FUNCTIONAL CONNECTIONS</text>
+  <text x="107" y="189">ENGINE 1</text><text x="78" y="217">GEARBOX / IDG</text>
+  <text x="309" y="189">OUTPUT TERMINALS</text><text x="333" y="217">UNDER COVER</text>
+  <text x="630" y="207">GLC 1</text><text x="845" y="207">AC BUS 1</text>
+  <text x="107" y="376">ENGINE 2</text><text x="78" y="404">GEARBOX / IDG</text>
+  <text x="309" y="376">OUTPUT TERMINALS</text><text x="333" y="404">UNDER COVER</text>
+  <text x="630" y="394">GLC 2</text><text x="845" y="394">AC BUS 2</text>
+ </g>
+ <g fill="#43646a" font-size="17" font-family="sans-serif">
+  <text x="318" y="127">Three separate IDG connectors</text><text x="318" y="314">Three separate IDG connectors</text>
+  <text x="519" y="181" font-size="13">FEEDER</text><text x="519" y="368" font-size="13">FEEDER</text>
+ </g>
+</svg>

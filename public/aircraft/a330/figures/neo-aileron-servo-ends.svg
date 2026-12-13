@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="510" viewBox="0 0 1050 510">
+ <rect width="1050" height="510" fill="#12243a"/>
+ <g font-family="system-ui,sans-serif" font-size="25" text-anchor="middle" font-weight="600" fill="#e5f0f7"><rect x="64" y="95" width="86" height="320" rx="6" fill="#516478"/><path d="M140 214H272M140 308H272" stroke="#9cb0bf" stroke-width="36"/>
+ <rect x="218" y="205" width="379" height="110" rx="31" fill="#74899a"/>
+ <rect x="298" y="144" width="228" height="74" rx="17" fill="#90a4b2"/><rect x="347" y="111" width="115" height="44" rx="8" fill="#698497"/>
+ <path d="M580 260H771" stroke="#b9c9d1" stroke-width="45"/>
+ <path d="M752 260L824 131L935 145" stroke="#68b9a9" fill="none" stroke-width="46"/>
+ <path d="M766 79L1007 122L976 204L815 176Z" fill="#51758f"/>
+ <g stroke="#d9b35e" stroke-width="18" fill="#3c546e"><circle cx="258" cy="260" r="33"/><circle cx="752" cy="260" r="33"/></g>
+ <text x="232" y="392">FIXED</text><text x="446" y="269">SERVO</text><text x="759" y="392">MOVING</text></g></svg>

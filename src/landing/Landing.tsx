@@ -10,26 +10,31 @@
  */
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { playSound, useSound } from '../audio/sound'
-import { categoryOrder, fleet, findAircraft, internalSystems, loadAircraftData, posterOf } from '../data/aircraft'
+import { categoryOrder, fleet, findAircraft, loadAircraftData, posterOf } from '../data/aircraft'
+import { loadExplorer, loadTitleCard, withOutcome } from '../explorerCode'
 import type { Aircraft, Category } from '../data/schema'
 import type { StringKey } from '../i18n/strings'
 import { useL, useT } from '../i18n/useT'
+import { prefersReducedMotion, useReducedMotion } from '../motion'
 import { presentation } from '../presentation'
 import { navigate } from '../router'
 import { deviceIsTouch, useStore } from '../store'
 import { Icon, PlaneMark } from '../ui/icons'
 import { SoundControl, Equaliser } from '../ui/SoundControl'
-import { LangButton, toggleFullscreen } from '../ui/Toolbar'
+import { shortcutKey } from '../ui/keys'
+import { HelpButton, LangButton, toggleFullscreen } from '../ui/Toolbar'
+import { LoadingBar } from '../ui/LoadingBar'
 import { useUi } from '../ui/uiStore'
 import { useLanding, visibleFleet, type Filter } from './landingStore'
-import { LandingStage, lineupTags, usePreloadFleet } from './Stage'
+import { LandingStage, lineupTags } from './Stage'
+import { preloadModel } from '../scene/gltf'
+import { awaitModel, useModelLoad, useModelWait } from '../scene/modelLoad'
 // The welcome screen's display serifs (bundled, so they work offline; only the scripts in use are fetched).
 import '@fontsource-variable/cormorant-garamond/wght.css'
 import '@fontsource-variable/cormorant-garamond/wght-italic.css'
 import '@fontsource/amiri/arabic-400.css'
 import './landing.css'
 
-const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
 const AUTOPLAY_MS = 9000
 
 const kindKey: Record<Category, StringKey> = {
@@ -49,6 +54,17 @@ const filterKey: Record<Filter, StringKey> = {
 /** Opens an aircraft: the page plays its exit (fade, camera dolly), then the route changes. */
 function explore(id: string) {
   if (useLanding.getState().leaving) return
+  const aircraft = findAircraft(id)
+  if (aircraft && aircraft.model !== 'placeholder') {
+    // The wait shows from this tap until the explorer has drawn the model (ExploreLoading, then the explorer's own).
+    awaitModel(import.meta.env.BASE_URL + aircraft.model)
+    preloadModel(import.meta.env.BASE_URL + aircraft.model)
+  }
+  // Use the outgoing transition to fetch the chosen lessons and the explorer's code. AircraftPage
+  // shares these and handles a failed load when the explorer opens.
+  void withOutcome(loadAircraftData(id)).catch(() => {})
+  void loadExplorer().catch(() => {})
+  if (presentation.showIntro) void loadTitleCard().catch(() => {})
   playSound('select')
   useLanding.getState().leave(id)
   window.setTimeout(
@@ -56,11 +72,12 @@ function explore(id: string) {
       navigate({ name: 'aircraft', id })
       useLanding.getState().leave(null)
     },
-    reducedMotion ? 0 : 640,
+    prefersReducedMotion() ? 0 : 640,
   )
 }
 
 export default function Landing() {
+  const reducedMotion = useReducedMotion()
   const t = useT()
   const lang = useStore((s) => s.lang)
   const selected = useLanding((s) => s.selected)
@@ -68,7 +85,8 @@ export default function Landing() {
   const welcomed = useLanding((s) => s.welcomed)
   const autoplay = useLanding((s) => s.autoplay)
   const leaving = useLanding((s) => s.leaving)
-  usePreloadFleet()
+  // Set by Explore until the explorer has drawn the model: the bar stays up until this page gives way.
+  const awaited = useModelLoad((s) => s.awaited)
 
   useEffect(() => {
     document.title = `${t('fleetTitle')} · ${t('appTitle')}`
@@ -80,6 +98,10 @@ export default function Landing() {
   useEffect(() => {
     useUi.getState().setAwaitingStart(!welcomed)
   }, [welcomed])
+
+  useEffect(() => {
+    if (reducedMotion) useLanding.setState({ autoplay: false })
+  }, [reducedMotion])
 
   // Autoplay: the next aircraft every few seconds while nobody is interacting.
   useEffect(() => {
@@ -94,11 +116,11 @@ export default function Landing() {
   // Keyboard
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey) return
+      if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || document.querySelector('dialog[open]')) return
       if ((e.target as HTMLElement).closest('input, select, textarea, [contenteditable]')) return
       const s = useLanding.getState()
       if (!s.welcomed || s.leaving) return
-      const key = e.key.length === 1 ? e.key.toLowerCase() : e.key
+      const key = shortcutKey(e)
       if (key === 'ArrowRight' || key === 'ArrowLeft') {
         // "Next" follows the reading direction: right in English, left in Arabic.
         s.touch()
@@ -113,6 +135,7 @@ export default function Landing() {
       } else if (key === 'Escape' && s.mode === 'compare') s.setMode('showroom')
       else if (key === 'm') useSound.getState().toggle()
       else if (key === 'f') toggleFullscreen()
+      else if (key === '?') useUi.setState({ help: true })
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
@@ -130,9 +153,16 @@ export default function Landing() {
         <FleetRail />
         <Footer />
       </div>
+      {(leaving || awaited) && <ExploreLoading url={awaited} />}
       <WelcomeGate />
     </div>
   )
+}
+
+/** From the tap on Explore: the chosen aircraft is loading. The explorer carries on with the same bar until the model is drawn. */
+function ExploreLoading({ url }: { url: string | null }) {
+  const { progress } = useModelWait(url)
+  return <LoadingBar progress={progress} className="lp-loading" />
 }
 
 function TopBar() {
@@ -154,12 +184,11 @@ function TopBar() {
           <small>{t('appTagline')}</small>
         </span>
       </a>
-      <nav className="lp-filters" role="tablist" aria-label={t('fleet')}>
+      <div className="lp-filters" role="group" aria-label={t('filterFleet')}>
         {filters.map((f) => (
           <button
             key={f}
-            role="tab"
-            aria-selected={filter === f}
+            aria-pressed={filter === f}
             onClick={() => {
               setFilter(f)
               playSound('toggle')
@@ -169,12 +198,13 @@ function TopBar() {
             <span className="lp-count">{f === 'all' ? fleet.length : fleet.filter((a) => a.category === f).length}</span>
           </button>
         ))}
-      </nav>
+      </div>
       <div className="lp-actions">
         <button className="icon-btn" aria-pressed={autoplay} title={t('autoplay')} aria-label={t('autoplay')} onClick={toggleAutoplay}>
           <Icon name={autoplay ? 'pause' : 'play'} size={16} />
         </button>
         <SoundControl />
+        <HelpButton />
         {document.fullscreenEnabled && (
           <button className="icon-btn desktop-only" title={t('fullscreen')} aria-label={t('fullscreen')} onClick={toggleFullscreen}>
             <Icon name="fullscreen" />
@@ -188,6 +218,7 @@ function TopBar() {
 
 /** "37.57 m" → counts up to 37.57, keeping the decimals and thousands separators; anything else is shown as it is. */
 function CountUp({ text }: { text: string }) {
+  const reducedMotion = useReducedMotion()
   const i = text.lastIndexOf(' ')
   const [num, unit] = i < 0 ? [text, ''] : [text.slice(0, i), text.slice(i + 1)]
   const match = /^[\d,]+(\.\d+)?$/.test(num)
@@ -207,10 +238,10 @@ function CountUp({ text }: { text: string }) {
     }
     raf = requestAnimationFrame(tick)
     return () => cancelAnimationFrame(raf)
-  }, [num, target, decimals, match])
+  }, [num, target, decimals, match, reducedMotion])
   return (
     <bdi>
-      {shown}
+      {reducedMotion || !match ? num : shown}
       {unit && <small>{unit}</small>}
     </bdi>
   )
@@ -220,15 +251,7 @@ function AircraftInfo({ aircraft }: { aircraft: Aircraft }) {
   const t = useT()
   const L = useL()
   const setMode = useLanding((s) => s.setMode)
-  const [counts, setCounts] = useState<{ parts: number; systems: number } | null>(null)
-  useEffect(() => {
-    let live = true
-    // Loading the data here also makes the explorer open without waiting for it.
-    void loadAircraftData(aircraft.id).then((d) => live && setCounts({ parts: d.parts.length, systems: internalSystems(d).length }))
-    return () => {
-      live = false
-    }
-  }, [aircraft.id])
+  const counts = aircraft.lessonCounts
   const figures = useMemo(() => {
     const h = (aircraft.highlights ?? []).slice(0, 4)
     if (h.length) return h
@@ -241,7 +264,7 @@ function AircraftInfo({ aircraft }: { aircraft: Aircraft }) {
     ]
   }, [aircraft])
   return (
-    <section className="lp-info" aria-live="polite">
+    <section className="lp-info">
       <p className="lp-eyebrow">
         <span>{t(kindKey[aircraft.category])}</span>
         {aircraft.manufacturer && (
@@ -297,6 +320,7 @@ function AircraftInfo({ aircraft }: { aircraft: Aircraft }) {
           <span>{t('compareScale')}</span>
         </button>
       </div>
+      <span className="visually-hidden" role="status">{L(aircraft.name)}</span>
     </section>
   )
 }
@@ -357,9 +381,23 @@ function FleetRail() {
   const autoplay = useLanding((s) => s.autoplay)
   const mode = useLanding((s) => s.mode)
   const touchedAt = useLanding((s) => s.touchedAt)
+  const leaving = useLanding((s) => s.leaving)
   const select = useLanding((s) => s.select)
   const list = visibleFleet(filter)
   const rail = useRef<HTMLElement>(null)
+  const previewTimer = useRef<number | undefined>(undefined)
+  const cancelPreview = () => window.clearTimeout(previewTimer.current)
+  const warmPreview = (aircraft: Aircraft) => {
+    cancelPreview()
+    const network = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection
+    if (leaving || aircraft.id === selected || mode !== 'showroom' || network?.saveData || ['slow-2g', '2g', '3g'].includes(network?.effectiveType ?? '')) return
+    previewTimer.current = window.setTimeout(() => {
+      if (!useLanding.getState().leaving && document.visibilityState === 'visible') {
+        preloadModel(import.meta.env.BASE_URL + (aircraft.preview ?? aircraft.model))
+      }
+    }, 180)
+  }
+  useEffect(() => () => window.clearTimeout(previewTimer.current), [selected, mode, leaving])
   // Keep the chosen tile in view as autoplay or the arrow keys move along.
   useEffect(() => {
     // Only when the tile is off-screen (phones): scrolling forces a layout, which would cost a frame on every change.
@@ -367,9 +405,35 @@ function FleetRail() {
     const tile = r?.querySelector<HTMLElement>('[aria-current="true"]')
     if (!r || !tile) return
     const left = tile.offsetLeft - r.scrollLeft
-    if (left < 0 || left + tile.offsetWidth > r.clientWidth) tile.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'nearest', inline: 'center' })
+    if (left < 0 || left + tile.offsetWidth > r.clientWidth) tile.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'nearest', inline: 'center' })
   }, [selected])
+  // Arrows appear only while there is more of the fleet to one side.
+  const [edge, setEdge] = useState({ back: false, more: false })
+  useEffect(() => {
+    const r = rail.current
+    if (!r) return
+    const look = () => {
+      const at = Math.abs(r.scrollLeft), end = r.scrollWidth - r.clientWidth
+      const next = { back: at > 8, more: end - at > 8 }
+      setEdge((was) => (was.back === next.back && was.more === next.more ? was : next))
+    }
+    look()
+    const size = new ResizeObserver(look)
+    size.observe(r)
+    r.addEventListener('scroll', look, { passive: true })
+    return () => { size.disconnect(); r.removeEventListener('scroll', look) }
+  }, [list.length])
+  const slide = (by: 1 | -1) => {
+    const r = rail.current
+    if (!r) return
+    const sign = document.documentElement.dir === 'rtl' ? -by : by
+    r.scrollBy({ left: sign * r.clientWidth * 0.7, behavior: prefersReducedMotion() ? 'instant' : 'smooth' })
+    useLanding.getState().touch()
+  }
   return (
+    <>
+    <button className="lp-rail-arrow back" data-on={edge.back} aria-label={t('scrollBack')} title={t('scrollBack')} onClick={() => slide(-1)}><Icon name="chevronLeft" className="flip-rtl" /></button>
+    <button className="lp-rail-arrow more" data-on={edge.more} aria-label={t('scrollMore')} title={t('scrollMore')} onClick={() => slide(1)}><Icon name="chevronRight" className="flip-rtl" /></button>
     <nav className="lp-rail" ref={rail} aria-label={t('fleet')}>
       {list.map((a, i) => {
         const current = a.id === selected
@@ -377,10 +441,16 @@ function FleetRail() {
           <button
             key={a.id}
             className="lp-tile"
+            title={L(a.name)}
             aria-current={current}
             style={{ animationDelay: `${0.25 + i * 0.06}s` }}
             onMouseEnter={() => playSound('hover')}
+            onPointerEnter={(e) => { if (e.pointerType === 'mouse') warmPreview(a) }}
+            onPointerLeave={cancelPreview}
+            onFocus={() => warmPreview(a)}
+            onBlur={cancelPreview}
             onClick={() => {
+              cancelPreview()
               if (current && mode === 'showroom') explore(a.id)
               else {
                 select(a.id)
@@ -408,6 +478,7 @@ function FleetRail() {
         )
       })}
     </nav>
+    </>
   )
 }
 
@@ -462,6 +533,7 @@ function Footer() {
 }
 
 function WelcomeGate() {
+  const reducedMotion = useReducedMotion()
   const t = useT()
   const L = useL()
   const welcomed = useLanding((s) => s.welcomed)
@@ -483,9 +555,9 @@ function WelcomeGate() {
       window.addEventListener('keydown', onKey)
       return () => window.removeEventListener('keydown', onKey)
     }
-    const id = window.setTimeout(() => setGone(true), 1300)
+    const id = window.setTimeout(() => setGone(true), reducedMotion ? 0 : 1300)
     return () => window.clearTimeout(id)
-  }, [welcomed])
+  }, [welcomed, reducedMotion])
   if (gone) return null
   const enter = () => {
     useSound.getState().unlock()
@@ -558,10 +630,11 @@ const SPIRAL = `M${Array.from({ length: 29 }, (_, i) => polar(4 + (i / 28) * 80,
  * when the hangar opens.
  */
 function GateEngine({ running }: { running: boolean }) {
+  const reducedMotion = useReducedMotion()
   const rotor = useRef<SVGGElement>(null)
   useEffect(() => {
     const anim = rotor.current?.getAnimations()[0]
-    if (!anim) return
+    if (!anim || reducedMotion) return
     // Ease the playback rate (the fan's speed) towards its target; the angle stays continuous.
     const from = running ? anim.playbackRate : 0.02
     const to = running ? 7 : 1
@@ -576,7 +649,7 @@ function GateEngine({ running }: { running: boolean }) {
     }
     raf = requestAnimationFrame(step)
     return () => cancelAnimationFrame(raf)
-  }, [running])
+  }, [running, reducedMotion])
   const blades = Array.from({ length: BLADES }, (_, i) => (i * 360) / BLADES)
   const ticks = Array.from({ length: 120 }, (_, i) => i * 3)
   return (

@@ -2,6 +2,325 @@
   "fallback": "fuselage",
   "entries": [
     {
+      "partId": "outflow-aft-skin",
+      "meshes": [
+        "outflow-aft-skin"
+      ],
+      "anchor": [60.72, 4.0236, 1.23]
+    },
+    {
+      "partId": "outflow-forward-skin",
+      "meshes": [
+        "outflow-forward-skin"
+      ],
+      "anchor": [8.03, 3.2931, 1.67]
+    },
+    {
+      "partId": "service-pneumatic-outboard",
+      "anchor": [29.6, 2.6293, 2.1],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [29.6, 2.6293, 2.1],
+          "size": [0.15, 0.075, 0.15],
+          "meshes": [
+            "Cylinder.074_Material.001_0"
+          ]
+        }
+      ]
+    },
+    {
+      "partId": "service-pneumatic-middle",
+      "anchor": [29.6, 2.6102, 1.8],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [29.6, 2.6102, 1.8],
+          "size": [0.15, 0.075, 0.15],
+          "meshes": [
+            "Cylinder.074_Material.001_0"
+          ]
+        }
+      ]
+    },
+    {
+      "partId": "service-pneumatic-inboard",
+      "anchor": [29.6, 2.5918, 1.5],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [29.6, 2.5918, 1.5],
+          "size": [0.15, 0.075, 0.15],
+          "meshes": [
+            "Cylinder.074_Material.001_0"
+          ]
+        }
+      ]
+    },
+    {
+      "partId": "service-conditioned-right",
+      "anchor": [29.6, 2.5839, -1.1],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [29.6, 2.5839, -1.1],
+          "size": [0.28, 0.075, 0.28],
+          "meshes": [
+            "Cylinder.074_Material.001_0"
+          ]
+        }
+      ]
+    },
+    {
+      "partId": "service-conditioned-left",
+      "anchor": [29.6, 2.5843, 0.9],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [29.6, 2.5843, 0.9],
+          "size": [0.28, 0.075, 0.28],
+          "meshes": [
+            "Cylinder.074_Material.001_0"
+          ]
+        }
+      ]
+    },
+    {
+      "partId": "light-taxi-right",
+      "anchor": [5.705, 2.129, -0.2565],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [5.75, 2.129, -0.2565],
+          "size": [0.23, 0.17300000000000001, 0.17300000000000001],
+          "meshes": [
+            "Cylinder.097_Material.075_0",
+            "Cylinder.097_Material.076_0"
+          ]
+        }
+      ]
+    },
+    {
+      "partId": "light-taxi-left",
+      "anchor": [5.705, 2.129, 0.2825],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [5.75, 2.129, 0.2825],
+          "size": [0.23, 0.17300000000000001, 0.17300000000000001],
+          "meshes": [
+            "Cylinder.097_Material.075_0",
+            "Cylinder.097_Material.076_0"
+          ]
+        }
+      ]
+    },
+    {
+      "partId": "light-nose-landing-right",
+      "anchor": [5.691, 2.437, -0.252],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [5.75, 2.437, -0.252],
+          "size": [0.23, 0.23700000000000002, 0.23700000000000002],
+          "meshes": [
+            "Cylinder.097_Material.075_0",
+            "Cylinder.097_Material.076_0"
+          ]
+        }
+      ]
+    },
+    {
+      "partId": "light-nose-landing-left",
+      "anchor": [5.691, 2.438, 0.272],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [5.75, 2.438, 0.272],
+          "size": [0.23, 0.23700000000000002, 0.23700000000000002],
+          "meshes": [
+            "Cylinder.097_Material.075_0",
+            "Cylinder.097_Material.076_0"
+          ]
+        }
+      ]
+    },
+    {
+      "partId": "light-beacon-upper",
+      "anchor": [12.4, 9.05, 0],
+      "meshes": [
+        "Cylinder.045_Material.023_0",
+        "Cylinder.045_Material.016_0"
+      ]
+    },
+    {
+      "partId": "light-nav-tail",
+      "anchor": [72.69, 6.43, 0.0],
+      "meshes": [
+        "light-nav-tail"
+      ]
+    },
+    {
+      "partId": "light-strobe-tail",
+      "anchor": [72.02, 6.26, 0.0],
+      "meshes": [
+        "light-strobe-tail"
+      ]
+    },
+    {
+      "partId": "light-logo-right",
+      "anchor": [68.56, 7.44, -5.46],
+      "meshes": [
+        "light-logo-right"
+      ]
+    },
+    {
+      "partId": "light-logo-left",
+      "anchor": [68.56, 7.44, 5.46],
+      "meshes": [
+        "light-logo-left"
+      ]
+    },
+    {
+      "partId": "light-nav-aft-right",
+      "anchor": [49.1, 7.78, -32.246],
+      "meshes": [
+        "light-nav-aft-right"
+      ]
+    },
+    {
+      "partId": "light-nav-aft-left",
+      "anchor": [49.1, 7.78, 32.246],
+      "meshes": [
+        "light-nav-aft-left"
+      ]
+    },
+    {
+      "partId": "light-strobe-right",
+      "anchor": [48.33, 7.82, -32.305],
+      "meshes": [
+        "light-strobe-right"
+      ]
+    },
+    {
+      "partId": "light-strobe-left",
+      "anchor": [48.33, 7.82, 32.305],
+      "meshes": [
+        "light-strobe-left"
+      ]
+    },
+    {
+      "partId": "light-nav-right",
+      "anchor": [48.04, 7.81, -32.1574],
+      "meshes": [
+        "light-nav-right"
+      ]
+    },
+    {
+      "partId": "light-nav-left",
+      "anchor": [48.03, 7.81, 32.1574],
+      "meshes": [
+        "light-nav-left"
+      ]
+    },
+    {
+      "partId": "light-beacon-lower",
+      "anchor": [41.5, 2.55, 0.0],
+      "meshes": [
+        "light-beacon-lower"
+      ]
+    },
+    {
+      "partId": "light-turnoff-right",
+      "anchor": [27.71, 4.48, -5.0],
+      "meshes": [
+        "light-turnoff-right"
+      ]
+    },
+    {
+      "partId": "light-turnoff-left",
+      "anchor": [27.71, 4.48, 5.0],
+      "meshes": [
+        "light-turnoff-left"
+      ]
+    },
+    {
+      "partId": "light-landing-right",
+      "anchor": [26.92, 4.33, -4.1],
+      "meshes": [
+        "light-landing-right"
+      ]
+    },
+    {
+      "partId": "light-landing-left",
+      "anchor": [26.92, 4.33, 4.1],
+      "meshes": [
+        "light-landing-left"
+      ]
+    },
+    {
+      "partId": "light-scan-right",
+      "anchor": [25.48, 6.01, -3.08],
+      "meshes": [
+        "light-scan-right"
+      ]
+    },
+    {
+      "partId": "light-scan-left",
+      "anchor": [25.48, 6.01, 3.09],
+      "meshes": [
+        "light-scan-left"
+      ]
+    },
+    {
+      "partId": "gear-right-aft",
+      "meshes": [
+        "Cylinder.073",
+        "Cylinder.077"
+      ],
+      "anchor": [38.585, 0.758, -5.485]
+    },
+    {
+      "partId": "gear-right-middle",
+      "meshes": [
+        "Cylinder.070",
+        "Cylinder.076"
+      ],
+      "anchor": [37.106, 0.758, -5.485]
+    },
+    {
+      "partId": "gear-right-forward",
+      "meshes": [
+        "Cylinder.067",
+        "Cylinder.075"
+      ],
+      "anchor": [35.656, 0.758, -5.485]
+    },
+    {
+      "partId": "gear-left-aft",
+      "meshes": [
+        "Cylinder.048",
+        "Cylinder.061"
+      ],
+      "anchor": [38.585, 0.758, 5.485]
+    },
+    {
+      "partId": "gear-left-middle",
+      "meshes": [
+        "Cylinder.047",
+        "Cylinder.050"
+      ],
+      "anchor": [37.106, 0.758, 5.485]
+    },
+    {
+      "partId": "gear-left-forward",
+      "meshes": [
+        "Cylinder.046",
+        "Cylinder.049"
+      ],
+      "anchor": [35.656, 0.758, 5.485]
+    },
+    {
       "partId": "nose-gear",
       "meshes": [
         "Cylinder.041",
@@ -100,34 +419,28 @@
         "Cylinder.038",
         "Cylinder.039",
         "Cylinder.040",
-        "NurbsPath.002",
-        "NurbsPath.003",
-        "NurbsPath.004",
-        "NurbsPath.005"
+        "cockpit-window-frame",
+        "cockpit-window-seal"
       ],
       "volumes": [
         {
           "shape": "box",
-          "center": [
-            2.735,
-            6.875,
-            -0.01
-          ],
-          "size": [
-            3.43,
-            4.25,
-            5.8
-          ],
+          "center": [2.735, 6.875, -0.01],
+          "size": [3.43, 4.25, 5.8],
           "meshes": [
             "Cylinder.094",
             "Cylinder.001"
           ]
         }
       ],
-      "anchor": [
-        2.45,
-        6.8,
-        1.79
+      "anchor": [2.45, 6.8, 1.79],
+      "members": [
+        "wiper-left-blade",
+        "wiper-left-arm",
+        "wiper-left-pivot",
+        "wiper-right-blade",
+        "wiper-right-arm",
+        "wiper-right-pivot"
       ]
     },
     {
@@ -158,236 +471,259 @@
       ]
     },
     {
-      "partId": "passenger-doors",
+      "partId": "passenger-door-1l",
+      "meshes": [
+        "passenger-door-1l"
+      ],
       "volumes": [
         {
           "shape": "box",
-          "center": [
-            6.75,
-            6.27,
-            2.34
-          ],
-          "size": [
-            1.18,
-            1.94,
-            2.1
-          ],
+          "center": [6.75, 6.27, 2.34],
+          "size": [1.18, 1.94, 2.1],
           "meshes": [
             "Cylinder.094"
           ]
-        },
+        }
+      ],
+      "anchor": [6.75, 6.27, 2.8286]
+    },
+    {
+      "partId": "passenger-door-2l",
+      "meshes": [
+        "passenger-door-2l"
+      ],
+      "volumes": [
         {
           "shape": "box",
-          "center": [
-            17.05,
-            6.27,
-            2.34
-          ],
-          "size": [
-            1.18,
-            1.94,
-            2.1
-          ],
+          "center": [17.05, 6.27, 2.34],
+          "size": [1.18, 1.94, 2.1],
           "meshes": [
             "Cylinder.094"
           ]
-        },
+        }
+      ],
+      "anchor": [17.05, 6.27, 3.0652]
+    },
+    {
+      "partId": "passenger-door-3l",
+      "meshes": [
+        "passenger-door-3l"
+      ],
+      "volumes": [
         {
           "shape": "box",
-          "center": [
-            32.915,
-            6.27,
-            2.34
-          ],
-          "size": [
-            1.17,
-            1.94,
-            2.1
-          ],
+          "center": [32.915, 6.27, 2.34],
+          "size": [1.17, 1.94, 2.1],
           "meshes": [
             "Cylinder.094"
           ]
-        },
+        }
+      ],
+      "anchor": [32.915, 6.27, 3.0652]
+    },
+    {
+      "partId": "passenger-door-4l",
+      "meshes": [
+        "passenger-door-4l"
+      ],
+      "volumes": [
         {
           "shape": "box",
-          "center": [
-            46.4,
-            6.27,
-            2.34
-          ],
-          "size": [
-            1.18,
-            1.94,
-            2.1
-          ],
+          "center": [46.4, 6.27, 2.34],
+          "size": [1.18, 1.94, 2.1],
           "meshes": [
             "Cylinder.094"
           ]
-        },
+        }
+      ],
+      "anchor": [46.4, 6.27, 3.0652]
+    },
+    {
+      "partId": "passenger-door-5l",
+      "meshes": [
+        "passenger-door-5l"
+      ],
+      "volumes": [
         {
           "shape": "box",
-          "center": [
-            59.57,
-            6.27,
-            2.34
-          ],
-          "size": [
-            1.18,
-            1.94,
-            2.1
-          ],
+          "center": [59.57, 6.27, 2.34],
+          "size": [1.18, 1.94, 2.1],
           "meshes": [
             "Cylinder.094"
           ]
-        },
+        }
+      ],
+      "anchor": [59.57, 6.27, 2.7145]
+    },
+    {
+      "partId": "passenger-door-1r",
+      "meshes": [
+        "passenger-door-1r",
+        "fit-door-1r-window"
+      ],
+      "volumes": [
         {
           "shape": "box",
-          "center": [
-            6.725,
-            6.27,
-            -2.36
-          ],
-          "size": [
-            1.19,
-            1.94,
-            2.1
-          ],
-          "meshes": [
-            "Cylinder.001"
-          ]
-        },
-        {
-          "shape": "box",
-          "center": [
-            17.045,
-            6.27,
-            -2.36
-          ],
-          "size": [
-            1.19,
-            1.94,
-            2.1
-          ],
-          "meshes": [
-            "Cylinder.001"
-          ]
-        },
-        {
-          "shape": "box",
-          "center": [
-            32.915,
-            6.27,
-            -2.36
-          ],
-          "size": [
-            1.19,
-            1.94,
-            2.1
-          ],
-          "meshes": [
-            "Cylinder.001"
-          ]
-        },
-        {
-          "shape": "box",
-          "center": [
-            46.375,
-            6.27,
-            -2.36
-          ],
-          "size": [
-            1.19,
-            1.94,
-            2.1
-          ],
-          "meshes": [
-            "Cylinder.001"
-          ]
-        },
-        {
-          "shape": "box",
-          "center": [
-            59.585,
-            6.27,
-            -2.36
-          ],
-          "size": [
-            1.19,
-            1.94,
-            2.1
-          ],
+          "center": [6.725, 6.27, -2.36],
+          "size": [1.19, 1.94, 2.1],
           "meshes": [
             "Cylinder.001"
           ]
         }
       ],
+      "anchor": [6.725, 6.27, -2.8283]
+    },
+    {
+      "partId": "passenger-door-2r",
+      "meshes": [
+        "passenger-door-2r",
+        "fit-door-2r-window"
+      ],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [17.045, 6.27, -2.36],
+          "size": [1.19, 1.94, 2.1],
+          "meshes": [
+            "Cylinder.001"
+          ]
+        }
+      ],
+      "anchor": [17.045, 6.27, -3.061]
+    },
+    {
+      "partId": "passenger-door-3r",
+      "meshes": [
+        "passenger-door-3r",
+        "fit-door-3r-window"
+      ],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [32.915, 6.27, -2.36],
+          "size": [1.19, 1.94, 2.1],
+          "meshes": [
+            "Cylinder.001"
+          ]
+        }
+      ],
+      "anchor": [32.915, 6.27, -3.0539]
+    },
+    {
+      "partId": "passenger-door-4r",
+      "meshes": [
+        "passenger-door-4r",
+        "fit-door-4r-window"
+      ],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [46.375, 6.27, -2.36],
+          "size": [1.19, 1.94, 2.1],
+          "meshes": [
+            "Cylinder.001"
+          ]
+        }
+      ],
+      "anchor": [46.375, 6.27, -3.0514]
+    },
+    {
+      "partId": "passenger-door-5r",
+      "meshes": [
+        "passenger-door-5r",
+        "fit-door-5r-window"
+      ],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [59.585, 6.27, -2.36],
+          "size": [1.19, 1.94, 2.1],
+          "meshes": [
+            "Cylinder.001"
+          ]
+        }
+      ],
+      "anchor": [59.585, 6.27, -2.707]
+    },
+    {
+      "partId": "passenger-doors",
       "anchor": [
         6.75,
         6.3,
         2.89
+      ],
+      "members": [
+        "passenger-door-1l",
+        "passenger-door-2l",
+        "passenger-door-3l",
+        "passenger-door-4l",
+        "passenger-door-5l",
+        "passenger-door-1r",
+        "passenger-door-2r",
+        "passenger-door-3r",
+        "passenger-door-4r",
+        "passenger-door-5r"
       ]
     },
     {
       "partId": "cargo-doors",
+      "anchor": [
+        11.8,
+        4.2,
+        -3.06
+      ],
+      "members": [
+        "lower-door-forward",
+        "lower-door-aft",
+        "lower-door-bulk"
+      ]
+    },
+    {
+      "partId": "lower-door-forward",
       "volumes": [
         {
           "shape": "box",
-          "center": [
-            11.785,
-            4.16,
-            -2.36
-          ],
-          "size": [
-            2.77,
-            2.12,
-            2.3
-          ],
-          "meshes": [
-            "Cylinder.001"
-          ]
-        },
-        {
-          "shape": "box",
-          "center": [
-            51.32,
-            4.16,
-            -2.36
-          ],
-          "size": [
-            1.88,
-            2.12,
-            2.3
-          ],
-          "meshes": [
-            "Cylinder.001"
-          ]
-        },
-        {
-          "shape": "box",
-          "center": [
-            56.38,
-            3.94,
-            -2.26
-          ],
-          "size": [
-            1,
-            1.32,
-            2.1
-          ],
+          "center": [11.785, 4.16, -2.36],
+          "size": [2.77, 2.12, 2.3],
           "meshes": [
             "Cylinder.001"
           ]
         }
       ],
-      "anchor": [
-        11.8,
-        4.2,
-        -3.06
-      ]
+      "anchor": [11.785, 4.16, -2.5962]
+    },
+    {
+      "partId": "lower-door-aft",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [51.32, 4.16, -2.36],
+          "size": [1.88, 2.12, 2.3],
+          "meshes": [
+            "Cylinder.001"
+          ]
+        }
+      ],
+      "anchor": [51.32, 4.16, -2.5962]
+    },
+    {
+      "partId": "lower-door-bulk",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [56.38, 3.94, -2.26],
+          "size": [1, 1.32, 2.1],
+          "meshes": [
+            "Cylinder.001"
+          ]
+        }
+      ],
+      "anchor": [56.38, 3.94, -2.1677]
     },
     {
       "partId": "fuselage",
       "meshes": [
+        "skin-patch",
         "Cylinder.094",
         "Cylinder.001",
         "Cylinder",
@@ -407,59 +743,31 @@
       "volumes": [
         {
           "shape": "box",
-          "center": [
-            47,
-            7.75,
-            32.2
-          ],
-          "size": [
-            7,
-            3.5,
-            2.6
-          ],
+          "center": [47, 7.75, 31.8818],
+          "size": [7, 3.5, 2.559],
           "mirror": true,
           "meshes": [
             "wing"
           ]
         }
       ],
-      "anchor": [
-        48,
-        8,
-        32.2
-      ]
+      "anchor": [48, 8, 31.8818]
     },
     {
       "partId": "ailerons",
       "volumes": [
         {
           "shape": "box",
-          "center": [
-            46.24,
-            7.3,
-            26.413
-          ],
-          "size": [
-            1.6,
-            3,
-            6.662
-          ],
-          "rotation": [
-            0,
-            24.949,
-            0
-          ],
+          "center": [46.24, 7.3, 26.186],
+          "size": [1.6, 3, 6.5571],
+          "rotation": [0, 24.949, 0],
           "mirror": true,
           "meshes": [
             "wing"
           ]
         }
       ],
-      "anchor": [
-        46,
-        7.4,
-        26.5
-      ]
+      "anchor": [46, 7.4, 26.2716]
     },
     {
       "partId": "flaperons",
@@ -498,21 +806,9 @@
       "volumes": [
         {
           "shape": "box",
-          "center": [
-            38.55,
-            5.383,
-            6.826
-          ],
-          "size": [
-            1.18,
-            1.2,
-            4.071
-          ],
-          "rotation": [
-            -9.046,
-            0,
-            0
-          ],
+          "center": [38.55, 5.383, 6.826],
+          "size": [1.18, 1.2, 4.071],
+          "rotation": [-9.046, 0, 0],
           "mirror": true,
           "meshes": [
             "wing"
@@ -520,56 +816,27 @@
         },
         {
           "shape": "box",
-          "center": [
-            41.075,
-            6.666,
-            16.507
-          ],
-          "size": [
-            0.63,
-            1.2,
-            9.834
-          ],
-          "rotation": [
-            -6.906,
-            22.795,
-            0
-          ],
+          "center": [41.075, 6.666, 16.4328],
+          "size": [0.63, 1.2, 9.6855],
+          "rotation": [-6.906, 22.795, 0],
           "mirror": true,
           "meshes": [
             "wing"
           ]
         }
       ],
-      "anchor": [
-        40.6,
-        6.6,
-        16.8
-      ]
+      "anchor": [40.6, 6.6, 16.7244]
     },
     {
       "partId": "flaps",
       "meshes": [
-        "Cube.014",
-        "Cube.015",
-        "Cube.016",
-        "Cube.017",
-        "Cube.018",
-        "Cube.019"
+        "flap-fairing"
       ],
       "volumes": [
         {
           "shape": "box",
-          "center": [
-            39.97,
-            5.2,
-            6.185
-          ],
-          "size": [
-            1.66,
-            2.4,
-            5.53
-          ],
+          "center": [39.97, 5.2, 6.185],
+          "size": [1.66, 2.4, 5.53],
           "mirror": true,
           "meshes": [
             "wing"
@@ -577,128 +844,355 @@
         },
         {
           "shape": "box",
-          "center": [
-            42.929,
-            6.2,
-            16.628
-          ],
-          "size": [
-            2.6,
-            3.5,
-            12.9
-          ],
-          "rotation": [
-            0,
-            22.709,
-            0
-          ],
+          "center": [42.929, 6.2, 16.5407],
+          "size": [2.6, 3.5, 12.7255],
+          "rotation": [0, 22.709, 0],
           "mirror": true,
           "meshes": [
             "wing"
           ]
         }
       ],
-      "anchor": [
-        39.9,
-        5.05,
-        6.4
-      ]
+      "anchor": [39.9, 5.05, 6.4]
     },
     {
       "partId": "slats",
+      "anchor": [38, 6.72, 18.8897],
+      "members": [
+        "slat-7-left",
+        "slat-6-left",
+        "slat-5-left",
+        "slat-4-left",
+        "slat-3-left",
+        "slat-2-left",
+        "slat-1-left",
+        "slat-8-right",
+        "slat-9-right",
+        "slat-10-right",
+        "slat-11-right",
+        "slat-12-right",
+        "slat-13-right",
+        "slat-14-right"
+      ]
+    },
+    {
+      "partId": "slat-7-left",
       "volumes": [
         {
           "shape": "box",
-          "center": [
-            28.824,
-            4.6,
-            6.681
+          "center": [28.7181, 4.697, 5.882],
+          "size": [4.36701, 4.99211, 3],
+          "rotation": [90, 0, 0],
+          "outline": [
+            [-0.3104, -0.5],
+            [0.5, 0.44208],
+            [0.34516, 0.5],
+            [-0.5, -0.41763]
           ],
-          "size": [
-            1.3,
-            3,
-            5.557
-          ],
-          "rotation": [
-            0,
-            35.921,
-            0
-          ],
-          "mirror": true,
-          "meshes": [
-            "wing"
-          ]
-        },
-        {
-          "shape": "box",
-          "center": [
-            38.884,
-            6.3,
-            21.037
-          ],
-          "size": [
-            1.3,
-            5,
-            24.863
-          ],
-          "rotation": [
-            0,
-            34.38,
-            0
-          ],
-          "mirror": true,
           "meshes": [
             "wing"
           ]
         }
       ],
-      "anchor": [
-        38,
-        6.72,
-        19
-      ]
+      "anchor": [28.826, 4.737, 5.882]
+    },
+    {
+      "partId": "slat-6-left",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [32.9092, 5.4693, 11.8974],
+          "size": [3.19662, 3.84849, 2.9778],
+          "rotation": [90, 0, 0],
+          "outline": [
+            [-0.23584, -0.49833],
+            [0.5, 0.41987],
+            [0.31875, 0.5],
+            [-0.5, -0.5]
+          ],
+          "meshes": [
+            "wing"
+          ]
+        }
+      ],
+      "anchor": [33.0454, 5.5093, 11.9085]
+    },
+    {
+      "partId": "slat-5-left",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [35.3221, 5.9651, 15.2804],
+          "size": [2.788, 3.6172, 2.9527],
+          "rotation": [90, 0, 0],
+          "outline": [
+            [-0.29337, -0.5],
+            [0.5, 0.42185],
+            [0.2864, 0.5],
+            [-0.5, -0.41474]
+          ],
+          "meshes": [
+            "wing"
+          ]
+        }
+      ],
+      "anchor": [35.3872, 6.0051, 15.2804]
+    },
+    {
+      "partId": "slat-4-left",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [37.5449, 6.3056, 18.5118],
+          "size": [2.84855, 3.51439, 2.9527],
+          "rotation": [90, 0, 0],
+          "outline": [
+            [-0.2911, -0.5],
+            [0.5, 0.41408],
+            [0.2913, 0.5],
+            [-0.5, -0.41956]
+          ],
+          "meshes": [
+            "wing"
+          ]
+        }
+      ],
+      "anchor": [37.615, 6.3456, 18.5118]
+    },
+    {
+      "partId": "slat-3-left",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [39.7644, 6.6656, 21.6863],
+          "size": [2.77951, 3.54009, 2.9527],
+          "rotation": [90, 0, 0],
+          "outline": [
+            [-0.28648, -0.5],
+            [0.5, 0.42015],
+            [0.28239, 0.5],
+            [-0.5, -0.4147]
+          ],
+          "meshes": [
+            "wing"
+          ]
+        }
+      ],
+      "anchor": [39.8316, 6.7056, 21.6863]
+    },
+    {
+      "partId": "slat-2-left",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [41.9039, 7.0139, 24.7943],
+          "size": [2.70922, 3.34092, 2.9527],
+          "rotation": [90, 0, 0],
+          "outline": [
+            [-0.27695, -0.5],
+            [0.5, 0.40577],
+            [0.27489, 0.5],
+            [-0.5, -0.41539]
+          ],
+          "meshes": [
+            "wing"
+          ]
+        }
+      ],
+      "anchor": [41.9725, 7.0539, 24.7943]
+    },
+    {
+      "partId": "slat-1-left",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [43.9548, 7.32, 27.7222],
+          "size": [2.61235, 3.23812, 2.9527],
+          "rotation": [90, 0, 0],
+          "outline": [
+            [-0.2641, -0.5],
+            [0.5, 0.40873],
+            [0.27151, 0.5],
+            [-0.5, -0.40278]
+          ],
+          "meshes": [
+            "wing"
+          ]
+        }
+      ],
+      "anchor": [44.0297, 7.36, 27.7222]
+    },
+    {
+      "partId": "slat-8-right",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [28.7189, 4.5819, -5.8819],
+          "size": [4.36621, 4.99211, 3],
+          "rotation": [90, 0, 0],
+          "outline": [
+            [-0.5, 0.41763],
+            [0.3452, -0.5],
+            [0.5, -0.4408],
+            [-0.30927, 0.5]
+          ],
+          "meshes": [
+            "wing"
+          ]
+        }
+      ],
+      "anchor": [28.8281, 4.6219, -5.8819]
+    },
+    {
+      "partId": "slat-9-right",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [32.9055, 5.3873, -11.891],
+          "size": [3.19791, 3.84849, 2.9779],
+          "rotation": [90, 0, 0],
+          "outline": [
+            [-0.5, 0.5],
+            [0.31889, -0.5],
+            [0.5, -0.41987],
+            [-0.23594, 0.49833]
+          ],
+          "meshes": [
+            "wing"
+          ]
+        }
+      ],
+      "anchor": [33.0418, 5.4273, -11.902]
+    },
+    {
+      "partId": "slat-10-right",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [35.3205, 5.8832, -15.2772],
+          "size": [2.7905, 3.62362, 2.9527],
+          "rotation": [90, 0, 0],
+          "outline": [
+            [-0.5, 0.41489],
+            [0.28673, -0.5],
+            [0.5, -0.42021],
+            [-0.29377, 0.5]
+          ],
+          "meshes": [
+            "wing"
+          ]
+        }
+      ],
+      "anchor": [35.3856, 5.9232, -15.2772]
+    },
+    {
+      "partId": "slat-11-right",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [37.5445, 6.3526, -18.5055],
+          "size": [2.84775, 3.51439, 2.9527],
+          "rotation": [90, 0, 0],
+          "outline": [
+            [-0.5, 0.41773],
+            [0.29092, -0.5],
+            [0.5, -0.41408],
+            [-0.2909, 0.5]
+          ],
+          "meshes": [
+            "wing"
+          ]
+        }
+      ],
+      "anchor": [37.6145, 6.3926, -18.5055]
+    },
+    {
+      "partId": "slat-12-right",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [39.7647, 6.7129, -21.6831],
+          "size": [2.78341, 3.54652, 2.9527],
+          "rotation": [90, 0, 0],
+          "outline": [
+            [-0.5, 0.41485],
+            [0.28289, -0.5],
+            [0.5, -0.41848],
+            [-0.28674, 0.5]
+          ],
+          "meshes": [
+            "wing"
+          ]
+        }
+      ],
+      "anchor": [39.832, 6.7529, -21.6831]
+    },
+    {
+      "partId": "slat-13-right",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [41.9055, 7.014, -24.788],
+          "size": [2.70691, 3.34092, 2.9527],
+          "rotation": [90, 0, 0],
+          "outline": [
+            [-0.5, 0.41346],
+            [0.27453, -0.5],
+            [0.5, -0.40577],
+            [-0.27667, 0.5]
+          ],
+          "meshes": [
+            "wing"
+          ]
+        }
+      ],
+      "anchor": [41.9741, 7.054, -24.788]
+    },
+    {
+      "partId": "slat-14-right",
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [43.9548, 7.32, -27.7159],
+          "size": [2.61235, 3.23813, 2.9527],
+          "rotation": [90, 0, 0],
+          "outline": [
+            [-0.5, 0.40278],
+            [0.27151, -0.5],
+            [0.5, -0.40873],
+            [-0.2641, 0.5]
+          ],
+          "meshes": [
+            "wing"
+          ]
+        }
+      ],
+      "anchor": [44.0297, 7.36, -27.7159]
     },
     {
       "partId": "wings",
       "meshes": [
         "wing"
       ],
-      "anchor": [
-        37.5,
-        6.45,
-        15.5
-      ]
+      "anchor": [37.5, 6.45, 15.4449]
     },
     {
       "partId": "rudder",
       "volumes": [
         {
           "shape": "box",
-          "center": [
-            70.731,
-            12.309,
-            0
-          ],
-          "size": [
-            3.5,
-            10.874,
-            2
-          ],
-          "rotation": [
-            0,
-            0,
-            -29.653
-          ],
+          "center": [70.731, 12.309, 0],
+          "size": [3.5, 10.874, 2],
+          "rotation": [0, 0, -29.653],
           "meshes": [
             "Cylinder.010",
             "Cylinder.004"
           ]
         }
       ],
-      "anchor": [
-        70.4,
-        13,
-        0.44
+      "anchor": [70.4, 13, 0.44],
+      "meshes": [
+        "hinge-rudder"
       ]
     },
     {
@@ -718,31 +1212,18 @@
       "volumes": [
         {
           "shape": "box",
-          "center": [
-            71.806,
-            7.3,
-            5.323
-          ],
-          "size": [
-            2.4,
-            3,
-            10.702
-          ],
-          "rotation": [
-            0,
-            26.828,
-            0
-          ],
+          "center": [71.806, 7.3, 5.323],
+          "size": [2.4, 3, 10.702],
+          "rotation": [0, 26.828, 0],
           "mirror": true,
           "meshes": [
             "Cylinder.011"
           ]
         }
       ],
-      "anchor": [
-        71.6,
-        7.75,
-        6.69
+      "anchor": [71.6, 7.75, 6.69],
+      "meshes": [
+        "hinge-elevator"
       ]
     },
     {
@@ -759,33 +1240,62 @@
     {
       "partId": "engine-1",
       "meshes": [
-        "Cylinder.024",
-        "Cylinder.025",
-        "Cylinder.026",
-        "Cube.001",
-        "Cube.002",
-        "Cube.006"
+        "ge90-left-chine",
+        "ge90-left-strut",
+        "ge90-left-centre-body",
+        "ge90-left-core-cowl",
+        "ge90-left-core-inlet",
+        "ge90-left-cowl",
+        "ge90-left-cowl-hot-air-outlet",
+        "ge90-left-cowl-hot-air-plate",
+        "ge90-left-cowl-joints",
+        "ge90-left-cowl-panel",
+        "ge90-left-cowl-red-line",
+        "ge90-left-cowl-vent",
+        "ge90-left-exhaust-duct",
+        "ge90-left-fan-blades",
+        "ge90-left-fan-case",
+        "ge90-left-fan-edges",
+        "ge90-left-fan-hub",
+        "ge90-left-guide-vanes",
+        "ge90-left-inlet",
+        "ge90-left-nozzle-wall",
+        "ge90-left-primary-nozzle",
+        "ge90-left-spinner",
+        "ge90-left-spinner-spiral"
       ],
-      "anchor": [
-        26.6,
-        3.3,
-        11.99
+      "anchor": [27.025, 3.0588, 11.879],
+      "members": [
+        "ice-lip-left"
       ]
     },
     {
       "partId": "engine-2",
       "meshes": [
-        "Cylinder.027",
-        "Cylinder.028",
-        "Cylinder.029",
-        "Cube.003",
-        "Cube.004",
-        "Cube.008"
+        "ge90-right-chine",
+        "ge90-right-strut",
+        "ge90-right-centre-body",
+        "ge90-right-core-cowl",
+        "ge90-right-core-inlet",
+        "ge90-right-cowl",
+        "ge90-right-cowl-joints",
+        "ge90-right-cowl-red-line",
+        "ge90-right-cowl-vent",
+        "ge90-right-exhaust-duct",
+        "ge90-right-fan-blades",
+        "ge90-right-fan-case",
+        "ge90-right-fan-edges",
+        "ge90-right-fan-hub",
+        "ge90-right-guide-vanes",
+        "ge90-right-inlet",
+        "ge90-right-nozzle-wall",
+        "ge90-right-primary-nozzle",
+        "ge90-right-spinner",
+        "ge90-right-spinner-spiral"
       ],
-      "anchor": [
-        26.6,
-        3.3,
-        -11.96
+      "anchor": [27.025, 3.0587, -11.849],
+      "members": [
+        "ice-lip-right"
       ]
     },
     {
@@ -799,7 +1309,6 @@
         "NurbsPath.011",
         "NurbsPath.012",
         "NurbsPath.013",
-        "NurbsPath.014",
         "NurbsPath.015",
         "NurbsPath.016",
         "NurbsPath.017",
@@ -807,86 +1316,117 @@
         "NurbsPath.019",
         "NurbsPath.020",
         "NurbsPath.021",
-        "NurbsPath.022",
         "NurbsPath.023",
         "NurbsPath.024",
         "NurbsPath.025",
-        "Cylinder.009",
-        "Cylinder.046",
-        "Cylinder.047",
-        "Cylinder.048",
-        "Cylinder.049",
-        "Cylinder.050",
+        "fit-mlg-left-leg-door",
         "Cylinder.051",
-        "Cylinder.052",
         "Cylinder.053",
-        "Cylinder.054",
         "Cylinder.055",
-        "Cylinder.056",
         "Cylinder.057",
         "Cylinder.058",
         "Cylinder.059",
-        "Cylinder.060",
-        "Cylinder.061",
         "Cylinder.062",
         "Cylinder.063",
-        "Cylinder.064",
-        "Cylinder.065",
         "Cylinder.066",
-        "Cylinder.067",
         "Cylinder.068",
         "Cylinder.069",
-        "Cylinder.070",
         "Cylinder.071",
         "Cylinder.072",
-        "Cylinder.073",
-        "Cylinder.075",
-        "Cylinder.076",
-        "Cylinder.077",
-        "Cylinder.078",
-        "Cylinder.079",
         "Cylinder.080",
         "Cylinder.081",
         "Cylinder.083",
         "Cylinder.084",
         "Cylinder.085",
-        "Cube.021",
-        "Cube.024",
         "Cube.028",
         "Cube.032",
         "Cube.034",
         "Cube.036",
         "Cube.037",
         "Cube.039",
-        "wing_Material.065_0"
+        "wing_Material.065_0",
+        "fit-mlg-left-slg-actuator",
+        "fit-mlg-left-torque-link",
+        "fit-mlg-left-brake-hose",
+        "fit-mlg-left-hose-ladder",
+        "fit-mlg-left-forward-axle",
+        "fit-mlg-left-aft-axle",
+        "fit-mlg-right-slg-actuator",
+        "fit-mlg-right-torque-link",
+        "fit-mlg-right-brake-hose",
+        "fit-mlg-right-hose-ladder",
+        "fit-mlg-right-forward-axle",
+        "fit-mlg-right-aft-axle"
       ],
-      "anchor": [
-        36.3,
-        1.2,
-        6.59
-      ]
+      "anchor": [37.09, 1.2, 6.61]
+    },
+    {
+      "partId": "static-tip-left",
+      "meshes": [
+        "static-tip-left"
+      ],
+      "anchor": [48.4, 8.0, 31.6357]
+    },
+    {
+      "partId": "static-aileron-left",
+      "meshes": [
+        "static-aileron-left"
+      ],
+      "anchor": [46.8, 7.45, 26.37]
+    },
+    {
+      "partId": "static-tip-right",
+      "meshes": [
+        "static-tip-right"
+      ],
+      "anchor": [48.4, 8.0, -31.6357]
+    },
+    {
+      "partId": "static-aileron-right",
+      "meshes": [
+        "static-aileron-right"
+      ],
+      "anchor": [46.8, 7.45, -26.37]
     },
     {
       "partId": "static-dischargers",
       "meshes": [
         "static-dischargers"
       ],
-      "anchor": [
-        48.79,
-        7.82,
-        32.6
+      "anchor": [48.79, 7.82, 32.2755],
+      "members": [
+        "static-tip-left",
+        "static-aileron-left",
+        "static-tip-right",
+        "static-aileron-right"
       ]
     },
     {
       "partId": "exterior-lights",
-      "meshes": [
-        "exterior-lights",
-        "Cylinder.045_Material.023_0"
-      ],
-      "anchor": [
-        48.07,
-        7.81,
-        32.49
+      "anchor": [48.07, 7.81, 32.1672],
+      "members": [
+        "light-scan-left",
+        "light-scan-right",
+        "light-landing-left",
+        "light-landing-right",
+        "light-turnoff-left",
+        "light-turnoff-right",
+        "light-beacon-lower",
+        "light-nav-left",
+        "light-nav-right",
+        "light-strobe-left",
+        "light-strobe-right",
+        "light-nav-aft-left",
+        "light-nav-aft-right",
+        "light-logo-left",
+        "light-logo-right",
+        "light-strobe-tail",
+        "light-nav-tail",
+        "light-beacon-upper",
+        "light-nose-landing-left",
+        "light-nose-landing-right",
+        "light-taxi-left",
+        "light-taxi-right"
       ]
     },
     {
@@ -902,19 +1442,162 @@
       ]
     },
     {
+      "partId": "vane-left",
+      "anchor": [3.14, 5.37, 2.1],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [3.14, 5.37, 2.1],
+          "size": [0.32, 0.32, 0.32],
+          "meshes": [
+            "air-data-probes"
+          ]
+        }
+      ]
+    },
+    {
+      "partId": "vane-right",
+      "anchor": [3.14, 5.37, -2.1],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [3.14, 5.37, -2.1],
+          "size": [0.32, 0.32, 0.32],
+          "meshes": [
+            "air-data-probes"
+          ]
+        }
+      ]
+    },
+    {
+      "partId": "pitot-left",
+      "anchor": [2.74, 4.0, 1.28],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [2.74, 4.0, 1.28],
+          "size": [0.51, 0.26, 0.33],
+          "meshes": [
+            "air-data-probes"
+          ]
+        }
+      ]
+    },
+    {
+      "partId": "pitot-right-upper",
+      "anchor": [3.07, 4.45, -1.84],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [3.07, 4.45, -1.84],
+          "size": [0.51, 0.26, 0.33],
+          "meshes": [
+            "air-data-probes"
+          ]
+        }
+      ]
+    },
+    {
+      "partId": "pitot-right-lower",
+      "anchor": [2.74, 3.98, -1.23],
+      "volumes": [
+        {
+          "shape": "box",
+          "center": [2.74, 3.98, -1.23],
+          "size": [0.51, 0.26, 0.33],
+          "meshes": [
+            "air-data-probes"
+          ]
+        }
+      ]
+    },
+    {
       "partId": "air-data-probes",
       "meshes": [
-        "air-data-probes",
-        "NurbsPath.002_Material.025_0",
-        "NurbsPath.003_Material.025_0",
-        "NurbsPath.004_Material.025_0",
-        "NurbsPath.005_Material.025_0"
+        "air-data-probes"
       ],
-      "anchor": [
-        4.13,
-        4.9,
-        2.25
+      "anchor": [3.14, 5.1, 2.2],
+      "members": [
+        "vane-left",
+        "vane-right",
+        "pitot-left",
+        "pitot-right-upper",
+        "pitot-right-lower"
       ]
+    },
+    {
+      "partId": "wiper-left-blade",
+      "meshes": [
+        "wiper-left-blade"
+      ],
+      "anchor": [1.235, 6.38, 0.58]
+    },
+    {
+      "partId": "wiper-left-arm",
+      "meshes": [
+        "wiper-left-arm"
+      ],
+      "anchor": [1.05, 6.32, 0.27]
+    },
+    {
+      "partId": "wiper-left-pivot",
+      "meshes": [
+        "wiper-left-pivot"
+      ],
+      "anchor": [0.946, 6.249, 0.12]
+    },
+    {
+      "partId": "wiper-left",
+      "members": [
+        "wiper-left-blade",
+        "wiper-left-arm",
+        "wiper-left-pivot"
+      ],
+      "anchor": [1.17, 6.33, 0.455]
+    },
+    {
+      "partId": "wiper-right-blade",
+      "meshes": [
+        "wiper-right-blade"
+      ],
+      "anchor": [1.235, 6.38, -0.58]
+    },
+    {
+      "partId": "wiper-right-arm",
+      "meshes": [
+        "wiper-right-arm"
+      ],
+      "anchor": [1.05, 6.32, -0.27]
+    },
+    {
+      "partId": "wiper-right-pivot",
+      "meshes": [
+        "wiper-right-pivot"
+      ],
+      "anchor": [0.946, 6.249, -0.12]
+    },
+    {
+      "partId": "wiper-right",
+      "members": [
+        "wiper-right-blade",
+        "wiper-right-arm",
+        "wiper-right-pivot"
+      ],
+      "anchor": [1.17, 6.33, -0.455]
+    },
+    {
+      "partId": "ice-lip-left",
+      "meshes": [
+        "ge90-left-lip"
+      ],
+      "anchor": [25.785, 2.9664, 11.4021]
+    },
+    {
+      "partId": "ice-lip-right",
+      "meshes": [
+        "ge90-right-lip"
+      ],
+      "anchor": [25.785, 2.9664, -11.4021]
     }
   ]
 }

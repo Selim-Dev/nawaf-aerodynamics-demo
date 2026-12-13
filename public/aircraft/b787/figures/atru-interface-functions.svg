@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+<rect width="900" height="500" fill="#17222c"/>
+<rect x="257" y="53" width="295" height="366" rx="9" fill="#263748" stroke="#8197aa" stroke-width="3"/>
+<text x="405" y="231" fill="#ecf4ff" font-size="44" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="650">ATRU</text>
+<g fill="none" stroke-width="5" stroke-linejoin="round">
+<path d="M68 112H257M229 99l22 13-22 13M68 174H257M229 161l22 13-22 13" stroke="#f8b383"/>
+<path d="M552 217H693V152H820M793 139l22 13-22 13M693 217V323H820M793 310l22 13-22 13" stroke="#70d5a6"/>
+<path d="M68 308H257M68 364H257" stroke="#b59bd4" stroke-dasharray="9 5"/>
+</g>
+<g font-size="25" font-family="system-ui,sans-serif" font-weight="600">
+<text x="80" y="93" fill="#f8b383">P001</text><text x="80" y="155" fill="#f8b383">P002</text>
+<text x="80" y="291" fill="#d1bae9">P004</text><text x="80" y="347" fill="#d1bae9">P010 / P011</text>
+<text x="572" y="194" fill="#9ee6bd">P003</text>
+<text x="703" y="130" fill="#e4f6ec">CAC CMSC</text>
+<text x="703" y="301" fill="#e4f6ec">EMP CMSC</text>
+</g>
+<g fill="#70d5a6"><circle cx="693" cy="217" r="7"/></g>
+</svg>

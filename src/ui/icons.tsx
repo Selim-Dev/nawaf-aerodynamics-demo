@@ -2,6 +2,8 @@ import type { ReactNode, SVGProps } from 'react'
 
 /** Line icons drawn inline, so nothing is fetched and they take the text colour. */
 const paths = {
+  external: <path d="M13 4h7v7m0-7L10 14m0-9H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-4" />,
+  settings: <><path d="M3 7h7m5 0h6M3 17h12m5 0h1" /><circle cx="12" cy="7" r="2.5" /><circle cx="17" cy="17" r="2.5" /></>,
   menu: <path d="M4 7h16M4 12h16M4 17h16" />,
   close: <path d="M6 6l12 12M18 6L6 18" />,
   search: (
@@ -11,6 +13,21 @@ const paths = {
     </>
   ),
   chevronDown: <path d="M6 9l6 6 6-6" />,
+  collapseAll: <path d="M7 9.5l5-5 5 5M7 14.5l5 5 5-5" transform="translate(0 24) scale(1 -1)" />,
+  expandAll: <path d="M7 9l5-5 5 5M7 15l5 5 5-5" />,
+  keyboard: (
+    <>
+      <rect x="2.5" y="6" width="19" height="12" rx="2.4" />
+      <path d="M6 9.8h.01M9.2 9.8h.01M12.4 9.8h.01M15.6 9.8h.01M18 9.8h.01M7 14.2h10" />
+    </>
+  ),
+  help: (
+    <>
+      <circle cx="12" cy="12" r="8.6" />
+      <path d="M9.6 9.6a2.5 2.5 0 114 2c-.9.7-1.6 1.1-1.6 2.2M12 16.8h.01" />
+    </>
+  ),
+  link: <path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1" />,
   chevronLeft: <path d="M15 6l-6 6 6 6" />,
   chevronRight: <path d="M9 6l6 6-6 6" />,
   arrowLeft: <path d="M19 12H5M11 6l-6 6 6 6" />,

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img"><title>Aft lower hold: LD-3 floor interface</title><desc>Three separate details show a sill roller supporting the base, a fixed-side restraint with a vertical lip, and a longitudinal stop at a container base edge.</desc>
+ <rect width="1200" height="620" fill="#f4f7f6"/><rect width="1200" height="8" fill="#236978"/>
+ <g font-family="Arial,Helvetica,sans-serif" fill="#203746"><text x="40" y="63" font-size="34" font-weight="bold">Aft lower hold · LD-3 base and floor</text>
+ <text x="41" y="103" font-size="21">777-300ER   /   Aft cargo-door centreline at balance arm 1905.5 in</text>
+ <g fill="white" stroke="#b6c8ce" stroke-width="2"><rect x="36" y="147" width="449" height="363" rx="12"/><rect x="501" y="147" width="316" height="363" rx="12"/><rect x="833" y="147" width="329" height="363" rx="12"/></g>
+ <g font-size="21" font-weight="bold"><text x="59" y="193">Doorway support</text><text x="526" y="193">Side / vertical restraint</text><text x="855" y="193">Longitudinal restraint</text></g>
+ <g fill="#d6e2e5" stroke="#668591" stroke-width="3"><path d="M101 247H404V314H167L101 286Z"/><path d="M552 261h143v58H553Z"/><path d="M881 261h111v58h-111Z"/></g>
+ <g fill="#92abb5" stroke="#425d6b" stroke-width="3"><path d="M159 313h261v17H159z"/><path d="M552 317h171v15H552z"/><path d="M874 317h121v15H874z"/></g>
+ <g stroke="#647d87" stroke-width="4" fill="#dce5e7"><path d="M71 397h377v28H71z"/><path d="M538 397h238v28H538z"/><path d="M865 397h259v28H865z"/></g>
+ <path d="M171 393v-51m136 51v-51" stroke="#5a6e79" stroke-width="12"/><rect x="174" y="332" width="130" height="48" rx="23" fill="#91a5ad" stroke="#4e6877" stroke-width="3"/><path d="M193 342h89" stroke="#c7d5dc" stroke-width="4"/><path d="M153 358h20m131 0h18" stroke="#536b79" stroke-width="6"/>
+ <path d="M710 396h31v-94h-42v13h22v64h-11z" fill="#c4aa75" stroke="#6e624d" stroke-width="3"/>
+ <path d="M992 396v-61h17l14 61z" fill="#c4aa75" stroke="#6e624d" stroke-width="3"/>
+ <path d="M1015 303h73m-10-6 11 6-11 6" fill="none" stroke="#8b7357" stroke-width="4"/>
+ <g font-size="18"><text x="65" y="474">Roller carries the base at the sill</text><text x="529" y="474">Lip engages the base edge</text><text x="855" y="474">Stop faces the base end</text></g>
+ <path d="M40 552h1120" stroke="#b8c7cc"/><text x="40" y="586" font-size="17">BOEING D043W530-PIA1   /   1-66-601   /   SIZE CODE K   •   DETAILS SHOWN SEPARATELY</text></g></svg>

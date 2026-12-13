@@ -16,8 +16,10 @@ export function Tooltip({ data }: { data: AircraftData }) {
     const move = (e: PointerEvent) => {
       const el = ref.current
       if (!el || e.pointerType !== 'mouse') return
-      // Only label things in the 3D view; list items already show their own name.
-      el.dataset.oncanvas = String((e.target as Element | null)?.tagName === 'CANVAS')
+      const overScene = e.target instanceof Element && (e.target.tagName === 'CANVAS' || e.target.classList.contains('hotspot'))
+      const flag = String(overScene)
+      if (el.dataset.oncanvas !== flag) el.dataset.oncanvas = flag
+      if (!overScene || e.buttons) return
       const pad = 14
       const w = el.offsetWidth
       const h = el.offsetHeight

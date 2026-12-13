@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" role="img" aria-labelledby="title">
+  <title id="title">Landing-light positions and the LDG LT indication · أوضاع مصباح الهبوط ورسالة LDG LT</title>
+  <defs>
+    <g id="housing">
+      <path d="M-119 0H-53L-47-32H47L53 0H119" fill="none" stroke="#8ca3b5" stroke-width="7" stroke-linejoin="round"/>
+      <circle cx="-34" cy="-10" r="6" fill="#8ca3b5"/>
+    </g>
+    <g id="extended">
+      <path d="M-34-10L-20 76H9" fill="none" stroke="#8ca3b5" stroke-width="8" stroke-linejoin="round"/>
+      <rect x="-8" y="27" width="47" height="80" rx="19" fill="#304761" stroke="#9db3c7" stroke-width="3"/>
+    </g>
+    <g id="memo-window">
+      <rect x="-111" width="222" height="61" rx="7" fill="#060d16" stroke="#526d86" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect width="960" height="460" fill="#0d1929"/>
+  <g fill="#14263b" stroke="#375067" stroke-width="2">
+    <rect x="19" y="19" width="290" height="422" rx="16"/>
+    <rect x="335" y="19" width="290" height="422" rx="16"/>
+    <rect x="651" y="19" width="290" height="422" rx="16"/>
+  </g>
+  <g fill="#edf2fa" font-family="system-ui,sans-serif" font-size="29" font-weight="600" text-anchor="middle">
+    <text x="164" y="70">ON</text>
+    <text x="480" y="70">OFF</text>
+    <text x="796" y="70">RETRACT</text>
+  </g>
+  <g transform="translate(164 169)">
+    <use href="#housing"/>
+    <use href="#extended"/>
+    <path d="M39 38L109 17V121L39 96Z" fill="#ffd788" opacity=".22"/>
+    <ellipse cx="35" cy="67" rx="13" ry="32" fill="#ffe1a4" stroke="#f5bd5d" stroke-width="3"/>
+  </g>
+  <g transform="translate(480 169)">
+    <use href="#housing"/>
+    <use href="#extended"/>
+    <ellipse cx="35" cy="67" rx="13" ry="32" fill="#3a4657" stroke="#9db3c7" stroke-width="3"/>
+  </g>
+  <g transform="translate(796 169)">
+    <use href="#housing"/>
+    <rect x="-39" y="-19" width="78" height="17" rx="7" fill="#52687a" stroke="#9db3c7" stroke-width="3"/>
+  </g>
+  <use href="#memo-window" x="164" y="335"/>
+  <use href="#memo-window" x="480" y="335"/>
+  <use href="#memo-window" x="796" y="335"/>
+  <g fill="#80e190" font-family="monospace" font-size="27" font-weight="bold" text-anchor="middle">
+    <text x="164" y="374">LDG LT</text>
+    <text x="480" y="374">LDG LT</text>
+  </g>
+</svg>

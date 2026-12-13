@@ -1,0 +1,102 @@
+.truck-lesson-heading {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+}
+.truck-views {
+  overflow: hidden;
+  border-radius: 8px;
+  background: #152437;
+  color: #e6eff8;
+}
+.truck-plan, .truck-photo {
+  position: relative;
+  isolation: isolate;
+}
+.truck-plan {
+  aspect-ratio: 2.5;
+  min-height: 102px;
+}
+.truck-plan::before {
+  content: '';
+  position: absolute;
+  inset: 61% 20.5% auto 20.4%;
+  height: 5px;
+  background: #879bae;
+}
+.truck-nose, .truck-spacing {
+  position: absolute;
+  top: 3px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.truck-nose { left: 5px; }
+.truck-spacing {
+  left: 20.4%;
+  width: 59.1%;
+  text-align: center;
+  border-bottom: 1px solid #748ba6;
+}
+.truck-views button {
+  position: absolute;
+  transform: translateX(-50%);
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  width: 28%;
+  color: #bdcddd;
+  background: transparent;
+  cursor: pointer;
+}
+.truck-plan button {
+  inset-block: 24% 1%;
+}
+.truck-plan svg {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+.truck-photo {
+  overflow: hidden;
+  aspect-ratio: 802 / 466;
+}
+.truck-photo img {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 169.576%;
+  max-width: none;
+  height: auto;
+}
+.truck-photo button {
+  height: 54%;
+  bottom: 5%;
+  border-radius: 50%;
+}
+.truck-views button span {
+  position: relative;
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  font-weight: 700;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  color: #fff;
+  background: #152437;
+  box-shadow: 0 0 0 1px currentColor;
+}
+.truck-views button:is(:hover, :focus-visible) { outline: 2px solid white; }
+.truck-views button[aria-pressed='true'] {
+  color: #76f8dc;
+  background: #76f8dc21;
+  box-shadow: inset 0 0 0 2px currentColor;
+}
+.truck-views button[aria-pressed='true'] span {
+  background: #76f8dc;
+  color: #142335;
+}
+.truck-lesson a { text-decoration: underline; color: inherit; }
+.truck-lesson .truck-next { font-weight: 700; }

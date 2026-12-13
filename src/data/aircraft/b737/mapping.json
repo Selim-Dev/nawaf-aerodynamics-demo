@@ -9,9 +9,7 @@
         "Cylinder.060_109",
         "Cylinder.061_110",
         "Cylinder.062_111",
-        "Cylinder.063_112",
-        "Cylinder.056_105",
-        "Cylinder.057_106"
+        "Cylinder.063_112"
       ],
       "volumes": [
         {
@@ -138,49 +136,37 @@
       "partId": "passenger-doors",
       "meshes": [
         "Cylinder.010_35",
-        "Cylinder.012_36"
+        "Cylinder.012_36",
+        "passenger-doors"
       ],
       "volumes": [
         {
           "shape": "box",
-          "center": [
-            5.02,
-            3.845,
-            1.4
-          ],
-          "size": [
-            0.84,
-            1.8,
-            1
-          ],
-          "mirror": true,
+          "center": [5.02, 3.845, 1.4],
+          "size": [0.84, 1.8, 1],
           "meshes": [
             "Cylinder_25"
           ]
         },
         {
           "shape": "box",
-          "center": [
-            31.82,
-            3.845,
-            1.4
-          ],
-          "size": [
-            0.74,
-            1.8,
-            1
-          ],
+          "center": [4.67, 3.758, -1.4],
+          "size": [0.74, 1.63, 1],
+          "meshes": [
+            "Cylinder_25"
+          ]
+        },
+        {
+          "shape": "box",
+          "center": [31.82, 3.845, 1.4],
+          "size": [0.74, 1.8, 1],
           "mirror": true,
           "meshes": [
             "Cylinder_25"
           ]
         }
       ],
-      "anchor": [
-        5.02,
-        3.85,
-        1.66
-      ]
+      "anchor": [5.02, 3.85, 1.66]
     },
     {
       "partId": "emergency-exits",
@@ -730,6 +716,9 @@
     },
     {
       "partId": "engine-1",
+      "meshes": [
+        "engine-1"
+      ],
       "volumes": [
         {
           "shape": "box",
@@ -753,6 +742,9 @@
     },
     {
       "partId": "engine-2",
+      "meshes": [
+        "engine-2"
+      ],
       "volumes": [
         {
           "shape": "box",

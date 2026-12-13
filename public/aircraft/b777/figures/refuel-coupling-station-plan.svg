@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1030 640">
+ <rect width="1030" height="640" fill="#f0f5f5"/>
+ <path d="M92 318Q121 291 195 290H905Q951 297 978 319Q950 342 905 349H195Q121 345 92 318Z"
+   fill="#e2ecee" stroke="#64858a" stroke-width="2"/>
+ <path d="M188 290L477 110 682 82 702 109 538 288M188 349L477 530 682 558 702 531 538 350"
+   fill="#e2ecee" stroke="#64858a" stroke-width="2"/>
+ <path d="M107 320H965" stroke="#63858a" stroke-width="2" stroke-dasharray="8 7"/>
+ <path d="M344 148V484M660 85V558" stroke="#99a8a8" stroke-width="1.4" stroke-dasharray="7 6"/>
+ <g fill="#fff" stroke="#075a70" stroke-width="4">
+  <circle cx="344" cy="190" r="9"/><circle cx="344" cy="232" r="9"/>
+  <circle cx="344" cy="408" r="9"/><circle cx="344" cy="449" r="9"/>
+ </g>
+ <g fill="#be7038"><path d="M660 93l11 11-11 11-11-11Z"/><path d="M660 526l11 11-11 11-11-11Z"/></g>
+ <rect x="287" y="416" width="37" height="24" rx="4" fill="#dfe6bf" stroke="#788758" stroke-width="2"/>
+ <g font-family="sans-serif" fill="#26454c" font-size="19">
+  <text x="51" y="55" font-size="24" font-weight="700">PRESSURE FUEL CONNECTIONS</text>
+  <text x="51" y="133" font-weight="600">RIGHT WING</text><text x="51" y="521" font-weight="600">LEFT WING</text>
+  <text x="369" y="198">12.5 m outboard</text><text x="369" y="241">11.9 m inboard</text>
+  <text x="369" y="415">11.9 m inboard</text><text x="369" y="457">12.5 m outboard</text>
+  <text x="690" y="103">Fuel vent</text><text x="690" y="542">Fuel vent</text>
+  <text x="212" y="433" fill="#62744e">P28</text>
+  <text x="307" y="601">33.8 m aft</text><text x="621" y="601">43.3 m aft</text>
+  <text x="51" y="601">← NOSE</text><text x="808" y="55" font-size="16">SCHEMATIC PLAN</text>
+ </g>
+ <path d="M258 427H285" stroke="#788758" stroke-width="2"/>
+</svg>

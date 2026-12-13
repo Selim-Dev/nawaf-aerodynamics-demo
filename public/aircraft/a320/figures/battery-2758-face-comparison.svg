@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 570">
+<rect width="900" height="570" fill="#f0f5f5"/>
+ <text x="51" y="57" fill="#203e49" font-family="sans-serif" font-weight="700" font-size="25">AD-2758 BATTERY · CONNECTOR FACE</text>
+ <path d="M144 229 210 132H555L622 229Z" fill="#8b9690" stroke="#4f6762" stroke-width="3"/>
+ <path d="M260 184Q277 109 321 109Q375 110 397 184 M367 184Q397 109 446 109Q485 110 505 184"
+       fill="none" stroke="#2b3a3e" stroke-width="12" stroke-linecap="round"/>
+ <path d="M157 229H610L589 475H181Z" fill="#abb4ae" stroke="#4f6762" stroke-width="3"/>
+ <rect x="279" y="266" width="209" height="110" rx="23" fill="#839e9d" stroke="#507674" stroke-width="3"/>
+ <rect x="304" y="292" width="159" height="62" rx="20" fill="#2e5a7d" stroke="#28404d" stroke-width="3"/>
+ <rect x="330" y="306" width="106" height="34" rx="15" fill="#243740"/>
+ <circle cx="354" cy="323" r="7" fill="#d8c991"/><circle cx="411" cy="323" r="7" fill="#d8c991"/>
+ <rect x="203" y="397" width="111" height="45" rx="3" fill="#53686d"/><rect x="463" y="401" width="104" height="38" rx="3" fill="#976451"/>
+ <path d="M488 320H643" stroke="#28596b" stroke-width="3"/>
+ <text x="653" y="327" fill="#203e49" font-family="sans-serif" font-size="22">DC connector</text>
+ <text x="51" y="529" fill="#43646a" font-family="sans-serif" font-size="17">SUPPLIER COMPONENT COMPARISON</text>
+</svg>

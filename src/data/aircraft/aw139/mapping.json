@@ -256,7 +256,9 @@
       "partId": "exterior-lights",
       "meshes": [
         "Lights",
-        "LightsGlass"
+        "LightsGlass",
+        "exterior-lights",
+        "aw139-tail-beacon"
       ],
       "anchor": [4.93, 0.91, 1.3]
     },

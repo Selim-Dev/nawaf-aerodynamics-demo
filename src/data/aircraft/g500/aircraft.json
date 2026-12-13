@@ -1,5 +1,6 @@
 {
   "id": "g500",
+  "modelRevision": "c1249323aa63",
   "category": "bizjet",
   "order": 8,
   "name": {
@@ -102,91 +103,42 @@
     ]
   },
   "camera": {
-    "position": [
-      -14.03,
-      12.25,
-      34.03
-    ],
-    "target": [
-      13.34,
-      2.49,
-      0
-    ],
-    "fov": 38
-  },
+              "position": [-14.03, 12.25, 34.03],
+              "target": [13.34, 2.49, 0],
+              "fov": 38,
+              "cockpit": {
+                "eye": [3.28, 2.87, 0.45],
+                "target": [2.42, 2.69, 0.225]
+              }
+            },
   "surfaces": {
-    "wing": {
-      "rootLE": [
-        9.38,
-        1.33,
-        0.95
-      ],
-      "rootChord": 5.7,
-      "tipLE": [
-        17.98,
-        1.936,
-        12.43
-      ],
-      "tipChord": 1.15,
-      "thickness": [
-        0.125,
-        0.09
-      ],
-      "normal": [
-        0,
-        1,
-        0
-      ],
-      "mirror": true
-    },
-    "hstab": {
-      "rootLE": [
-        25,
-        7.49,
-        0
-      ],
-      "rootChord": 2.6,
-      "tipLE": [
-        26.75,
-        7.41,
-        5
-      ],
-      "tipChord": 1.03,
-      "thickness": [
-        0.1,
-        0.085
-      ],
-      "normal": [
-        0,
-        1,
-        0
-      ],
-      "mirror": true
-    },
-    "fin": {
-      "rootLE": [
-        20.3,
-        3.2,
-        0
-      ],
-      "rootChord": 5.4,
-      "tipLE": [
-        24.95,
-        7.36,
-        0
-      ],
-      "tipChord": 2.6,
-      "thickness": [
-        0.11,
-        0.1
-      ],
-      "normal": [
-        0,
-        0,
-        1
-      ]
-    }
-  },
+                "wing": {
+                  "rootLE": [9.38, 1.33, 0.95],
+                  "rootChord": 5.7,
+                  "tipLE": [17.98, 1.936, 12.43],
+                  "tipChord": 1.15,
+                  "thickness": [0.125, 0.09],
+                  "normal": [0, 1, 0],
+                  "mirror": true
+                },
+                "hstab": {
+                  "rootLE": [22.6, 7.49, 0],
+                  "rootChord": 3.08,
+                  "tipLE": [26.48, 7.41, 5],
+                  "tipChord": 1.31,
+                  "thickness": [0.1, 0.085],
+                  "normal": [0, 1, 0],
+                  "mirror": true
+                },
+                "fin": {
+                  "rootLE": [20.2, 3.2, 0],
+                  "rootChord": 3.95,
+                  "tipLE": [22.4, 7.36, 0],
+                  "tipChord": 3.4,
+                  "thickness": [0.11, 0.1],
+                  "normal": [0, 0, 1]
+                }
+              },
   "fuselage": {
     "yc": 2.275,
     "r": 1.3,
@@ -1602,6 +1554,14 @@
       "note": {
         "en": "About 33 static dischargers on an A320neo and where they are.",
         "ar": "نحو 33 مفرّغاً للشحنات الساكنة في A320neo ومواضعها."
+      }
+    },
+    {
+      "title": "Wikimedia Commons · GVII-G500 N50PH, 30 April 2026",
+      "url": "https://commons.wikimedia.org/wiki/File:N50PH_Gulfstream_G500,_Scottsdale_04-30-26_(55245354631).jpg",
+      "note": {
+        "en": "Long-lens profile used to estimate the windscreen, entry door, windows, nose axle, nacelles and tail stations. Scale follows Gulfstream’s published length.",
+        "ar": "استُخدمت صورة جانبية بعدسة طويلة لتقدير مواضع الزجاج الأمامي وباب المدخل والنوافذ ومحور العجلة الأمامية وأغلفة المحركات والذيل. يعتمد المقياس على الطول الذي نشرته غلف ستريم."
       }
     }
   ]

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 500">
+<rect width="970" height="500" fill="#f0f5f5"/>
+ <text x="55" y="55" fill="#203e49" font-family="sans-serif" font-size="24" font-weight="700">TRANSFORMER RECTIFIER ACCESS</text>
+ <g stroke="#7d9b9e" stroke-width="2">
+  <rect x="52" y="99" width="865" height="176" rx="11" fill="#e4edec"/>
+  <rect x="52" y="295" width="865" height="150" rx="11" fill="#e4edec"/>
+  <rect x="92" y="170" width="234" height="65" rx="8" fill="white"/><rect x="361" y="170" width="234" height="65" rx="8" fill="white"/>
+  <rect x="631" y="170" width="244" height="65" rx="8" fill="white"/>
+  <rect x="91" y="354" width="235" height="65" rx="8" fill="white"/><rect x="631" y="354" width="244" height="65" rx="8" fill="white"/>
+ </g>
+ <g fill="#24434d" font-family="sans-serif" font-size="20">
+  <text x="88" y="142" font-weight="700">BATTERY COMPARTMENT · DOOR 822</text>
+  <text x="88" y="333" font-weight="700">OXYGEN COMPARTMENT · DOOR 812</text>
+  <text x="123" y="208">TR 2 · FIN 1PU2</text><text x="394" y="208">TR 1 · FIN 1PU1</text>
+  <text x="674" y="208">BAT 1 AND BAT 2</text>
+  <text x="120" y="392">ESS TR · FIN 1PE</text><text x="668" y="392">CREW OXYGEN</text>
+  <text x="53" y="475" font-size="16">EQUIPMENT GROUPS BY ACCESS DOOR</text>
+ </g>
+</svg>

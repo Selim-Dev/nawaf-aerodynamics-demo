@@ -136,7 +136,9 @@
           "shape": "box",
           "position": [1.36, 1.62, 0],
           "size": [0.18, 0.5, 1.55],
-          "rotation": [0, 0, -12]
+          "rotation": [0, 0, -12],
+          "model": "panel-housing",
+          "color": "#343c41"
         },
         {
           "partId": "int-crew-seats",
@@ -144,14 +146,17 @@
           "shape": "box",
           "position": [2.12, 1.35, 0.5],
           "size": [0.55, 0.8, 0.5],
-          "mirror": true
+          "mirror": true,
+          "model": "pilot-seat"
         },
         {
           "partId": "int-interseat-console",
           "circuit": "cockpit",
           "shape": "box",
           "position": [1.82, 1.18, 0],
-          "size": [0.75, 0.42, 0.3]
+          "size": [0.75, 0.42, 0.3],
+          "model": "pedestal",
+          "color": "#363c40"
         },
         {
           "partId": "int-overhead-panel",
@@ -159,7 +164,9 @@
           "shape": "box",
           "position": [2.12, 2.47, 0],
           "size": [0.5, 0.06, 0.62],
-          "rotation": [0, 0, 8]
+          "rotation": [0, 0, 8],
+          "model": "overhead-housing",
+          "color": "#353d42"
         },
         {
           "partId": "int-seats",
@@ -185,7 +192,8 @@
           "shape": "box",
           "position": [6.5, 1.75, 0.79],
           "size": [0.45, 0.5, 0.18],
-          "mirror": true
+          "mirror": true,
+          "model": "computer"
         },
         {
           "partId": "int-nlg-bay",
@@ -242,6 +250,50 @@
           "position": [6.45, 1.75, 0.76],
           "size": [0.8, 0.7, 0.2],
           "mirror": true
+        },
+        {
+          "partId": "int-instrument-panel",
+          "circuit": "cockpit",
+          "shape": "window",
+          "position": [1.46, 1.58, 0.53],
+          "size": [0.164, 0.221, 0.01],
+          "rotation": [0, 90, 0],
+          "rimWidth": 0.012,
+          "cornerRadius": 0.01,
+          "color": "#537389"
+        },
+        {
+          "partId": "int-instrument-panel",
+          "circuit": "cockpit",
+          "shape": "window",
+          "position": [1.46, 1.58, 0.34],
+          "size": [0.164, 0.221, 0.01],
+          "rotation": [0, 90, 0],
+          "rimWidth": 0.012,
+          "cornerRadius": 0.01,
+          "color": "#537389"
+        },
+        {
+          "partId": "int-instrument-panel",
+          "circuit": "cockpit",
+          "shape": "window",
+          "position": [1.46, 1.58, -0.34],
+          "size": [0.164, 0.221, 0.01],
+          "rotation": [0, 90, 0],
+          "rimWidth": 0.012,
+          "cornerRadius": 0.01,
+          "color": "#537389"
+        },
+        {
+          "partId": "int-instrument-panel",
+          "circuit": "cockpit",
+          "shape": "window",
+          "position": [1.46, 1.58, -0.53],
+          "size": [0.164, 0.221, 0.01],
+          "rotation": [0, 90, 0],
+          "rimWidth": 0.012,
+          "cornerRadius": 0.01,
+          "color": "#537389"
         }
       ],
       "routes": []
@@ -306,33 +358,38 @@
           "partId": "fc-mr-actuators",
           "shape": "cylinder",
           "position": [3.97, 3.12, 0.1],
-          "size": [0.1, 0.34, 0.1]
+          "size": [0.1, 0.34, 0.1],
+          "model": "servo-actuator"
         },
         {
           "partId": "fc-mr-actuators",
           "shape": "cylinder",
           "position": [4.31, 3.12, 0.21],
-          "size": [0.1, 0.34, 0.1]
+          "size": [0.1, 0.34, 0.1],
+          "model": "servo-actuator"
         },
         {
           "partId": "fc-mr-actuators",
           "shape": "cylinder",
           "position": [4.41, 3.12, -0.08],
-          "size": [0.1, 0.34, 0.1]
+          "size": [0.1, 0.34, 0.1],
+          "model": "servo-actuator"
         },
         {
           "partId": "fc-tr-actuator",
           "shape": "cylinder",
           "position": [12.97, 3.88, 0.12],
           "size": [0.09, 0.3, 0.09],
-          "rotation": [-76, 0, 0]
+          "rotation": [-76, 0, 0],
+          "model": "linear-actuator"
         },
         {
           "partId": "hyd-tail-sov",
           "circuit": "sys2",
           "shape": "ellipsoid",
           "position": [5.25, 2.72, -0.22],
-          "size": [0.12, 0.12, 0.12]
+          "size": [0.12, 0.12, 0.12],
+          "model": "motor-valve"
         },
         {
           "partId": "hyd-gear-actuators",
@@ -358,7 +415,8 @@
           "position": [5.53, 0.23, 1.41],
           "size": [0.28, 0.05, 0.28],
           "rotation": [90, 0, 0],
-          "mirror": true
+          "mirror": true,
+          "model": "wheel-brake"
         },
         {
           "partId": "hyd-mgb-pumps",
@@ -366,7 +424,8 @@
           "shape": "cylinder",
           "position": [4.9, 2.69, 0.3],
           "size": [0.13, 0.2, 0.13],
-          "rotation": [0, 0, 90]
+          "rotation": [0, 0, 90],
+          "model": "engine-driven-pump"
         },
         {
           "partId": "hyd-mgb-pumps",
@@ -374,7 +433,8 @@
           "shape": "cylinder",
           "position": [4.9, 2.69, -0.3],
           "size": [0.13, 0.2, 0.13],
-          "rotation": [0, 0, 90]
+          "rotation": [0, 0, 90],
+          "model": "engine-driven-pump"
         },
         {
           "partId": "hyd-mgb-pumps",
@@ -382,7 +442,8 @@
           "shape": "cylinder",
           "position": [3.72, 2.75, 0],
           "size": [0.13, 0.2, 0.13],
-          "rotation": [0, 0, 90]
+          "rotation": [0, 0, 90],
+          "model": "engine-driven-pump"
         },
         {
           "partId": "hyd-electric-pump",
@@ -390,7 +451,8 @@
           "shape": "cylinder",
           "position": [3.45, 2.68, 0.25],
           "size": [0.13, 0.2, 0.13],
-          "rotation": [0, 0, 90]
+          "rotation": [0, 0, 90],
+          "model": "electric-motor-pump"
         }
       ],
       "routes": [
@@ -626,7 +688,8 @@
           "shape": "cylinder",
           "position": [5.6, 0.95, 0.46],
           "size": [0.12, 0.13, 0.12],
-          "mirror": true
+          "mirror": true,
+          "model": "fuel-pump"
         },
         {
           "partId": "fuel-pressure-transducers",
@@ -641,28 +704,32 @@
           "shape": "box",
           "position": [5.85, 2.75, 0.5],
           "size": [0.18, 0.13, 0.13],
-          "mirror": true
+          "mirror": true,
+          "model": "fuel-pump"
         },
         {
           "partId": "fuel-shutoff-valves",
           "circuit": "feed",
           "shape": "ellipsoid",
           "position": [6.0, 1.38, 0.72],
-          "size": [0.13, 0.13, 0.13]
+          "size": [0.13, 0.13, 0.13],
+          "model": "motor-valve"
         },
         {
           "partId": "fuel-shutoff-valves",
           "circuit": "feed",
           "shape": "ellipsoid",
           "position": [6.4, 1.38, 0.72],
-          "size": [0.13, 0.13, 0.13]
+          "size": [0.13, 0.13, 0.13],
+          "model": "motor-valve"
         },
         {
           "partId": "fuel-crossfeed-valve",
           "circuit": "transfer",
           "shape": "ellipsoid",
           "position": [6.2, 1.38, 0.72],
-          "size": [0.14, 0.14, 0.14]
+          "size": [0.14, 0.14, 0.14],
+          "model": "motor-valve"
         },
         {
           "partId": "fuel-pressure-transducers",
@@ -780,7 +847,8 @@
           "position": [6.1, 2.72, 0.62],
           "size": [0.16, 0.24, 0.16],
           "rotation": [0, 0, 90],
-          "mirror": true
+          "mirror": true,
+          "model": "starter-generator"
         },
         {
           "partId": "elec-dc-power",
@@ -804,14 +872,16 @@
           "shape": "box",
           "position": [6.5, 1.75, 0.79],
           "size": [0.45, 0.5, 0.18],
-          "mirror": true
+          "mirror": true,
+          "model": "computer"
         },
         {
           "partId": "elec-fips-atru",
           "circuit": "ac",
           "shape": "box",
           "position": [7.62, 2.0, 0],
-          "size": [0.25, 0.25, 0.3]
+          "size": [0.25, 0.25, 0.3],
+          "model": "transformer-rectifier"
         },
         {
           "partId": "elec-batteries",
@@ -834,7 +904,8 @@
           "position": [4.0, 2.72, 0.5],
           "size": [0.16, 0.22, 0.16],
           "rotation": [0, 0, 90],
-          "mirror": true
+          "mirror": true,
+          "model": "generator"
         },
         {
           "partId": "elec-cvfdr",
@@ -961,14 +1032,16 @@
           "shape": "ellipsoid",
           "position": [6.45, 2.72, 0.3],
           "size": [0.12, 0.12, 0.12],
-          "mirror": true
+          "mirror": true,
+          "model": "motor-valve"
         },
         {
           "partId": "air-heater-unit",
           "circuit": "bleed",
           "shape": "box",
           "position": [5.4, 2.42, 0],
-          "size": [0.3, 0.2, 0.36]
+          "size": [0.3, 0.2, 0.36],
+          "model": "computer"
         },
         {
           "partId": "air-cockpit-vent",
@@ -1142,14 +1215,16 @@
           "shape": "box",
           "position": [1.47, 1.06, 0.5],
           "size": [0.12, 0.18, 0.3],
-          "mirror": true
+          "mirror": true,
+          "model": "rudder-pedals"
         },
         {
           "partId": "fc-mixing-unit",
           "circuit": "mech",
           "shape": "box",
           "position": [2.78, 2.45, -0.42],
-          "size": [0.32, 0.16, 0.36]
+          "size": [0.32, 0.16, 0.36],
+          "model": "mixer-unit"
         },
         {
           "partId": "fc-tr-bellcrank",
@@ -1163,21 +1238,24 @@
           "circuit": "servo",
           "shape": "cylinder",
           "position": [3.97, 3.12, 0.1],
-          "size": [0.1, 0.34, 0.1]
+          "size": [0.1, 0.34, 0.1],
+          "model": "servo-actuator"
         },
         {
           "partId": "fc-mr-actuators",
           "circuit": "servo",
           "shape": "cylinder",
           "position": [4.31, 3.12, 0.21],
-          "size": [0.1, 0.34, 0.1]
+          "size": [0.1, 0.34, 0.1],
+          "model": "servo-actuator"
         },
         {
           "partId": "fc-mr-actuators",
           "circuit": "servo",
           "shape": "cylinder",
           "position": [4.41, 3.12, -0.08],
-          "size": [0.1, 0.34, 0.1]
+          "size": [0.1, 0.34, 0.1],
+          "model": "servo-actuator"
         },
         {
           "partId": "swashplate",
@@ -1192,7 +1270,8 @@
           "shape": "cylinder",
           "position": [12.97, 3.88, 0.12],
           "size": [0.09, 0.3, 0.09],
-          "rotation": [-76, 0, 0]
+          "rotation": [-76, 0, 0],
+          "model": "linear-actuator"
         },
         {
           "partId": "elec-mau",
@@ -1200,56 +1279,64 @@
           "shape": "box",
           "position": [6.5, 1.75, 0.79],
           "size": [0.45, 0.5, 0.18],
-          "mirror": true
+          "mirror": true,
+          "model": "computer"
         },
         {
           "partId": "fc-trim-actuators",
           "circuit": "afcs",
           "shape": "box",
           "position": [1.45, 0.9, 0.5],
-          "size": [0.18, 0.1, 0.12]
+          "size": [0.18, 0.1, 0.12],
+          "model": "ball-screw-actuator"
         },
         {
           "partId": "fc-trim-actuators",
           "circuit": "afcs",
           "shape": "box",
           "position": [1.65, 0.9, 0.5],
-          "size": [0.18, 0.1, 0.12]
+          "size": [0.18, 0.1, 0.12],
+          "model": "ball-screw-actuator"
         },
         {
           "partId": "fc-trim-actuators",
           "circuit": "afcs",
           "shape": "box",
           "position": [1.85, 0.9, 0.5],
-          "size": [0.18, 0.1, 0.12]
+          "size": [0.18, 0.1, 0.12],
+          "model": "ball-screw-actuator"
         },
         {
           "partId": "fc-afcs-actuators",
           "circuit": "afcs",
           "shape": "box",
           "position": [2.45, 2.4, -0.6],
-          "size": [0.07, 0.07, 0.5]
+          "size": [0.07, 0.07, 0.5],
+          "model": "linear-actuator"
         },
         {
           "partId": "fc-afcs-actuators",
           "circuit": "afcs",
           "shape": "box",
           "position": [2.56, 2.4, -0.6],
-          "size": [0.07, 0.07, 0.5]
+          "size": [0.07, 0.07, 0.5],
+          "model": "linear-actuator"
         },
         {
           "partId": "fc-afcs-actuators",
           "circuit": "afcs",
           "shape": "box",
           "position": [2.45, 2.32, -0.6],
-          "size": [0.07, 0.07, 0.5]
+          "size": [0.07, 0.07, 0.5],
+          "model": "linear-actuator"
         },
         {
           "partId": "fc-afcs-actuators",
           "circuit": "afcs",
           "shape": "box",
           "position": [2.56, 2.32, -0.6],
-          "size": [0.07, 0.07, 0.5]
+          "size": [0.07, 0.07, 0.5],
+          "model": "linear-actuator"
         },
         {
           "partId": "fc-afcs-actuators",
@@ -1492,7 +1579,8 @@
           "circuit": "mgb",
           "shape": "box",
           "position": [4.25, 2.86, 0],
-          "size": [0.95, 0.5, 0.85]
+          "size": [0.95, 0.5, 0.85],
+          "model": "gearbox"
         },
         {
           "partId": "drive-mast",
@@ -1515,7 +1603,8 @@
           "circuit": "mgb",
           "shape": "box",
           "position": [4.85, 2.66, 0],
-          "size": [0.22, 0.14, 0.3]
+          "size": [0.22, 0.14, 0.3],
+          "model": "gearbox"
         },
         {
           "partId": "drive-rotor-brake",
@@ -1537,21 +1626,24 @@
           "circuit": "lube",
           "shape": "box",
           "position": [4.95, 3.15, 0],
-          "size": [0.3, 0.22, 0.45]
+          "size": [0.3, 0.22, 0.45],
+          "model": "fan"
         },
         {
           "partId": "drive-igb",
           "circuit": "tail",
           "shape": "box",
           "position": [11.38, 2.74, 0],
-          "size": [0.22, 0.18, 0.16]
+          "size": [0.22, 0.18, 0.16],
+          "model": "gearbox"
         },
         {
           "partId": "drive-tgb",
           "circuit": "tail",
           "shape": "box",
           "position": [12.95, 3.92, -0.1],
-          "size": [0.3, 0.24, 0.26]
+          "size": [0.3, 0.24, 0.26],
+          "model": "gearbox"
         },
         {
           "partId": "drive-hums",
@@ -1720,28 +1812,32 @@
           "position": [7.5, 2.55, 0.3],
           "size": [0.16, 0.3, 0.16],
           "rotation": [0, 0, 90],
-          "mirror": true
+          "mirror": true,
+          "model": "fire-bottle"
         },
         {
           "partId": "fire-baggage-smoke-detector",
           "circuit": "detection",
           "shape": "box",
           "position": [6.68, 2.28, 0],
-          "size": [0.1, 0.05, 0.1]
+          "size": [0.1, 0.05, 0.1],
+          "model": "smoke-detector"
         },
         {
           "partId": "fire-portable-extinguishers",
           "circuit": "extinguishing",
           "shape": "cylinder",
           "position": [2.45, 1.15, 0.85],
-          "size": [0.09, 0.35, 0.09]
+          "size": [0.09, 0.35, 0.09],
+          "model": "portable-extinguisher"
         },
         {
           "partId": "fire-portable-extinguishers",
           "circuit": "extinguishing",
           "shape": "cylinder",
           "position": [5.15, 1.2, -0.85],
-          "size": [0.09, 0.35, 0.09]
+          "size": [0.09, 0.35, 0.09],
+          "model": "portable-extinguisher"
         }
       ],
       "routes": [

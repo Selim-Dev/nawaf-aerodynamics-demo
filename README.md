@@ -133,18 +133,18 @@ The music and the interface sounds are synthesised with the Web Audio API (`src/
 <iframe src="https://example.com/aircraft/index.html?lang=ar#/b787" style="width:100%;height:720px;border:0" allow="fullscreen"></iframe>
 ```
 
-- **Deep links:** a course page can open one aircraft (`#/b787`), a system (`?level=systems&system=fuel#/b777`) or the fleet to scale (`?stage=compare`). `dist/embed-test.html` shows them all.
+- **Deep links:** a course page can open one aircraft (`#/b787`), a system (`?level=systems&system=fuel#/b777`) or the fleet to scale (`?stage=compare`).
 - **Phones:** inside an iframe, the opening screen (or, with `?intro=0`, a "Tap to explore in 3D" button) lets vertical swipes through, so the page can still be scrolled past the viewer. On phones the fleet page shows the light preview models; the full model loads when an aircraft is opened.
 - **Offline use:** nothing loads from third-party servers. The fonts are bundled, the sky, floor and reflections are generated, and so is the sound.
 - **Full screen** needs `allow="fullscreen"` on the iframe; without it the full-screen button is hidden.
-- **Download size:** the app itself is a few hundred kilobytes; each aircraft adds its model (0.7 to 3.7 MB) when it is first shown, and the fleet page's previews are about 0.5 MB each.
+- The fleet loads lightweight previews. Opening an aircraft requests its model and lesson data. The figure reader loads full-resolution illustrations on demand.
 
 ## Deploying to Vercel
 
 The project is set up for Vercel:
 
 - `vercel.json` sets the build (`npm run build`, which checks the data first) and the output folder (`dist/`). It lets browsers keep the fingerprinted files in `assets/` for a year, and the models and posters in `aircraft/` for a day (then revalidated in the background).
-- `.vercelignore` leaves `assets-src/` (the original model downloads) and other unneeded folders out of the upload, which is about 20 MB (mostly the eight models).
+- Allow roughly 1 GB for the static site, including the illustrated lessons and linked PDF pages. Publish the entire build output, including the `aircraft/` folders. The original model downloads and local working files are excluded.
 - `package.json` asks for Node 24. The data check runs a TypeScript file directly, which needs Node 22.18 or newer.
 
 From the project folder:
@@ -165,9 +165,12 @@ The first run creates a Vercel project named after the folder. Run `npx vercel -
 src/data/aircraft/<id>/         one folder per aircraft (a320, b787, b777, a330, b737, aw139, g650, g500)
   aircraft.json   names, figures, model file and its frame, camera, wing/tail geometry, data sheet, sources, credits
   parts.json      the learner-facing content: one record per part, English + Arabic
+  figures.json    optional illustration catalogue, callouts and source references
   mapping.json    which piece of the 3D model is which part
   systems.json    categories, plus the internal systems (components and pipe routes)
 public/aircraft/<id>/           model.glb, preview.glb (fleet page) and poster.webp (fleet rail)
+  figures/                      lesson artwork, previews and inspection textures
+  source-pages/                 individual PDF pages linked by the figure reader
 src/data/schema.ts              the rules every data file must follow
 src/router.ts, src/Root.tsx     the hash routes: the fleet page or an aircraft's explorer
 src/landing/                    the fleet page: welcome screen, stand, rail, fleet to scale

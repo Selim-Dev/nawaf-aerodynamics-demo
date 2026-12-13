@@ -656,11 +656,11 @@
       },
       "details": {
         "en": [
-          "The captain's pitot probe is on the left of the nose and the first officer's on the right, with an alternate pitot probe on the left, static ports on both sides, an angle-of-attack (AoA) vane on each side and a total air temperature (TAT) probe. Two air data inertial reference units (ADIRUs) turn them into airspeed, altitude and angle of attack. Two more pitot probes, on the sides of the fin, feed the elevator feel system, which makes the control column heavier as speed rises.",
+          "The captain's pitot probe is on the left of the nose and the first officer's on the right, with an alternate pitot probe on the right, static ports on both sides, an angle-of-attack (AoA) vane on each side and a total air temperature (TAT) probe. Two air data inertial reference units (ADIRUs) turn them into airspeed, altitude and angle of attack. Two more pitot probes, on the sides of the fin, feed the elevator feel system, which makes the control column heavier as speed rises.",
           "The probes are electrically heated. On the 737 MAX the AoA vanes also feed the Maneuvering Characteristics Augmentation System (MCAS); since the aircraft's return to service in 2020, MCAS compares both vanes and is inhibited if they disagree by more than 5.5°, and it can act only once per high-AoA event."
         ],
         "ar": [
-          "يقع أنبوب بيتو الخاص بالقائد على يسار المقدمة وأنبوب مساعد الطيار على يمينها، مع أنبوب بيتو بديل على اليسار، وفتحات للضغط الساكن على الجانبين، وريشة لزاوية الهجوم (AoA) على كل جانب، ومجسّ لدرجة حرارة الهواء الكلية (TAT). وتحوّلها وحدتا المرجع الجوي بالقصور الذاتي (ADIRU) إلى سرعة جوية وارتفاع وزاوية هجوم. ويغذّي أنبوبا بيتو آخران على جانبي الزعنفة نظامَ إحساس الرافعة (Elevator Feel) الذي يجعل عمود التحكم أثقل كلما زادت السرعة.",
+          "يقع أنبوب بيتو الخاص بالقائد على يسار المقدمة وأنبوب مساعد الطيار على يمينها، مع أنبوب بيتو بديل على اليمين، وفتحات للضغط الساكن على الجانبين، وريشة لزاوية الهجوم (AoA) على كل جانب، ومجسّ لدرجة حرارة الهواء الكلية (TAT). وتحوّلها وحدتا المرجع الجوي بالقصور الذاتي (ADIRU) إلى سرعة جوية وارتفاع وزاوية هجوم. ويغذّي أنبوبا بيتو آخران على جانبي الزعنفة نظامَ إحساس الرافعة (Elevator Feel) الذي يجعل عمود التحكم أثقل كلما زادت السرعة.",
           "وتُسخَّن المجسّات كهربائياً. وفي 737 MAX تغذّي ريشتا زاوية الهجوم أيضاً نظام تعزيز خصائص المناورة (MCAS)، ومنذ عودة الطائرة إلى الخدمة عام 2020 يقارن النظام بين الريشتين ويتوقف إذا اختلفتا بأكثر من 5.5 درجات، ولا يعمل إلا مرة واحدة في كل حالة زاوية هجوم مرتفعة."
         ]
       },
@@ -2450,7 +2450,16 @@
       "location": {
         "en": "Flight deck",
         "ar": "قمرة القيادة"
-      }
+      },
+      "references": [
+        {
+          "title": {
+            "en": "Boeing · 737 MAX flight deck",
+            "ar": "بوينغ · قمرة قيادة 737 MAX"
+          },
+          "url": "https://www.boeing.com/commercial/737max/by-design"
+        }
+      ]
     },
     {
       "id": "int-cockpit-seats",

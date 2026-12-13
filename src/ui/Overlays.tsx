@@ -1,25 +1,31 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useProgress } from '@react-three/drei'
 import type { AircraftData } from '../data/aircraft'
 import { useL, useT } from '../i18n/useT'
 import { presentation } from '../presentation'
+import { useModelWait } from '../scene/modelLoad'
 import { deviceIsTouch, useStore } from '../store'
 import { Icon } from './icons'
+import { LoadingBar } from './LoadingBar'
 import { useUi } from './uiStore'
 
-/** Loading indicator for the model download (the opening screen has its own). */
-export function LoadingOverlay() {
-  const t = useT()
-  const { active, progress } = useProgress()
+/**
+ * Loading indicator (the opening screen has its own): for the model until its first frame is drawn,
+ * then for any other file, such as a layer's pictures.
+ */
+export function LoadingOverlay({ model }: { model: string | null }) {
+  const files = useProgress()
+  const wait = useModelWait(model)
+  const active = wait.waiting || files.active
+  const [slow, setSlow] = useState(false)
+  useEffect(() => {
+    setSlow(false)
+    if (!active) return
+    const id = window.setTimeout(() => setSlow(true), 8000)
+    return () => window.clearTimeout(id)
+  }, [active])
   if (!active) return null
-  return (
-    <div className="loading" role="status">
-      <div className="loading-bar">
-        <span style={{ width: `${Math.round(progress)}%` }} />
-      </div>
-      <p>{t('loading')}</p>
-    </div>
-  )
+  return <LoadingBar progress={wait.waiting ? wait.progress : Math.round(files.progress)} slow={slow} />
 }
 
 const embedded = (() => {
@@ -54,9 +60,27 @@ export function StageNotes({ data }: { data: AircraftData }) {
   const level = useStore((s) => s.level)
   const [open, setOpen] = useState(false)
   const credits = data.aircraft.credits
+  const box = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    if (!open) return
+    const close = (e: Event) => {
+      if (e instanceof KeyboardEvent) {
+        if (e.key !== 'Escape') return
+        e.preventDefault()
+        box.current?.querySelector('button')?.focus()
+      } else if (box.current?.contains(e.target as Node)) return
+      setOpen(false)
+    }
+    window.addEventListener('pointerdown', close, true)
+    window.addEventListener('keydown', close, true)
+    return () => {
+      window.removeEventListener('pointerdown', close, true)
+      window.removeEventListener('keydown', close, true)
+    }
+  }, [open])
   return (
     <div className="stage-notes">
-      <div className="credits">
+      <div className="credits" ref={box}>
         <button className="note-btn" onClick={() => setOpen((v) => !v)} aria-expanded={open}>
           {t('credits')}
         </button>
@@ -89,6 +113,7 @@ export function StageNotes({ data }: { data: AircraftData }) {
 export function ControlsHint() {
   const t = useT()
   const exploring = useUi((s) => s.phase === 'explore')
+  const inspecting = useStore((s) => !!s.selected)
   const [state, setState] = useState<'waiting' | 'shown' | 'done'>('waiting')
 
   useEffect(() => {
@@ -102,7 +127,7 @@ export function ControlsHint() {
     if (state !== 'shown') return
     const done = () => setState('done')
     const used = (e: Event) => (e.target as Element | null)?.tagName === 'CANVAS' && done()
-    const id = window.setTimeout(done, 9000)
+    const id = window.setTimeout(done, 6000)
     window.addEventListener('pointerdown', used)
     window.addEventListener('wheel', used, { passive: true })
     return () => {
@@ -112,7 +137,7 @@ export function ControlsHint() {
     }
   }, [state])
 
-  if (state === 'done') return null
+  if (state === 'done' || inspecting) return null
   return (
     <div className="controls-hint" data-shown={state === 'shown'} aria-hidden={state !== 'shown'}>
       <span>

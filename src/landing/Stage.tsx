@@ -12,21 +12,22 @@ import { Suspense, useEffect, useLayoutEffect, useMemo, useRef, useState } from 
 import * as THREE from 'three'
 import { Canvas, useFrame, useThree, type ThreeEvent } from '@react-three/fiber'
 import { CameraControls, CameraControlsImpl } from '@react-three/drei'
-import { preloadModel, useModel } from '../scene/gltf'
+import { useModel } from '../scene/gltf'
 import { playSound } from '../audio/sound'
 import { findAircraft, fleet } from '../data/aircraft'
 import type { Aircraft } from '../data/schema'
+import { prefersReducedMotion, useReducedMotion } from '../motion'
 import { Backdrop, nominalBox } from '../scene/Backdrop'
 import { fitDistance } from '../scene/CameraRig'
 import { frameMatrix } from '../scene/classifyParts'
+import { sceneToneMapping } from '../scene/environment'
 import { GroundShadow } from '../scene/GroundShadow'
-import { isLoaderDefault, sharpenTextures, unpaintedMaterial } from '../scene/materials'
+import { isLoaderDefault, refineMaterials, retainModelResources, sharpenTextures, unpaintedMaterial } from '../scene/materials'
 import { useStore } from '../store'
 import { useLanding } from './landingStore'
 import { createScan, scanMaterial, scanRingMaterial, SHOWN, type Scan } from './scan'
 
 const BASE = import.meta.env.BASE_URL
-const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
 /** Full models are worth their download on desktops; phones keep the light preview until Explore. */
 const loadFull = window.matchMedia?.('(min-width: 900px)').matches ?? true
 const FOV_SHOWROOM = 32
@@ -50,24 +51,25 @@ function buildModel(scene: THREE.Object3D, aircraft: Aircraft, scan: Scan) {
     group.matrixAutoUpdate = false
     return { a, group, re: a.match ? new RegExp(a.match) : null, angle: 0 }
   })
-  const materials = new Set<THREE.Material>()
+  const meshes: THREE.Mesh[] = []
   clone.traverse((o) => {
     const src = o as THREE.Mesh
     if (!src.isMesh) return
     const base = Array.isArray(src.material) ? src.material[0] : src.material
     const material = scanMaterial(isLoaderDefault(base) ? unpaintedMaterial : base, scan)
-    materials.add(material)
     const mesh = new THREE.Mesh(src.geometry, material)
+    meshes.push(mesh)
     mesh.matrixAutoUpdate = false
     mesh.matrix.copy(src.matrixWorld)
     mesh.raycast = noRaycast
+    mesh.castShadow = mesh.receiveShadow = true
     const names: string[] = []
     for (let p: THREE.Object3D | null = o; p; p = p.parent) names.push(p.name)
     const spin = spins.find((s) => s.re && names.some((n) => s.re!.test(n)))
     ;(spin ? spin.group : root).add(mesh)
   })
   for (const s of spins) root.add(s.group)
-  return { root, spins, materials }
+  return { root, spins, meshes }
 }
 
 /**
@@ -125,13 +127,17 @@ function ModelView({ aircraft, url, scan, speed, visible = true, onShown }: { ai
   const maxAnisotropy = gl.capabilities.getMaxAnisotropy()
   const built = useMemo(() => {
     sharpenTextures(gltf.scene, Math.min(8, maxAnisotropy))
+    refineMaterials(gltf.scene)
     return buildModel(gltf.scene, aircraft, scan)
   }, [gltf, aircraft, scan, maxAnisotropy])
   const [compiled, setCompiled] = useState(false)
   // The shader compile below keeps polling its programs until they are ready: free the materials only
   // after it settles, or it would query deleted programs (WebGL warnings when leaving the fleet page).
   const pending = useRef<Promise<unknown>>(Promise.resolve())
-  useEffect(() => () => void pending.current.finally(() => built.materials.forEach((m) => m.dispose())), [built])
+  useLayoutEffect(() => {
+    const release = retainModelResources(built.meshes)
+    return () => { void pending.current.finally(release) }
+  }, [built])
   useLayoutEffect(() => {
     let alive = true
     setCompiled(false)
@@ -158,7 +164,7 @@ function ModelView({ aircraft, url, scan, speed, visible = true, onShown }: { ai
   built.root.visible = compiled && visible
   const tmp = useMemo(() => ({ t: new THREE.Matrix4(), axis: new THREE.Vector3() }), [])
   useFrame((_, dt) => {
-    if (!speed) return
+    if (!speed || !compiled || !visible || prefersReducedMotion()) return
     for (const s of built.spins) {
       s.angle += dt * speed * (s.a.rpm / 60) * Math.PI * 2
       const [px, py, pz] = s.a.pivot
@@ -178,6 +184,17 @@ function ModelView({ aircraft, url, scan, speed, visible = true, onShown }: { ai
 function Progressive({ aircraft, scan, speed, onReady }: { aircraft: Aircraft; scan: Scan; speed: number; onReady: () => void }) {
   const preview = aircraft.preview ?? aircraft.model
   const [fullReady, setFullReady] = useState(false)
+  const [upgrade, setUpgrade] = useState(false)
+  const onStand = useLanding(s => s.selected === aircraft.id && !s.leaving && s.mode === 'showroom')
+  useEffect(() => {
+    if (!loadFull || !onStand || preview === aircraft.model || upgrade) return
+    const connection = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection
+    if (connection?.saveData || ['slow-2g', '2g', '3g'].includes(connection?.effectiveType ?? '')) return
+    // Let the preview complete its entrance. Browsing past a tile should
+    // never start decoding its full teaching model during the next entrance.
+    const timer = window.setTimeout(() => setUpgrade(true), 1400)
+    return () => window.clearTimeout(timer)
+  }, [aircraft.model, onStand, preview, upgrade])
   const onFull = useMemo(
     () => () => {
       setFullReady(true)
@@ -185,7 +202,7 @@ function Progressive({ aircraft, scan, speed, onReady }: { aircraft: Aircraft; s
     },
     [onReady],
   )
-  if (!loadFull || preview === aircraft.model) return <ModelView aircraft={aircraft} url={preview} scan={scan} speed={speed} onShown={onReady} />
+  if (!upgrade) return <ModelView aircraft={aircraft} url={preview} scan={scan} speed={speed} onShown={onReady} />
   return (
     <>
       {!fullReady && <ModelView aircraft={aircraft} url={preview} scan={scan} speed={speed} onShown={onReady} />}
@@ -241,7 +258,7 @@ function StandAircraft({ aircraft, leaving, delay, onShown, onGone }: { aircraft
     if (s.phase === 'shown') return
     s.t += Math.min(dt, 0.05)
     if (s.phase === 'in') {
-      const k = reducedMotion ? 1 : THREE.MathUtils.clamp((s.t - delay) / 1.3, 0, 1)
+      const k = prefersReducedMotion() ? 1 : THREE.MathUtils.clamp((s.t - delay) / 1.3, 0, 1)
       scan.uScanY.value = k <= 0 ? -1 : ease(k) * top
       scan.uScanGlow.value = k <= 0 || k >= 1 ? 0 : Math.min(1, k * 6) * (1 - THREE.MathUtils.smoothstep(k, 0.78, 1))
       if (k >= 1) {
@@ -250,7 +267,7 @@ function StandAircraft({ aircraft, leaving, delay, onShown, onGone }: { aircraft
         onShown()
       }
     } else {
-      const k = reducedMotion ? 1 : Math.min(1, s.t / 0.55)
+      const k = prefersReducedMotion() ? 1 : Math.min(1, s.t / 0.55)
       scan.uScanY.value = (1 - k * k) * top
       scan.uScanGlow.value = 1 - k * 0.4
       if (k >= 1) onGone()
@@ -274,7 +291,7 @@ function StandAircraft({ aircraft, leaving, delay, onShown, onGone }: { aircraft
   )
 }
 
-function Showroom() {
+function Showroom({ onSettled }: { onSettled: (shown: boolean) => void }) {
   const selected = useLanding((s) => s.selected)
   const counter = useRef(0)
   const [items, setItems] = useState(() => [{ id: selected, key: 0, leaving: false }])
@@ -287,6 +304,8 @@ function Showroom() {
     })
   }, [selected])
   const current = items.find((it) => !it.leaving)
+  const standing = !!settled && !!current && settled === current.id && items.length === 1
+  useLayoutEffect(() => onSettled(standing), [standing, onSettled])
   return (
     <>
       {items.map((it) => (
@@ -303,7 +322,7 @@ function Showroom() {
         />
       ))}
       {/* The soft shadow is drawn once the aircraft is fully in (it is a picture of what is on the stand). */}
-      {settled && current && settled === current.id && items.length === 1 && <GroundShadow key={settled} bounds={nominalBox(findAircraft(settled)!)} />}
+      {standing && <GroundShadow key={settled} bounds={nominalBox(findAircraft(settled!)!)} />}
     </>
   )
 }
@@ -414,11 +433,12 @@ function LineupAircraft({ aircraft, center, yaw, onIn }: { aircraft: Aircraft; c
   )
 }
 
-function Lineup() {
+function Lineup({ onSettled }: { onSettled: (shown: boolean) => void }) {
   const rtl = useStore((s) => s.lang === 'ar')
   const rows = useThree((s) => lineupRows(s.size.width / Math.max(1, s.size.height)))
   const { items } = useMemo(() => lineupLayout(rtl, rows), [rtl, rows])
   const shown = useRef(0)
+  useLayoutEffect(() => () => onSettled(false), [onSettled])
   return (
     <group>
       {items.map((it) => (
@@ -428,7 +448,9 @@ function Lineup() {
           center={it.center}
           yaw={it.yaw}
           onIn={() => {
-            if (++shown.current >= items.length) document.documentElement.dataset.ready = '1'
+            if (++shown.current < items.length) return
+            onSettled(true)
+            document.documentElement.dataset.ready = '1'
           }}
         />
       ))}
@@ -519,6 +541,8 @@ function frameIn(points: THREE.Vector3[], center: THREE.Vector3, dir: THREE.Vect
 }
 
 function StageCamera() {
+  const reducedMotion = useReducedMotion()
+  const invalidate = useThree((s) => s.invalidate)
   const ref = useRef<CameraControlsImpl>(null)
   const selected = useLanding((s) => s.selected)
   const mode = useLanding((s) => s.mode)
@@ -570,8 +594,9 @@ function StageCamera() {
         c.smoothTime = 1.1
         c.minDistance = f.d * 0.55
         c.maxDistance = f.d * 1.25
-        void c.setLookAt(center.x + dir.x * f.d, center.y + dir.y * f.d, center.z + dir.z * f.d, center.x, center.y, center.z, true)
-        void c.setFocalOffset(f.offsetX, f.offsetY, 0, true)
+        void c.setLookAt(center.x + dir.x * f.d, center.y + dir.y * f.d, center.z + dir.z * f.d, center.x, center.y, center.z, !reducedMotion)
+        void c.setFocalOffset(f.offsetX, f.offsetY, 0, !reducedMotion)
+        invalidate()
         if (import.meta.env.DEV) Object.assign(window, { __stage: { c, region, f, box, center } })
       }
       // The heading mounts in the same update as this effect: measure on the next frame.
@@ -619,18 +644,19 @@ function StageCamera() {
     c.smoothTime = welcomed ? 1.25 : 0.01
     c.minDistance = f.d * 0.5
     c.maxDistance = f.d * 1.45
-    void c.setLookAt(center.x + dir.x * f.d, center.y + dir.y * f.d, center.z + dir.z * f.d, center.x, center.y, center.z, true)
-    void c.setFocalOffset(f.offsetX, f.offsetY, 0, true)
+    void c.setLookAt(center.x + dir.x * f.d, center.y + dir.y * f.d, center.z + dir.z * f.d, center.x, center.y, center.z, !reducedMotion)
+    void c.setFocalOffset(f.offsetX, f.offsetY, 0, !reducedMotion)
     sway.current = { ...sway.current, t: 0, base: Math.atan2(dir.x, dir.z), amp: 0 }
-  }, [selected, mode, welcomed, rtl, size, aspect, wide, phone, outlineTick, layoutTick])
+    invalidate()
+  }, [selected, mode, welcomed, rtl, size, aspect, wide, phone, outlineTick, layoutTick, reducedMotion, invalidate])
 
   // Explore: a short dolly towards the aircraft while the page fades.
   useEffect(() => {
     const c = ref.current
-    if (!c || !leaving) return
+    if (!c || !leaving || reducedMotion) return
     c.smoothTime = 0.55
     void c.dolly(c.distance * 0.32, true)
-  }, [leaving])
+  }, [leaving, reducedMotion])
 
   // A slow sway around the aircraft when nobody is turning it; the field of view eases between modes.
   useFrame((_, dt) => {
@@ -642,8 +668,9 @@ function StageCamera() {
     const near = THREE.MathUtils.clamp(c.distance * 0.04, 0.5, 40)
     const nearOff = Math.abs(camera.near - near) > camera.near * 0.15
     if (nearOff) camera.near = near
-    if (Math.abs(camera.fov - s.fov) > 0.01) camera.fov += (s.fov - camera.fov) * Math.min(1, dt * 3)
-    if (nearOff || Math.abs(camera.fov - s.fov) > 0.01) camera.updateProjectionMatrix()
+    const changingFov = Math.abs(camera.fov - s.fov) > 0.01
+    if (changingFov) camera.fov = reducedMotion ? s.fov : camera.fov + (s.fov - camera.fov) * Math.min(1, dt * 3)
+    if (nearOff || changingFov) camera.updateProjectionMatrix()
     const { touchedAt, mode: m } = useLanding.getState()
     if (reducedMotion || m !== 'showroom' || performance.now() - touchedAt < 4000) {
       s.amp = 0
@@ -672,41 +699,36 @@ function StageCamera() {
 }
 
 export function LandingStage() {
+  const reducedMotion = useReducedMotion()
   const selected = useLanding((s) => s.selected)
   const mode = useLanding((s) => s.mode)
   const welcomed = useLanding((s) => s.welcomed)
   const rtl = useStore((s) => s.lang === 'ar')
   const aircraft = findAircraft(selected)!
+  // The aircraft shades itself once it stands complete: the shadow is drawn from what is on the stand.
+  const [settled, setSettled] = useState(false)
   const bounds = useMemo(() => (mode === 'showroom' ? nominalBox(aircraft) : lineupLayout(rtl, lineupRows(window.innerWidth / Math.max(1, window.innerHeight))).box), [mode, aircraft, rtl])
   return (
     <Canvas
       className="lp-canvas"
+      frameloop={reducedMotion ? 'demand' : 'always'}
       dpr={[1, 1.75]}
       camera={{ fov: FOV_SHOWROOM, near: 0.5, far: 3000, position: [-140, 60, 140] }}
-      gl={{ antialias: true, alpha: false, preserveDrawingBuffer: false }}
+      shadows={{ type: THREE.PCFShadowMap }}
+      gl={{ antialias: true, alpha: false, preserveDrawingBuffer: false, toneMapping: sceneToneMapping }}
       onCreated={({ gl }) => {
         gl.localClippingEnabled = true
       }}
     >
-      <Backdrop aircraft={aircraft} bounds={bounds} mood="studio" lettering={welcomed && mode === 'showroom'} ring={mode === 'showroom'} />
+      <Backdrop aircraft={aircraft} bounds={bounds} mood="studio" lettering={welcomed && mode === 'showroom'} ring={mode === 'showroom'} shadows={settled ? 1 : 0} />
       {mode === 'showroom' ? (
-        <Showroom />
+        <Showroom onSettled={setSettled} />
       ) : (
         <Suspense fallback={null}>
-          <Lineup />
+          <Lineup onSettled={setSettled} />
         </Suspense>
       )}
       <StageCamera />
     </Canvas>
   )
-}
-
-/** Fetches the light previews of the whole fleet in idle time, so the line-up and switching feel instant. */
-export function usePreloadFleet() {
-  useEffect(() => {
-    const load = () => fleet.forEach((a) => preloadModel(BASE + (a.preview ?? a.model)))
-    // After the first aircraft is in: the previews are small, but the stand comes first.
-    const id = window.setTimeout(() => (window.requestIdleCallback ? window.requestIdleCallback(load, { timeout: 4000 }) : load()), 2500)
-    return () => window.clearTimeout(id)
-  }, [])
 }

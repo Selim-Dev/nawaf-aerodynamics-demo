@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="530" viewBox="0 0 1100 530" role="img"><title>GE90-115B hydraulic pump drive pad</title><desc>View facing the gearbox pad from the pump side. Its counterclockwise rotation is 0.3783 times engine core speed.</desc>
+<rect width="1100" height="530" fill="#f2f6f5"/><rect width="1100" height="8" fill="#236978"/><g font-family="Arial,Helvetica,sans-serif" fill="#203746">
+<text x="38" y="63" font-size="33" font-weight="bold">GE90-115B hydraulic pump drive pad</text><text x="39" y="103" font-size="20">View from the pump towards the gearbox face</text>
+<rect x="33" y="136" width="481" height="320" rx="12" fill="white" stroke="#b5c4c8"/><rect x="534" y="136" width="533" height="320" rx="12" fill="white" stroke="#b5c4c8"/>
+<g fill="#c9d7da" stroke="#587481" stroke-width="4"><circle cx="271" cy="290" r="87"/><circle cx="271" cy="290" r="52" fill="#93aab2"/><circle cx="271" cy="290" r="26" fill="#556e7d"/></g>
+<path d="M373 325A108 108 0 1 0 180 353" fill="none" stroke="#246d76" stroke-linecap="round" stroke-width="8"/><path d="m163 342 22 18 -2-28" fill="#246d76"/>
+<g font-size="21"><text x="271" y="423" text-anchor="middle">Counterclockwise</text><text x="566" y="196">Speed ratio to engine core</text><text x="566" y="265" font-size="48" font-weight="bold">0.3783</text><path d="M567 297h454" stroke="#c3d2d5"/><text x="566" y="345">Continuous mechanical pad rating</text><text x="566" y="408" font-size="39" font-weight="bold">63.5 kW <tspan font-size="25" fill="#5c7181">(85 hp)</tspan></text></g>
+<path d="M38 476h1029" stroke="#b8c7cc"/><text x="38" y="508" font-size="16">EASA IM.E.002 ISSUE 05  /  SECTION 9  /  GE90-110B1, -113B, -115B  •  SCHEMATIC FACE</text></g></svg>

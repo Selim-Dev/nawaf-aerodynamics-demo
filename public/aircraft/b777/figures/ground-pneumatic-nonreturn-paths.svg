@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1110 620">
+ <defs>
+   <marker id="hp" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 7 3.5 0 7Z" fill="#a0442b"/></marker>
+   <marker id="lp" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 7 3.5 0 7Z" fill="#106b86"/></marker>
+ </defs>
+ <rect width="1110" height="620" fill="#f0f5f5"/>
+ <g fill="white" stroke="#8da5a8" stroke-width="2">
+  <rect x="438" y="157" width="248" height="71" rx="9"/>
+  <rect x="792" y="157" width="263" height="71" rx="9"/>
+  <rect x="437" y="442" width="249" height="71" rx="9"/>
+  <rect x="792" y="442" width="263" height="71" rx="9"/>
+ </g>
+ <g stroke-width="4" stroke-linejoin="round" fill="none">
+  <g stroke="#a0442b">
+   <path d="M181 129H295V264H181 M181 192H431" marker-end="url(#hp)"/>
+   <path d="M686 192H785" marker-end="url(#hp)"/>
+  </g>
+  <g stroke="#106b86">
+   <path d="M181 443H295V511H181 M295 477H430" marker-end="url(#lp)"/>
+   <path d="M686 477H785" marker-end="url(#lp)"/>
+  </g>
+ </g>
+ <g fill="#fff" stroke="#a0442b" stroke-width="4">
+  <circle cx="169" cy="129" r="12"/><circle cx="169" cy="192" r="12"/><circle cx="169" cy="264" r="12"/>
+ </g>
+ <g fill="#fff" stroke="#106b86" stroke-width="4">
+  <circle cx="158" cy="443" r="21"/><circle cx="158" cy="511" r="21"/>
+ </g>
+ <g font-family="sans-serif" fill="#233e47">
+  <g font-size="24" font-weight="700"><text x="50" y="61">GROUND AIR ROUTES</text></g>
+  <g font-size="19" font-weight="600">
+   <text x="50" y="105">HIGH PRESSURE · 3 IN</text>
+   <text x="484" y="189">NON-RETURN</text><text x="482" y="212">PROTECTION</text>
+   <text x="843" y="200">AIRCRAFT BLEED</text>
+   <text x="49" y="403">CONDITIONED AIR · 8 IN</text>
+   <text x="475" y="484">PACK BYPASS</text>
+   <text x="816" y="484">CABIN DISTRIBUTION</text>
+  </g>
+  <g font-size="17" fill="#425f64">
+   <text x="195" y="123">Inboard</text><text x="195" y="184">Middle</text><text x="195" y="257">Outboard</text>
+   <text x="190" y="436">Left</text><text x="190" y="505">Right</text>
+   <text x="456" y="267">Reverse bleed flow is blocked.</text>
+   <text x="50" y="588">FUNCTIONAL CONNECTIONS</text>
+  </g>
+ </g>
+</svg>

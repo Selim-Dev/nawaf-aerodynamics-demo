@@ -6,220 +6,140 @@
       "meshes": [
         "radome"
       ],
-      "anchor": [
-        0.7,
-        2.03,
-        0.62
-      ]
+      "anchor": [0.73, 2.32, 0.48]
     },
     {
       "partId": "cockpit",
       "meshes": [
         "cockpit"
       ],
-      "anchor": [
-        3.3,
-        3.25,
-        0.85
-      ]
+      "anchor": [2.42, 3.36, 0.58]
     },
     {
       "partId": "apu",
       "meshes": [
         "apu"
       ],
-      "anchor": [
-        29.55,
-        3.29,
-        0.25
-      ]
+      "anchor": [26.65, 3.08, 0.2]
     },
     {
       "partId": "passenger-doors",
       "meshes": [
         "passenger-doors"
       ],
-      "anchor": [
-        6.09,
-        2.17,
-        1.52
-      ]
+      "anchor": [4.852, 2.7, 1.365]
     },
     {
       "partId": "emergency-exits",
       "meshes": [
         "emergency-exits"
       ],
-      "anchor": [
-        13.06,
-        2.45,
-        1.53
-      ]
+      "anchor": [11.786, 2.93, 1.385]
     },
     {
       "partId": "cargo-doors",
       "meshes": [
         "cargo-doors"
       ],
-      "anchor": [
-        21.08,
-        2.16,
-        1.42
-      ]
+      "anchor": [18.94, 2.49, 1.21]
     },
     {
       "partId": "fuselage",
       "meshes": [
         "fuselage"
       ],
-      "anchor": [
-        12.77,
-        3.76,
-        0.6
-      ]
+      "anchor": [12.77, 3.86, 0.6]
     },
     {
       "partId": "wingtips",
       "meshes": [
         "wingtips"
       ],
-      "anchor": [
-        21.05,
-        3.0,
-        14.8
-      ]
+      "anchor": [21.35, 3.62, 15]
     },
     {
       "partId": "fc-spoilers",
       "meshes": [
         "fc-spoilers"
       ],
-      "anchor": [
-        17.26,
-        2.03,
-        7.24
-      ]
+      "anchor": [17.115, 1.9836, 7.1319]
     },
     {
       "partId": "flaps",
       "meshes": [
         "flaps"
       ],
-      "anchor": [
-        16.37,
-        1.73,
-        2.99
-      ]
+      "anchor": [16.249, 1.6695, 2.9555]
     },
     {
       "partId": "ailerons",
       "meshes": [
         "ailerons"
       ],
-      "anchor": [
-        19.79,
-        2.1,
-        11.29
-      ]
+      "anchor": [19.7638, 2.051, 11.1118]
     },
     {
       "partId": "wings",
       "meshes": [
         "wings"
       ],
-      "anchor": [
-        15.9,
-        2.07,
-        6.98
-      ]
+      "anchor": [15.6494, 2.0274, 6.8764]
     },
     {
       "partId": "elevators",
       "meshes": [
         "elevators"
       ],
-      "anchor": [
-        29.81,
-        7.6,
-        2.62
-      ]
+      "anchor": [29.15, 6.92, 2.62]
     },
     {
       "partId": "horizontal-stabilizer",
       "meshes": [
         "horizontal-stabilizer"
       ],
-      "anchor": [
-        28.46,
-        7.58,
-        2.7
-      ]
+      "anchor": [28.13, 6.92, 2.7]
     },
     {
       "partId": "rudder",
       "meshes": [
         "rudder"
       ],
-      "anchor": [
-        28.29,
-        5.5,
-        0.3
-      ]
+      "anchor": [27.47, 5.25, 0.13]
     },
     {
       "partId": "vertical-stabilizer",
       "meshes": [
         "vertical-stabilizer"
       ],
-      "anchor": [
-        26.2,
-        5.44,
-        0.44
-      ]
+      "anchor": [25.88, 5.22, 0.2]
     },
     {
       "partId": "engine-1",
       "meshes": [
         "engine-1"
       ],
-      "anchor": [
-        22.48,
-        3.4,
-        3.53
-      ]
+      "anchor": [21.36, 3.41, 3.2]
     },
     {
       "partId": "engine-2",
       "meshes": [
         "engine-2"
       ],
-      "anchor": [
-        22.48,
-        3.4,
-        -3.51
-      ]
+      "anchor": [21.36, 3.41, -3.2]
     },
     {
       "partId": "nose-gear",
       "meshes": [
         "nose-gear"
       ],
-      "anchor": [
-        3.15,
-        0.78,
-        0.46
-      ]
+      "anchor": [2.34, 0.77, 0.23]
     },
     {
       "partId": "main-gear",
       "meshes": [
         "main-gear"
       ],
-      "anchor": [
-        15.95,
-        0.95,
-        2.95
-      ]
+      "anchor": [15.98, 0.81, 2.55]
     },
     {
       "partId": "exterior-lights",
@@ -244,10 +164,12 @@
       "meshes": [
         "static-dischargers"
       ],
-      "anchor": [
-        21.64,
-        3.23,
-        14.93
+      "anchor": [21.67, 3.91, 15.13]
+    },
+    {
+      "partId": "int-hud-evs",
+      "meshes": [
+        "int-hud-evs"
       ]
     }
   ]

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img">
+<title>Engine-driven hydraulic pump interfaces</title><desc>Engine mechanical input and separate supply, pressure and case-drain connections. The drawing is a functional section, not a clocked installation.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="8.5" refY="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="1200" height="620" fill="#f4f7f6"/><rect width="1200" height="8" fill="#236978"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#203746"><text x="40" y="66" font-size="35" font-weight="bold">Engine-driven hydraulic pump</text>
+<text x="40" y="105" font-size="22">Trace mechanical power separately from the three hydraulic connections.</text>
+<rect x="36" y="146" width="1128" height="393" rx="14" fill="white" stroke="#b9c7ca" stroke-width="2"/>
+<rect x="78" y="250" width="173" height="171" rx="12" fill="#dde6e8" stroke="#49606d" stroke-width="3"/>
+<text x="108" y="305" font-size="19">GE90-115B</text><text x="108" y="344" font-weight="bold" font-size="21">Gearbox</text>
+<g stroke="#657681" fill="#a0acb0" stroke-width="3"><path d="M250 330h116v30H250Z"/><path d="M270 327h70m-70 10h70m-70 10h70m-70 10h70"/>
+<rect x="348" y="295" width="23" height="100" rx="4"/><rect x="371" y="274" width="157" height="141" rx="54" fill="#c0ced1"/>
+<rect x="393" y="266" width="15" height="158" rx="3"/><rect x="504" y="285" width="100" height="119" rx="14" fill="#c5d3d4"/>
+<rect x="527" y="259" width="26" height="26"/><rect x="601" y="316" width="28" height="18"/><rect x="540" y="404" width="20" height="27"/></g>
+<g fill="none" stroke-width="6" marker-end="url(#arrow)" stroke-linejoin="round" stroke-linecap="round"><path d="M771 211H540v47" stroke="#287c83"/><path d="M630 325h145" stroke="#aa5d40"/><path d="M550 431v38h225" stroke="#556d9b"/></g>
+<g font-size="22" font-weight="bold"><text x="805" y="217">Supply inlet</text><text x="805" y="329">Pressure outlet</text><text x="805" y="474">Case drain</text></g>
+<g font-size="18"><text x="805" y="247">From the same-side reservoir</text><text x="805" y="359">To the same-side pressure system</text><text x="805" y="503">To filter and cooling return</text><text x="184" y="478">Mechanical drive spline</text><text x="406" y="221">Pump body</text></g>
+<g stroke="#82949c" fill="none" stroke-width="2"><path d="M300 448v-86"/><path d="m447 228 0 44"/></g>
+<path d="M40 562h1120" stroke="#b8c7cc"/><text x="41" y="593" font-size="16">ATA 29-10-00  •  FUNCTIONAL SECTION  •  PORT POSITIONS IN THE DRAWING ARE SCHEMATIC</text></g></svg>

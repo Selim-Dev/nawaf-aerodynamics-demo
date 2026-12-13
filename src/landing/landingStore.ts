@@ -11,6 +11,7 @@ import { fleet } from '../data/aircraft'
 import type { Category } from '../data/schema'
 import { presentation } from '../presentation'
 import { initialRoute } from '../router'
+import { prefersReducedMotion } from '../motion'
 
 export type Filter = 'all' | Category
 export type StageMode = 'showroom' | 'compare'
@@ -55,7 +56,7 @@ export const useLanding = create<LandingState>((set, get) => ({
   // The visit's opening screen is either the welcome gate or an aircraft's title card, never both.
   welcomed: !presentation.showIntro || initialRoute.name === 'aircraft',
   filter: 'all',
-  autoplay: true,
+  autoplay: !prefersReducedMotion(),
   leaving: null,
   touchedAt: 0,
   hovered: null,

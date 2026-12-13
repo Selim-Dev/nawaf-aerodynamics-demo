@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="660" viewBox="0 0 900 660">
+<defs><pattern id="cut" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="10" height="10" fill="#d1d9d7"/><path d="M0 0v10" stroke="#7f8c87" stroke-width="2"/></pattern><linearGradient id="motor" x1="0" y1="0" x2="100%" y2="0%"><stop stop-color="#596a72"/><stop offset=".52" stop-color="#c3cdcd"/><stop offset="1" stop-color="#788894"/></linearGradient><marker id="flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#187eae"/></marker></defs>
+<rect width="900" height="660" fill="#f7f7f1"/><g font-family="Arial,sans-serif" fill="#34505c"><text x="35" y="45" font-size="22" letter-spacing="3">ATA 28-21</text><text x="665" y="47" font-size="20">3φ · 115 V AC</text></g>
+<g stroke-linejoin="round" stroke="#45565c" stroke-width="4">
+<path d="M242 311h22v207h88v19H225v-64h17zm362 0h25v39h91v25h-116zm0 100h116v24h-93v101H488v-19h116z" fill="url(#cut)"/>
+<path d="M300 334V195q0-62 57-76h99q57 13 57 76v139l-24-1V188q-1-27-31-39H358q-30 12-30 39v145z" fill="url(#cut)"/>
+<path d="M336 183h34v121h-34zm128 0h32v121h-32z" fill="#bc9165"/><path d="M337 193h32m-32 15h32m-32 15h32m-32 15h32m-32 15h32m-32 15h32m-32 15h32m95-90h31m-31 15h31m-31 15h31m-31 15h31m-31 15h31m-31 15h31m-31 15h31" stroke="#98714c" stroke-width="2.5"/>
+<rect x="382" y="163" width="68" height="148" rx="10" fill="url(#motor)"/><rect x="409" y="148" width="14" height="335" rx="3" fill="#a5a9a7"/>
+<path d="M409 338q-2 34-43 53l-50 12 12 15 83-20 24 1 74 18 15-15-51-11q-45-17-50-53z" fill="#92a6ae"/>
+<path d="M416 422q34 6 44 25-31-4-47 12-16 13-44 12 15-22 44-37zm1 28q-23 8-33 24 26-1 38-10 12-9 23-9-12-8-28-5z" fill="#879da7"/>
+<path d="M328 429q30 19 35 51v35h16v-35q-2-34-26-50zm149 0-19 29v57h14v-50l23-36z" fill="url(#cut)"/></g>
+<g fill="none" stroke="#187eae" stroke-width="6" stroke-linecap="round" marker-end="url(#flow)"><path d="M416 578v-83"/><path d="M479 432q21-31 58-37h159"/></g>
+<path d="M269 548h77m146 0h132" fill="none" stroke="#738581" stroke-width="2"/>
+</svg>

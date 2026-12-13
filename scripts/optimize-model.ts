@@ -10,10 +10,19 @@
  *                          sources with thousands of nodes; the mapping then uses volumes only)
  *   --ratio <0..1>         simplify every mesh to this share of its vertices
  *   --max-mesh-tris <n>    simplify any single mesh above n triangles down to about n (dense wheels, fans)
+ *   --keep <regex>         leave meshes of matching nodes (or ancestors) at full detail
+ *   --cap <regex>@<n>      another triangle limit for meshes of matching nodes. Repeatable.
  *   --error <e>            simplification error limit, fraction of mesh radius (default 0.001)
  *   --reweld [deg]         for flat-shaded "triangle soup" sources: weld by position only, simplify,
  *                          then rebuild smooth normals that stay sharp above the crease angle
  *                          (default 35°). Untextured meshes only (their UVs are dropped).
+ *   --merge-pieces <regex>  join the same-material pieces below matching nodes before welding. Repeatable.
+ *   --close-cracks <regex>@<gap>[@<regex>]  join border points of re-welded skins closer than the gap (model
+ *                          units), away from the nodes of the second regex (window panes)
+ *   --refine <regex>@x0,x1,y0,y1,edge,rounds[,smoothing]
+ *                          round off re-welded curved skins inside a box (aircraft frame, metres): edges longer
+ *                          than `edge` are split and lifted onto the curve. Repeatable.
+ *   --orient               give re-welded surfaces one winding (sources with flipped faces)
  *   --double-sided [re]    render matching materials (all if no regex) from both sides,
  *                          for sources with flipped faces
  *   --texture-size <px>    largest texture edge (default 2048); textures are re-encoded as WebP
@@ -31,11 +40,16 @@
  *                          move the matching node (and everything under it) by metres in the aircraft
  *                          frame (needs --frame): for sources whose parts are not aligned with each
  *                          other, such as a wing modelled off the fuselage's centreline. Repeatable.
+ *   --drop <regex>@x0,x1,y0,y1,z0,z1  remove triangles of matching nodes inside a box (needs --frame). Repeatable.
+ *   --quantize <bits>      position precision of the output (default 14; long thin skins need 16)
  *   --add <details.glb>    merge meshes built in aircraft-frame metres (scripts/build-details.ts) under a
  *                          node that undoes the frame (needs --frame); a re-run replaces them
  *   --gloss <material-regex>
  *                          give matt paints a polished finish: roughness 0.36 and a clear coat (the
  *                          studio's reflections then run along the fuselage as on a real airliner).
+ *   --strip <id>           drop the source objects that rebuilt shapes replace (scripts/lib/detailStrip.ts; needs --frame)
+ *   --smooth <id>          round the aircraft's coarse skins and even out their shading (scripts/lib/detailSmooth.ts; needs --frame)
+ *   --finish <id>          apply the aircraft's surface finishes (scripts/lib/finish.ts; needs --frame)
  *   --preview <out.glb>    also write a light copy for the landing page
  *   --preview-tris <n>     triangle budget of the preview (default 40000)
  *   --preview-error <f>    starting surface error of the preview, share of the model's diagonal
@@ -49,7 +63,7 @@
 import { execFileSync } from 'node:child_process'
 import { mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
-import { join as joinPath } from 'node:path'
+import { dirname, join as joinPath } from 'node:path'
 import type { Document, Material, Node, Primitive } from '@gltf-transform/core'
 import { EXTTextureWebP, KHRMaterialsClearcoat } from '@gltf-transform/extensions'
 import { cloneDocument, dedup, dequantize, flatten, join, mergeDocuments, meshopt, prune, simplifyPrimitive, unpartition, weld } from '@gltf-transform/functions'
@@ -57,6 +71,15 @@ import { MeshoptEncoder, MeshoptSimplifier } from 'meshoptimizer'
 import * as THREE from 'three'
 import { mergeVertices, toCreasedNormals } from 'three/examples/jsm/utils/BufferGeometryUtils.js'
 import { frameMatrix, getIO, meshBox, readDoc, worldMatrix } from './lib/gltf.ts'
+import { registerA320CargoDoors } from './lib/a320CargoDoors.ts'
+import { partitionA320Nacelles } from './lib/a320Nacelles.ts'
+import { restoreA320StaticSurround } from './lib/a320AirData.ts'
+import { registerWingSpan, wingSpanFits } from './lib/registerWingSpan.ts'
+import { registerA330WingPlan } from './lib/a330WingPlan.ts'
+import { applyFinish, FINISHES } from './lib/finish.ts'
+import { STRIP, stripNodes, turnInsideOut } from './lib/detailStrip.ts'
+import { RELAX, relaxNormals, SMOOTH, smoothFacets } from './lib/detailSmooth.ts'
+import { closeCracks, dropInBox, mergePieces, orientFaces, refineCurved } from './lib/meshRepair.ts'
 
 const argv = process.argv.slice(2)
 const [input, output] = argv
@@ -83,6 +106,47 @@ report('source', doc)
 for (const ext of root.listExtensionsUsed()) if (ext.extensionName === 'KHR_draco_mesh_compression') ext.dispose()
 // An already-optimised file has quantised positions: back to floats before welding and simplifying.
 await doc.transform(dequantize())
+// 0. Objects that a rebuilt shape replaces (scripts/lib/detailStrip.ts), while the source's own nodes still exist.
+const stripId = opt('--strip')
+if (stripId && STRIP[stripId]) {
+  const path = opt('--frame')
+  if (!path) throw new Error('--strip needs --frame <aircraft.json>')
+  const stripFrame = frameMatrix(JSON.parse(readFileSync(path, 'utf8')).frame)
+  console.log(`stripped   ${stripNodes(doc, stripId, stripFrame)} nodes replaced by rebuilt shapes`)
+  const turned = turnInsideOut(doc, stripId, stripFrame)
+  if (turned) console.log(`turned     ${turned} inside-out skins`)
+  await doc.transform(prune())
+}
+if (has('--a320-installations')) {
+  const path = opt('--frame')
+  if (!path) throw new Error('A320 installation registration requires the aircraft frame')
+  const frame = frameMatrix(JSON.parse(readFileSync(path, 'utf8')).frame)
+  restoreA320StaticSurround(doc, frame)
+  partitionA320Nacelles(doc, frame)
+  registerA320CargoDoors(doc, frame)
+  // Put the original antenna skins at the same stations as the lessons.
+  // AC320 p.119 distinguishes the VHF stations. The ADF fairings are replaced in build-details.ts.
+  const antennaParts = JSON.parse(readFileSync(joinPath(dirname(path), 'systems.json'), 'utf8')).systems
+    .find((system: { id: string }) => system.id === 'antennas').components as { partId: string; position: number[] }[]
+  const registrations: Record<string, string> = {
+    'Cylinder.019': 'ant-vhf-1', 'Cylinder.020': 'ant-vhf-3', 'Cylinder.022': 'ant-vhf-2',
+    'Cylinder.142': 'ant-elt',
+  }
+  for (const node of doc.getRoot().listNodes()) {
+    const partId = registrations[node.getName()]
+    if (!partId || !node.getMesh()) continue
+    const fitting = antennaParts.find((component) => component.partId === partId)
+    if (!fitting) throw new Error('Missing A320 antenna station for ' + partId)
+    const current = meshBox(node, frame).getCenter(new THREE.Vector3())
+    const parent = node.getParentNode()
+    const toParent = (parent ? frame.clone().multiply(worldMatrix(parent)) : frame.clone()).invert()
+    const destination = current.clone()
+    destination.x = fitting.position[0]
+    const delta = destination.applyMatrix4(toParent).sub(current.applyMatrix4(toParent))
+    const position = new THREE.Vector3(...node.getTranslation()).add(delta)
+    node.setTranslation(position.toArray())
+  }
+}
 
 // 1. Drop unwanted nodes (and their children).
 const exclude = opt('--exclude')
@@ -129,6 +193,17 @@ if (exclude) {
   }
 }
 
+// 1a-2. Remove details of the source that the evidence does not show (triangles inside a box).
+for (const spec of argv.flatMap((a, i) => (a === '--drop' && argv[i + 1] ? [argv[i + 1]] : []))) {
+  const [re, numbers] = spec.split('@'), [x0, x1, y0, y1, z0, z1] = numbers.split(',').map(Number)
+  const frame = frameMatrix(JSON.parse(readFileSync(opt('--frame')!, 'utf8')).frame)
+  const box = new THREE.Box3(new THREE.Vector3(x0, y0, z0), new THREE.Vector3(x1, y1, z1))
+  let gone = 0
+  for (const node of root.listNodes()) if (new RegExp(re).test(node.getName()) && node.getMesh())
+    for (const prim of node.getMesh()!.listPrimitives()) if (prim.getIndices()) gone += dropInBox(doc, prim, worldMatrix(node).premultiply(frame), box)
+  console.log(`dropped    ${gone} triangles of /${re}/`)
+}
+
 // 1b. Lines and points (SketchUp edge lines, for example) are not drawn by the explorer: drop them.
 {
   let dropped = 0
@@ -148,6 +223,10 @@ if (exclude) {
 if (has('--join')) await doc.transform(flatten(), join({ keepNamed: false }))
 
 await doc.transform(dedup(), prune(), weld())
+
+// 2a. Join the pieces of one surface (sources split at 65,536 vertices), so it is simplified and shaded as a whole.
+for (const spec of argv.flatMap((a, i) => (a === '--merge-pieces' && argv[i + 1] ? [argv[i + 1]] : [])))
+  console.log(`joined     ${mergePieces(doc, new RegExp(spec))} pieces under /${spec}/`)
 
 // 2b. Re-weld flat-shaded sources by position only, so the simplifier can collapse their edges.
 const reweld = has('--reweld')
@@ -177,17 +256,41 @@ function fromThree(d: Document, prim: Primitive, g: THREE.BufferGeometry) {
   prim.setIndices(d.createAccessor().setType('SCALAR').setArray(arr).setBuffer(buffer))
 }
 if (reweld) {
-  let n = 0
+  let n = 0, turned = 0
+  const cracks = opt('--close-cracks')?.split('@')
   for (const mesh of root.listMeshes())
     for (const prim of mesh.listPrimitives()) {
       if (prim.getMode() !== 4 || textured(prim)) continue
-      const g = mergeVertices(toThree(prim), 1e-4)
+      let g = mergeVertices(toThree(prim), 1e-4)
+      if (cracks && root.listNodes().some((node) => {
+        if (node.getMesh() !== mesh) return false
+        for (let q: Node | null = node; q; q = q.getParentNode()) if (new RegExp(cracks[0]).test(q.getName())) return true
+        return false
+      })) {
+        // The panes' points, in this mesh's own space.
+        const clear: THREE.Vector3[] = []
+        const owner = root.listNodes().find((node) => node.getMesh() === mesh)!
+        if (cracks[2]) for (const node of root.listNodes()) {
+          let hit = false
+          for (let q: Node | null = node; q && !hit; q = q.getParentNode()) hit = new RegExp(cracks[2]).test(q.getName())
+          if (!hit || !node.getMesh()) continue
+          const m = worldMatrix(owner).invert().multiply(worldMatrix(node)), el: number[] = []
+          for (const pane of node.getMesh()!.listPrimitives()) {
+            const at = pane.getAttribute('POSITION')!
+            for (let i = 0; i < at.getCount(); i++) clear.push(new THREE.Vector3().fromArray(at.getElement(i, el)).applyMatrix4(m))
+          }
+        }
+        const r = closeCracks(g, Number(cracks[1]), clear)
+        g = r.geometry
+        console.log(`cracks     ${r.joined} border points joined`)
+      }
+      if (has('--orient')) turned += orientFaces(g)
       fromThree(doc, prim, g)
       prim.setExtras({ ...prim.getExtras(), reweld: true })
       n++
     }
   await doc.transform(prune())
-  console.log(`rewelded   ${n} primitives by position`)
+  console.log(`rewelded   ${n} primitives by position${turned ? `, ${turned} faces turned` : ''}`)
 }
 /** Smooth normals that stay sharp across edges steeper than the crease angle, for re-welded primitives. */
 function creaseNormals(d: Document) {
@@ -203,17 +306,53 @@ function creaseNormals(d: Document) {
 const ratio = opt('--ratio') ? Number(opt('--ratio')) : 1
 const cap = opt('--max-mesh-tris') ? Number(opt('--max-mesh-tris')) : Infinity
 const error = Number(opt('--error') ?? 0.001)
+const keepRe = opt('--keep') ? new RegExp(opt('--keep')!) : null
+const caps = argv.flatMap((a, i) => {
+  if (a !== '--cap' || !argv[i + 1]) return []
+  const [re, n] = argv[i + 1].split('@')
+  return [{ re: new RegExp(re), n: Number(n) }]
+})
 function simplifyAll(d: Document, r: number, c: number, e: number) {
+  const named = (mesh: ReturnType<typeof root.listMeshes>[number], re: RegExp) => d.getRoot().listNodes().some((node) => {
+    if (node.getMesh() !== mesh) return false
+    for (let n: Node | null = node; n; n = n.getParentNode()) if (re.test(n.getName())) return true
+    return false
+  })
   for (const mesh of d.getRoot().listMeshes())
     for (const prim of mesh.listPrimitives()) {
       if (prim.getMode() !== 4 || !prim.getIndices()) continue
+      if (keepRe && named(mesh, keepRe)) continue
       const tris = triCount(prim)
-      const target = Math.min(r, c / tris)
+      const own = caps.find((x) => named(mesh, x.re))
+      const target = own ? own.n / tris : Math.min(r, c / tris)
       if (target < 0.98 && tris > 64) simplifyPrimitive(prim, { simplifier: MeshoptSimplifier, ratio: target, error: e })
     }
 }
 simplifyAll(doc, ratio, cap, error)
 await doc.transform(prune())
+
+// 3a. Round off coarse curved skins (--refine), after simplification.
+for (const spec of argv.flatMap((a, i) => (a === '--refine' && argv[i + 1] ? [argv[i + 1]] : []))) {
+  const framePath = opt('--frame')
+  if (!framePath) throw new Error('--refine needs --frame <aircraft.json>')
+  const [re, numbers] = spec.split('@')
+  const [x0, x1, y0, y1, edge, rounds, smooth] = numbers.split(',').map(Number)
+  const frame = frameMatrix(JSON.parse(readFileSync(framePath, 'utf8')).frame)
+  const box = new THREE.Box3(new THREE.Vector3(x0, y0, -50), new THREE.Vector3(x1, y1, 50))
+  let before = 0, after = 0
+  for (const node of root.listNodes()) {
+    let hit = false
+    for (let n: Node | null = node; n && !hit; n = n.getParentNode()) hit = new RegExp(re).test(n.getName())
+    if (!hit || !node.getMesh()) continue
+    for (const prim of node.getMesh()!.listPrimitives()) {
+      if (prim.getMode() !== 4 || textured(prim) || !prim.getIndices()) continue
+      before += triCount(prim)
+      fromThree(doc, prim, refineCurved(mergeVertices(toThree(prim), 1e-4), worldMatrix(node).premultiply(frame), box, edge, rounds, smooth || 0))
+      after += triCount(prim)
+    }
+  }
+  console.log(`refined    /${re}/ ${before} to ${after} triangles`)
+}
 
 // 3b. Tinted glass: whole materials (--paint) and windshield regions cut out of shared paints (--glass).
 const all = (name: string) => argv.flatMap((a, i) => (a === name && argv[i + 1] ? [argv[i + 1]] : []))
@@ -305,6 +444,15 @@ const all = (name: string) => argv.flatMap((a, i) => (a === name && argv[i + 1] 
   }
 }
 
+// 3b2. Coarse round skins (scripts/lib/detailSmooth.ts).
+const smoothId = opt('--smooth')
+if (smoothId && SMOOTH[smoothId]) {
+  const path = opt('--frame')
+  if (!path) throw new Error('--smooth needs --frame <aircraft.json>')
+  smoothFacets(doc, frameMatrix(JSON.parse(readFileSync(path, 'utf8')).frame), SMOOTH[smoothId])
+  await doc.transform(prune())
+}
+
 // 3c. Details built in code (scripts/build-details.ts): a file in aircraft-frame metres, merged under one
 // node that undoes the frame, so the app's frame puts them back exactly where they were built. A re-run
 // replaces the details merged before (the A320 is rebuilt from its own shipped model).
@@ -336,6 +484,26 @@ const all = (name: string) => argv.flatMap((a, i) => (a === name && argv[i + 1] 
     await doc.transform(unpartition(), prune())
     console.log(`added      ${holder.listChildren().length} detail meshes from ${addPath}`)
   }
+}
+
+const spanFit = opt('--register-span')
+if (spanFit) {
+  const frameFile = opt('--frame')
+  if (!frameFile || !wingSpanFits[spanFit]) throw new Error('Span registration requires an aircraft recipe and its frame')
+  registerWingSpan(doc, frameMatrix(JSON.parse(readFileSync(frameFile, 'utf8')).frame), wingSpanFits[spanFit])
+  await doc.transform(prune())
+}
+
+// 3d. Surface finishes, after the wing is in place so the boxes match the delivered model.
+const finishId = opt('--finish')
+if (finishId && FINISHES[finishId]) {
+  const frameFile = opt('--frame')
+  if (!frameFile) throw new Error('--finish needs --frame <aircraft.json>')
+  applyFinish(doc, frameMatrix(JSON.parse(readFileSync(frameFile, 'utf8')).frame), FINISHES[finishId])
+}
+if (spanFit === 'a330') {
+  registerA330WingPlan(doc, frameMatrix(JSON.parse(readFileSync(opt('--frame')!, 'utf8')).frame))
+  await doc.transform(prune())
 }
 
 // 4. Materials that need both faces (sources with flipped normals).
@@ -387,7 +555,15 @@ if (previewOut) {
       for (const c of n.listChildren()) drop(c)
       n.dispose()
     }
-    for (const n of d.getRoot().listNodes()) if (n.getName() === 'walkaround-details' && !n.isDisposed()) drop(n)
+    for (const n of d.getRoot().listNodes()) {
+      const name = n.getName()
+      if (n.isDisposed()) continue
+      // Engines built in code are part of the aircraft's outline: only their small fittings go.
+      if (name === 'walkaround-details') for (const c of n.listChildren()) {
+        if (!/^(genx|ge90|fit|cfm)-/.test(c.getName()) || /-(joints|probe|drain|vent|spiral|vanes|guide-vanes|core-inlet|fan-edges|antennas|wipers|ice-detector)$/.test(c.getName())) drop(c)
+      }
+      if (/^cfm-[12]-latch-/.test(name)) drop(n)
+    }
   }
   for (let pass = 0; pass < 10; pass++) {
     preview = cloneDocument(doc)
@@ -454,7 +630,8 @@ if (previewOut) {
 if (has('--preview-only')) process.exit(0)
 
 if (reweld) creaseNormals(doc)
-await doc.transform(prune(), meshopt({ encoder: MeshoptEncoder, level: 'medium' }))
+if (smoothId && RELAX[smoothId]) relaxNormals(doc, frameMatrix(JSON.parse(readFileSync(opt('--frame')!, 'utf8')).frame), RELAX[smoothId])
+await doc.transform(prune(), meshopt({ encoder: MeshoptEncoder, level: 'medium', quantizePosition: Number(opt('--quantize') ?? 14) }))
 await io.write(output, doc)
 report('output', doc)
 console.log(`  → ${output}  ${(statSync(output).size / 1e6).toFixed(2)} MB`)

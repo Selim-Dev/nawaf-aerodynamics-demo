@@ -9,7 +9,7 @@
         "ar": "حجرة المقدمة (Nose)"
       },
       "short": {
-        "en": "'The equipment bay at the front of the fuselage, ahead of the windshield.' | nose.location.en → 'Front of the fuselage, below and ahead of the windshield' | cockpit.short.en → 'The flight deck, with large windshields plus roof and chin windows for a clear view when hovering and landing.' | horizontal-stabilizer.details.en[0]: 'Its airfoil is cambered' → 'Its aerofoil is cambered'.",
+        "en": "The equipment bay at the front of the fuselage, ahead of the windshield.",
         "ar": "حجرة المعدات في مقدمة جسم المروحية، أمام الزجاج الأمامي."
       },
       "details": {
@@ -102,7 +102,10 @@
           "يبلغ طول جسم المروحية 13.53 متر بالمقدمة القصيرة وعرضه 2.26 متر (وفق EASA)، وقد صُمم هيكله وعجلات الهبوط والمقاعد لامتصاص الطاقة عند الاصطدام وفق معايير JAR/FAR 29 لمروحيات فئة النقل.",
           "تقع خلف المقصورة البالغ حجمها 8 أمتار مكعبة حجرةٌ للأمتعة حجمها 3.4 متر مكعب، أما السقف فهو السطح العلوي الذي يحمل علبة التروس الرئيسية والمحركين متجاورين تحت أغطيتهما."
         ]
-      }
+      },
+      "figures": [
+        { "id": "short-nose-dimensions" }
+      ]
     },
     {
       "id": "exterior-lights",
@@ -650,7 +653,13 @@
       "location": {
         "en": "Front of the cockpit",
         "ar": "مقدمة قمرة القيادة"
-      }
+      },
+      "figures": [
+        {
+          "id": "leonardo-aw139-instrument-panel"
+        }
+      ],
+      "isolateOnFocus": false
     },
     {
       "id": "int-interseat-console",
@@ -677,7 +686,13 @@
       "location": {
         "en": "Between the pilot seats",
         "ar": "بين مقعدي الطيارين"
-      }
+      },
+      "figures": [
+        {
+          "id": "leonardo-aw139-centre-console"
+        }
+      ],
+      "isolateOnFocus": false
     },
     {
       "id": "int-overhead-panel",
@@ -704,7 +719,13 @@
       "location": {
         "en": "Cockpit roof",
         "ar": "سقف قمرة القيادة"
-      }
+      },
+      "figures": [
+        {
+          "id": "leonardo-aw139-overhead"
+        }
+      ],
+      "isolateOnFocus": false
     },
     {
       "id": "int-seats",
@@ -826,7 +847,7 @@
       },
       "short": {
         "en": "Inflatable floats that keep the helicopter afloat after a ditching.",
-        "ar": "'عوامات قابلة للنفخ تُبقي المروحية طافية بعد الهبوط الاضطراري على الماء.' | int-floats.details.ar[1]: 'ولحالات الهبوط على الماء حتى حالة البحر 6' → 'ولحالات الهبوط الاضطراري على الماء حتى حالة البحر 6' | systems.json circuits.safety.name.ar → 'معدات الهبوط الاضطراري على الماء'."
+        "ar": "عوامات قابلة للنفخ تُبقي المروحية طافية بعد الهبوط الاضطراري على الماء."
       },
       "details": {
         "en": [
@@ -1822,7 +1843,7 @@
       },
       "short": {
         "en": "Tilt the rotor disc to move the helicopter forward, back or sideways.",
-        "ar": "'تُميل قرص الدوّار لتحريك المروحية إلى الأمام أو الخلف أو الجانبين.'; details.ar[0]: 'وتحريكها يميل الصفيحة المتأرجحة' → 'وتحريكها يُميل الصفيحة المتأرجحة' | fc-tr-bellcrank.name.ar → 'ذراع الزاوية للتحكم في الدوّار الذيلي (Bellcrank)' | fc-collective.details.ar[1]: 'تنفيذ الصعود والهبوط المقترنين به.' → 'تنفيذ الصعود والهبوط في وضع الاقتران (Coupled).' | air-windshield-heat.details.ar[1]: 'ومع أنبوبَي البيتوت المُسخَّنين' → 'ومع أنبوبَي بيتو (Pitot) المُسخَّنين' | horizontal-stabilizer.details.ar[1]: 'على شكل جنيحات صغيرة (Winglets)' → 'على شكل زعانف طرفية صغيرة (Winglets)' | fc-tail-controls.details.ar[1] → 'وتؤثر قناة الانعراج في الطيار الآلي في هذا المسار عبر مشغّلاتها الخطية ومشغّل الموازنة الخاص بها، فيستطيع نظام AFCS تثبيت الاتجاه أثناء التحويم والطيران الأفقي.' (the same text as in the cruise finding)."
+        "ar": "تُميل قرص الدوّار لتحريك المروحية إلى الأمام أو الخلف أو الجانبين."
       },
       "details": {
         "en": [

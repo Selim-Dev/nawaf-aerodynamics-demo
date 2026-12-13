@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+ <rect width="1200" height="680" fill="#12243a"/>
+ <g font-family="system-ui,sans-serif" font-size="24" text-anchor="middle" font-weight="600" fill="#e5f0f7"><path d="M67 94L492 149V209L67 161ZM1133 94L708 149V209L1133 161Z" fill="#365975"/>
+<text x="236" y="155">LH</text><text x="963" y="155">RH</text>
+<path d="M261 176V238H949V176M261 238V320M949 238V320M261 453V566H949V453" fill="none" stroke="#64c2b1" stroke-width="10"/>
+<rect x="470" y="511" width="260" height="106" rx="13" fill="#26475e" stroke="#8eafc9" stroke-width="4"/><text x="600" y="573">ECAM</text><rect x="87" y="306" width="348" height="160" rx="10" fill="#233c55" stroke="#98bcd0" stroke-width="4"/><text x="261" y="351">FCMC 2</text><text x="261" y="396" fill="#80cfbb">1QM2 · 742VU M77</text><text x="261" y="434" fill="#80cfbb">2QM2 · 722VU K34</text><rect x="775" y="306" width="348" height="160" rx="10" fill="#233c55" stroke="#98bcd0" stroke-width="4"/><text x="949" y="351">FCMC 1</text><text x="949" y="396" fill="#80cfbb">1QM1 · 742VU M76</text><text x="949" y="434" fill="#80cfbb">2QM1 · 742VU M78</text></g></svg>

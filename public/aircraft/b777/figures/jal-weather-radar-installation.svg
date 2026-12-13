@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img">
+<title>Weather radar inside the nose radome</title><desc>Side section through the radome and a front elevation of the 23-inch antenna and scan pedestal on the Japan Airlines 731-series training installation.</desc>
+<rect width="1200" height="600" fill="#f4f7f6"/><rect width="1200" height="8" fill="#256676"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#213646"><text x="42" y="62" font-weight="700" font-size="34">Weather radar inside the nose radome</text>
+<text x="42" y="99" font-size="21">Japan Airlines 731-series installation  /  forward equipment centre and nose</text>
+<g stroke="#a8bbc1" fill="#fff"><rect x="35" y="132" width="657" height="395" rx="14"/><rect x="715" y="132" width="449" height="395" rx="14"/></g>
+<g font-size="21" font-weight="bold"><text x="61" y="171">Side section</text><text x="739" y="171">Antenna face</text></g>
+<path d="M485 207C298 216 126 258 83 323Q63 347 92 370C190 440 332 454 485 451" fill="#e6f1f1" stroke="#558193" stroke-width="5"/>
+<path d="M488 208Q558 201 650 194M489 451Q584 455 650 448" fill="none" stroke="#8799a3" stroke-width="5"/>
+<path d="M489 206V453" stroke="#4b606e" stroke-width="12"/><path d="M495 205V453" stroke="#cad5d9" stroke-width="2"/>
+<path d="M303 277v109" stroke="#365e72" stroke-width="11"/><path d="M310 333h35l20 34h41v28h-71v-19l-21-32" stroke="#324e60" fill="#91a9b4" stroke-width="4"/>
+<circle cx="328" cy="339" r="12" fill="#557587" stroke="#324e60" stroke-width="3"/><path d="M339 398h76" stroke="#405868" stroke-width="8"/>
+<path d="M122 464l40-44M279 253l24 33M361 424l15-27M547 271l-53 18" fill="none" stroke="#7e929d" stroke-width="2"/>
+<g font-size="18"><text x="60" y="490">Radome skin</text><text x="191" y="246">Flat-plate array</text><text x="329" y="449">Pedestal</text><text x="520" y="248">Pressure</text><text x="520" y="269">boundary</text></g>
+<path d="M848 405v27h176v-27M877 383v27h118v-27" fill="#91a9b4" stroke="#435e6c" stroke-width="4"/>
+<ellipse cx="937" cy="302" rx="106" ry="88" fill="#d0e1e5" stroke="#486575" stroke-width="6"/>
+<path d="M829 453H1045m-213-8-8 8 8 8m208-16 8 8-8 8" fill="none" stroke="#436471" stroke-width="3"/>
+<text x="938" y="489" text-anchor="middle" font-size="22" font-weight="700">23 in  /  584 mm</text>
+<path d="M42 551h1114" stroke="#b6c7cd"/><text x="42" y="580" font-size="16">ATA 34-43  •  JAL 731–736, 751, 752  •  PANEL OUTLINE AND MOUNT SCHEMATIC</text>
+</g></svg>

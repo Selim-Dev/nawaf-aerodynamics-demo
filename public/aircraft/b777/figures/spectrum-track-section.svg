@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<rect width="1000" height="440" fill="#142537"/>
+<g stroke-linejoin="round">
+<path fill="#578bb1" d="M202 56Q191 26 227 24H743Q783 25 777 70H205Z"/>
+<path fill="#9eacb5" d="M232 71H748V85H232Z"/>
+<path d="M329 93L269 249M626 93L714 249" stroke="#aab6bf" stroke-width="30"/>
+<path d="M346 102L299 226H680L608 102Z" fill="none" stroke="#8393a1" stroke-width="10"/>
+<g fill="#7b8d9d" stroke="#becbd0" stroke-width="4"><circle cx="330" cy="90" r="23"/><circle cx="625" cy="90" r="23"/></g>
+<path d="M85 271H915V322H85Z" fill="#7bb5be"/>
+<path d="M104 287H893V308H104Z" fill="#152a3b"/>
+<path d="M224 244H768V270H224Z" fill="#a5b5bf"/>
+<path d="M224 270H316V284H224ZM645 270H770V284H645Z" fill="#747f8b"/>
+<path d="M252 225H271V293H291V306H232V293H252Z" fill="#e6b25d"/>
+<path d="M235 221H287V243H235Z" fill="#ffcf80"/>
+<path d="M692 218H719V262H734V298H677V262H692Z" fill="#eb8c71"/>
+<path d="M673 212H738V229H673Z" fill="#ffb18b"/>
+<path d="M637 246H667V292H679V306H625V292H637ZM747 246H767V292H780V306H735V292H747Z" fill="#a0acb8"/>
+<rect x="85" y="359" width="830" height="44" rx="7" fill="#7bb5be"/><circle cx="110" cy="381" r="10" fill="#0f2336"/><circle cx="148" cy="381" r="10" fill="#0f2336"/><circle cx="186" cy="381" r="10" fill="#0f2336"/><circle cx="224" cy="381" r="10" fill="#0f2336"/><circle cx="262" cy="381" r="10" fill="#0f2336"/><circle cx="300" cy="381" r="10" fill="#0f2336"/><circle cx="338" cy="381" r="10" fill="#0f2336"/><circle cx="376" cy="381" r="10" fill="#0f2336"/><circle cx="414" cy="381" r="10" fill="#0f2336"/><circle cx="452" cy="381" r="10" fill="#0f2336"/><circle cx="490" cy="381" r="10" fill="#0f2336"/><circle cx="528" cy="381" r="10" fill="#0f2336"/><circle cx="566" cy="381" r="10" fill="#0f2336"/><circle cx="604" cy="381" r="10" fill="#0f2336"/><circle cx="642" cy="381" r="10" fill="#0f2336"/><circle cx="680" cy="381" r="10" fill="#0f2336"/><circle cx="718" cy="381" r="10" fill="#0f2336"/><circle cx="756" cy="381" r="10" fill="#0f2336"/><circle cx="794" cy="381" r="10" fill="#0f2336"/><circle cx="832" cy="381" r="10" fill="#0f2336"/><circle cx="870" cy="381" r="10" fill="#0f2336"/>
+<path stroke="#0f2336" stroke-width="9" d="M109 381H889"/>
+</g></svg>

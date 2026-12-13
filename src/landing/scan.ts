@@ -19,11 +19,11 @@ export const SHOWN = 1e4
 export const createScan = (): Scan => ({ uScanY: { value: 0 }, uScanGlow: { value: 0 } })
 
 const SEAM = new THREE.Color('#ffd98e')
-const copies = new WeakMap<THREE.Material, Map<Scan, THREE.Material>>()
+const copies = new WeakMap<THREE.Material, WeakMap<Scan, THREE.Material>>()
 
 export function scanMaterial(base: THREE.Material, scan: Scan): THREE.Material {
   let byScan = copies.get(base)
-  if (!byScan) copies.set(base, (byScan = new Map()))
+  if (!byScan) copies.set(base, (byScan = new WeakMap()))
   const hit = byScan.get(scan)
   if (hit) return hit
   const m = base.clone()

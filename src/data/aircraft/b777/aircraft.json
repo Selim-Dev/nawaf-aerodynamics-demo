@@ -1,5 +1,6 @@
 {
   "id": "b777",
+  "modelRevision": "25e6fb7145a4",
   "category": "widebody",
   "order": 3,
   "name": {
@@ -12,8 +13,8 @@
   },
   "designation": "B777",
   "tagline": {
-    "en": "Long-range, twin-engine, twin-aisle airliner",
-    "ar": "طائرة ركاب بعيدة المدى بمحركين وممرين"
+    "en": "777-300ER · GE90-115B · 370-seat planning example",
+    "ar": "777-300ER · محركات GE90-115B · مثال تخطيطي من 370 مقعد"
   },
   "dimensions": {
     "length": 73.86,
@@ -108,79 +109,105 @@
       5.92,
       0
     ],
-    "fov": 38
+    "fov": 38,
+    "outline": [
+      [0.218, 5.276, -0.455],
+      [0.436, 5.284, -0.651],
+      [46.134, 7.73, -31.537],
+      [48.054, 7.814, -32.55],
+      [48.072, 7.813, -32.559],
+      [48.372, 7.853, -32.679],
+      [48.376, 7.854, -32.68],
+      [48.549, 7.806, -32.725],
+      [48.842, 7.785, -32.725],
+      [49.236, 7.784, -32.725],
+      [73.978, 7.917, -10.664],
+      [73.978, 7.913, -10.662],
+      [73.978, 7.913, -10.658],
+      [73.978, 7.913, 10.662],
+      [73.978, 7.917, 10.664],
+      [49.236, 7.784, 32.725],
+      [48.95, 7.877, 32.725],
+      [48.734, 7.885, 32.725],
+      [48.677, 7.882, 32.725],
+      [48.511, 7.845, 32.725],
+      [48.383, 7.869, 32.681],
+      [48.372, 7.865, 32.678],
+      [48.07, 7.863, 32.555],
+      [46.115, 7.711, 31.543],
+      [1.661, 6.015, 1.336],
+      [0.436, 5.534, 0.61],
+      [0.013, 5.271, 0.12],
+      [0, 5.316, 0.018],
+      [0, 5.316, 0.004],
+      [0, 5.316, -0.004],
+      [0.027, 5.365, -0.134],
+      [0.053, 5.365, -0.21],
+      [0.053, 5.276, -0.228],
+      [0.111, 5.333, -0.312],
+      [5.79, 0.01, 0.568],
+      [5.896, 0, 0.568],
+      [5.896, 0, -0.557],
+      [37.918, 0.095, -6.312],
+      [38.047, 0.108, -6.312],
+      [38.046, 0.109, -6.318],
+      [72.885, 18.257, 0.003],
+      [72.693, 18.315, 0.003],
+      [72.61, 18.328, 0.003],
+      [72.315, 18.341, 0.003],
+      [72.315, 18.341, 0.003],
+      [71.628, 18.341, 0.04],
+      [70.94, 18.341, 0.003],
+      [70.645, 18.328, 0.003],
+      [7.25, 8.651, 0.579],
+      [5.304, 8.273, 0.521],
+      [3.22, 7.391, 1.189],
+      [2.441, 6.953, 1.209],
+      [2.441, 6.902, 1.271],
+      [2.319, 6.825, 1.266],
+      [2.297, 6.815, 1.259],
+      [2.201, 6.776, 1.229],
+      [1.91, 6.63, 1.125],
+      [2.042, 6.451, 1.379],
+      [1.822, 6.352, 1.282],
+      [1.779, 6.329, 1.26],
+      [0.218, 5.097, 0.432],
+      [1.015, 4.763, 0.833],
+      [2.4, 4.001, 1.357],
+      [5.517, 0.164, 0.584],
+      [5.598, 0.098, 0.584],
+      [5.595, 0.094, 0.577],
+      [5.689, 0.043, 0.575],
+      [5.791, 0.014, 0.579]
+    ]
   },
   "surfaces": {
     "wing": {
-      "rootLE": [
-        26.88,
-        4.15,
-        3.4
-      ],
+      "rootLE": [26.88, 4.15, 3.4],
       "rootChord": 11.44,
-      "tipLE": [
-        45.06,
-        7.54,
-        30.0
-      ],
+      "tipLE": [45.06, 7.54, 29.71645],
       "tipChord": 2.24,
-      "thickness": [
-        0.16,
-        0.1
-      ],
-      "normal": [
-        0,
-        1,
-        0
-      ],
-      "mirror": true
+      "thickness": [0.16, 0.1],
+      "normal": [0, 1, 0],
+      "mirror": true,
+      "spanStation": [0.323308, 12]
     },
     "hstab": {
-      "rootLE": [
-        64.22,
-        6.79,
-        1.88
-      ],
+      "rootLE": [64.22, 6.79, 1.88],
       "rootChord": 6.22,
-      "tipLE": [
-        71.22,
-        7.88,
-        10.4
-      ],
+      "tipLE": [71.22, 7.88, 10.4],
       "tipChord": 2.55,
-      "thickness": [
-        0.1,
-        0.09
-      ],
-      "normal": [
-        0,
-        1,
-        0
-      ],
+      "thickness": [0.1, 0.09],
+      "normal": [0, 1, 0],
       "mirror": true
     },
     "fin": {
-      "rootLE": [
-        60.86,
-        8.7,
-        0
-      ],
+      "rootLE": [60.86, 8.7, 0],
       "rootChord": 8.36,
-      "tipLE": [
-        70.11,
-        18.0,
-        0
-      ],
+      "tipLE": [70.11, 18.0, 0],
       "tipChord": 2.68,
-      "thickness": [
-        0.09,
-        0.09
-      ],
-      "normal": [
-        0,
-        0,
-        1
-      ]
+      "thickness": [0.09, 0.09],
+      "normal": [0, 0, 1]
     }
   },
   "fuselage": {
@@ -750,6 +777,54 @@
       "note": {
         "en": "About 33 static dischargers on an A320neo and where they are.",
         "ar": "نحو 33 مفرّغاً للشحنات الساكنة في A320neo ومواضعها."
+      }
+    },
+    {
+      "title": "Boeing 777 FCOM · D632W001-PIA Rev 45 · 14.20.3",
+      "url": "https://crewserver1.piac.com.pk/Documents/Manual/B777/777.FCOM.REV.45.pdf#page=2099",
+      "note": {
+        "en": "PIA 777-300ER fleet comparison · aft-axle steering supply, centring and indications. Use the separate airport plan for wheel tracks.",
+        "ar": "مرجع مقارن لأسطول PIA من طراز 777-300ER · تغذية توجيه المحور الخلفي وتوسيطه وبياناته. يوضح مخطط المطار مسارات العجلات."
+      }
+    },
+    {
+      "title": "Boeing 777 FCOM · D632W001-PIA Rev 45 · §§13.10, 13.20",
+      "url": "https://crewserver1.piac.com.pk/Documents/Manual/B777/777.FCOM.REV.45.pdf#page=2075",
+      "note": {
+        "en": "PIA fleet comparison. Hydraulic overhead, STAT and HYD indications and centre pump inputs. The PIA catalogue lists a later revision. This lesson cites Rev 45.",
+        "ar": "مرجع مقارن لأسطول PIA. لوحة الهيدروليك وبيانا STAT وHYD وتغذية المضخات الوسطى. يعرض فهرس PIA مراجعة أحدث، ويستند هذا الدرس إلى المراجعة 45."
+      }
+    },
+    {
+      "title": "Boeing · Pallets and containers · March 2012 · p.3",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/company/startupboeing/CargoPalletsContainers.pdf#page=3",
+      "note": {
+        "en": "LD-3/AKE envelope checked against -300ER lower holds on D6-58329-2 p.29.",
+        "ar": "تمت مطابقة غلاف LD-3/AKE مع حجرات -300ER السفلية في ص29 من D6-58329-2."
+      }
+    },
+    {
+      "title": "Boeing 777 FCOM · exterior lighting · D632W001-PIA Rev 45",
+      "url": "https://crewserver1.piac.com.pk/Documents/Manual/B777/777.FCOM.REV.45.pdf#page=1083",
+      "note": {
+        "en": "PDF 1059–60 and 1083–85 · controls, gear interlock and lamp locations. Operator comparison.",
+        "ar": "ص 1059–1060 و1083–1085 · المفاتيح وشرط قفل العجلات ومواضع المصابيح. مقارنة مع تجهيز المشغّل."
+      }
+    },
+    {
+      "title": "Fares, König & Khorrami · Effect of Geometric Granularity on the Noise Signature of a Full-Scale Large Civil Transport Nose Landing Gear",
+      "url": "https://ntrs.nasa.gov/api/citations/20210012016/downloads/Fares_FS_LCT_NLG_AAC_2021_paper_final%200713.pdf#page=5",
+      "note": {
+        "en": "Original 777-300ER nose gear and light installation, figures 5–7.",
+        "ar": "التركيب الأصلي لعجلات المقدمة ومصابيحها في 777-300ER، الأشكال 5–7."
+      }
+    },
+    {
+      "title": "NASA Langley · Airframe Noise Prediction for Large Civil Transports",
+      "url": "https://ntrs.nasa.gov/api/citations/20210017454/downloads/khorrami_oral_overview_NASA-Boeing_AFN_final.pdf#page=5",
+      "note": {
+        "en": "Full-scale as-flown 777-300ER CAD, frontal nose and rear starboard truck.",
+        "ar": "نموذج هندسي بالحجم الكامل لتجهيز 777-300ER، منظر أمامي لعجلات المقدمة وخلفي للعربة اليمنى."
       }
     }
   ]

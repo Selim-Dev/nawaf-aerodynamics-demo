@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 545">
+ <defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 7 3.5 0 7Z" fill="#a4432c"/></marker></defs>
+ <rect width="1060" height="545" fill="#f0f5f5"/>
+ <g fill="white" stroke="#8da5a8" stroke-width="2">
+  <rect x="49" y="124" width="226" height="80" rx="8"/><rect x="322" y="124" width="170" height="80" rx="8"/>
+  <rect x="560" y="124" width="167" height="80" rx="8"/><rect x="790" y="124" width="206" height="80" rx="8"/>
+  <rect x="49" y="341" width="226" height="80" rx="8"/><rect x="322" y="341" width="170" height="80" rx="8"/>
+  <rect x="560" y="341" width="167" height="80" rx="8"/><rect x="790" y="341" width="206" height="80" rx="8"/>
+ </g>
+ <g fill="none" stroke="#a4432c" stroke-width="4" marker-end="url(#a)">
+  <path d="M275 164H314"/><path d="M492 164H552"/><path d="M727 164H782"/>
+  <path d="M275 381H314"/><path d="M492 381H552"/><path d="M727 381H782"/>
+ </g>
+ <g stroke="#9ca8a9" stroke-width="2" stroke-dasharray="8 6">
+  <path d="M49 273H996"/>
+ </g>
+ <g font-family="sans-serif" fill="#27434a">
+  <text x="49" y="61" font-size="24" font-weight="700">BLEED AIR TO THE DEMAND PUMPS</text>
+  <text x="810" y="57" font-size="16">FUNCTIONAL CONNECTIONS</text>
+  <g font-size="19" font-weight="700">
+   <text x="76" y="157">LEFT–CENTRE</text><text x="76" y="183">ISOLATION SECTION</text>
+   <text x="355" y="170">AIR C1 FEED</text><text x="592" y="170">C1 MSOV</text><text x="825" y="169">C1 AIR TURBINE</text>
+   <text x="76" y="375">CENTRE–RIGHT</text><text x="76" y="401">ISOLATION SECTION</text>
+   <text x="355" y="387">AIR C2 FEED</text><text x="594" y="387">C2 MSOV</text><text x="825" y="387">C2 AIR TURBINE</text>
+  </g>
+  <text x="54" y="244" font-size="16">THE APU JOINS THE C1 SIDE</text>
+  <text x="416" y="301" font-size="16">CENTRE ISOLATION BETWEEN THE SUPPLY SECTIONS</text>
+  <text x="49" y="495" font-size="16">MSOV · MODULATING SHUTOFF VALVE</text>
+ </g>
+</svg>

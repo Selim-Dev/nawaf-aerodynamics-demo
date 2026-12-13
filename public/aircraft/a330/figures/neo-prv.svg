@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600">
+  <title>A330neo pressure regulating valve and HPV to PRV flow</title>
+  <defs>
+    <linearGradient id="s" x2="0" y2="1"><stop stop-color="#8fa7b4"/><stop offset=".21" stop-color="#fff"/><stop offset=".5" stop-color="#c1d1dc"/><stop offset=".78" stop-color="#6c8396"/><stop offset="1" stop-color="#d2dce2"/></linearGradient>
+    <linearGradient id="r"><stop stop-color="#607788"/><stop offset=".5" stop-color="#eff7f9"/><stop offset="1" stop-color="#9baeb8"/></linearGradient>
+    <linearGradient id="b"><stop stop-color="#a68858"/><stop offset=".42" stop-color="#554836"/><stop offset=".43" stop-color="#101f29"/><stop offset="1" stop-color="#526778"/></linearGradient>
+    <g id="bolt" fill="#4c6072" stroke="#e8f1f6" stroke-width="2"><circle r="6"/></g>
+  </defs>
+  <rect width="1000" height="600" fill="#f4f8fb"/>
+  <g font-family="Arial,sans-serif" fill="#193651" font-weight="bold">
+    <text x="37" y="53" font-size="32">A330neo   /   ATA 36</text>
+    <text x="950" y="53" font-size="26" text-anchor="end">PRV</text>
+    <path d="M36 79H963" stroke="#acc0cc" stroke-width="2"/>
+    <g transform="translate(0 20)" stroke="#334b5a" stroke-width="3" stroke-linejoin="round">
+      <path d="M696 206V511H781V206Z" fill="url(#r)"/>
+      <ellipse cx="738" cy="509" rx="51" ry="13" fill="#9db2c0"/>
+      <path d="M663 268Q592 340 657 450L816 470V238Z" fill="url(#s)"/>
+      <ellipse cx="825" cy="354" rx="86" ry="117" fill="url(#r)"/>
+      <ellipse cx="825" cy="354" rx="77" ry="106" fill="url(#b)"/>
+      <path d="M785 269Q815 335 802 453" stroke="#bba57f" stroke-width="8" fill="none"/>
+      <path d="M526 116L796 97V230L524 237Q472 170 526 116" fill="url(#s)"/>
+      <ellipse cx="799" cy="163" rx="44" ry="66" fill="url(#r)"/>
+      <path d="M630 101Q572 161 625 238H723Q659 158 729 91Z" fill="url(#s)"/>
+      <path d="M631 100Q576 158 626 238M723 90Q657 160 719 233" stroke="#8097a4" stroke-width="12" fill="none"/>
+      <use href="#bolt" x="705" y="110"/><use href="#bolt" x="689" y="141"/><use href="#bolt" x="688" y="178"/><use href="#bolt" x="699" y="212"/>
+      <rect x="634" y="147" width="37" height="41" rx="3" fill="#344953"/>
+      <path d="M613 150V196L655 235V345H603V416" fill="none" stroke="#bc504b" stroke-width="7"/>
+      <path d="M723 220L660 276L683 333" fill="none" stroke="#6a8291" stroke-width="12"/>
+      <rect x="580" y="317" width="122" height="108" rx="14" fill="url(#s)"/>
+      <rect x="555" y="323" width="42" height="126" rx="6" fill="url(#r)"/>
+      <path d="M548 347H607M547 433H606" stroke="#668390" stroke-width="10"/>
+      <rect x="601" y="349" width="58" height="57" rx="6" fill="#bccdd6"/>
+      <use href="#bolt" x="685" y="337"/><use href="#bolt" x="685" y="405"/>
+    </g>
+    <rect x="48" y="302" width="168" height="90" rx="12" fill="#f8e4ca" stroke="#ac5b20" stroke-width="3"/>
+    <text x="132" y="359" text-anchor="middle" font-size="36" fill="#833f19">HPV</text>
+    <path d="M217 341H419V323L464 347L419 371V353H217Z" fill="#ce6826"/>
+    <text x="63" y="482" font-size="20" fill="#527181">EASA AD 2025-0104R1</text>
+    <text x="63" y="512" font-size="20" fill="#527181">A330-841   /   A330-941</text>
+  </g>
+</svg>

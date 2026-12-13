@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="535" viewBox="0 0 1000 535">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#516779"/></marker></defs>
+<rect width="1000" height="535" fill="#f5f8f8"/>
+<g font-family="Helvetica,Arial,sans-serif" fill="#16354b">
+<text x="37" y="56" font-size="29" font-weight="700">LEFT SLAT 2 · CENTRE HEATER C / D</text>
+<text x="960" y="53" font-size="16" text-anchor="end" letter-spacing="2">ATA 30-11</text>
+<path d="M37 77H962" stroke="#b2c1c8"/>
+<text x="37" y="118" font-size="20">Leading-edge section</text>
+<text x="962" y="118" font-size="17" text-anchor="end">FWD ←</text>
+<path d="M533 164C374 156 207 184 148 265S274 364 465 375" fill="none" stroke="#7b8c94" stroke-width="27"/>
+<path d="M533 204C379 198 247 221 194 281S315 323 466 333" fill="none" stroke="#d28443" stroke-width="19"/>
+<path d="M230 276L138 258M272 232L246 188M345 214L332 178" stroke="#516779" stroke-width="2.4" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+<path d="M465 333C542 333 556 337 589 302H656" fill="none" stroke="#516779" stroke-width="5"/>
+<rect x="653" y="282" width="83" height="38" rx="6" fill="#e6ecee" stroke="#607880" stroke-width="2"/>
+<path d="M680 282V320M710 282V320M736 301H853" stroke="#516779" stroke-width="2"/>
+<path d="M535 164H624M535 204H624" stroke="#8296a0" stroke-width="2"/>
+<g font-size="20" font-weight="600">
+<text x="644" y="170">Aluminium erosion shield</text>
+<text x="644" y="210">Bonded electrothermal mat</text>
+<text x="718" y="267">Slat cove</text>
+<text x="656" y="350">Connector</text>
+<text x="37" y="412">Heat transfers outward to the shield.</text>
+</g>
+<text x="37" y="461" font-size="17">Thickness and separation exaggerated for clarity. The shield and heater are one replaceable assembly.</text>
+<text x="37" y="492" font-size="16" fill="#496475">Cove connection shown as a symbol. Dimensions and routing require an installation drawing.</text>
+</g></svg>

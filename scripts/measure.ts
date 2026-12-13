@@ -8,6 +8,8 @@
  *        --span y --at 5.9,12.0          # fin: stations up the fin
  *   # A fuselage section: centre height, half width and vertical stretch at a station.
  *   npm run measure -- section <model.glb> --frame <aircraft.json> --match '<node regex>' --x 20
+ *   # Vertices needed to fit the actual silhouette at the configured home azimuth/elevation.
+ *   npm run measure -- outline <model.glb> --frame <aircraft.json>
  *   # Where things are: the box of every node matching a regex.
  *   npm run measure -- box <model.glb> --frame <aircraft.json> --match '<node regex>'
  *
@@ -66,7 +68,32 @@ if (!pts.length) {
 const r2 = (n: number) => Math.round(n * 100) / 100
 const r3 = (n: number) => Math.round(n * 1000) / 1000
 
-if (mode === 'box') {
+if (mode === 'outline') {
+  const dir = new THREE.Vector3(...frameJson.camera.position).sub(new THREE.Vector3(...frameJson.camera.target)).normalize()
+  const right = new THREE.Vector3().crossVectors(new THREE.Vector3(0, 1, 0), dir).normalize()
+  const up = new THREE.Vector3().crossVectors(dir, right)
+  // In camera space the horizontal frustum planes touch the convex hull of
+  // (right, depth). The vertical planes touch the hull of (up, depth).
+  const vertices = new Set<THREE.Vector3>()
+  for (const axis of [right, up]) {
+    const points = pts.map((v) => ({ x: v.dot(axis), y: v.dot(dir), v })).sort((a, b) => a.x - b.x || a.y - b.y)
+    const chain: typeof points = []
+    for (let pass = 0; pass < 2; pass++) {
+      chain.length = 0
+      for (const p of points) {
+        while (chain.length > 1) {
+          const [a, b] = [chain[chain.length - 2], chain[chain.length - 1]]
+          if ((b.x - a.x) * (p.y - a.y) > (b.y - a.y) * (p.x - a.x)) break
+          chain.pop()
+        }
+        chain.push(p)
+      }
+      for (const p of chain) vertices.add(p.v)
+      points.reverse()
+    }
+  }
+  console.log(JSON.stringify(Array.from(vertices, (v) => v.toArray().map(r3))))
+} else if (mode === 'box') {
   const b = new THREE.Box3().setFromPoints(pts)
   console.log(JSON.stringify({ min: b.min.toArray().map(r2), max: b.max.toArray().map(r2), size: b.getSize(new THREE.Vector3()).toArray().map(r2), vertices: pts.length }))
 } else if (mode === 'section') {

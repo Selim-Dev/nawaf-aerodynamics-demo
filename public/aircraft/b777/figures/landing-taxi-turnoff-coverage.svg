@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 710">
+ <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#48747a"/></marker></defs>
+ <rect width="1080" height="710" fill="#f0f5f5"/>
+ <rect x="50" y="112" width="980" height="269" rx="14" fill="#e5efef" stroke="#91a7a9" stroke-width="2"/>
+ <g fill="white" stroke="#8ca3a4" stroke-width="2">
+  <rect x="78" y="156" width="156" height="70" rx="9"/><rect x="78" y="273" width="156" height="70" rx="9"/>
+  <rect x="314" y="163" width="231" height="174" rx="9"/><rect x="633" y="156" width="174" height="70" rx="9"/>
+  <rect x="633" y="273" width="174" height="70" rx="9"/>
+  <rect x="77" y="427" width="161" height="70" rx="10"/><rect x="77" y="540" width="161" height="70" rx="10"/>
+  <rect x="317" y="427" width="230" height="70" rx="10"/><rect x="317" y="540" width="230" height="70" rx="10"/>
+ </g>
+ <g stroke="#48747a" stroke-width="3" fill="none" marker-end="url(#a)">
+  <path d="M234 191H306"/><path d="M234 307H306"/><path d="M545 191H624"/><path d="M545 307H624"/>
+  <path d="M238 462H308"/><path d="M238 575H308"/>
+ </g>
+ <g font-family="sans-serif" fill="#233f4a">
+  <text x="50" y="51" font-size="24" font-weight="700">LANDING, TAXI AND RUNWAY TURNOFF LIGHTS</text>
+  <text x="50" y="87" font-size="19">P5 COMMAND</text><text x="316" y="87" font-size="19">NOSE GEAR INTERLOCK</text>
+  <text x="633" y="87" font-size="19">NOSE GEAR LAMPS</text><text x="838" y="87" font-size="19">PURPOSE</text>
+  <g font-size="19" font-weight="700">
+   <text x="91" y="198">LANDING NOSE</text><text x="133" y="315">TAXI</text>
+   <text x="429.5" y="229" text-anchor="middle" font-size="17">NOSE GEAR MUST BE</text><text x="429.5" y="257" text-anchor="middle" font-size="17">DOWN AND LOCKED</text>
+   <text x="654" y="198">LANDING PAIR</text><text x="673" y="314">TAXI PAIR</text>
+   <text x="93" y="470">LANDING L / R</text>
+   <text x="157.5" y="567" text-anchor="middle" font-size="17">RUNWAY</text><text x="157.5" y="590" text-anchor="middle" font-size="17">TURNOFF L / R</text>
+   <text x="344" y="470">ON-SIDE ROOT LIGHT</text><text x="344" y="582">ON-SIDE ROOT LIGHT</text>
+  </g>
+  <g font-size="18" fill="#4d686c">
+   <text x="834" y="198">Approach</text><text x="834" y="314">Taxiway ahead</text>
+   <text x="633" y="470">Flare and ground roll</text>
+   <text x="633" y="582">Area ahead of main gear</text>
+   <text x="50" y="672" font-size="16">FUNCTIONAL COVERAGE · BEAM GEOMETRY REQUIRES THE INSTALLATION DRAWING</text>
+  </g>
+ </g>
+</svg>

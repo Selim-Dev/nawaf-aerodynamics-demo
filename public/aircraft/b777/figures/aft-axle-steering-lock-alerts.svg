@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="630" viewBox="0 0 1160 630" role="img" aria-labelledby="title desc">
+<title id="title">777 main gear aft-axle steering: command, centring lock, hydraulic power and crew alerts</title>
+<desc id="desc">Both tiller position transducers feed the main gear steering control unit. It drives one power control actuator on each main gear aft axle, steers the aft axles above 13 degrees of nose steering and locks them centred. The centre hydraulic system powers the actuators. Rudder pedal steering does not activate main gear steering. EICAS shows MAIN GEAR STEERING and CONFIG GEAR STEERING. Functional schematic; the valve and pipe layout is not shown in the public sources.</desc>
+<defs>
+<marker id="sig" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L9 5 0 10Z" fill="#2f5d8a"/></marker>
+<marker id="hyd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L9 5 0 10Z" fill="#1a766e"/></marker>
+<g id="truck" stroke-linejoin="round"><path d="M0 -8V118" stroke="#63788b" stroke-width="7"/><g stroke="#213f52" stroke-width="5"><path d="M-31 0H31M-31 55H31"/><path d="M-31 110H31" stroke="#1a766e"/></g><g fill="#617586" stroke="#2c4050" stroke-width="2"><rect x="-40" y="-18" width="17" height="36" rx="7"/><rect x="23" y="-18" width="17" height="36" rx="7"/><rect x="-40" y="37" width="17" height="36" rx="7"/><rect x="23" y="37" width="17" height="36" rx="7"/></g><g fill="#289385" stroke="#125a55" stroke-width="2"><rect x="-40" y="92" width="17" height="36" rx="7"/><rect x="23" y="92" width="17" height="36" rx="7"/></g></g>
+<g id="lock"><path d="M3 8V5a5 5 0 0 1 10 0v3" fill="none" stroke="#7a5a00" stroke-width="2.2"/><rect x="0" y="8" width="16" height="12" rx="2" fill="#f2c14e" stroke="#7a5a00" stroke-width="1.6"/></g>
+</defs>
+<rect width="1160" height="630" rx="10" fill="#f6f8f7"/>
+<g font-family="Arial,sans-serif" fill="#172f42">
+<text x="30" y="42" font-size="26" font-weight="bold">777 · Main gear aft-axle steering</text>
+<text x="30" y="70" font-size="16">Command, centring lock, hydraulic power and crew alerts · functional schematic, not to scale</text>
+<path d="M30 88H1130" stroke="#c9d3d8" stroke-width="1.5"/>
+
+<g font-size="15">
+<rect x="30" y="108" width="240" height="62" rx="8" fill="#eef3f8" stroke="#2f5d8a" stroke-width="1.8"/>
+<text x="46" y="134" font-weight="bold">Captain’s tiller</text><text x="46" y="156" font-size="13.5">position transducer</text>
+<rect x="30" y="184" width="240" height="62" rx="8" fill="#eef3f8" stroke="#2f5d8a" stroke-width="1.8"/>
+<text x="46" y="210" font-weight="bold">First officer’s tiller</text><text x="46" y="232" font-size="13.5">position transducer</text>
+<text x="30" y="270" font-size="13.5" fill="#33495a">Tillers turn the nose wheels up to 70°</text>
+<rect x="30" y="290" width="240" height="78" rx="8" fill="#ffffff" stroke="#8a99a6" stroke-width="1.8" stroke-dasharray="6 5"/>
+<text x="46" y="316" font-weight="bold">Rudder pedals</text><text x="46" y="337" font-size="13.5">turn the nose wheels up to 7°</text><text x="46" y="357" font-size="13.5">no main gear steering</text>
+</g>
+<path d="M270 139H298V172H324" fill="none" stroke="#2f5d8a" stroke-width="2.4" stroke-dasharray="7 4" marker-end="url(#sig)"/>
+<path d="M270 215H298V200H324" fill="none" stroke="#2f5d8a" stroke-width="2.4" stroke-dasharray="7 4" marker-end="url(#sig)"/>
+<path d="M270 329H292" stroke="#8a99a6" stroke-width="2"/><path d="M290 319L310 339M310 319L290 339" stroke="#b3261e" stroke-width="2.6"/>
+
+<rect x="330" y="120" width="235" height="132" rx="10" fill="#eef3f8" stroke="#2f5d8a" stroke-width="2.2"/>
+<text x="346" y="148" font-size="16" font-weight="bold">Main gear steering</text>
+<text x="346" y="168" font-size="16" font-weight="bold">control unit</text>
+<text x="346" y="195" font-size="13.5">Nose steering above 13°:</text>
+<text x="346" y="213" font-size="13.5">aft axles turn the opposite</text>
+<text x="346" y="231" font-size="13.5">way, in proportion</text>
+
+<path d="M565 196H675" fill="none" stroke="#2f5d8a" stroke-width="2.4" stroke-dasharray="7 4" marker-end="url(#sig)"/>
+<text x="620" y="184" font-size="13" fill="#2f5d8a" font-weight="bold" text-anchor="middle">Command signal</text>
+
+<rect x="680" y="130" width="200" height="132" rx="10" fill="#ffffff" stroke="#1a766e" stroke-width="2.4"/>
+<text x="696" y="158" font-size="15.5" font-weight="bold">Power control</text>
+<text x="696" y="178" font-size="15.5" font-weight="bold">actuators</text>
+<text x="696" y="202" font-size="13.5">one on each aft axle</text>
+<use href="#lock" x="696" y="214"/><text x="720" y="232" font-size="13.5">centring lock in each</text>
+<text x="696" y="252" font-size="12.5" fill="#33495a">steer, or hold the axle centred</text>
+
+<text x="960" y="112" font-size="12.5" font-weight="bold" text-anchor="middle">LEFT MAIN GEAR</text>
+<text x="1080" y="112" font-size="12.5" font-weight="bold" text-anchor="middle">RIGHT MAIN GEAR</text>
+<use href="#truck" x="960" y="140"/><use href="#truck" x="1080" y="140"/>
+<g font-size="12" fill="#33495a" text-anchor="middle"><text x="1020" y="144">FWD</text><text x="1020" y="199">MID</text><text x="1020" y="254" fill="#1a766e" font-weight="bold">AFT</text></g>
+<path d="M880 240H900V290H1080V266M960 290V266" fill="none" stroke="#1a766e" stroke-width="2.4" stroke-dasharray="4 4"/>
+<circle cx="960" cy="250" r="4.5" fill="#1a766e"/><circle cx="1080" cy="250" r="4.5" fill="#1a766e"/>
+<text x="1020" y="312" font-size="12" fill="#33495a" text-anchor="middle">Plan view, nose at the top</text>
+
+<rect x="330" y="300" width="250" height="62" rx="10" fill="#e1f1ec" stroke="#1a766e" stroke-width="2.2"/>
+<text x="346" y="326" font-size="15.5" font-weight="bold">Centre hydraulic system</text>
+<text x="346" y="348" font-size="12.5">HYD synoptic: MAIN GEAR &amp; STEERING</text>
+<path d="M580 331H780V268" fill="none" stroke="#1a766e" stroke-width="3.4" marker-end="url(#hyd)"/>
+<text x="680" y="350" font-size="13" fill="#1a766e" font-weight="bold" text-anchor="middle">Centre hydraulic pressure</text>
+
+<rect x="30" y="400" width="530" height="104" rx="8" fill="#fff6e0" stroke="#c98a00" stroke-width="2"/>
+<text x="46" y="428" font-size="17" font-weight="bold" font-family="Menlo,Consolas,monospace" fill="#8a5a00">MAIN GEAR STEERING</text>
+<text x="46" y="451" font-size="14" font-weight="bold">EICAS advisory</text>
+<text x="46" y="474" font-size="14">Either aft axle shows not locked when it is commanded</text>
+<text x="46" y="493" font-size="14">to the centre position.</text>
+<rect x="600" y="400" width="530" height="104" rx="8" fill="#fde9e7" stroke="#b3261e" stroke-width="2"/>
+<text x="616" y="428" font-size="17" font-weight="bold" font-family="Menlo,Consolas,monospace" fill="#9b1c14">CONFIG GEAR STEERING</text>
+<text x="616" y="451" font-size="14" font-weight="bold">EICAS warning with the takeoff configuration aural</text>
+<text x="616" y="474" font-size="14">On the ground, takeoff thrust set, below 80 kt:</text>
+<text x="616" y="493" font-size="14">the aft axles are not centred and locked.</text>
+
+<text x="30" y="536" font-size="14">Takeoff and landing: aft axles centred, mechanically locked and depressurized.</text>
+<path d="M30 560H1130" stroke="#c9d3d8" stroke-width="1.5"/>
+<text x="30" y="584" font-size="12.5" fill="#33495a">Sources: PIA 777 FCOM D632W001-PIA Rev 47 · 13.10.4, 13.20.2, 14.10.2–3, 14.20.3, 14.30.1, 15.20.13 · Liebherr-Aerospace press information, September 2018</text>
+<text x="30" y="604" font-size="12.5" fill="#33495a">(777 and 777X main gear steering) · Boeing AC777 Rev G §4.1 · The valve and pipe positions are not in these public sources: the lines show function only.</text>
+</g>
+</svg>

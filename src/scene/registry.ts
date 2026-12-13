@@ -3,9 +3,13 @@
  * geometry; the camera rig, hotspots and authoring tools read from it.
  * Kept outside React state because it holds three.js objects.
  */
-import * as THREE from 'three'
+import type * as THREE from 'three'
+import type { V3 } from '../data/schema'
+
+export interface CameraPose { position: V3; target: V3; offset: V3 }
 
 export const sceneRegistry = {
+  readPose: null as (() => CameraPose) | null,
   /** Exterior (skin) part meshes by part id. */
   skin: new Map<string, THREE.Mesh[]>(),
   /** World-space bounds by part id, for skin parts and system components alike. */
@@ -19,6 +23,8 @@ export const sceneRegistry = {
    */
   sysBounds: new Map<string, THREE.Box3>(),
   sysAnchors: new Map<string, THREE.Vector3>(),
+  /** Left-hand copy of a small part drawn on both sides, for a close view. */
+  sysNear: new Map<string, THREE.Box3>(),
   /** Every skin mesh, flat, for raycasts that ignore interactivity (authoring, occlusion). */
   skinMeshes: [] as THREE.Mesh[],
   version: 0,
@@ -26,17 +32,19 @@ export const sceneRegistry = {
 
 /** Forgets everything about the previous aircraft (called when another aircraft is opened). */
 export function resetRegistry() {
+  sceneRegistry.readPose = null
   sceneRegistry.skin.clear()
   sceneRegistry.bounds.clear()
   sceneRegistry.anchors.clear()
   sceneRegistry.sysBounds.clear()
   sceneRegistry.sysAnchors.clear()
+  sceneRegistry.sysNear.clear()
   sceneRegistry.skinMeshes = []
 }
 
 /** Overall box of the exterior (skin) parts, or an empty box before the model is in. */
-export function skinBox() {
-  const box = new THREE.Box3()
+export function skinBox(box: THREE.Box3) {
+  box.makeEmpty()
   for (const id of sceneRegistry.skin.keys()) {
     const b = sceneRegistry.bounds.get(id)
     if (b) box.union(b)
@@ -50,4 +58,9 @@ export function boundsFor(partId: string, systemsView: boolean) {
 
 export function anchorFor(partId: string, systemsView: boolean) {
   return systemsView ? sceneRegistry.sysAnchors.get(partId) : sceneRegistry.anchors.get(partId)
+}
+
+/** The box the camera frames: one side of a small left and right pair, or the whole part. */
+export function focusBoundsFor(partId: string, systemsView: boolean) {
+  return (systemsView && sceneRegistry.sysNear.get(partId)) || boundsFor(partId, systemsView)
 }

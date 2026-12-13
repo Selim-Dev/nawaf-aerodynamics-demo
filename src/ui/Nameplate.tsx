@@ -13,10 +13,11 @@ export function Nameplate({ data }: { data: AircraftData }) {
   const L = useL()
   const level = useStore((s) => s.level)
   const activeSystem = useStore((s) => s.activeSystem)
+  const inspecting = useStore((s) => !!s.selected)
   const { aircraft } = data
   const system = level === 'systems' ? data.systemsById.get(activeSystem ?? '') : undefined
   return (
-    <div className="nameplate">
+    <div className="nameplate" data-inspecting={inspecting}>
       {aircraft.manufacturer && <span className="np-maker">{L(aircraft.manufacturer)}</span>}
       <span className="np-name" dir="ltr">
         {aircraft.designation ?? L(aircraft.name)}

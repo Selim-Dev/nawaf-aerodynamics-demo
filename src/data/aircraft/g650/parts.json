@@ -75,7 +75,10 @@
           "جسم الطائرة هيكل من سبائك الألومنيوم من النوع شبه الأحادي (Semi-monocoque)، أي قشرة مدعّمة بإطارات وأعصاب طولية، ويبلغ عرضه 2.74 متر في مقطعه الثابت. ويبلغ عرض المقصورة في داخله 2.59 متر وارتفاعها 1.96 متر قبل تركيب التجهيزات الداخلية، و2.49 متر في 1.91 متر بعد اكتمالها.",
           "تضيء المقصورة ست عشرة نافذة بيضاوية كبيرة، ثمانٍ في كل جانب، ويبلغ طولها 14.27 متر دون حجرة الأمتعة و16.33 متر معها. وعند أقصى ارتفاع تشغيلي، وهو 51,000 قدم، يُحافَظ على ضغط المقصورة عند ما يعادل ارتفاع 4,850 قدماً."
         ]
-      }
+      },
+      "figures": [
+        { "id": "side-length-dimensions" }
+      ]
     },
     {
       "id": "wings",
@@ -244,22 +247,22 @@
         "ar": "الأضواء الخارجية"
       },
       "short": {
-        "en": "Beacons, wingtip navigation lights and strobes, landing, taxi and wing inspection lights.",
-        "ar": "أضواء منع الاصطدام وأضواء الملاحة والوميض على طرفي الجناحين، وأضواء الهبوط والسير على الأرض وتفقد الجناح."
+        "en": "Lower beacon, navigation lights and strobes at the wingtips and the top of the fin, landing, taxi and wing inspection lights.",
+        "ar": "ضوء منع الاصطدام السفلي، وأضواء الملاحة والوميض على طرفي الجناحين وأعلى الزعنفة، وأضواء الهبوط والسير على الأرض وتفقد الجناح."
       },
       "details": {
         "en": [
-          "Red anti-collision beacons on the top and bottom of the fuselage, white strobes, red and green navigation lights at the wingtips and a white light on the tail cone make the aircraft visible and show other pilots which way it is heading. The G650's navigation lights are LEDs, and its taxi lights, in the nose-gear wheel well, are multi-element, high-intensity white LED units (Aircraft Maintenance Technology).",
+          "A red anti-collision beacon under the fuselage, white strobes and red and green navigation lights at the wingtips, and a white navigation light and strobe at the top of the fin make the aircraft visible and show other pilots which way it is heading. The navigation and anti-collision lights are LED units. The three LED taxi lights (left, centre and right) are mounted on the steerable part of the nose-gear leg, and each wingtip has two more white LED flood/taxi lights, one facing forward and one facing down (FlightSafety G650/G650ER maintenance training manual, ATA 33, pages 33-35, 33-40 and 33-41).",
           "Precise Flight's pulsing high-intensity discharge (HID) landing light was chosen for the G650: about as bright as the airliner-standard Q4559 halogen lamp for a quarter of the power, and pulsing makes the aircraft easier to spot on approach. Lighting packages for the G650 also include wing inspection lights, which light the leading edges so the crew can check for ice at night, logo, wheel-well and service-panel lights. The landing and inspection light positions in this model are approximate."
         ],
         "ar": [
-          "تجعل أضواءُ منع الاصطدام الحمراء (Beacons) أعلى جسم الطائرة وأسفله، وأضواءُ الوميض البيضاء (Strobes)، وأضواءُ الملاحة الحمراء والخضراء على طرفي الجناحين، والضوءُ الأبيض على مخروط الذيل، الطائرةَ مرئية وتبيّن للطيارين الآخرين اتجاهها. وأضواء الملاحة في G650 من نوع LED، أما أضواء السير على الأرض (Taxi Lights) فتقع في حجرة العجلة الأمامية، وهي وحدات LED بيضاء عالية الشدة متعددة العناصر (وفق مجلة Aircraft Maintenance Technology).",
+          "تجعل هذه الأضواءُ الطائرةَ مرئية وتبيّن للطيارين الآخرين اتجاهها: ضوء منع الاصطدام الأحمر (Beacon) أسفل جسم الطائرة، وأضواء الوميض البيضاء (Strobes) وأضواء الملاحة الحمراء والخضراء على طرفي الجناحين، وضوء ملاحة أبيض وضوء وميض أبيض أعلى الزعنفة. وأضواء الملاحة ومنع الاصطدام من نوع LED. وتُركَّب أضواء السير على الأرض (Taxi Lights) الثلاثة من نوع LED (اليسرى والوسطى واليمنى) على الجزء القابل للتوجيه من دعامة العجلة الأمامية، وفي كل طرف جناح ضوءان أبيضان إضافيان من نوع LED للإنارة والسير على الأرض، أحدهما يتجه إلى الأمام والآخر إلى الأسفل (دليل FlightSafety للتدريب على صيانة G650/G650ER، الفصل ATA 33، الصفحات 33-35 و33-40 و33-41).",
           "واختير لـG650 ضوء الهبوط النبضي من شركة Precise Flight من نوع التفريغ عالي الشدة (HID)، وهو يقارب في سطوعه مصباح الهالوجين Q4559 المعتمد في طائرات النقل بربع القدرة الكهربائية، ويجعل نبضه الطائرةَ أسهل رصداً عند الاقتراب. وتشمل حزم الإضاءة الخاصة بـG650 أيضاً أضواء تفقد الجناح التي تضيء الحواف الأمامية ليتحقق الطاقم من الجليد ليلاً، وأضواء الشعار وحجرات العجلات ولوحات الخدمة. ومواضع أضواء الهبوط وتفقد الجناح في هذا النموذج تقريبية."
         ]
       },
       "location": {
-        "en": "Fuselage top and bottom, wingtips, tail cone, nose-gear well and wing roots",
-        "ar": "أعلى جسم الطائرة وأسفله، وطرفا الجناحين، ومخروط الذيل، وحجرة العجلة الأمامية، وجذرا الجناحين"
+        "en": "Fuselage bottom, wingtips, top of the fin, nose-gear leg, wing-root fairings and fuselage sides ahead of the wings",
+        "ar": "أسفل جسم الطائرة، وطرفا الجناحين، وأعلى الزعنفة، ودعامة العجلة الأمامية، وكسوتا جذري الجناحين، وجانبا جسم الطائرة أمام الجناحين"
       }
     },
     {
@@ -740,7 +743,22 @@
       "location": {
         "en": "Flight deck",
         "ar": "قمرة القيادة"
-      }
+      },
+      "figures": [
+        {
+          "id": "planeview-instrument-panel"
+        },
+        {
+          "id": "planeview-overhead-panel"
+        }
+      ],
+      "inspectionView": {
+        "eye": [3.1, 3.13, 0.07],
+        "target": [2.24, 2.76, 0],
+        "minimumWidth": 1.4,
+        "level": "systems"
+      },
+      "viewDirection": [1, 0.37, 0]
     },
     {
       "id": "int-hud-evs",

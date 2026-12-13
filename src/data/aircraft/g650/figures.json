@@ -1,0 +1,110 @@
+{
+  "side-length-dimensions": {
+    "type": "image",
+    "src": "aircraft/g650/figures/side-length-dimensions.svg",
+    "preview": "aircraft/g650/figures/side-length-dimensions-preview.webp",
+    "width": 505.0,
+    "height": 307.0,
+    "caption": {
+      "en": "Follow the two lines from the common nose datum. The 87.84 ft fuselage dimension ends at the tailcone. The 99.78 ft overall dimension reaches the aft extremity of the empennage. Gulfstream’s G650ER product sheet gives exterior length as 99 ft 9 in (30.40 m).",
+      "ar": "تتبّع خطّي القياس من المرجع المشترك عند المقدمة. ينتهي طول البدن 87.84 قدماً عند مخروط الذيل، ويمتد الطول الكلي 99.78 قدماً إلى أقصى الذيل. تعطي نشرة G650ER طولاً خارجياً قدره 99 قدماً و9 بوصات (30.40 م)."
+    },
+    "source": {
+      "manual": "FlightSafety · G650 / G650ER Maintenance Training Manual · ATA 06",
+      "revision": "Rev 0.3 · 2025-03",
+      "page": 97,
+      "figure": "Fig 6-1 · printed 6-12-5 · G650 Aircraft Dimensions",
+      "applicability": {
+        "en": "G650 drawing in G650/G650ER course · exterior length cross-checked for G650ER",
+        "ar": "رسم G650 في منهج G650/G650ER · راجِع الطول الخارجي المنشور لـG650ER"
+      },
+      "credit": "© FlightSafety International",
+      "pageFile": "aircraft/g650/source-pages/maintenance-rev03-p97.pdf",
+      "evidence": "geometryPlan"
+    },
+    "callouts": [
+      {
+        "label": {
+          "en": "Fuselage endpoint",
+          "ar": "نهاية بُعد البدن"
+        },
+        "x": 64.95,
+        "y": 64.17,
+        "partId": "fuselage"
+      },
+      {
+        "label": {
+          "en": "Tail reference for overall length",
+          "ar": "مرجع الذيل للطول الكلي"
+        },
+        "x": 71.68,
+        "y": 49.84,
+        "partId": "vertical-stabilizer"
+      }
+    ]
+  },
+  "planeview-instrument-panel": {
+    "type": "image",
+    "src": "aircraft/g650/figures/planeview-instrument-panel.webp",
+    "preview": "aircraft/g650/figures/planeview-instrument-panel-preview.webp",
+    "width": 3175,
+    "height": 2185,
+    "title": {
+      "en": "PlaneView II instrument panel",
+      "ar": "لوحة عدادات PlaneView II"
+    },
+    "caption": {
+      "en": "Four display positions across the panel and the centre pedestal below.",
+      "ar": "أربعة مواضع للشاشات عبر اللوحة، وأسفلها الكونسول الأوسط."
+    },
+    "source": {
+      "manual": "FlightSafety · G650 / G650ER Maintenance Training Manual · ATA 25",
+      "revision": "Rev. 0.3",
+      "applicability": {
+        "en": "G650 / G650ER",
+        "ar": "G650 / G650ER"
+      },
+      "credit": "FlightSafety International",
+      "evidence": "installationDrawing",
+      "page": 596,
+      "figure": "Figure 25-2 · printed 25-7",
+      "pageFile": "aircraft/g650/source-pages/g650-ata25-p596.pdf"
+    },
+    "modelLocation": {
+      "partId": "int-flight-deck-panels",
+      "system": "cabin"
+    }
+  },
+  "planeview-overhead-panel": {
+    "type": "image",
+    "src": "aircraft/g650/figures/planeview-overhead-panel.webp",
+    "preview": "aircraft/g650/figures/planeview-overhead-panel-preview.webp",
+    "width": 1295,
+    "height": 1940,
+    "title": {
+      "en": "Cockpit overhead panel",
+      "ar": "اللوحة العلوية لقمرة القيادة"
+    },
+    "caption": {
+      "en": "The manual places the overhead panel between fuselage stations FS 198 and FS 222.",
+      "ar": "يحدّد الدليل موضع اللوحة العلوية بين محطتي البدن FS 198 وFS 222."
+    },
+    "source": {
+      "manual": "FlightSafety · G650 / G650ER Maintenance Training Manual · ATA 25",
+      "revision": "Rev. 0.3",
+      "applicability": {
+        "en": "G650 / G650ER",
+        "ar": "G650 / G650ER"
+      },
+      "credit": "FlightSafety International",
+      "evidence": "installationDrawing",
+      "page": 599,
+      "figure": "Figure 25-5 · printed 25-10",
+      "pageFile": "aircraft/g650/source-pages/g650-ata25-p599.pdf"
+    },
+    "modelLocation": {
+      "partId": "int-flight-deck-panels",
+      "system": "cabin"
+    }
+  }
+}

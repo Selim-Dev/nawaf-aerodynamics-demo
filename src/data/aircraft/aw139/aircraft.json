@@ -1,5 +1,6 @@
 {
   "id": "aw139",
+  "modelRevision": "dedcace9459e",
   "category": "helicopter",
   "order": 6,
   "name": {
@@ -16,7 +17,7 @@
     "ar": "مروحية متعددة المهام من الفئة المتوسطة بمحركين"
   },
   "dimensions": {
-    "length": 16.66,
+    "length": 16.62,
     "span": 13.8,
     "height": 4.98
   },
@@ -24,12 +25,12 @@
   "highlights": [
     {
       "label": {
-        "en": "Length (rotors turning)",
-        "ar": "الطول (والدوّارات تدور)"
+        "en": "Overall length · short nose",
+        "ar": "الطول الكلي · المقدمة القصيرة"
       },
       "value": {
-        "en": "16.66 m",
-        "ar": "16.66 م"
+        "en": "16.62 m",
+        "ar": "16.62 م"
       }
     },
     {
@@ -159,8 +160,8 @@
             "ar": "الطول الكلي (والدوّارات تدور)"
           },
           "value": {
-            "en": "16.66 m",
-            "ar": "16.66 م"
+            "en": "16.62 m (short-nose training drawing)",
+            "ar": "16.62 م (رسم التدريب للمقدمة القصيرة)"
           }
         },
         {
@@ -700,6 +701,13 @@
   ],
   "sources": [
     {
+      "title": "Leonardo · AW139 Airframe Course · Issue 009 · ATA 06, pp.185–186",
+      "note": {
+        "en": "The credited model depicts the early short nose. P.185 defines its 16.62 m turning envelope. The general Leonardo product sheet publishes 16.66 m for its current AW139. P.186 depicts the separate long nose.",
+        "ar": "يمثل النموذج المقدمة القصيرة المبكرة. يبيّن الرسم ص 185 نطاق دوران بطول 16.62 م. تعطي نشرة ليوناردو العامة 16.66 م للطراز المعروض حالياً، وتبيّن ص 186 المقدمة الطويلة."
+      }
+    },
+    {
       "title": "Leonardo Helicopters, AW139 product page",
       "url": "https://helicopters.leonardo.com/products/aw139",
       "note": {
@@ -979,5 +987,6 @@
         "ar": "أنبوبا بيتو (0856WD) على مقدمة AB139/AW139."
       }
     }
-  ]
+  ],
+  "dimensionsPart": "fuselage"
 }
